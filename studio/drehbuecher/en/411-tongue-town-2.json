@@ -1,0 +1,2001 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "All Our Neighbors Are ANTS! 🐜 Part 2",
+ "geschichte": "en/411-tongue-town-2",
+ "zufall": 4112,
+ "figuren": {
+  "mia": {
+   "name": "Toby",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "topfschnitt",
+   "haarfarbe": "#e8b848",
+   "oberteil": "#8a5af0",
+   "hose": "#ff8a2e",
+   "unterteil": "hose",
+   "schuhe": "#ffffff",
+   "motiv": "smiley"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#3ac8a8",
+   "hose": "#4a5a8a",
+   "extras": [
+    "brille",
+    "kappe"
+   ],
+   "extra_farbe": "#e8304a",
+   "schuhe": "#3a2a2a",
+   "motiv": "streifen",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "schuppenstrasse",
+    "wackelt": true
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.3,
+     "art": "mantel",
+     "tut": "zittert",
+     "menge": 9,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANTS?!",
+     "von": 0.12,
+     "bis": "S01~are-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "am",
+     "von": 0.04,
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       13.8
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~are-0.05",
+   "ort": {
+    "name": "schuppenstrasse",
+    "wackelt": true
+   },
+   "licht": "pangotag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~are",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYBODY?!",
+     "von": "S01~are+0.05",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "pangowiese"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schnueffelt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF SNIFF",
+     "von": "S02~giant-0.1",
+     "bis": "S02~eats-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YUM?",
+     "von": "S02~ants-0.1",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.4,
+       4.6,
+       12.0
+      ],
+      "blick": [
+       -2.4,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zittern",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "buergermeister",
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRRRR!",
+     "von": "S03~shaking-0.15",
+     "bis": 5.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "buergermeister",
+     "tut": "bettelt",
+     "miene": "traurig",
+     "ohnehut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEEEASE!",
+     "von": "S04~please-0.05",
+     "bis": 7.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       10.2
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kiste",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "pangokram",
+     "pos": [
+      0.82,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "kiste",
+     "groesse": 0.4
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S05~costumes-0.1",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COSTUMES!",
+     "von": "S05~costumes-0.15",
+     "bis": 9.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wk",
+     "von": "S05~put-0.05",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "banane",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "banane",
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BANANA",
+     "von": "S06~banana-0.15",
+     "bis": "S06~mailbox-0.6",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kasten",
+   "von": "S06~mailbox-0.5",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "briefkasten",
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A MAILBOX",
+     "von": "S06~mailbox-0.1",
+     "bis": "S06~three-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "onkel",
+   "von": "S06~three-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "onkel",
+     "tut": "winkt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UNCLE BOB",
+     "von": "S06~uncle-0.15",
+     "bis": 13.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       12.8
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riecht1",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "pangowiese"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schnueffelt",
+     "miene": "genervt"
+    },
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      -1.9,
+      0,
+      3.6
+     ],
+     "offen": 0,
+     "art": "banane",
+     "tut": "zittert",
+     "miene": "schock",
+     "groesse": 0.52
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF...",
+     "von": "S07~sniffed-0.1",
+     "bis": 15.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.5,
+       4.0,
+       13.0
+      ],
+      "blick": [
+       -1.5,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "riecht2",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "pangowiese"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schnueffelt",
+     "miene": "genervt"
+    },
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      -1.7,
+      0,
+      3.8
+     ],
+     "offen": 0,
+     "art": "onkel",
+     "tut": "zittert",
+     "miene": "schock",
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF SNIFF...",
+     "von": "S08~sniffed-0.1",
+     "bis": 16.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.5,
+       4.0,
+       12.4
+      ],
+      "blick": [
+       -1.5,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "pangowiese"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.03,
+     "tut": "zunge",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHOOOSH!",
+     "von": "S09~shot-0.1",
+     "bis": "S09~grabbed-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "pa",
+     "von": "S09~shot-0.05",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       19.4
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gepackt",
+   "von": "S09~grabbed-0.1",
+   "ort": {
+    "name": "zungenbahn",
+    "faehrt": true
+   },
+   "licht": "pangobahn",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "buergermeister",
+     "tut": "jubelt",
+     "miene": "schock",
+     "ohnehut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT THE MAYOR!",
+     "von": "S09~mayor-0.2",
+     "bis": 19.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "singt",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "zungenbahn"
+   },
+   "licht": "pangoabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.6,
+      2.5
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "pangokram",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "sitz",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S10~sang-0.2",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LA LA LAAA!",
+     "von": "S10~sang-0.1",
+     "bis": "S10~funeral-0.25",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trauer",
+   "von": "S10~funeral-0.2",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangoabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "pangokram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "bild"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*SOB*",
+     "von": "S10~everybody-0.05",
+     "bis": 22.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4000000000000004,
+       13.0
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "urlaub",
+     "tut": "laeuft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HI!",
+     "von": "S11~mayor-0.05",
+     "bis": "S11~suitcase-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "braun",
+   "von": "S11~suitcase-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "urlaub",
+     "tut": "winkt",
+     "ohnehut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A SUNTAN?!",
+     "von": "S11~suntan-0.2",
+     "bis": 26.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       10.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.72,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0.68,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "urlaub",
+     "tut": "steht",
+     "ohnehut": true,
+     "groesse": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S12~asked",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU ARE ALIVE?",
+     "von": "S12~eat-0.3",
+     "bis": 28.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strand",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "pangowiese",
+    "strand": true
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "urlaub",
+     "tut": "jubelt",
+     "ohnehut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WOOHOO!",
+     "von": "S13~beach-0.2",
+     "bis": 31.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "pangowiese"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S14~real-0.05",
+     "bis": 32.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.4,
+       5.1,
+       11.6
+      ],
+      "blick": [
+       -2.4,
+       4.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faehrt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "pangowiese",
+    "laeuft": true
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "laeuft",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEEP BEEP!",
+     "von": "S15~drives-0.1",
+     "bis": 34.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       19.0
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "pangowiese"
+   },
+   "licht": "pangoabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "lampe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK.",
+     "von": "S16~lit-0.1",
+     "bis": 37.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "pa",
+     "von": "S16~lit-0.1",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.4,
+       6.0,
+       10.0
+      ],
+      "blick": [
+       -2.4,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "schuppenstrasse"
+   },
+   "licht": "pangotag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S17~always-0.1",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT A HAT?",
+     "von": "S17~hat-0.25",
+     "bis": 39.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taxi",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "schuppenstrasse",
+    "licht": true
+   },
+   "licht": "pangoabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "pangokram",
+     "pos": [
+      0,
+      0,
+      0.5
+     ],
+     "offen": 1,
+     "art": "taxischild"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?!?!",
+     "von": "S18~taxi-0.02",
+     "bis": 40.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sitz",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "zungenbahn"
+   },
+   "licht": "pangobahn",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.6,
+      2.5
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "pangokram",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "sitz",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICK TICK TICK",
+     "von": "S19~seat-0.1",
+     "bis": 43.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhr",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "zungenbahn"
+   },
+   "licht": "pangobahn",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "pangokram",
+     "pos": [
+      0,
+      0.4,
+      1.0
+     ],
+     "offen": 0,
+     "art": "uhr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "6 YEARS!",
+     "von": "S20~six-0.1",
+     "bis": 45.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreht",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "pangowiese"
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "stadtpango",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "tut": "dreht",
+     "miene": "froh",
+     "lampe": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO, SIR.",
+     "von": "S21~smiled-0.35",
+     "bis": 47.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "pa",
+     "von": "S21~turned-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.1,
+       5.3,
+       10.6
+      ],
+      "blick": [
+       -2.1,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechnung",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schuppenstrasse",
+    "licht": true
+   },
+   "licht": "pangotag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "pangokram",
+     "pos": [
+      0.75,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "rechnung",
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "$4,000,000",
+     "von": "S22~four-0.1",
+     "bis": 49.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wk",
+     "von": "S22~will",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       11.4
+      ],
+      "blick": [
+       0,
+       0.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schuppenstrasse",
+    "licht": true
+   },
+   "licht": "pangotag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "mantelameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "mantel",
+     "tut": "laeuft",
+     "menge": 9,
+     "miene": "schock",
+     "ohnehut": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUUUN!",
+     "von": "S23~ran-0.15",
+     "bis": 51.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ausser",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "zungenbahn"
+   },
+   "licht": "pangobahn",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.6,
+      2.5
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "pangokram",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "sitz",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S24~except-0.05",
+     "bis": 52.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klebt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "zungenbahn"
+   },
+   "licht": "pangobahn",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.6,
+      2.5
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "pangokram",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "sitz",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S25~still",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*SQUELCH*",
+     "von": "S25~stuck-0.1",
+     "bis": "S25.ende+0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S25.ende+0.45",
+   "ort": {
+    "name": "zungenbahn"
+   },
+   "licht": "pangobahn",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.55,
+      0.6,
+      2.5
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 8,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "pangokram",
+     "pos": [
+      -0.55,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "sitz",
+     "groesse": 0.8
+    },
+    {
+     "id": "wk",
+     "typ": "pangokram",
+     "pos": [
+      1.0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "karte",
+     "groesse": 0.55
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S25.ende+0.8",
+     "dauer": 1.4,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO YOU TAKE BUTTONS?",
+     "von": "S25.ende+0.9",
+     "bis": "S25.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
