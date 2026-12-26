@@ -1,0 +1,2138 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "What He Was Really Chasing 🐦 Part 2",
+ "geschichte": "en/357-hummingbird-town-2",
+ "zufall": 3572,
+ "figuren": {
+  "lulu": {
+   "name": "Lulu",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "bob",
+   "haarfarbe": "#2a3a8a",
+   "oberteil": "#ff8a2a",
+   "hose": "#ffffff",
+   "schuhe": "#8a4fd6",
+   "aermel": "lang",
+   "motiv": "blitz",
+   "motivfarbe": "#ffffff",
+   "extras": [
+    "schleife"
+   ],
+   "extra_farbe": "#ffd23a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#3a6ad8",
+   "hose": "#5a4a3a",
+   "extras": [
+    "riesenhut",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#e8202e",
+   "schuhe": "#3a2a1a"
+  },
+  "opo": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "glatze",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#3a6ad8",
+   "hose": "#5a4a3a",
+   "extras": [
+    "schnurrbart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#3a2a1a"
+  },
+  "opr": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "#ff2a2a",
+   "haare": "glatze",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#3a6ad8",
+   "hose": "#5a4a3a",
+   "extras": [
+    "schnurrbart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#3a2a1a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e4e0f0",
+   "oberteil": "#8a4fd6",
+   "unterteil": "rock",
+   "hose": "#ffd23a",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#2a2a44",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0,
+    "ast": true
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaeft",
+     "kalt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAKE UP!!!",
+     "von": 0.05,
+     "bis": 1.1,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       5.6,
+       11.4
+      ],
+      "blick": [
+       1.5,
+       5.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.15,
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "panikarme",
+     "von": 1.2,
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": 1.2,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": 1.35,
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLOOOO?!",
+     "von": 1.2,
+     "bis": 2.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stups",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      -1.55,
+      0,
+      3.2
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0.75,
+      0.1,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "schnabel",
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "faust_heben",
+     "von": "S02-0.1",
+     "dauer": 1.0,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POKE.",
+     "von": "S02~poked-0.1",
+     "bis": 3.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuchen",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -1.4,
+      0,
+      2.7
+     ],
+     "ausdruck": "schreien",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "kuchen",
+     "groesse": 0.84
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S03~yelled-0.2",
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREE CAKE!!!",
+     "von": "S03~free-0.1",
+     "bis": 4.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nix",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0,
+    "ast": true
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaeft",
+     "kalt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S04-0.1",
+     "bis": 5.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       5.6,
+       12.4
+      ],
+      "blick": [
+       1.5,
+       5.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herz",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "herz",
+     "schrift": "1",
+     "flott": 1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOOM.",
+     "von": "S05~beat-0.1",
+     "bis": 6.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pause",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S06-0.1",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LUNCH BREAK?!",
+     "von": "S06~break-0.2",
+     "bis": 8.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zucker",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "jubeln",
+     "von": "S07~sugar-0.1",
+     "dauer": 1.4,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUGAR!!!",
+     "von": "S07~sugar-0.1",
+     "bis": 10.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sammeln",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      -1.5,
+      0,
+      2.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "zucker",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "zappeln",
+     "von": "S09-0.1",
+     "dauer": 1.8,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL OF IT!",
+     "von": "S09~candy-0.35",
+     "bis": 12.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S09-0.1",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mint",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.45,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "mint",
+     "groesse": 0.88
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S10-0.1",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE. MINT.",
+     "von": "S10~one-0.1",
+     "bis": 13.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#cfe0c0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S11~older-0.1",
+     "dauer": 1.2,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE ME?!",
+     "von": "S11~grandma-0.2",
+     "bis": 15.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rollen",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      -0.35,
+      0.1,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "schnabel",
+     "groesse": 0.86
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GO GO GO!",
+     "von": "S12~rolled-0.1",
+     "bis": 18.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0.15,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "zunge",
+     "groesse": 0.88
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "15 LICKS A SECOND!",
+     "von": "S13~fifteen-0.1",
+     "bis": 20.37,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "nicken",
+     "von": "S14-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S14-0.1",
+     "bis": 21.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluerf",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      -0.35,
+      0.1,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "schnabel",
+     "groesse": 0.86,
+     "wach": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLUUURP!",
+     "von": "S15-0.1",
+     "bis": 21.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnell",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 8
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "tempo": 5,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZOOOOOM!",
+     "von": "S16~fast-0.1",
+     "bis": "S16~Tuesday-0.25",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.2,
+       18.0
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dienstag",
+   "von": "S16~Tuesday-0.15",
+   "ort": {
+    "name": "kolistrasse",
+    "wind": 6,
+    "bebt": true
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.45,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "kalender",
+     "groesse": 0.8,
+     "schrift": "TUESDAY"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S16~Tuesday-0.05",
+     "dauer": 1.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, TUESDAY!",
+     "von": "S16~over-0.1",
+     "bis": 25.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S16~Tuesday+0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kreise",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "kreis",
+     "miene": "verliebt",
+     "tempo": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?!",
+     "von": "S18~again-0.1",
+     "bis": 28.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.2,
+       18.4
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klettern",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kolistrasse",
+    "dreht": 2.2,
+    "wind": 2
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "umschauen",
+     "von": "S19~climbed-0.1",
+     "dauer": 2.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I MUST KNOW!",
+     "von": "S19~climbed-0.1",
+     "bis": "S19~chasing-0.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rotes",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      -1.5,
+      0,
+      2.9
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "kolikram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "rotes",
+     "groesse": 0.84
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "nicken",
+     "von": "S20-0.1",
+     "dauer": 1.6,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S20-0.1",
+     "bis": "S20~everything-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RED = SNACK?",
+     "von": "S20~red-0.35",
+     "bis": 33.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorn",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOTHING RED",
+     "von": "S21~nothing-0.1",
+     "bis": 35.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       5.6,
+       12.6
+      ],
+      "blick": [
+       1.5,
+       5.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinten",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "umschauen",
+     "von": "S22-0.1",
+     "dauer": 1.4,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S22~behind-0.2",
+     "bis": 37.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOUSE",
+     "von": "S23~house-0.1",
+     "bis": 38.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.4,
+       3.4,
+       13.0
+      ],
+      "blick": [
+       -2.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S24-0.1",
+     "dauer": 1.0,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?!",
+     "von": "S24~grandpa-0.1",
+     "bis": 39.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jagd",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "kreis",
+     "miene": "verliebt",
+     "tempo": 1.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 YEARS!!!",
+     "von": "S25~nine-0.1",
+     "bis": "S25~chasing-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOR A HAT?!",
+     "von": "S25~hat-0.1",
+     "bis": 42.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.2,
+       18.0
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwanz",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIS OWN TAIL!",
+     "von": "S26~own-0.1",
+     "bis": 43.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.4,
+       3.4,
+       11.0
+      ],
+      "blick": [
+       -2.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ab",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HAT OFF!",
+     "von": "S27~took-0.1",
+     "bis": 45.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S27~took-0.05",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.2,
+       16.6
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halt",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "hut": false,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HE STOPPED.",
+     "von": "S28~stopped-0.1",
+     "bis": 46.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       5.6,
+       12.4
+      ],
+      "blick": [
+       1.5,
+       5.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhe",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "lulu": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    },
+    "opo": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lulu",
+     "was": "nicken",
+     "von": "S29-0.1",
+     "dauer": 1.2,
+     "ausdruck": "erleichtert"
+    },
+    {
+     "wer": "oma",
+     "was": "nicken",
+     "von": "S29-0.1",
+     "dauer": 1.2,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AHHHHH...",
+     "von": "S29~silence-0.1",
+     "bis": 47.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#b8f0d0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "scham",
+   "von": "S30-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "opo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opo",
+     "was": "kopf_kratzen",
+     "von": "S30-0.1",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY...",
+     "von": "S30~embarrassed-0.2",
+     "bis": "S30~whole-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S30~whole-0.1",
+   "ort": {
+    "name": "kolistrasse"
+   },
+   "licht": "kolitag",
+   "figuren": {
+    "opr": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opr",
+     "was": "zappeln",
+     "von": "S30~whole",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO. RED.",
+     "von": "S30~red-0.1",
+     "bis": 50.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohno",
+   "von": "S31-0.1",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "hut": false,
+     "kopf": true,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S31-0.1",
+     "bis": "S31.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       5.6,
+       11.0
+      ],
+      "blick": [
+       1.5,
+       5.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wieder",
+   "von": "S31.ende+0.7",
+   "ort": {
+    "name": "kolihimmel",
+    "rollt": 0
+   },
+   "licht": "kolitag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkolibri",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "kreis",
+     "hut": false,
+     "kopf": true,
+     "miene": "verliebt",
+     "tempo": 1.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HERE WE GO AGAIN!",
+     "von": "S31.ende+0.8",
+     "bis": "S31.ende+3.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.2,
+       17.6
+      ],
+      "blick": [
+       0.1,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
