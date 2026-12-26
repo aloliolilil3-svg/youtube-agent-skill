@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 06:30 UTC:** bis 357 Kolibri alles geschickt und im Ordner; 359 Schützenfisch: Bausteine und Drehbücher fertig, Teil 1 rechnet; nächste Nummern 360 (Ball), 361 (Tier).
+**Stand 26.12., 06:55 UTC:** bis 359 Schützenfisch alles geschickt und im Ordner; 361 Wombat: Bausteine und Drehbücher fertig, Teil 1 rechnet; nächste Nummern 362 (Ball), 363 (Tier).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)

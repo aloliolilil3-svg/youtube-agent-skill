@@ -16042,7 +16042,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `tunika` | koerper | Griechische Tunika: Faltenrock in „extra_farbe“, Bronzegürtel und Stoffbahn über einer Schulter. |
 | `uhrkette` | koerper | Goldene Uhrkette quer über die Weste bis in die Westentasche (passt zu „mantel“ und Motiv „weste“). |
 | `umhang` | koerper | Superhelden-Umhang (Farbe: extra_farbe). |
-| `waescheklammer` | kopf | Wäscheklammer auf der Nase (Farbe: extra_farbe). |
+| `waescheklammer` | kopf | Wäscheklammer auf der Nase (gelb). |
 | `waschmaschinenrakete` | koerper | Fliegende Waschmaschine, in der die Figur bis zur Hüfte steckt: Bullauge, Flossen, Düse mit Flamme (nur in der Luft), Sockenleine und Seifenblasen (Flossen: extra_farbe). |
 | `wattebart` | kopf | Flauschiger weißer Watte-Bart zum Verkleiden, mit Gummiband über die Ohren (Kind spielt Opa). |
 | `wuerfelkette` | koerper | Kette aus braunen Würfeln um den Hals. |

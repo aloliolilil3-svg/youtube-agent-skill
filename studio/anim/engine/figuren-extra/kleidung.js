@@ -333,11 +333,11 @@ acc({ name: 'stubenfliege', ort: 'kopf', beschreibung: 'Kleine Stubenfliege, die
   g.position.set(0.06 * kk, oben(k), 0.12 * kk); return g;
 } });
 
-acc({ name: 'waescheklammer', ort: 'kopf', beschreibung: 'Wäscheklammer auf der Nase (Farbe: extra_farbe).', baue: (c, o) => {
-  const k = o.kopf, kk = c.skala || 1, g = new c.THREE.Group(), f = o.farbe || '#ff4aa0';
-  for (const v of [-1, 1]) { const a = kiste(0.05 * kk, 0.24 * kk, 0.09 * kk, f, { rund: 0.015 * kk, rau: 0.5 }); a.position.set(v * 0.035 * kk, 0, 0); a.rotation.z = v * -0.16; g.add(a); }
-  const r = kiste(0.12 * kk, 0.03 * kk, 0.1 * kk, '#c8d0da', { rund: 0.01 * kk, rau: 0.4 }); r.position.set(0, 0.02 * kk, 0); g.add(r);
-  g.position.set(0, oben(k) - k.h * 0.52, k.t / 2 + 0.06 * kk); return g;
+acc({ name: 'waescheklammer', ort: 'kopf', beschreibung: 'Wäscheklammer auf der Nase (gelb).', baue: (c, o) => {
+  const k = o.kopf, kk = c.skala || 1, g = new c.THREE.Group(), f = '#ffc93a';
+  for (const v of [-1, 1]) { const a = kiste(0.045 * kk, 0.17 * kk, 0.09 * kk, f, { rund: 0.012 * kk, rau: 0.5 }); a.position.set(v * 0.03 * kk, 0, 0); a.rotation.z = v * -0.16; g.add(a); }
+  const r = kiste(0.1 * kk, 0.028 * kk, 0.1 * kk, '#8a94a4', { rund: 0.01 * kk, rau: 0.4 }); r.position.set(0, 0.02 * kk, 0); g.add(r);
+  g.position.set(0, oben(k) - k.h * 0.47, k.t / 2 + 0.06 * kk); return g;
 } });
 
 acc({ name: 'wuerfelkette', ort: 'koerper', beschreibung: 'Kette aus braunen Würfeln um den Hals.', baue: (c, o) => {
