@@ -1,0 +1,1788 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Queen Stole My Grandpa! 👑 Part 2",
+ "geschichte": "en/407-backwards-town-2",
+ "zufall": 4072,
+ "figuren": {
+  "mia": {
+   "name": "Ruby",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#2a1a1a",
+   "oberteil": "#ffd23a",
+   "hose": "#3a6ad8",
+   "unterteil": "latzhose",
+   "schuhe": "#ffffff",
+   "motiv": "pfote",
+   "extras": [
+    "schleife"
+   ],
+   "extra_farbe": "#2ac0b8"
+  },
+  "glatz": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "#7a8096",
+   "oberteil": "#2a9a6a",
+   "hose": "#4a4a62",
+   "extras": [
+    "brille",
+    "dickbart",
+    "zwei_zaehne",
+    "falten"
+   ],
+   "extra_farbe": "#7a4a2a",
+   "schuhe": "#3a2a2a",
+   "motiv": "karo",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "verliebt",
+     "opa": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY BABY!",
+     "von": 0.08,
+     "bis": "S01~grandpa-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~grandpa-0.05",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "wickel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELP?!",
+     "von": "S01~grandpa+0.05",
+     "bis": "S01~lost-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S01~lost-0.05",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S01~lost",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?!",
+     "von": "S01~baby-0.05",
+     "bis": 2.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wiegt",
+     "miene": "verliebt",
+     "opa": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO COZY!",
+     "von": "S02~blanket-0.2",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       16.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flasche",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wi",
+     "typ": "mullkram",
+     "pos": [
+      -1.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "wickel",
+     "groesse": 0.95
+    },
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      1.5,
+      0,
+      0.3
+     ],
+     "offen": 0,
+     "art": "flasche",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLUG GLUG!",
+     "von": "S03~bottle-0.2",
+     "bis": 6.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unser",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anime_stampfen",
+     "von": "S04~our-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT IS OUR GRANDPA!",
+     "von": "S04~our-0.1",
+     "bis": 8.82,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "psst",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wiegt",
+     "miene": "genervt",
+     "opa": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHHHH!",
+     "von": "S05~he-0.5",
+     "bis": 10.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       12.0
+      ],
+      "blick": [
+       0,
+       4.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eine",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 QUEEN",
+     "von": "S06~queen-0.5",
+     "bis": 14.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arbeiter",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "volk"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYONE ELSE",
+     "von": "S07~everyone",
+     "bis": 15.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S08~real-0.2",
+     "dauer": 0.8,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S08~real-0.15",
+     "bis": 16.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tragen",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      -2.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "traeger"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wk",
+     "von": "S09-0.1",
+     "dauer": 2.4,
+     "nach": [
+      1.2,
+      0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAKE WAY!",
+     "von": "S09~carried-0.2",
+     "bis": 19.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       13.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toast",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "toast"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TRIANGLES!",
+     "von": "S10~triangles-0.2",
+     "bis": 21.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7000000000000002,
+       9.4
+      ],
+      "blick": [
+       0,
+       0.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "retten",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "faust_heben",
+     "von": "S11-0.1",
+     "dauer": 1.1,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RESCUE TIME!",
+     "von": "S11~save-0.2",
+     "bis": 22.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gehweg",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haufen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GO AWAY.",
+     "von": "S12~go-0.1",
+     "bis": 24.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "wickel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST. DAY. EVER.",
+     "von": "S13~he",
+     "bis": 25.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuss",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wiegt",
+     "miene": "verliebt",
+     "opa": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MWAH!",
+     "von": "S14~kissed-0.1",
+     "bis": 27.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       10.6
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock",
+     "opa": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT.",
+     "von": "S15~stopped-0.1",
+     "bis": 28.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6000000000000005,
+       10.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bart",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "wickel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MUSTACHE?!",
+     "von": "S16~mustache-0.2",
+     "bis": 30.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreit",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHERE?!?!",
+     "von": "S17~where-0.05",
+     "bis": 32.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       11.4
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stille",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "volk"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S18~quiet-0.2",
+     "bis": 33.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fy",
+     "typ": "stadtmull",
+     "pos": [
+      -3.4,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "rueckwaerts",
+     "art": "hund",
+     "groesse": 0.5,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "fy",
+     "von": "S19-0.1",
+     "dauer": 1.9,
+     "nach": [
+      0.3,
+      0,
+      1
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP TAP TAP",
+     "von": "S19~fluffy-0.1",
+     "bis": 35.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rueck",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fy",
+     "typ": "stadtmull",
+     "pos": [
+      0.3,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "art": "hund",
+     "groesse": 0.5,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BACKWARDS.",
+     "von": "S20-0.1",
+     "bis": 36.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "merkmale",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fy",
+     "typ": "stadtmull",
+     "pos": [
+      0.3,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "zaehne",
+     "art": "hund",
+     "groesse": 0.5,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO FUR",
+     "von": "S21~fur-0.2",
+     "bis": "S21~wrinkles-0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WRINKLES",
+     "von": "S21~wrinkles",
+     "bis": "S21~two-0.25",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 TEETH",
+     "von": "S21~teeth-0.2",
+     "bis": 38.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       2.3,
+       9.0
+      ],
+      "blick": [
+       -0.2,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bellt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.15,
+      0,
+      2.8
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fy",
+     "typ": "stadtmull",
+     "pos": [
+      1.0,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "art": "hund",
+     "groesse": 0.36,
+     "miene": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S22-0.1",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 BARKS",
+     "von": "S22~barked-0.15",
+     "bis": 40.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirschauen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 8
+    },
+    "glatz": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S23-0.1",
+     "dauer": 1.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO WAY...",
+     "von": "S23~looked-0.1",
+     "bis": 42.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieschaut",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "staunt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO WAY!!!",
+     "von": "S24~looked-0.1",
+     "bis": 43.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       11.4
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "himom",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fy",
+     "typ": "stadtmull",
+     "pos": [
+      0.3,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "art": "hund",
+     "groesse": 0.5,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI, MOM!",
+     "von": "S25~hi-0.05",
+     "bis": 45.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.5,
+       2.3,
+       8.4
+      ],
+      "blick": [
+       -0.5,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verloren",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "mullkoenigin",
+     "pos": [
+      1.1,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "miene": "verliebt",
+     "groesse": 0.78
+    },
+    {
+     "id": "fy",
+     "typ": "stadtmull",
+     "pos": [
+      -1.7,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "art": "hund",
+     "groesse": 0.42,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, FLUFFY!",
+     "von": "S26~lost-0.1",
+     "bis": 47.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       17.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bleiben",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "mullpalast"
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "wickel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEEEASE?",
+     "von": "S27~can-0.1",
+     "bis": "S27.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S27.ende+0.6",
+   "ort": {
+    "name": "mullpalast",
+    "leer": true
+   },
+   "licht": "mullprunk",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "mullkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haufen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE STAYED.",
+     "von": "S27.ende+0.7",
+     "bis": "S27.ende+1.8",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ZZZZZ...",
+     "von": "S27.ende+2.1",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

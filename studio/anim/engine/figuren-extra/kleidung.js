@@ -435,3 +435,11 @@ acc({ name: 'kappe_rueckwaerts', ort: 'kopf', beschreibung: 'Baseballkappe verke
   const sch = kiste(k.b * 0.85, 0.025, 0.2, hellig(o.farbe, -0.15), { rund: 0.01 }); sch.position.set(0, oben(k) - 0.025, -k.t / 2 - 0.09);
   return gruppe(m, sch);
 } });
+/** Dicker Schnauzer als Körper vor dem Gesicht: bleibt auch unter einer Brille gut sichtbar. */
+acc({ name: 'dickbart', ort: 'gesicht', beschreibung: 'Dicker runder Schnauzer (3D, extra gut sichtbar, auch unter der Brille), Farbe = haarfarbe.', baue: (c, o) => {
+  const k = o.kopf, y = k.mitte - k.h * 0.125, z = k.t / 2 + 0.03;
+  return gruppe([-1, 1].map((v) => { const m = kugel(0.1, o.haarfarbe, {}); m.scale.set(k.b * 1.9, 0.62, 0.5); m.position.set(v * k.b * 0.15, y, z); m.rotation.z = -v * 0.28; return m; }));
+} });
+acc({ name: 'zwei_zaehne', ort: 'gesicht', beschreibung: 'Zwei große weiße Vorderzähne unter dem Bart.', baue: (c, o) => {
+  const k = o.kopf; return gruppe([-1, 1].map((v) => { const m = kiste(k.b * 0.085, k.h * 0.15, 0.03, '#ffffff', { rund: 0.01 }); m.position.set(v * k.b * 0.05, k.mitte - k.h * 0.25, k.t / 2 + 0.02); return m; }));
+} });

@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 410 (Ball, geheimes Bild) und 403 (Schauspiel-Schlange, beide Teile) geschickt. Nächstes Tier: 405 (Hoatzin-Küken, beide Teile rechnen).
+**Stand 26.12.:** bis 410 (Ball, geheimes Bild) und 405 Teil 1 (Hoatzin-Küken) geschickt. Nächstes Tier: 407 (Nacktmull, Stimmen).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -311,3 +311,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Stadt springt vom Baum. Nasenklammern, Baden sechsmal am Tag, dann falscher Baum: Aus einem Riesen-Ei schaut ein Saurierbaby und sagt „Mommy?“.
 - Teil 2: Kevin (winzige Arme) frisst den Briefkasten, kann nicht brüllen. Die riesige Mutter kommt: ein Huhn mit Lockenwicklern. Kevin zieht den Saurier-Schlafanzug aus: ein Küken. Schluss: Unser Vogel zieht auch den Schlafanzug aus und ist ein echter Saurier (Hinweis von Anfang an: gelber Reißverschluss am Hals).
 - Eigener Look: braun, blaues Gesicht, oranger Irokese, gelb-weißer Schwimmring.
+
+## Nacktmull (407)
+- Läuft fast so schnell rückwärts wie vorwärts, bewegt die Schneidezähne einzeln „wie Essstäbchen“, eine einzige Königin pro Kolonie (20 bis 300 Tiere), kein Fell, sieht sehr schlecht ([National Zoo](https://nationalzoo.si.edu/animals/naked-mole-rat), [Smithsonian](https://www.smithsonianmag.com/science-nature/14-fun-facts-about-naked-mole-rats-28758269/), [Gizmodo](https://gizmodo.com/10-reasons-naked-mole-rats-will-inherit-the-earth-5889665)). „Schlafen im Haufen“ ist nicht sicher belegt, darum nicht als Tatsache erzählen.
+- Teil 1: Stadt rast rückwärts, Opas Pullover (4 Jahre) wird gefressen, falscher Tunnel, Palast. Opa nimmt den Hut ab: keine Haare, Falten, zwei Zähne. Königin: „My baby!“
+- Teil 2: Opa als Wickelkind, er liebt es. Der Schnurrbart verrät ihn. Schluss: Unser „Hund“ Fluffy (kein Fell, läuft rückwärts, bellt nie) ist das echte Baby. Hinweise schon in Teil 1. Opa: „Can I still stay?“
+- Eigener Look: rosa, gelber Grubenhelm mit Lampe; Königin mit Krone und lila Umhang. Nichts wie Rufus (Kim Possible).

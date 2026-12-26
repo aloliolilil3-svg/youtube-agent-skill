@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 240 · Requisit: 589 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 227 · Übergang: 5
+Stand: Ort: 243 · Requisit: 592 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 229 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4430,6 +4430,90 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `master_temple`, `bergte
 |---|---|
 | `hintertuer` | kleine Hintertür |
 | `totale` | Hof mit Pagode |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `mullpalast`
+
+Prächtige unterirdische Halle: lila Boden mit rotem Teppich, goldene Säulen, rote Vorhänge, leuchtende Kristalle, hinten ein großer goldener Thronrücken. leer = ohne Thron. Mitte frei.
+
+Art: **außen** · Standardlicht: `mullprunk` · Aliase: `molerat_palace` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne Thron |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `mullstrasse`
+
+Straße auf rosa Faltenhaut im Tunnel: heller Weg, bunte Häuser, hinten der riesige gelbe Grubenhelm mit leuchtender Lampe. wackelt = alles bebt (Fahrt). Mitte frei.
+
+Art: **außen** · Standardlicht: `mulltag` · Aliase: `molerat_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wackelt` | true/false | `false` | Helm bebt, Erde saust vorbei |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `mulltunnel`
+
+Runder brauner Erdtunnel von der Seite: Erdboden, gewölbte Wand mit bunten Steinen, Wurzeln von oben, Laternen, Knochen. laeuft = alles saust nach links vorbei (Fahrt rückwärts). Mitte frei.
+
+Art: **außen** · Standardlicht: `mulltag` · Aliase: `molerat_tunnel` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `laeuft` | true/false | `false` | Wand saust vorbei |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10666,6 +10750,28 @@ Goldmünze mit geprägtem Porträt eines Klötzchen-Menschen (Ursprung = Boden, 
 | `dauer` | Zahl (≥ 0.3, ≤ 20) | `2` | Dauer bis sie liegt |
 | `liegt` | true/false | `false` | liegt flach |
 
+### `mullkoenigin`
+
+Riesige Mull-Königin von vorn, etwa 5.4 breit, 8 hoch (Kopf y 5.6), goldene Krone, lila Umhang mit weißem Kragen, Wimpern, zwei Riesenzähne. opa = hält Opa als Wickelkind im Arm (bart = mit Schnurrbart). tut: steht \| redet \| weint \| wiegt \| staunt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `molerat_queen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `weint` \\| `wiegt` \\| `staunt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `opa` | true/false | `false` | hält Opa im Arm |
+
+### `mullkram`
+
+Kram für die Mull-Stadt: schild (Warnschild, schrift), pulli (riesiger Strickpullover mit Nadeln), wickel (Opa als Wickelkind mit Schnuller-Blick; bart), flasche (Riesen-Milchflasche), traeger (sechs Arbeiter tragen Opa über den Köpfen, marschieren), haufen (Berg schlafender Mulle, Opa mittendrin), volk (Reihen starrender Mulle), erde (Erdbrocken fliegen, offen 0 bis 1), toast (Teller mit Brot in Dreiecken). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `molerat_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `schild` \\| `pulli` \\| `wickel` \\| `flasche` \\| `traeger` \\| `haufen` \\| `volk` \\| `erde` \\| `toast` | `schild` | was |
+| `bart` | true/false | `true` | Schnurrbart |
+| `schrift` | Text | `DO NOT\|DIG HERE!` | Text, Zeilen mit \| |
+
 ### `muraene`
 
 Riesige Muräne (Kopf 2 m, Körper 13 m nach hinten, Blick +Z, Kopfmitte bei y 0): grüngelb mit braunen Flecken, gelbe Augen, spitze Zähne. oeffnen = Maul auf. miene boese/verwirrt/panik/verliebt; blumen = Strauß im Maul; fliege = Schleife; blickx. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `moray_eel`
@@ -12948,6 +13054,18 @@ Graue Maus von vorn, 2.9 hoch (mit Häuschen auf dem Kopf 3.4), rot-weiße Ringe
 | `haus` | true/false | `false` | Häuschen auf dem Kopf |
 | `koffer` | true/false | `false` | Koffer |
 | `socken` | true/false | `true` | Ringelsocken |
+
+### `stadtmull`
+
+Riesiger Nacktmull der Länge nach, etwa 9 breit, 5 hoch (Kopf links, x -2.8, y 3.2), rosa mit Falten und zwei Riesenzähnen. art: stadt (Häuser auf dem Rücken, gelber Grubenhelm) \| hund (Fluffy, rotes Halsband) \| arbeiter (blaue Mütze). pulli = gestreifter Pullover. tut: steht \| redet \| rueckwaerts \| graebt \| frisst \| staunt \| zaehne (Zähne einzeln) \| winkt (Schwanz wedelt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `molerat_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `rueckwaerts` \\| `graebt` \\| `frisst` \\| `staunt` \\| `zaehne` \\| `winkt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `art` | `stadt` \\| `hund` \\| `arbeiter` | `stadt` | welcher |
+| `pulli` | true/false | `false` | gestreifter Pullover |
 
 ### `stadtnatter`
 
@@ -18334,6 +18452,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `brille` | kopf | Runde Brille. |
 | `bronzeruestung` | koerper | Bronze-Brustpanzer mit Sonnenrad, Schulterplatten, Armschienen und Lederstreifen-Rock in „extra_farbe“ (Kämpfer der Götter). |
 | `daemonenhoerner` | kopf | Zwei kräftige, geschwungene Hörner (Dämonen, Riesen). |
+| `dickbart` | gesicht | Dicker runder Schnauzer (3D, extra gut sichtbar, auch unter der Brille), Farbe = haarfarbe. |
 | `doppelklingen` | koerper | Zwei gekreuzte Leuchtschwerter auf dem Rücken (Leuchtfarbe: extra_farbe). |
 | `drachenhoerner` | kopf | Goldene Geweih-Hörner, Schnurrbart-Fäden und Kiemen-Flossen (Drachenkönig). |
 | `drittes_auge` | gesicht | Leuchtendes drittes Auge senkrecht auf der Stirn (der Gott, der alles sieht). |
@@ -18480,6 +18599,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `zahnluecke` | gesicht | Die zwei oberen Schneidezähne fehlen (sichtbar beim Lachen und beim Ausdruck „zahngrinsen“). |
 | `zauberhut` | kopf | Spitzer Zauberhut mit breiter Krempe und Sternen (Farbe: extra_farbe, z. B. "lila"). |
 | `zopfgummis` | kopf | Zwei bunte Haargummis mit Kugel oben an den Zöpfen (für Frisur „zoepfe“; Farbe: extra_farbe). |
+| `zwei_zaehne` | gesicht | Zwei große weiße Vorderzähne unter dem Bart. |
 
 ### Motive (`motiv`, Aufdruck vorne auf dem Oberteil)
 
@@ -18669,6 +18789,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `maullicht` | Im Katzenmaul: rosa Dämmerlicht von vorn. | – |
 | `mitternachtszimmer` | Kinderzimmer um Mitternacht: kleine Lampe an, Fenster schwarzblau, Gesichter gut lesbar. | – |
 | `morgen` | Früher Morgen: weiches, kühl-warmes Licht, zarter Himmel. | `morning` |
+| `mullprunk` | Lila-goldenes Palastlicht, Gesichter klar. | – |
+| `mulltag` | Warmes Laternenlicht im Tunnel, Gesichter klar. | – |
 | `muschelabend` | Sonnenuntergang am Strand: Orange, Rosa, Violett. | – |
 | `muscheltag` | Strahlender Strandtag: tiefes Himmelblau, warme Sonne. | – |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
