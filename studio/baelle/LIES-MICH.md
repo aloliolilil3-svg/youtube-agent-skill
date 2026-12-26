@@ -80,4 +80,5 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - `schwerelos.js` (338): jeder Biss nimmt 10 % der Schwerkraft weg (`w.g`); gerade senkrechte Linien im Kreis fallen so schnell, wie es noch zieht. Bei 0 % schweben bunte Bälle, dann geht die Schwerkraft mit einem Schlag wieder an und alles fällt aus dem Bild.
 - `bruch.js` (340): Kreis aus 14 Stücken; jeder Biss bricht eins heraus, bis zu 3 Bälle fliegen frei und können durch die Lücken entkommen; am Ende fällt das Maul selbst herunter.
 - `mund.js` (342): jeder Biss lässt außen am Kreis ein weiteres hungriges kleines Maul aufploppen (bis 11); am Ende tut das große unschuldig und rülpst.
+- `akku.js` (344): das Maul ist grau und müde; jeder Biss lädt den geraden Akku-Balken um 10 % (rot, gelb, grün); bei 100 % gerade Blitze, dann ist er sofort wieder leer.
 - **halb.js (315):** eine große Kugel, jeder Treffer schneidet sie in zwei Hälften (je kleiner, desto andere Farbe; `schwer: 1` = Masse nach Größe). Ab 100 Stücken saugt das Maul alles ein und klebt die große Kugel wieder zusammen. Suche: `node suche2.cjs halb 140 11 222`.
