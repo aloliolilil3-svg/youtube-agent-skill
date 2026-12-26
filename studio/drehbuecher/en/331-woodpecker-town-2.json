@@ -114,14 +114,57 @@
      "offen": 0,
      "seite": 90,
      "miene": "schock"
+    },
+    {
+     "id": "e0",
+     "typ": "spechtkram",
+     "pos": [
+      0.5,
+      4.7,
+      1.7
+     ],
+     "offen": 0,
+     "art": "eichel",
+     "groesse": 0.42
+    },
+    {
+     "id": "e1",
+     "typ": "spechtkram",
+     "pos": [
+      1.9,
+      3.0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "eichel",
+     "groesse": 0.42
+    },
+    {
+     "id": "e2",
+     "typ": "spechtkram",
+     "pos": [
+      1.9,
+      4.9,
+      1.5
+     ],
+     "offen": 0,
+     "art": "eichel",
+     "groesse": 0.42
+    },
+    {
+     "id": "e3",
+     "typ": "spechtkram",
+     "pos": [
+      1.9,
+      2.2,
+      1.7
+     ],
+     "offen": 0,
+     "art": "eichel",
+     "groesse": 0.42
     }
    ],
    "effekte": [
-    {
-     "typ": "anime_tempolinien",
-     "von": 0.02,
-     "dauer": 0.35
-    },
     {
      "typ": "meme",
      "stil": "label",
@@ -131,6 +174,54 @@
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "e0",
+     "von": 0.02,
+     "dauer": 0.32,
+     "nach": [
+      -2.6,
+      5.6,
+      2.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "e1",
+     "von": 0.35,
+     "dauer": 0.45,
+     "nach": [
+      -1.9,
+      2.2,
+      2.6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "e2",
+     "von": 0.8,
+     "dauer": 0.45,
+     "nach": [
+      -2.4,
+      6.4,
+      2.2
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "e3",
+     "von": 1.25,
+     "dauer": 0.36,
+     "nach": [
+      -2.0,
+      0.9,
+      2.8
+     ],
+     "ausrichten": false
     }
    ],
    "einstellungen": [
@@ -180,7 +271,7 @@
      "stil": "label",
      "text": "A DOOR?!",
      "von": "S02~door-0.1",
-     "bis": 3.22,
+     "bis": 3.57,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -189,7 +280,7 @@
      "typ": "oeffnen",
      "requisit": "gk",
      "von": "S02~opened-0.1",
-     "dauer": 0.53,
+     "dauer": 0.6,
      "weit": 1,
      "federn": false
     }
@@ -260,7 +351,7 @@
      "stil": "label",
      "text": "WHO IS THAT?",
      "von": "S03~old-0.1",
-     "bis": 4.97,
+     "bis": 5.41,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -319,7 +410,7 @@
      "stil": "label",
      "text": "PAJAMAS",
      "von": "S04~pajamas-0.35",
-     "bis": 6.72,
+     "bis": 7.32,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff9ac8"
@@ -392,7 +483,7 @@
      "stil": "label",
      "text": "5 A.M.!!!",
      "von": "S05~five-0.15",
-     "bis": 9.37,
+     "bis": 9.52,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -459,7 +550,7 @@
      "stil": "label",
      "text": "MORE DOORS!",
      "von": "S06~more-0.1",
-     "bis": 10.82,
+     "bis": 11.56,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -498,7 +589,7 @@
      "stil": "label",
      "text": "EVERY HOLE",
      "von": "S07~every-0.1",
-     "bis": 12.87,
+     "bis": 13.73,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -539,7 +630,7 @@
      "stil": "label",
      "text": "A CITY",
      "von": "S08-0.02",
-     "bis": 14.02,
+     "bis": 15.08,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -597,7 +688,7 @@
      "stil": "label",
      "text": "BALCONIES",
      "von": "S09-0.02",
-     "bis": 14.87,
+     "bis": 16.36,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -655,7 +746,7 @@
      "stil": "label",
      "text": "MY HOUSE!",
      "von": "S10~my-0.1",
-     "bis": 17.82,
+     "bis": 19.17,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -737,7 +828,7 @@
      "stil": "label",
      "text": "BONK!",
      "von": "S11~nut+0.1",
-     "bis": 21.07,
+     "bis": 21.85,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -817,7 +908,7 @@
      "stil": "label",
      "text": "A PAPER",
      "von": "S12~paper-0.2",
-     "bis": 23.12,
+     "bis": 23.87,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -869,7 +960,7 @@
      "stil": "label",
      "text": "30 YEARS AGO",
      "von": "S13~thirty-0.15",
-     "bis": 25.47,
+     "bis": 26.38,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -943,7 +1034,7 @@
      "stil": "label",
      "text": "WHO?!",
      "von": "S14~who-0.05",
-     "bis": 26.62,
+     "bis": 27.8,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1002,7 +1093,7 @@
      "stil": "label",
      "text": "*NOD*",
      "von": "S15~nodded-0.15",
-     "bis": 27.47,
+     "bis": 29.16,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1057,7 +1148,7 @@
      "stil": "label",
      "text": "STOP",
      "von": "S16~stop-0.1",
-     "bis": 29.52,
+     "bis": 30.94,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1140,7 +1231,7 @@
      "stil": "label",
      "text": "...",
      "von": "S17~nothing-0.1",
-     "bis": 32.17,
+     "bis": 33.41,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1193,7 +1284,7 @@
      "stil": "label",
      "text": "SO QUIET",
      "von": "S18~quiet-0.2",
-     "bis": 33.62,
+     "bis": 35.25,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1242,7 +1333,7 @@
      "stil": "label",
      "text": "0 NODS",
      "von": "S19-0.02",
-     "bis": 34.47,
+     "bis": 36.33,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1318,7 +1409,7 @@
      "stil": "label",
      "text": "YOUR HUSBAND?",
      "von": "S20~your-0.15",
-     "bis": 37.42,
+     "bis": 39.64,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff9ac8"
@@ -1381,7 +1472,7 @@
      "stil": "label",
      "text": "NOPE.",
      "von": "S21~shook-0.05",
-     "bis": 39.17,
+     "bis": 41.51,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1439,7 +1530,7 @@
      "stil": "label",
      "text": "WHAT?!",
      "von": "S22-0.02",
-     "bis": 39.72,
+     "bis": 42.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1506,7 +1597,7 @@
      "stil": "label",
      "text": "30 YEARS OF *NOD*",
      "von": "S23~never-0.1",
-     "bis": 42.07,
+     "bis": 44.89,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ff9ac8"
@@ -1570,7 +1661,7 @@
      "stil": "label",
      "text": "BOAT NO. 1",
      "von": "S24~boat-0.25",
-     "bis": 44.12,
+     "bis": 46.78,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1626,7 +1717,7 @@
      "stil": "label",
      "text": "BAM BAM BAM!",
      "von": "S25~started-0.1",
-     "bis": 45.87,
+     "bis": 48.73,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
