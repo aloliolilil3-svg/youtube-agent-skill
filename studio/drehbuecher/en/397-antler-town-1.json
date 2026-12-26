@@ -1,0 +1,1768 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our School Just FELL OFF! 🦌 Part 1",
+ "geschichte": "en/397-antler-town-1",
+ "zufall": 3971,
+ "figuren": {
+  "mia": {
+   "name": "Emil",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#6a4020",
+   "oberteil": "#1fb8c4",
+   "hose": "#34406a",
+   "schuhe": "#ffd42e",
+   "motiv": "blitz",
+   "motivfarbe": "#ffe23a",
+   "extras": [
+    "muetze"
+   ],
+   "extra_farbe": "#ff5a8a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#ff8a3a",
+   "hose": "#4a5a86",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#7a4a2a",
+   "motiv": "karo",
+   "motivfarbe": "#ffffff"
+  },
+  "opan": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#ff9ac8",
+   "hose": "#ff9ac8",
+   "extras": [
+    "brille",
+    "katzenohren"
+   ],
+   "extra_farbe": "#ff5aa0",
+   "schuhe": "#ffffff",
+   "motiv": "herz",
+   "motivfarbe": "#ff2a6a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.5,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "art": "schule",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": 0.03,
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!!!",
+     "von": 0.05,
+     "bis": 0.75,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.02,
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~fell-0.05",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 1,
+     "art": "schule",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S01~fell",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO SCHOOL!!!",
+     "von": "S01~fell+0.05",
+     "bis": 1.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S02~giant-0.1",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       5.2,
+       19.6
+      ],
+      "blick": [
+       0.5,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geweih",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UP THERE!",
+     "von": "S03~town-0.1",
+     "bis": 6.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.75,
+       6.5,
+       14.6
+      ],
+      "blick": [
+       1.75,
+       5.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "verliert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRACK!!!",
+     "von": "S04~fall-0.15",
+     "bis": 8.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S04~antlers-0.1",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       5.2,
+       19.0
+      ],
+      "blick": [
+       0.5,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "rentierstrasse"
+   },
+   "licht": "rentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S05-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05~real-0.1",
+     "bis": 9.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waechst",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "froh",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOPP!",
+     "von": "S06~grow-0.1",
+     "bis": 10.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       5.2,
+       19.0
+      ],
+      "blick": [
+       0.5,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jaehrlich",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "schule",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!",
+     "von": "S07~school-0.1",
+     "bis": 13.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S07~lose-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "froh",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S08-0.1",
+     "dauer": 1.0
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S08-0.1",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YAAAY!",
+     "von": "S08~sad-0.3",
+     "bis": 14.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.9
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE EYES",
+     "von": "S09~eyes-0.1",
+     "bis": 15.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.75,
+       4.8999999999999995,
+       12.0
+      ],
+      "blick": [
+       1.75,
+       4.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "augen",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOLD!",
+     "von": "S10~gold-0.15",
+     "bis": 17.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc23a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.75,
+       5.1,
+       9.6
+      ],
+      "blick": [
+       1.75,
+       4.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blau",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "augen",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLUE!",
+     "von": "S11~blue-0.1",
+     "bis": 19.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#5ab4ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S11~turn-0.2",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.75,
+       5.1,
+       9.6
+      ],
+      "blick": [
+       1.75,
+       4.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt2",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "rentierstrasse"
+   },
+   "licht": "rentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S12-0.1",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 2",
+     "von": "S12~real-0.1",
+     "bis": 20.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "horcht",
+     "miene": "wach",
+     "blau": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I SEE YOU!",
+     "von": "S13~see-0.1",
+     "bis": 23.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.75,
+       5.0,
+       11.6
+      ],
+      "blick": [
+       1.75,
+       4.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pyjama",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "rentierstrasse",
+    "nacht": true
+   },
+   "licht": "rennacht",
+   "figuren": {
+    "opan": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opan",
+     "was": "angstsprung",
+     "von": "S14~wears-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT LOOK!",
+     "von": "S14~wears-0.05",
+     "bis": 25.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laeuft",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK!",
+     "von": "S15~click-0.1",
+     "bis": 28.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.7,
+       18.4
+      ],
+      "blick": [
+       0.4,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "rentierschnee"
+   },
+   "licht": "rentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      1.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK! CLICK!",
+     "von": "S16-0.1",
+     "bis": 29.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herde",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "herde"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THIS WAY!",
+     "von": "S17~find-0.1",
+     "bis": 32.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nebel",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "rentierstrasse",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "besorgt",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S18-0.1",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    },
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S18-0.1",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHOOOO...",
+     "von": "S18~fog-0.2",
+     "bis": 33.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "blau": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH...",
+     "von": "S19~still-0.2",
+     "bis": 35.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       5.2,
+       19.0
+      ],
+      "blick": [
+       0.5,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoert",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "rentierstrasse",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S20-0.1",
+     "dauer": 1.3,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUH?",
+     "von": "S20~still-0.1",
+     "bis": 37.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick2",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "horcht",
+     "miene": "schock",
+     "blau": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK! CLICK!",
+     "von": "S21-0.1",
+     "bis": 38.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.75,
+       4.8999999999999995,
+       12.0
+      ],
+      "blick": [
+       1.75,
+       4.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "miene": "schock",
+     "blau": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ME!",
+     "von": "S22~not-0.05",
+     "bis": 40.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.75,
+       5.1,
+       10.4
+      ],
+      "blick": [
+       1.75,
+       4.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knie",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "rentierstrasse",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "offen": 0,
+     "art": "knie"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK!!!",
+     "von": "S23~was-0.1",
+     "bis": 41.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kommen",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtrentier",
+     "pos": [
+      -3.0,
+      0,
+      -3.5
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "farbe": "mint",
+     "blau": true,
+     "groesse": 0.62
+    },
+    {
+     "id": "g2",
+     "typ": "stadtrentier",
+     "pos": [
+      2.6,
+      0,
+      -4.0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "farbe": "rosa",
+     "blau": true,
+     "groesse": 0.62
+    },
+    {
+     "id": "g3",
+     "typ": "stadtrentier",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "farbe": "pfirsich",
+     "blau": true,
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK! CLICK!",
+     "von": "S24~fog-0.1",
+     "bis": "S24~nine-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       19.4
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S24~nine-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "koepfe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NINE?!",
+     "von": "S24~nine",
+     "bis": 44.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       19.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schauen",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "art": "koepfe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S25-0.1",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UM... HI?",
+     "von": "S25~grandpa-0.1",
+     "bis": "S25.ende+0.45",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       17.0
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S25.ende+0.55",
+   "ort": {
+    "name": "rentierschnee",
+    "nacht": true,
+    "nebel": true
+   },
+   "licht": "rennacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "rentierkram",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "art": "koepfe"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S25.ende+0.65",
+     "dauer": 2.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S25.ende+0.65",
+     "bis": "S25.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
