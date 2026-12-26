@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 218 · Requisit: 570 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 212 · Übergang: 5
+Stand: Ort: 220 · Requisit: 572 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 214 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1847,6 +1847,62 @@ Art: **außen** · Standardlicht: `frosttag` · Aliase: `freezer_street` · Kame
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `bebt` | true/false | `false` | Erdbeben |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `fuchsstrasse`
+
+Straße auf dem Rücken des Wüstenfuchses: cremefarbenes Fell mit korallroten Büscheln, Sandweg, bunte Häuser, hinten zwei riesige Ohren. nacht: Sterne. Mitte frei.
+
+Art: **außen** · Standardlicht: `fuchstag` · Aliase: `fennec_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Sterne und Mond |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `fuchswueste`
+
+Goldene Sandwüste mit Dünen, Palmen an den Seiten und kleinen Pyramiden hinten. nacht: Sterne und Mond. Mitte frei.
+
+Art: **außen** · Standardlicht: `fuchstag` · Aliase: `fennec_desert` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Sterne und Mond statt Wolken |
 
 **Spots**
 
@@ -8169,6 +8225,16 @@ Kram für die Gefrierschrank-Stadt: leim (Tisch mit Suppe, angeklebt, Riesentube
 | `schrift` | Text | `EARTHQUAKE\|2 PM` | Aufschrift, \| = neue Zeile |
 | `augen` | true/false | `false` | Erbsenbeutel hat Augen und Mund; offen = Augen gehen auf |
 
+### `fuchskram`
+
+Kram für die Wüstenfuchs-Stadt: kaefer (Käfer mit Turnschuhen läuft unter dem Sand, Schnitt durch den Boden), huete (Hüte fliegen im Wind vorbei), kekse (leeres Keksglas mit Krümeln), kissen (zwei Kissen als Schuhe, Figur steht darauf, Höhe 0.3), hund (kleiner Hund mit winziger Sprechblase), hub (Sandhügel pocht und leuchtet, offen = wie hoch), fenster (Haus, dessen Fenster beim Herzschlag zerspringen), dusche (Duschkabine mit Vorhang und Noten; Figur steht dahinter, z -0.6, y 0.55), plakat (große Tafel, schrift mit \|), chips (große Chipstüte mit fliegenden Chips), ohr (riesiges Ohr mit Schallwellen), knall (Sandhügel platzt, offen 0 bis 1 = Sandfontäne fliegt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fennec_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `kaefer` \\| `huete` \\| `kekse` \\| `kissen` \\| `hund` \\| `hub` \\| `fenster` \\| `dusche` \\| `plakat` \\| `chips` \\| `ohr` \\| `knall` | `kaefer` | was |
+| `schrift` | Text | `HE LIKES\|YOU!` | Text, Zeilen mit \| |
+
 ### `fussball`
 
 Fußball, weiß mit schwarzen Fünfecken. · Größe ≈ 0.22 m · Halten: mit einer Hand · Aliase: `ball`, `football`, `soccer_ball`
@@ -11968,6 +12034,20 @@ Riesiger rotbrauner Waldfrosch (Blick nach rechts +X, 6 m lang, 5 m hoch) mit du
 | `muetze` | true/false | `false` | Strickmütze |
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `wach` \\| `zu` \\| `leer` \\| `schock` \\| `froh` \\| `muede` | `wach` | Gesicht |
+
+### `stadtfuchs`
+
+Riesiger Wüstenfuchs mit Stadt auf dem Rücken und Wäscheleine zwischen den riesigen Ohren, etwa 8 breit, 7.6 hoch; Kopf rechts (Mitte x 2, y 3.6). tut: steht \| geht \| horcht (Ohren drehen sich, Kopf sucht) \| weht (Ohren fächeln) \| redet \| zittert \| platt (Ohren hängen) \| froh. offen 0–1 = Ohren richten sich groß auf (bei der Dame: Kopfhörer gehen hoch). bum = Herz klopft sichtbar; dame = graublaue Dame mit pinken Kopfhörern (ohne = ohne Kopfhörer); links = gespiegelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fennec_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `geht` \\| `horcht` \\| `weht` \\| `redet` \\| `zittert` \\| `platt` \\| `froh` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `bum` | true/false | `false` | Herzklopfen |
+| `dame` | true/false | `false` | die Dame |
+| `ohne` | true/false | `false` | Dame ohne Kopfhörer |
+| `links` | true/false | `false` | schaut nach links |
 
 ### `stadtgarnele`
 
@@ -17792,6 +17872,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `frostdunkel` | Dunkelblau, das Licht ist aus, Gesichter noch gut sichtbar. | – |
 | `frostnacht` | Die Nacht von Black Frost: schwarzblauer Himmel, kaltes Mondlicht, Gesichter gut lesbar. | – |
 | `frosttag` | Kaltes helles Licht, klare Gesichter. | – |
+| `fuchsnacht` | Blaue Wüstennacht, hell genug für Gesichter. | – |
+| `fuchstag` | Heißer heller Wüstentag, klare Gesichter. | – |
 | `gaehnnacht` | The Yawn ist da: violette Nacht, alles schläfrig und unheimlich, Gesichter gut lesbar. | – |
 | `garnnacht` | Nacht unter Wasser, dunkles Blaugrün, Gesichter gut sichtbar. | – |
 | `garntag` | Helles türkisgrünes Wasser über gelbem Sand, klare Gesichter. | – |
