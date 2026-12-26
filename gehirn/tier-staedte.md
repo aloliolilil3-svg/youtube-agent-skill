@@ -367,3 +367,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Alle denken, Aliens waren es. Es war unser Fisch, neun Tage Arbeit für ein Mädchen (Lampen, Sofa mit Opa darauf). Sie lächelt gerade, da kommt ein echtes UFO.
 - Teil 2: Das UFO frisst den Kreis. Es ist ein Saug-Roboter, der vom Schiff gefallen ist. Sie verliebt sich in den Sauger. Wir verkleiden unseren Fisch als Sauger. Schluss: Das erste Baby schaut uns an und sagt „Beep“.
 - Eigener Look: blauer Fisch mit weißen Punkten, gelbem Sonnenhut voller Häuser, rosa Schal und Riesen-Bleistift; Mädchen lila mit Muschel im Haar; Sauger weiß-mint mit Leucht-Augen. Nicht Mrs. Puff, nicht Bloat, kein bekannter Roboter.
+
+## Taucher-Echse (425)
+- Echt: Die Wasser-Anolis (Costa Rica) flieht nicht zu Fuß, sie springt in den Bach. Unter Wasser hängt eine Luftblase an ihrer Schnauze, die sie immer wieder ein- und ausatmet; im Versuch blieb sie 16 Minuten und länger unten ([Binghamton University](https://www.binghamton.edu/news/story/1722/scuba-diving-lizard-can-stay-underwater-for-16-minutes), [NPR](https://www.npr.org/2024/09/20/1200551203/water-anole-lizard-breathe-water-scuba-diving), [Live Science](https://www.livescience.com/animals/lizards/scuba-diving-water-anoles)).
+- Teil 1: Die Stadt geht unter, aber keiner ertrinkt. Hotel in der Blase, Opa hatte Zwiebelsuppe. Ein Riesen-Vogel wartet oben. Regel: Blase nie anfassen. Opa streckt den Finger aus.
+- Teil 2: Blase weg, Echse wird blau. Kaugummi-Blase hebt die Stadt aus dem Fluss, der Vogel bekommt auch eine. Dann stoßen wir an den Himmel: Unsere ganze Welt ist eine Blase auf einer Riesen-Nase. Opa streckt den Finger aus.
+- Eigener Look: orange Echse mit blauen Punkten und türkisem Kehl-Lappen, rot-weißer Rettungsring mit Stadt auf dem Kopf; Vogel lila-weiß mit gelbem Schnabel und Gummistiefeln. Keine bekannte Film-Echse.
