@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 10:50 UTC:** bis 379 Käfer (beide Teile) und 381 Erdhörnchen Teil 1 geschickt. 381 Teil 2 rechnet. 383 Tagschläfer: Stimmen werden gesprochen. Nächstes Tier: 385.
+**Stand 26.12., 11:15 UTC:** bis 381 Erdhörnchen (beide Teile) und 383 Tagschläfer Teil 1 geschickt. 383 Teil 2 rechnet. 385 Seeotter und 387 Basilisk: Drehbuch fertig, Stimmen werden gesprochen. Nächstes Tier: 389.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)

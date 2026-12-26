@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 210 · Requisit: 562 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 208 · Übergang: 5
+Stand: Ort: 213 · Requisit: 565 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 209 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1184,6 +1184,89 @@ Art: **außen** · Standardlicht: `dschungeltag` · Aliase: `jungle` · Kamera b
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Wald von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `echsenmeer`
+
+Wasser bis zum Horizont, zieht schnell nach links vorbei (Wasser etwa y 0.35). ruhig = Wasser steht, becken = hinten der bunte aufblasbare Rand eines Kinderbeckens mit riesigen Bäumen dahinter. Mitte frei.
+
+Art: **außen** · Standardlicht: `echsentag` · Aliase: `lizard_sea` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ruhig` | true/false | `false` | Wasser steht |
+| `becken` | true/false | `false` | Rand des Kinderbeckens hinten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `echsenstrasse`
+
+Straße auf dem Rücken der Echse: türkise Schuppen, heller Weg, bunte Häuser hüpfen, hinten zieht das Meer vorbei. ruhig = nichts hüpft, Meer steht. Mitte frei.
+
+Art: **außen** · Standardlicht: `echsentag` · Aliase: `lizard_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ruhig` | true/false | `false` | nichts hüpft |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `echsenwiese`
+
+Sommergarten: Wiese, weißer Zaun, Büsche und Blumen. Mitte frei.
+
+Art: **außen** · Standardlicht: `echsentag` · Aliase: `lizard_garden` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -7517,6 +7600,18 @@ Goldener Handspiegel aus drei Feldern: links ein blaues trauriges, in der Mitte 
 | `zeigt` | ganze Zahl (≥ 0, ≤ 3) | `3` | 0–3 Felder leuchten |
 | `licht` | Zahl (≥ 0, ≤ 2) | `0.5` | Leuchten |
 
+### `echsenkram`
+
+Kram für die Echsen-Stadt: kaffee (Tasse schwebt in der Luft auf Höhe 3.4, Kaffee fliegt; offen = fällt auf Höhe 2.0), suppe (Teller hüpft, Suppe fliegt; ruhig = Suppe steht still), katze (Katze im Sitz mit Gurt), palme (steht; faehrt = zieht vorbei), fuesse (zwei riesige Füße stehen im flachen Wasser, Messlatte), becken (aufblasbares Kinderbecken von oben, winzige Echse rennt im Kreis; offen 0 = rennt, 1 = steht), brille (große Brille, darin das Walross), tafel (Schild, schrift). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lizard_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `kaffee` \\| `suppe` \\| `katze` \\| `palme` \\| `fuesse` \\| `becken` \\| `brille` \\| `tafel` | `kaffee` | was |
+| `faehrt` | true/false | `false` | Palme zieht vorbei |
+| `ruhig` | true/false | `false` | nichts hüpft |
+| `schrift` | Text | `NO\|RUNNING` | Aufschrift, \| = neue Zeile |
+
 ### `einkaufswagen`
 
 Einkaufswagen aus Draht mit rotem Griff. · Größe ≈ 1.05 m · Halten: mit beiden Händen · Aliase: `shopping_cart`
@@ -11620,6 +11715,16 @@ Riesiger Bombardierkäfer von der Seite (schaut nach rechts, etwa 7 breit, 5.5 h
 | `stadt` | true/false | `true` | Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
+### `stadtechse`
+
+Riesige Echse mit Stadt auf dem Rücken rennt nach rechts übers Wasser (etwa 7 breit, 5.4 hoch), Kopf rechts schaut in die Kamera. tut: rennt \| schneller \| isst (Hotdog beim Rennen) \| krampf (Bein zittert; offen 0–1: wird langsam) \| steht \| geht (ganz langsam) \| redet. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lizard_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `rennt` \\| `schneller` \\| `isst` \\| `krampf` \\| `steht` \\| `geht` \\| `redet` | `rennt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+
 ### `stadteule`
 
 Riesige runde Eule von vorn, Blick +Z (Füße y 0, Körper bis y 3.4, Kopf Mitte y 4.4, Scheitel y 5.9, Stadt bis 7): nachtblaue Federn, heller Gesichtsschleier in Herzform, bernsteinfarbene Augen, gelb-rot geringelte Beinlinge; Stadt auf dem Kopf dreht sich mit. dreh = Kopfdrehung in Grad am Anfang; bis = Kopfdrehung bei oeffnen 1 (dazwischen weich); hinten = ganzer Vogel von hinten; flug = Flügel ausgebreitet und schlagend, Füße angezogen; farbe blau \| braun; miene froh\|schock\|zu\|wuetend\|lauscht; maus = Maus mit Haus sitzt auf dem Rücken. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `owl_town`
@@ -12717,6 +12822,17 @@ Kleinkram für die Wal-Stadt: torte (Geburtstagstorte mit Stoppuhr „4 SEC“; 
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `art` | `torte` \\| `aufzug` \\| `betten` \\| `baum` \\| `statue` \\| `hut` \\| `liste` \\| `kerze` \\| `radio` \\| `handtuch` \\| `haufen` \\| `riesenbett` \\| `schaum` | `torte` | was |
 | `schrift` | Text | `9` | Aufschrift |
+
+### `walross`
+
+Riesiges Walross als Bademeister (gelbes Hemd, rote Kappe und Hose, Rettungsring; etwa 4.6 breit, 4.9 hoch). tut: rennt (spritzt) \| keucht \| redet \| zeigt \| ruht. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lifeguard_walrus`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `rennt` \\| `keucht` \\| `redet` \\| `zeigt` \\| `ruht` | `rennt` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `hemd` | true/false | `true` | Aufschrift LIFEGUARD |
 
 ### `wandellbogen`
 
@@ -17461,6 +17577,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `dschungelabend` | Dschungel in der Dämmerung: Violett und Gold, spannend, gut lesbar. | – |
 | `dschungeltag` | Sonniger Dschungel: helles Türkis, warme Sonne, grüner Schimmer. | – |
 | `duerretag` | Dürre: heißer heller Tag, blassgelber Himmel, trockenes Licht. | – |
+| `echsentag` | Heller Sommertag am Wasser, klare Gesichter. | – |
 | `eisnacht` | Polarnacht mit klaren Gesichtern. | – |
 | `eistag` | Helle Polar-Dämmerung, kalt und klar. | – |
 | `eiwarm` | Warmes, gemütliches Goldlicht. | – |
