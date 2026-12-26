@@ -57,16 +57,30 @@
    "figuren": {},
    "requisiten": [
     {
+     "id": "neu",
+     "typ": "stadtzikade",
+     "pos": [
+      -0.7,
+      0.9,
+      0.4
+     ],
+     "offen": 0.1,
+     "tut": "fliegt",
+     "groesse": 0.75,
+     "art": "neu",
+     "miene": "froh"
+    },
+    {
      "id": "gt",
      "typ": "stadtzikade",
      "pos": [
-      -0.15,
+      -0.3,
       0,
       0
      ],
      "offen": 0,
      "tut": "steht",
-     "groesse": 0.95,
+     "groesse": 0.85,
      "art": "huelle"
     }
    ],
@@ -76,10 +90,18 @@
      "stil": "label",
      "text": "IT IS EMPTY!",
      "von": 0.05,
-     "bis": 0.97,
+     "bis": 1.0,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "neu",
+     "von": 0.05,
+     "dauer": 1.0,
+     "weit": 0.9,
+     "federn": false
     }
    ],
    "einstellungen": [
@@ -87,12 +109,12 @@
      "kamera": {
       "pos": [
        0,
-       2.3,
-       14.8
+       2.7,
+       16.6
       ],
       "blick": [
        0,
-       0.8999999999999999,
+       1.3000000000000003,
        0
       ],
       "fov": 50,
@@ -135,7 +157,7 @@
      "stil": "label",
      "text": "HELLOOO?!",
      "von": "S01~empty+0.1",
-     "bis": 1.47,
+     "bis": 2.43,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -227,7 +249,7 @@
      "stil": "label",
      "text": "KNOCK KNOCK!",
      "von": "S02~back-0.3",
-     "bis": 3.52,
+     "bis": 4.77,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -280,7 +302,7 @@
      "stil": "label",
      "text": "FOUND THEM!",
      "von": "S03~slippers-0.1",
-     "bis": 5.87,
+     "bis": 7.05,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ad0"
@@ -343,7 +365,7 @@
      "stil": "label",
      "text": "BZZZ BABY BZZZ",
      "von": "S04~singing-0.2",
-     "bis": 7.92,
+     "bis": 9.77,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff8ad0"
@@ -395,7 +417,7 @@
      "stil": "label",
      "text": "VROOOOM!",
      "von": "S05~lawn-0.2",
-     "bis": 10.57,
+     "bis": 11.95,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -454,7 +476,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S06-0.1",
-     "bis": 11.42,
+     "bis": 12.99,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -506,7 +528,7 @@
      "stil": "label",
      "text": "PICK ME!",
      "von": "S07~girlfriend-0.2",
-     "bis": 13.47,
+     "bis": 15.06,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -562,7 +584,7 @@
      "stil": "label",
      "text": "OH WOW.",
      "von": "S08~came-0.1",
-     "bis": 14.62,
+     "bis": 16.25,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ad0"
@@ -639,7 +661,7 @@
      "stil": "label",
      "text": "NOPE.",
      "von": "S09~past-0.05",
-     "bis": 16.37,
+     "bis": 18.1,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -713,7 +735,7 @@
      "stil": "label",
      "text": "NOPE. NOPE. NOPE.",
      "von": "S10~past-0.1",
-     "bis": 17.82,
+     "bis": 19.74,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -722,7 +744,7 @@
      "typ": "oeffnen",
      "requisit": "dame",
      "von": "S10-0.1",
-     "dauer": 1.43,
+     "dauer": 1.5,
      "weit": 0.8,
      "federn": false
     }
@@ -790,7 +812,7 @@
      "stil": "label",
      "text": "HIM?!",
      "von": "S11~empty-0.05",
-     "bis": 20.47,
+     "bis": 22.06,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -854,7 +876,7 @@
      "stil": "label",
      "text": "SO QUIET...",
      "von": "S12~quiet-0.2",
-     "bis": 22.52,
+     "bis": 24.91,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ad0"
@@ -923,7 +945,7 @@
      "stil": "label",
      "text": "BLAH BLAH BLAH",
      "von": "S13~whole-0.2",
-     "bis": 24.87,
+     "bis": 26.95,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -977,7 +999,7 @@
      "stil": "label",
      "text": ". . .",
      "von": "S14~interrupt-0.2",
-     "bis": 26.62,
+     "bis": 28.99,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1047,7 +1069,7 @@
      "stil": "label",
      "text": "10 / 10",
      "von": "S15~date-0.2",
-     "bis": 28.37,
+     "bis": 30.72,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1102,7 +1124,7 @@
      "stil": "label",
      "text": "THAT IS MY SKIN!",
      "von": "S16~furious-0.1",
-     "bis": 30.12,
+     "bis": 32.56,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1171,7 +1193,7 @@
      "stil": "label",
      "text": "GIVE IT BACK!",
      "von": "S17~skin-0.2",
-     "bis": 31.87,
+     "bis": 34.41,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1225,7 +1247,7 @@
      "stil": "label",
      "text": "NNNGH!",
      "von": "S18~pulled-0.05",
-     "bis": 34.22,
+     "bis": 36.5,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1279,7 +1301,7 @@
      "stil": "label",
      "text": "HELP.",
      "von": "S19~butt-0.1",
-     "bis": 37.17,
+     "bis": 39.0,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1391,7 +1413,7 @@
      "stil": "label",
      "text": "OKAY, YOU ARE FUNNY",
      "von": "S20~fell+0.1",
-     "bis": 40.12,
+     "bis": 41.48,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ff8ad0"
@@ -1460,7 +1482,7 @@
      "stil": "label",
      "text": "BYE, SHELL!",
      "von": "S21~away-0.3",
-     "bis": 41.87,
+     "bis": 43.16,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1469,7 +1491,7 @@
      "typ": "oeffnen",
      "requisit": "gt",
      "von": "S21~they",
-     "dauer": 1.33,
+     "dauer": 1.41,
      "weit": 0.9,
      "federn": false
     },
@@ -1477,7 +1499,7 @@
      "typ": "oeffnen",
      "requisit": "dame",
      "von": "S21-0.1",
-     "dauer": 1.73,
+     "dauer": 1.66,
      "weit": 0.9,
      "federn": false
     }
@@ -1591,7 +1613,7 @@
      "stil": "label",
      "text": "IT IS A WRAPPER",
      "von": "S23~shell-0.2",
-     "bis": 45.67,
+     "bis": 47.23,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"

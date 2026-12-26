@@ -325,3 +325,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-26 07:32 UTC: Film 363-crab-town-2 geschickt.
 - 2026-12-26 07:42 UTC: Film 364-straight-lines geschickt.
 - 2026-12-26 07:53 UTC: Film 365-lyrebird-town-1 geschickt.
+- 2026-12-26 08:04 UTC: Film 365-lyrebird-town-2 geschickt.
+- 2026-12-26 08:09 UTC: Film 366-nine-eyes geschickt.
