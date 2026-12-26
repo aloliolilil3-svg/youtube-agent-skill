@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 153 · Requisit: 512 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 152 · Übergang: 5
+Stand: Ort: 155 · Requisit: 515 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 154 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1655,6 +1655,64 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `cloud_sky`, `flugwelt` 
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Seitenblick auf den Flug |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `igelstrasse`
+
+Straße am Rücken des Igels: brauner gewölbter Boden, heller Weg in der Mitte (frei), Häuser und hohe Riesenstacheln mit türkisen Spitzen, Wolken. schaum = Farbe von Schaumbergen am Rand (leer = keiner); umgedreht = Stadt hängt kopfüber von oben, Sachen fallen; leer = keine Häuser.
+
+Art: **außen** · Standardlicht: `igeltag` · Aliase: `hedgehog_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schaum` | Text | "" | Schaumfarbe, z. B. #b8f8d8 |
+| `umgedreht` | true/false | `false` | alles hängt von oben |
+| `leer` | true/false | `false` | keine Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `igelwiese`
+
+Herbstwiese (Boden y 0, Mitte frei): bunte Laubbäume links/rechts/hinten, Pilze, fallende Blätter, Wolken. hochzeit = Blumenbögen, Girlanden und weiße Stühle seitlich.
+
+Art: **außen** · Standardlicht: `igeltag` · Aliase: `hedgehog_meadow` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -12…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hochzeit` | true/false | `false` | Hochzeits-Deko |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wiese von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -6813,6 +6871,16 @@ einzelner Hut zum Fliegen, Fallen oder Halten: Kappe, Sonnenhut, Holzdeckel oder
 | `farbe` | Farbe | `#ff8a1f` | Farbe / Band |
 | `mass` | Zahl (≥ 0.3, ≤ 3) | `1` | Größe |
 
+### `igelkram`
+
+Kleinkram für die Igel-Stadt: waesche (zwei Riesenstacheln mit Wäscheleine), rad (Fahrrad am Stachel), haken (Riesenstachel mit Haken oben, daran kann jemand hängen: Figur bei y 1.0), ballons (fünf Ballons; oeffnen = platzen nacheinander), minze (Riesenblatt), socke (stinkende Riesensocke), schaum (Schaumberg; schrift = Farbe z. B. #b8f8d8), wanne (Badewanne, in der jemand sitzen kann, Sitzhöhe .5), gedicht (Blatt mit Gedicht), megafon (oeffnen = Schallringe), flut (Wasser steigt, oeffnen), kalender (Blatt mit schrift), torte (Hochzeitstorte klein), stamm (nur ein Holzstamm mit Zettel LOG). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hedgehog_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `waesche` \\| `rad` \\| `haken` \\| `ballons` \\| `minze` \\| `socke` \\| `schaum` \\| `wanne` \\| `gedicht` \\| `megafon` \\| `flut` \\| `kalender` \\| `torte` \\| `stamm` | `waesche` | was |
+| `schrift` | Text | `#ffffff` | Aufschrift oder Farbe |
+
 ### `inselkarte`
 
 Alte Pergament-Karte mit Meer, Insel, roter Punktlinie und großem rotem X, Vorderseite +Z. Effekt „oeffnen“ 0→1 = sie rollt sich auf und das X erscheint. · Größe ≈ 0.7 m · Halten: mit beiden Händen · Aliase: `island_map`
@@ -9656,6 +9724,19 @@ Riesenbiber von vorn (Füße y 0, 5.9 m hoch, Kopf y 4.0, flacher Schwanz rechts
 | `nagt` | true/false | `false` | nagt |
 | `stadt` | true/false | `true` | Häuser |
 
+### `stadtbuerste`
+
+Die „Haarbürste“: rosa Stachelkugel (3 m hoch) auf einem Holzstamm als Griff (links). Sieht erst nur wie eine Bürste aus; wach = Igelin mit Gesicht nach vorn (+Z), oeffnen = ein Auge geht auf (ohne wach) bzw. sie redet (mit wach). schleier = Brautschleier; blatt = Blätter und Schnarch-Z. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hairbrush_love`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `wach` | true/false | `false` | Gesicht da |
+| `schleier` | true/false | `false` | Brautschleier |
+| `blatt` | true/false | `false` | Herbstblätter |
+| `griff` | true/false | `true` | Stamm als Griff |
+
 ### `stadteule`
 
 Riesige runde Eule von vorn, Blick +Z (Füße y 0, Körper bis y 3.4, Kopf Mitte y 4.4, Scheitel y 5.9, Stadt bis 7): nachtblaue Federn, heller Gesichtsschleier in Herzform, bernsteinfarbene Augen, gelb-rot geringelte Beinlinge; Stadt auf dem Kopf dreht sich mit. dreh = Kopfdrehung in Grad am Anfang; bis = Kopfdrehung bei oeffnen 1 (dazwischen weich); hinten = ganzer Vogel von hinten; flug = Flügel ausgebreitet und schlagend, Füße angezogen; farbe blau \| braun; miene froh\|schock\|zu\|wuetend\|lauscht; maus = Maus mit Haus sitzt auf dem Rücken. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `owl_town`
@@ -9743,6 +9824,25 @@ Riesiger Zottelhund von der Seite (Füße y 0, Rücken y 5, Kopf links bei x -2.
 | `blumen` | true/false | `false` | Strauß |
 | `redet` | true/false | `false` | bellt |
 | `stadt` | true/false | `false` | Häuser im Fell |
+
+### `stadtigel`
+
+Riesiger brauner Igel (Blick nach rechts +X, 6 m lang, 4.6 m hoch) mit hunderten Stacheln mit türkisen Spitzen, blau-weiß kariertem Halstuch und Stadt zwischen den Stacheln. seite = Drehung in Grad (35 = halb zur Kamera, 90 = nach vorn); kugel = rollt sich ein (oeffnen 0→1; zusammen mit rollt dreht sich die Kugel); miene froh\|wach\|zu\|schock\|verliebt\|traurig\|stolz\|genervt; kaut = Schaum am Mund; schaum = weiße Schaumkleckse zwischen den Stacheln; rot = wird rot; tanzt = läuft im Kreis und wippt; strauss = Blumenstrauß im Mund; fliege = Hochzeits-Fliege; leer = ohne Stadt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hedgehog_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `kugel` | true/false | `false` | rollt sich ein (oeffnen) |
+| `rollt` | true/false | `false` | Kugel dreht sich |
+| `kaut` | true/false | `false` | Schaum am Mund |
+| `schaum` | true/false | `false` | Schaum am Rücken |
+| `rot` | true/false | `false` | wird rot |
+| `tanzt` | true/false | `false` | läuft im Kreis |
+| `strauss` | true/false | `false` | Blumenstrauß |
+| `fliege` | true/false | `false` | Hochzeits-Fliege |
+| `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `traurig` \\| `stolz` \\| `genervt` | `wach` | Gesicht |
 
 ### `stadtkaenguru`
 
@@ -15227,6 +15327,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `hasentag` | Klarer, kühler Wintertag mit warmer Sonne. | – |
 | `himmelslicht` | Himmelspalast: türkis-rosa-goldener Himmel, weiches helles Licht von überall, Gold glänzt. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
+| `igelabend` | Romantischer rosa Abend, Gesichter klar. | – |
+| `igeltag` | Goldener Herbsttag mit klaren Farben. | – |
 | `innen_gemuetlich` | Gemütlich drinnen: warmes Lampenlicht, Sonne fällt durchs Fenster. | `cozy`, `innen` |
 | `innen_kalt` | Kühl drinnen: bläuliches Licht (Büro, Krankenhaus, Regentag). | `cold_interior` |
 | `innen_nacht` | Drinnen nachts: Lampen an, draußen dunkel. | `night_interior` |
