@@ -80,7 +80,7 @@
      "typ": "stadtseepferd",
      "pos": [
       -0.9,
-      -0.6,
+      -1.5,
       0
      ],
      "offen": 0,
@@ -170,8 +170,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "HOLD ON!",
-     "von": "S01~something-0.4",
-     "bis": 1.77,
+     "von": 0.82,
+     "bis": 1.68,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -223,7 +223,7 @@
      "stil": "label",
      "text": "OOPS",
      "von": "S02~let-0.1",
-     "bis": 3.22,
+     "bis": 3.05,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -339,7 +339,7 @@
      "stil": "label",
      "text": "SO... SLOW...",
      "von": "S04~terrible-0.1",
-     "bis": 7.02,
+     "bis": 7.03,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7ce3e8"
@@ -392,7 +392,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S05-0.02",
-     "bis": 8.17,
+     "bis": 8.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -444,7 +444,7 @@
      "stil": "label",
      "text": "GOT IT!",
      "von": "S06~plant-0.1",
-     "bis": 11.42,
+     "bis": 11.09,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -563,7 +563,7 @@
      "stil": "label",
      "text": "...WHERE ARE WE?",
      "von": "S07~country-0.4",
-     "bis": 14.37,
+     "bis": 13.91,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffffff"
@@ -636,7 +636,7 @@
      "stil": "label",
      "text": "NO STOMACH",
      "von": "S08~no-0.1",
-     "bis": 15.82,
+     "bis": 15.5,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -688,7 +688,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S09-0.02",
-     "bis": 17.27,
+     "bis": 16.98,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -771,7 +771,7 @@
      "stil": "label",
      "text": "NEXT!",
      "von": "S10~still",
-     "bis": 20.52,
+     "bis": 19.98,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -825,7 +825,7 @@
      "stil": "label",
      "text": "DATE TIME",
      "von": "S11~dances-0.15",
-     "bis": 22.87,
+     "bis": 22.99,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff9ac8"
@@ -871,7 +871,7 @@
      "seite": 50,
      "tanzt": true,
      "miene": "stolz",
-     "wechsel": "rosa"
+     "wechsel": "gruen"
     }
    ],
    "effekte": [
@@ -880,10 +880,10 @@
      "stil": "label",
      "text": "WOW!",
      "von": "S12~color-0.15",
-     "bis": 25.22,
+     "bis": 25.17,
      "bild_y": 0.12,
      "breite": 0.95,
-     "farbe": "#ff6ab0"
+     "farbe": "#7ce38b"
     },
     {
      "typ": "oeffnen",
@@ -956,7 +956,7 @@
      "stil": "label",
      "text": "MONDAY",
      "von": "S13~Monday-0.1",
-     "bis": 27.27,
+     "bis": 27.87,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1024,7 +1024,7 @@
      "stil": "label",
      "text": "TUESDAY",
      "von": "S14~Tuesday-0.1",
-     "bis": 29.02,
+     "bis": 30.01,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff6ab0"
@@ -1060,9 +1060,9 @@
    "figuren": {
     "oma": {
      "pos": [
-      -1.15,
+      -1.0,
       0,
-      3.2
+      2.8
      ],
      "ausdruck": "erschoepft",
      "richtung": 30
@@ -1073,14 +1073,14 @@
      "id": "gk",
      "typ": "seekram",
      "pos": [
-      0.55,
+      0.6,
       0.1,
       0.6
      ],
      "offen": 0,
      "art": "vorhang",
      "nr": 0,
-     "groesse": 0.78
+     "groesse": 0.7
     }
    ],
    "aktionen": [
@@ -1098,7 +1098,7 @@
      "stil": "label",
      "text": "x 7",
      "von": "S15~seven-0.1",
-     "bis": 31.07,
+     "bis": 32.86,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1150,7 +1150,8 @@
      ],
      "offen": 0,
      "seite": 38,
-     "bauch": 0.45
+     "bauch": 0.45,
+     "farbe": "rosa"
     }
    ],
    "effekte": [
@@ -1159,7 +1160,7 @@
      "stil": "label",
      "text": "HMM...",
      "von": "S16~belly-0.1",
-     "bis": 32.82,
+     "bis": 34.93,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1204,6 +1205,7 @@
      "offen": 0,
      "seite": 52,
      "bauch": 1.0,
+     "farbe": "rosa",
      "miene": "schock"
     }
    ],
@@ -1213,7 +1215,7 @@
      "stil": "label",
      "text": "BOING!",
      "von": "S17-0.02",
-     "bis": 33.67,
+     "bis": 35.97,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1288,7 +1290,7 @@
      "stil": "label",
      "text": "NO MORE SHRIMP!",
      "von": "S18~stop-0.1",
-     "bis": 36.62,
+     "bis": 38.66,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1324,9 +1326,9 @@
    "figuren": {
     "opa": {
      "pos": [
-      -1.1,
+      -0.95,
       0,
-      3.0
+      2.6
      ],
      "ausdruck": "stolz",
      "richtung": 25
@@ -1361,7 +1363,7 @@
      "stil": "label",
      "text": "ONE LEAF",
      "von": "S19~diet-0.15",
-     "bis": 38.67,
+     "bis": 40.49,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1406,6 +1408,7 @@
      "offen": 0,
      "seite": 62,
      "bauch": 1.0,
+     "farbe": "rosa",
      "miene": "muede"
     }
    ],
@@ -1415,7 +1418,7 @@
      "stil": "label",
      "text": "BIGGER!",
      "von": "S20~bigger-0.2",
-     "bis": 39.82,
+     "bis": 41.7,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1459,7 +1462,8 @@
       0.4
      ],
      "offen": 1,
-     "art": "bauch"
+     "art": "bauch",
+     "nr": 1
     }
    ],
    "effekte": [
@@ -1468,7 +1472,7 @@
      "stil": "label",
      "text": "KICK!!!",
      "von": "S21~kicked-0.2",
-     "bis": 41.27,
+     "bis": 43.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1527,7 +1531,7 @@
      "stil": "label",
      "text": "DR. BUBBLES",
      "von": "S22~doctor-0.2",
-     "bis": 43.02,
+     "bis": 44.85,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1563,12 +1567,12 @@
    "figuren": {
     "doc": {
      "pos": [
-      -1.25,
+      -0.98,
       0,
-      3.6
+      3.0
      ],
      "ausdruck": "konzentriert",
-     "richtung": 60
+     "richtung": 50
     }
    },
    "requisiten": [
@@ -1576,13 +1580,14 @@
      "id": "gk",
      "typ": "seekram",
      "pos": [
-      0.55,
+      0.75,
       0,
-      -0.2
+      -0.4
      ],
      "offen": 0,
      "art": "bauch",
-     "groesse": 0.85
+     "nr": 1,
+     "groesse": 0.62
     }
    ],
    "aktionen": [
@@ -1610,7 +1615,7 @@
      "stil": "label",
      "text": "......",
      "von": "S23~long",
-     "bis": 45.37,
+     "bis": 47.31,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1722,6 +1727,7 @@
      "offen": 0,
      "seite": 62,
      "bauch": 1.0,
+     "farbe": "rosa",
      "miene": "schock",
      "tritt": true
     }
