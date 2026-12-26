@@ -244,3 +244,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Der Planet spielt Ast, keiner in der Stadt darf sich bewegen (Gesetz Nr. 1). Opa hält seit Dienstag ein Niesen zurück. Feder auf die Nase, er niest, der Planet macht die Augen auf, und der Ast daneben auch.
 - Teil 2: Der ganze Baum macht die Augen auf: Es gibt keinen Baum, nur vierzig Vögel, die sich neun Jahre lang voreinander versteckt haben. Party. Wer hält uns eigentlich? Ganz unten ein kleiner, nasser Vogel: „Please, do not ask about the dog.“
 - Eigener Look: rosa, riesige gelbe Augen, Propellermütze (bleibt auch als Ast auf dem Kopf); Nachbar blau mit rotem Ringelschal, grüne Nachbarin mit rosa Schleife.
+
+## Seeotter (385)
+- Seeotter schlafen auf dem Rücken im Wasser; manche halten dabei Pfoten (in freier Wildbahn selten, meist wickeln sie sich in Algen) ([Discover](https://www.discovermagazine.com/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle-46115), [A-Z Animals](https://a-z-animals.com/video/the-curious-reason-why-otters-hold-hands/), [UC Davis](https://whc.vetmed.ucdavis.edu/node/1111)). In Hauttaschen unter dem Arm tragen sie Steine, mit denen sie Muscheln öffnen. „Lieblingsstein“ ist nur Teil der Geschichte, nicht belegt.
+- Teil 1: Der Planet hält eine Hand im Nebel (Pizza von drüben: 2 Minuten mit Hand, 9 Monate ohne). Er zerschlägt Muscheln auf seinem Lieblingsstein, und der Stein sagt „ouch“.
+- Teil 2: Der Stein ist eine Schildkröte, die neun Jahre lang nicht unhöflich sein wollte. Sie bekommt die Tasche als Zimmer, Opas steinharter Kuchen ersetzt den Stein. Am Morgen ist der Nebel weg: Die Hand gehört einem Krokodil. „Please, do not tell the other crocodiles.“
+- Eigener Look: rot-weiß gestreifter Badeanzug, gelbe Schnorchelbrille; Schildkröte hellgrün mit grauem Panzer und Pflaster; Krokodil mit rosa Schwimmbrille und Schwimmring.
