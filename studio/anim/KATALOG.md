@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 180 · Requisit: 538 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 181 · Übergang: 5
+Stand: Ort: 183 · Requisit: 540 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 184 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6004,6 +6004,90 @@ Art: **außen** · Standardlicht: `schneckentag` · Aliase: `fence_garden` · Ka
 
 _keine_
 
+### `zikaast`
+
+Dicker Ast quer durchs Bild (Oberkante y 0) mit Rinde und Blättern, dahinter Himmel, Wolken und Baumkronen; nacht = Sterne. Mitte frei für das Riesentier.
+
+Art: **außen** · Standardlicht: `zikatag` · Aliase: `big_branch` · Kamera bleibt im Raum: x -25…25, y -8…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+| `ohne` | true/false | `false` | ohne Ast (nur Himmel und Baumkronen) |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,1]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Ast von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `zikaerde`
+
+Höhle unter der Erde: Erdwand mit Steinen und Wurzeln, leuchtende Pilze, ein Regenwurm. Mitte frei für das Riesentier.
+
+Art: **außen** · Standardlicht: `zikadunkel` · Aliase: `under_the_ground` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Höhle von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `zikastrasse`
+
+Straße auf dem Rücken der Zikade: glatter Panzer-Boden mit Ringen, Häuser links und rechts mit leuchtenden Fenstern. erde = unter der Erde (dunkel); sonst Himmel; leer = blasse leere Hülle. Mitte frei.
+
+Art: **außen** · Standardlicht: `zikadunkel` · Aliase: `cicada_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `erde` | true/false | `false` | unter der Erde |
+| `leer` | true/false | `false` | leere, blasse Hülle |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `zungenspitze`
 
 Oben auf der rosa, nassen Zungenspitze des Riesenchamäleons (Mitte y 0, rund, 4 m Radius): Schultafel hinten (z -1.6) und zwei Schulbänke; die Zunge führt nach hinten weg. tempo = Dschungel-Streifen sausen vorbei (0 = steht).
@@ -11052,6 +11136,19 @@ Riesiger Wombat (schaut nach rechts, etwa 7 breit, 6 hoch mit Stadt) mit lila Ba
 | `herzen` | true/false | `false` | Herzen |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
+### `stadtzikade`
+
+Riesige Zikade von der Seite (schaut nach rechts, etwa 6 breit, 4.5 hoch). art: larve (bernstein, Schlafmütze, Stadt auf dem Rücken) \| huelle (leere Hülle mit Stadt und Riss) \| neu (petrolblau, Flügel) \| dame (pfirsich, Ohrenschützer). tut: steht \| schlaeft \| graebt \| haengt (senkrecht am Stamm) \| platzt (offen: Riss geht auf, die neue Zikade steigt heraus) \| singt \| redet \| lacht \| fliegt (offen 0–1: fliegt nach rechts oben weg) \| landet (offen: kommt von rechts oben) \| steckt (Hülle: Po schaut heraus) \| spricht (die Hülle redet). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cicada_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `larve` \\| `huelle` \\| `neu` \\| `dame` | `larve` | welche Gestalt |
+| `tut` | `steht` \\| `schlaeft` \\| `graebt` \\| `haengt` \\| `platzt` \\| `singt` \\| `redet` \\| `lacht` \\| `fliegt` \\| `landet` \\| `steckt` \\| `spricht` | `steht` | was sie tut |
+| `links` | true/false | `false` | schaut nach links |
+| `stadt` | true/false | `true` | Stadt auf dem Rücken |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
 ### `stampfriese`
 
 Lord Stomp: Riese (6 m breit, 12 m hoch, Blick +Z) mit moosgrünem Fellmantel, Eimerhelm mit zwei Augenschlitzen, links ein riesiger Lederstiefel, rechts nackter Fuß mit winziger Ringelsocke am großen Zeh. oeffnen = hebt den Stiefel und stampft (0→0.6 heben, 0.6→1 runter). blau = Fuß blau und zittert; warm = zwei riesige Ringelsocken an; miene boese\|traurig\|froh; liegt = sitzt auf dem Boden, Füße nach vorn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `lord_stomp`
@@ -11951,6 +12048,16 @@ Zielbogen: zwei rot-weiße Pfosten, Banner mit Text (Standard FINISH) und Schach
 | `breite` | Zahl (≥ 1.5, ≤ 12) | `4.2` | Abstand der Pfosten (m) |
 | `hoehe` | Zahl (≥ 2, ≤ 8) | `3.4` | Höhe (m) |
 | `farbe` | Farbe | `#d8322c` | Banner |
+
+### `zikadenkram`
+
+Kram für die Zikaden-Stadt: wecker (Riesenwecker; schrift; offen = klingelt), nachtlicht (kleine Lampe mit Bart und Stock), kalender (schrift), sonne (geht mit offen auf, mit Gesicht), menge (neun Larven mit Schlafmützen schauen aus Löchern; offen = heraus), riss (Riss im Boden; offen), loch (Loch im Boden, offen = Opas Kopf mit Hausschuh kommt hoch), maeher (Rasenmäher = Zikade), schar (viele kleine Männchen singen auf dem Ast). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cicada_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `wecker` \\| `nachtlicht` \\| `kalender` \\| `sonne` \\| `menge` \\| `riss` \\| `loch` \\| `maeher` \\| `schar` | `wecker` | was |
+| `schrift` | Text | `17 YEARS` | Aufschrift, \| = neue Zeile |
 
 ### `zimtblech`
 
@@ -16505,6 +16612,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `wombattag` | Warmer Vormittag in der Graslandschaft, klare Gesichter. | – |
 | `wuestenabend` | Wüste am Abend: violetter Himmel, orange Sonne, gut lesbar. | – |
 | `wuestentag` | Wüste am Tag: türkisblauer Himmel, helle Sonne, warmer Sand. | – |
+| `zikaabend` | Warmer Abend mit rosa Himmel, Gesichter gut sichtbar. | – |
+| `zikadunkel` | Unter der Erde: dunkel mit warmem Lampenlicht, Gesichter klar. | – |
+| `zikatag` | Heller Sommertag, klare Gesichter. | – |
 | `zimtnacht` | Zimtschnee: tiefblaue Nacht mit warmem Goldlicht, gemütlich und zauberhaft. | – |
 | `zornhimmel` | Zorn eines Gottes: dunkelroter Himmel mit glühendem Horizont, die Figuren hell davor. | – |
 
