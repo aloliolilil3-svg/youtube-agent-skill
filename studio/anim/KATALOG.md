@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 175 · Requisit: 534 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 164 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 176 · Übergang: 5
+Stand: Ort: 177 · Requisit: 536 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 178 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2324,6 +2324,64 @@ _keine Parameter_
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `krabbenriff`
+
+Meeresboden mit rosa Sand, roten, gelben und lila Korallen, Seegras, Blasen und Lichtstrahlen; nacht = dunkles Wasser. Mitte frei für die Riesen-Krabbe.
+
+Art: **außen** · Standardlicht: `krabtag` · Aliase: `crab_reef` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Riff von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `krabbenstrasse`
+
+Straße auf dem Rücken der Krabbe: gelber Panzer mit Klett-Haken, Weg aus blauen und weißen Platten, bunte Häuser, hinten Korallen und zwei Augen-Stiele; pink = alles pink mit Discokugeln; leer = Häuser fehlen, nur Haken; nacht. Mitte frei.
+
+Art: **außen** · Standardlicht: `krabtag` · Aliase: `crab_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+| `pink` | true/false | `false` | alles pink |
+| `leer` | true/false | `false` | Häuser fehlen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -7739,6 +7797,25 @@ Leuchtende Zahl, die über einem Kopf schwebt (an: „figur.kopf“, schaut imme
 | `schein` | Zahl (≥ 0, ≤ 1) | `0.55` | Lichtschein |
 | `vorn` | true/false | `false` | immer vor allem anderen zeichnen |
 
+### `krabbenkram`
+
+Kleinkram für die Krabben-Stadt: haken (Rückenstück mit Klett-Haken; ding alge\|schwamm\|opa\|oma fliegt beim Öffnen heran und klebt), schere (große Schere von oben; hebt beim Öffnen ding weg; runter = kommt leer herunter), heft (Modeheft: schrift, bild, klein = kleine Zeile), disco (neun Kugeln), fische (anzahl schaut; beim Öffnen fliehen alle), krake (orange Krake mit Sonnenbrille; rede, hoch = Arme hoch, opas = acht Opas auf den Armen, brille), hai (Hai mit bärtigem Opa als Hut), laden (Verkaufsstand, schrift), wal (Wal trägt unsere Krabbe als Hut, die Opa als Hut trägt), farbe (pinke Farbeimer mit Pinsel). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `crab_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `haken` \\| `schere` \\| `heft` \\| `disco` \\| `fische` \\| `krake` \\| `hai` \\| `laden` \\| `wal` \\| `farbe` | `haken` | was |
+| `ding` | `alge` \\| `schwamm` \\| `opa` \\| `oma` \\| `schule` \\| `baeckerei` \\| `haus` \\| `nichts` | `alge` | was klebt oder hängt |
+| `runter` | true/false | `false` | Schere kommt herunter |
+| `rede` | true/false | `false` | spricht |
+| `hoch` | true/false | `false` | Arme hoch |
+| `opas` | true/false | `false` | acht Opas |
+| `brille` | true/false | `true` | Sonnenbrille vor den Augen |
+| `anzahl` | Zahl (≥ 1, ≤ 10) | `1` | wie viele Fische |
+| `bild` | `stadt` \\| `opa` \\| `krabbe` | `stadt` | Titelbild |
+| `schrift` | Text | `TOWNS\|ARE OUT` | Aufschrift, \| = neue Zeile |
+| `klein` | Text | `NEXT: HATS!` | kleine Zeile |
+
 ### `kratzspuren`
 
 Drei bis fünf tiefe Kratzer im Fels, die mit „oeffnen“ von oben nach unten entstehen (dunkel, innen mit Glut). Ursprung = Mitte, schaut nach +Z, dicht vor eine Wand setzen. · Größe ≈ 0.8 m · Halten: mit einer Hand · Aliase: `claw_marks`
@@ -10653,6 +10730,19 @@ Riesiger Kolibri schräg von der Seite (Schnabel nach rechts vorn, Schwanz links
 | `kalt` | true/false | `false` | Eiszapfen |
 | `zittert` | true/false | `false` | zittert |
 | `tempo` | Zahl (≥ 0, ≤ 6) | `1` | Tempo |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtkrabbe`
+
+Riesige buttergelbe Dekorier-Krabbe von vorn (etwa 8 breit, 6 hoch mit Stadt), blau-weiß geringelte Beine, pinke Federboa. tut: steht \| laeuft (seitwärts) \| zupft (rechte Schere hebt beim Öffnen „ding“ vom Rücken) \| starr (bewegt sich gar nicht) \| schuettelt (Nein) \| heft (hält das Modeheft). deko: stadt \| natur \| leer \| disco \| opa (nur Opa als Hut). hut = Opa sitzt zusätzlich ganz oben; klein = Größe der Deko. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `crab_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `laeuft` \\| `zupft` \\| `starr` \\| `schuettelt` \\| `heft` | `steht` | was sie tut |
+| `deko` | `stadt` \\| `natur` \\| `leer` \\| `disco` \\| `opa` | `stadt` | was auf dem Rücken klebt |
+| `ding` | `schule` \\| `baeckerei` \\| `haus` \\| `opa` | `schule` | was sie wegnimmt |
+| `hut` | true/false | `false` | Opa als Hut |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtmaus`
@@ -15967,6 +16057,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `krawatte` | koerper | Krawatte (Farbe: extra_farbe). |
 | `krone` | kopf | Goldene Krone mit Edelsteinen. |
 | `laborkittel` | koerper | Weißer Laborkittel (Forscher, Ärztin) mit langen Ärmeln, Kragen und Stift in der Brusttasche. |
+| `lampenschirm` | kopf | Lampenschirm als Hut, gelb mit pinken Fransen. |
 | `langbart` | kopf | Langer schwarzer Block-Bart mit Goldring, Farbe = „extra_farbe“ des Accessoires (dunkel). |
 | `langer_arm` | koerper | Der linke Arm ist zu lang geraten: ein krummes Stück Lehm mit dicker Hand am Ende, Farbe = „extra_farbe“. |
 | `langfinger` | koerper | Sehr lange, dünne Finger an beiden Händen (Gruselgestalten). |
@@ -16189,6 +16280,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
 | `kolinacht` | Mondnacht, Gesichter gut sichtbar. | – |
 | `kolitag` | Heller Sommermorgen, klare Gesichter. | – |
+| `krabnacht` | Nacht unter Wasser, violettblau, Gesichter gut sichtbar. | – |
+| `krabtag` | Helles Wasser über rosa Sand, klare Gesichter. | – |
 | `krachabend` | Neon-Abend auf dem Krachplatz (wie neonabend). | – |
 | `krachfinale` | Großes Finale (wie neonboss). | – |
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |

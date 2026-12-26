@@ -1,0 +1,1937 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Planet Is Taking Off Our Houses 🦀 Part 1",
+ "geschichte": "en/363-crab-town-1",
+ "zufall": 3631,
+ "figuren": {
+  "suki": {
+   "name": "Suki",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "hochzopf",
+   "haarfarbe": "#241a2a",
+   "oberteil": "#18b8a8",
+   "hose": "#ff7a3a",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "motivfarbe": "#ffe04a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#8a4ae0",
+   "hose": "#4a4a6a",
+   "extras": [
+    "schnurrbart",
+    "brille"
+   ],
+   "extra_farbe": "#8a90a4",
+   "schuhe": "#ffffff"
+  },
+  "opl": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#8a4ae0",
+   "hose": "#4a4a6a",
+   "extras": [
+    "schnurrbart",
+    "brille",
+    "lampenschirm"
+   ],
+   "extra_farbe": "#8a90a4",
+   "schuhe": "#ffffff"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#e8e8f0",
+   "oberteil": "#ff7ab8",
+   "unterteil": "rock",
+   "hose": "#2ac0a0",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#3a4ad0",
+   "schuhe": "#ffffff"
+  },
+  "bak": {
+   "name": "Baker",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "kurz",
+   "haarfarbe": "#1a1420",
+   "oberteil": "#ffffff",
+   "hose": "#3a7ae0",
+   "extras": [
+    "kochmuetze",
+    "schuerze"
+   ],
+   "extra_farbe": "#ff7a3a",
+   "schuhe": "#1c1420"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "krabbenstrasse",
+    "leer": true
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.3,
+     "art": "schere",
+     "ding": "haus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PUT THAT BACK!",
+     "von": 0.05,
+     "bis": 1.15,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.05,
+     "dauer": 1.1,
+     "weit": 0.75,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       14.2
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.2,
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.6,
+     "tut": "zupft",
+     "ding": "haus",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!",
+     "von": "S01~off",
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": 1.25,
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       18.2
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOME",
+     "von": "S02~giant-0.1",
+     "bis": 4.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klebt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "laeuft",
+     "deko": "natur",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I AM A BUSH",
+     "von": "S03~back-0.1",
+     "bis": 6.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       18.2
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S03~so-0.05",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "umschauen",
+     "von": "S03~so",
+     "dauer": 1.6,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHERE CRAB?",
+     "von": "S03~nobody-0.1",
+     "bis": 8.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "krabbenstrasse"
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "nicken",
+     "von": "S04-0.1",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S04-0.1",
+     "bis": 9.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alge",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "art": "haken",
+     "ding": "alge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S05-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwamm",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "art": "haken",
+     "ding": "schwamm"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S06-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       10.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "art": "haken",
+     "ding": "opa"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA?!",
+     "von": "S07~grandpa+0.1",
+     "bis": 10.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S07-0.1",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haken",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "krabbenstrasse"
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      -1.4,
+      0,
+      2.9
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0.7,
+      0,
+      -0.4
+     ],
+     "offen": 1,
+     "art": "haken",
+     "ding": "schwamm",
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "winken",
+     "von": "S08~hooks",
+     "dauer": 1.6,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STICKY!",
+     "von": "S08~velcro-0.2",
+     "bis": 13.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt2",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "krabbenstrasse"
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "nicken",
+     "von": "S09-0.1",
+     "dauer": 0.8,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S09-0.1",
+     "bis": 14.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fest",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schuettelt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHEEEEE!",
+     "von": "S10~nobody-0.1",
+     "bis": 16.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "treppe",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "krabbenstrasse"
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      -0.6,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 20
+    },
+    "oma": {
+     "pos": [
+      0.65,
+      0,
+      2.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "kopfschuetteln",
+     "von": "S11-0.1",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STAIRS? LOL",
+     "von": "S11~stairs-0.1",
+     "bis": 18.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wurf",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.08,
+     "art": "haken",
+     "ding": "oma"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMAAAA!",
+     "von": "S12~grandma-0.1",
+     "bis": 20.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S12-0.1",
+     "dauer": 0.95,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       10.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "leer": true
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "art": "schere",
+     "ding": "schule"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO SCHOOL! YAY!",
+     "von": "S13~school-0.2",
+     "bis": 22.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S13~took-0.1",
+     "dauer": 0.9,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       14.4
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baecker",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "leer": true
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "bak": {
+     "pos": [
+      -1.45,
+      0,
+      2.9
+     ],
+     "ausdruck": "schreien",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.3
+     ],
+     "offen": 0.1,
+     "art": "schere",
+     "ding": "baeckerei",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bak",
+     "was": "panikarme",
+     "von": "S14-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY DONUTS!",
+     "von": "S14~bakery-0.1",
+     "bis": 23.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S14-0.1",
+     "dauer": 0.9,
+     "weit": 0.8,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       12.8
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nein",
+   "von": "S15~shook-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schuettelt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UGH. NO.",
+     "von": "S15~shook",
+     "bis": 27.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       12.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heft",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "heft",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A MAGAZINE?!",
+     "von": "S16~magazine-0.2",
+     "bis": 29.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       17.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "out",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "krabbenstrasse"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "heft"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "letzte",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "krabbenstrasse"
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "angstsprung",
+     "von": "S18-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S18-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": "S18~last",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAST SEASON?!",
+     "von": "S18~last-0.1",
+     "bis": 32.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "nacht": true
+   },
+   "licht": "krabnacht",
+   "figuren": {
+    "suki": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "faust_heben",
+     "von": "S19~night-0.1",
+     "dauer": 1.4,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OPERATION COOL",
+     "von": "S19~cool-0.3",
+     "bis": 34.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pink",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "nacht": true
+   },
+   "licht": "krabnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "farbe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORE PINK!",
+     "von": "S20~pink-0.2",
+     "bis": 36.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       11.2
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "disco",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "pink": true,
+    "nacht": true
+   },
+   "licht": "krabnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "disco"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 DISCO BALLS!",
+     "von": "S21~nine-0.1",
+     "bis": 38.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lampe",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "pink": true,
+    "nacht": true
+   },
+   "licht": "krabnacht",
+   "figuren": {
+    "opl": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opl",
+     "was": "umschauen",
+     "von": "S22~wore",
+     "dauer": 1.3,
+     "ausdruck": "hochnaesig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO STYLISH",
+     "von": "S22~lampshade-0.2",
+     "bis": 39.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "morgen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "pink": true
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schere",
+     "ding": "nichts",
+     "runter": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS BACK!",
+     "von": "S23~big-0.1",
+     "bis": 42.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S23~morning",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorbei",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "pink": true
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "art": "disco"
+    },
+    {
+     "id": "gs",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 1,
+     "art": "schere",
+     "ding": "nichts",
+     "runter": true,
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT THE DISCO?",
+     "von": "S24~disco-0.1",
+     "bis": 44.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "pink": true
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      -1.2,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0.9,
+      0,
+      0.2
+     ],
+     "offen": 0.9,
+     "art": "schere",
+     "ding": "nichts",
+     "runter": true,
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "zappeln",
+     "von": "S25-0.1",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ME. PHEW.",
+     "von": "S25~me-0.1",
+     "bis": 45.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nimmt",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "krabbenstrasse",
+    "pink": true
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "krabbenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "schere",
+     "ding": "opa"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": "S26~grandpa-0.1",
+     "bis": "S26.ende+0.8",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S26~picked",
+     "dauer": 1.6,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       14.2
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S26.ende+0.9",
+   "ort": {
+    "name": "krabbenriff"
+   },
+   "licht": "krabtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtkrabbe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "deko": "opa",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW HAT!",
+     "von": "S26.ende+1.0",
+     "bis": "S26.ende+2.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.5,
+       13.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S26.ende+2.2",
+   "ort": {
+    "name": "krabbenstrasse",
+    "pink": true
+   },
+   "licht": "krabtag",
+   "figuren": {
+    "suki": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "suki",
+     "was": "angstsprung",
+     "von": "S26.ende+2.3",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S26.ende+2.3",
+     "bis": "S26.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
