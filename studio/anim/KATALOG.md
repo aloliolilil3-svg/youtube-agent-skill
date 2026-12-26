@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 220 · Requisit: 572 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 214 · Übergang: 5
+Stand: Ort: 223 · Requisit: 575 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 216 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2333,6 +2333,87 @@ Art: **außen** · Standardlicht: `guerteltag` · Aliase: `autumn_meadow` · Kam
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Wiese von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `gurkenbauch`
+
+Im Inneren der Seegurke: weicher pfirsichrosa Tunnel mit dicken Ringen und bunter Lichterkette. Mitte frei.
+
+Art: **innen** · Standardlicht: `gurkbauch` · Aliase: `cucumber_inside` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `gurkenmeer`
+
+Heller sandiger Meeresboden mit bunten Korallen an den Seiten und aufsteigenden Blasen. Mitte frei.
+
+Art: **außen** · Standardlicht: `gurktag` · Aliase: `cucumber_reef` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `gurkenstrasse`
+
+Straße auf dem Rücken der Seegurke: orange Haut mit türkisen Noppen, heller Weg, bunte Häuser, hinten pinke Tentakel. weich: Häuser und Noppen schwabbeln; stein: alles grau und hart. Mitte frei.
+
+Art: **außen** · Standardlicht: `gurktag` · Aliase: `cucumber_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `weich` | true/false | `false` | alles wackelt wie Pudding |
+| `stein` | true/false | `false` | Haut ist grau wie Stein |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8504,6 +8585,16 @@ Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche)
 | `bisse` | ganze Zahl (≥ 0, ≤ 3) | `0` | wie oft abgebissen |
 | `quer` | Zahl (≥ -180, ≤ 180) | `0` | Drehung in der Hand (Grad) |
 
+### `gurkenkram`
+
+Kram für die Seegurken-Stadt: tuer (Hinterteil mit großer Haustür, offen = Tür geht auf), wohnung (Sofa, Fernseher, Lampe, Turm aus Pizzakartons), sofa, tv, pizza, schalter (Messgerät FUN bis OUCH, offen = Zeiger), bett (Bett, offen = wird zu Stein), karte (gemalter Plan mit HELP), rechnung (Rechnung rollt aus, offen = Länge), flug (Sofa, Fernseher, Kartons und Klempner fliegen heraus), zu (runde Tür von innen, offen = zugefallen), plakat (Tafel, schrift mit \|), trampolin. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cucumber_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tuer` \\| `wohnung` \\| `sofa` \\| `tv` \\| `pizza` \\| `schalter` \\| `bett` \\| `karte` \\| `rechnung` \\| `flug` \\| `zu` \\| `plakat` \\| `trampolin` | `tuer` | was |
+| `schrift` | Text | `SIX WEEKS\|LATER` | Text, Zeilen mit \| |
+
 ### `haimaske`
 
 Selbst gebastelte Hai-Maske aus Pappe (0.95 m breit, 0.8 m hoch, Mitte y 0, Blick +Z) mit Gucklöchern, Zickzack-Zähnen, Klebeband und Rückenflosse. oeffnen = kippt nach vorn um und liegt flach. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shark_mask`
@@ -11018,6 +11109,17 @@ Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“
 |---|---|---|---|
 | `farbe` | Farbe | `#9aa7b4` |  |
 
+### `rohrfisch`
+
+Klempner-Fisch: langer dünner mintgrüner Fisch, steht aufrecht (3.4 hoch), Stirnlampe, Werkzeuggürtel, Pömpel, rosa Hausschuhe. zwei = der neue Klempner in Rosa. tut: steht \| redet \| winkt \| sucht \| zittert. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `plumber_fish`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `winkt` \\| `sucht` \\| `zittert` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `zwei` | true/false | `false` | der neue Klempner (rosa) |
+
 ### `roter_brief`
 
 Roter Brief der Götter wie unser Vorschaubild: dunkelroter Umschlag mit Goldkante, großes Wachssiegel mit goldener Krone und Stern (leuchtet), innen eine Karte mit Text – öffnet sich mit dem Effekt „oeffnen“ (Klappe schwingt nach hinten, die Karte gleitet heraus) oder gleich mit "offen": 1; Siegel-Seite = vorne. · Größe ≈ 0.36 m · Halten: mit beiden Händen · Aliase: `goetterbrief`, `brief_der_goetter`, `red_letter`
@@ -12074,6 +12176,17 @@ Riesiges Gürteltier von vorn, Blick +Z (Sohlen y 0, Kopf Mitte y 1.9, Panzer bi
 | `luft` | true/false | `false` | dicke Backen |
 | `nummer` | Text | "" | Zahl auf dem Panzer |
 | `miene` | `froh` \\| `schock` \\| `zu` \\| `angst` | `froh` | Gesicht |
+
+### `stadtgurke`
+
+Riesige Seegurke mit Stadt auf dem Rücken, pinkem Tentakelkranz und roter Haustür am Hinterteil (links), etwa 8.5 breit, 5 hoch; Kopf rechts (Mitte x 2.2, y 2.1). tut: steht \| geht \| weich (offen = wie weit geschmolzen) \| hart (offen = wie sehr aus Stein, grau) \| bleich (offen = wird weiß vor Schreck) \| redet \| zittert \| atmet (Tür klappt, Blasen steigen) \| wirft (Tür offen, Körper pumpt) \| leer (platt wie eine alte Socke) \| froh. auf = Haustür offen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sea_cucumber_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `geht` \\| `weich` \\| `hart` \\| `bleich` \\| `redet` \\| `zittert` \\| `atmet` \\| `wirft` \\| `leer` \\| `froh` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `auf` | true/false | `false` | Haustür offen |
 
 ### `stadthoernchen`
 
@@ -17888,6 +18001,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `gruselnacht` | Grusel-Nacht: tiefvioletter Himmel mit Magenta am Horizont, Mondlicht als Streiflicht von hinten, violetter Nebel, leuchtende Fenster – KEINE Sterne. | – |
 | `guerteltag` | Klarer Herbsttag, warm und freundlich, hellblauer Himmel. | – |
 | `guertelwasser` | Grünblaues Flusswasser, helles Licht von oben. | – |
+| `gurkbauch` | Warmes rosa Licht im Bauch, Gesichter gut sichtbar. | – |
+| `gurktag` | Heller Unterwassertag, klare Gesichter. | – |
 | `hasentag` | Klarer, kühler Wintertag mit warmer Sonne. | – |
 | `himmelslicht` | Himmelspalast: türkis-rosa-goldener Himmel, weiches helles Licht von überall, Gold glänzt. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |

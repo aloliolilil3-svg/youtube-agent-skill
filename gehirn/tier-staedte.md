@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 390 (Ball) und 389 (Tier) geschickt; 391 Schlammspringer rechnet. Nächstes Tier: 393 (Wüstenfuchs).
+**Stand 26.12.:** bis 392 (Ball) und 391 (Tier) geschickt; 393 Wüstenfuchs und 395 Seegurke in Arbeit. Nächstes Tier: 397.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -274,3 +274,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: „Stop chewing!“ Er hört alles: den letzten Keks, Opas Rülpser. Alle flüstern und laufen auf Kissen. Nachts hört er einen großen Herzschlag unter dem Sand, der näher kommt.
 - Teil 2: Eine Füchsin mit Riesen-Kopfhörern. Er ist verliebt, sie sagt immer „What?“. Schluss: Sie hat ihn schon beim ersten Mal gehört und wollte es nur noch einmal hören. Die Kopfhörer sind wegen Opa, der unter der Dusche singt.
 - Eigener Look: cremeweiß mit korallroten Spitzen, Wäscheleine zwischen den Ohren; Dame graublau, pinke Kopfhörer, gestreifter Schal.
+
+## Seegurke (395)
+- Seegurken können ihre Haut weich wie Pudding und steinhart machen ([QMUL](https://www.qmul.ac.uk/news/latest-news/2016/se/scientists-discover-mechanisms-of-shape-shifting-sea-cucumbers.html)); bei Gefahr werfen sie ihre Innereien aus, die in etwa sechs Wochen nachwachsen ([University of Texas](https://utmsi.utexas.edu/science-and-the-sea/print-article/this-cool-cucumber-regrows-itself/)); sie atmen durch den Po, und ein dünner Fisch wohnt darin ([Live Science](https://livescience.com/animals/fish/pearlfish-the-eel-like-fish-that-lives-up-a-sea-cucumber-s-butt)).
+- Teil 1: Im Po des Planeten brennt Licht. Dort sitzt ein Fisch mit Sofa, Fernseher und neun Jahren Pizzakartons. Er ist der Klempner und findet den Ausgang nicht. Dann fällt hinter uns die Tür zu.
+- Teil 2: Eingesperrt, die Karte sagt nur „Help“. Die Rechnung für neun Jahre erschreckt den Planeten, er wirft alles raus. Schluss: Alles wächst nach, auch ein neuer Klempner, und der fragt nach dem Ausgang (Schleife zu Teil 1).
+- Eigener Look: orange mit türkisen Noppen, pinker Tentakelkranz, rote Haustür mit Markise am Hinterteil; Klempner-Fisch mint mit Stirnlampe und Hausschuhen (keine rote Mütze, kein Schnurrbart).
