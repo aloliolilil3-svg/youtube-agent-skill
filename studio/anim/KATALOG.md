@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 269 · Requisit: 618 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 259 · Übergang: 5
+Stand: Ort: 274 · Requisit: 621 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 262 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -7247,6 +7247,149 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `angebot` | großes Schild an der Rückwand (3 × 0.8 m), ohne Text „SUPERMARKT“ |
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
+
+### `tauchblase`
+
+In der Luftblase: runder heller Holzboden, ringsum die gewölbte Blasen-Haut mit Regenbogen-Streifen, draußen Wasser und Fische. stinkt = grüner Dunst. Mitte frei.
+
+Art: **innen** · Standardlicht: `tauchtief` · Aliase: `inside_the_bubble` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `stinkt` | true/false | `false` | grüner Dunst |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `tauchfluss`
+
+Flussbett unter Wasser: runde lila Steine, Wasserpflanzen, Lichtstrahlen, Blasen, bunte Fische. vogel = hinten stehen zwei riesige Vogelbeine in gelben Gummistiefeln, oben ein dunkler Schatten. Mitte frei.
+
+Art: **außen** · Standardlicht: `tauchtief` · Aliase: `river_bed_underwater` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `vogel` | true/false | `false` | Riesen-Vogelbeine hinten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `tauchhimmel`
+
+Über den Wolken: weiches Wolkenmeer unten. wald = unten Baumkronen statt Wolken. haut = hinten wölbt sich die Himmels-Haut wie eine Riesen-Blase mit Regenbogen-Ringen. all = Weltraum mit Sternen, ohne Wolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `tauchhoch` · Aliase: `bubble_sky` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wald` | true/false | `false` | Baumkronen unten |
+| `haut` | true/false | `false` | runde Himmels-Haut |
+| `all` | true/false | `false` | Weltraum |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `tauchstrasse`
+
+Straße auf dem rot-weißen Rettungsring: bunte Häuser, Wimpel. wasser: tief = unter Wasser mit Fischen und Blasen \| flut = Wasser strömt herein \| luft = im Trockenen mit Wolken \| gummi = in der Luft, oben die rosa Kaugummi-Blase. stinkt = grüner Dunst. Mitte frei.
+
+Art: **außen** · Standardlicht: `tauchtief` · Aliase: `lifebuoy_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wasser` | `tief` \\| `flut` \\| `luft` \\| `gummi` | `tief` | Wasser oder Luft |
+| `stinkt` | true/false | `false` | grüner Dunst |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `tauchufer`
+
+Regenwald am Fluss: großer flacher Stein in der Mitte, vorn und hinten türkises Wasser, Riesen-Blätter, Bäume mit Lianen, Wolken. leer = kein Stein, nur Wasser. Mitte frei.
+
+Art: **außen** · Standardlicht: `tauchtag` · Aliase: `jungle_river_bank` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | nur Wasser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `tiefsee`
 
@@ -14635,6 +14778,41 @@ Goldene, achteckige Taschenuhr mit Sprungdeckel (Herz außen), leuchtendem Ziffe
 | `kette` | true/false | `true` | goldene Kette am Bügel |
 | `gravur` | Text (≤ 24 Zeichen) | "" | Inschrift innen im Deckel (sichtbar, wenn er offen ist), z. B. „NUR IM NOTFALL“ |
 
+### `tauchechse`
+
+Riesige Echse, sitzt aufrecht von vorn (etwa 6 breit, 8.8 hoch; Augen y 5.7, Nase y 4.8, Ring y 6.6). art stadt: orange mit blauen Punkten, rot-weißer Rettungsring mit Häusern auf dem Kopf \| riese: lila, ohne Stadt. blase: keine \| luft \| gummi \| welt (kleine Erdkugel in der Blase). tut: steht \| redet \| angst \| jubelt \| weint \| atmet (Blase geht rein und raus) \| still (Augen huschen) \| schaut (dreht den Kopf, links) \| springt (offen = Sprung nach unten weg) \| taucht (offen = kommt von oben) \| kaut \| blaest (Kaugummi-Blase wächst mit offen, halb von der Seite) \| fliegt (hängt an der Riesen-Kaugummi-Blase) \| wirdblau (offen, mit blau) \| niest (Kopf nach hinten). blau = blaue Haut. schielt = schaut auf die Blase. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_scuba_lizard`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `stadt` \\| `riese` | `stadt` | wer |
+| `tut` | `steht` \\| `redet` \\| `angst` \\| `jubelt` \\| `weint` \\| `atmet` \\| `still` \\| `schaut` \\| `springt` \\| `taucht` \\| `kaut` \\| `blaest` \\| `fliegt` \\| `wirdblau` \\| `niest` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `blase` | `keine` \\| `luft` \\| `gummi` \\| `welt` | `keine` | Blase auf der Nase |
+| `blau` | true/false | `false` | blaue Haut |
+| `schielt` | true/false | `false` | schaut auf die Blase |
+| `links` | true/false | `false` | schaut links |
+
+### `tauchkram`
+
+Kram: fischbett (Bett mit schlafendem Fisch, 4 breit) \| hotel (Riesen-Blase mit Bett, Lampe und Schild HOTEL mit fünf Sternen, 7 hoch) \| suppe (Schüssel Zwiebelsuppe mit grünem Dampf) \| tuete (nasse Papiertüte, sackt mit offen zusammen) \| socke (große Stinke-Socke) \| gummi (Berg Kaugummis) \| finger (Riesen-Hand mit Zeigefinger zeigt auf eine Blase, offen = kommt näher) \| auge (Riesen-Auge, 9 breit, blinzelt) \| uhr (Wecker, 5 hoch) \| fisch (winkt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bubble_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `fischbett` \\| `hotel` \\| `suppe` \\| `tuete` \\| `socke` \\| `gummi` \\| `finger` \\| `auge` \\| `uhr` \\| `fisch` | `fischbett` | was |
+
+### `tauchreiher`
+
+Riesiger Reiher von der Seite (8 breit, 12 hoch), lila-weiß, gelbe Gummistiefel, langer gelber Schnabel, schaut nach rechts (links = nach links). tut: steht \| redet \| wartet (tippt mit dem Fuß) \| guckt (offen = Kopf senkt sich nach vorn unten) \| beisst (offen = Schnabel auf und zu) \| gummi (schwebt mit rosa Blase am Schnabel). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_rubber_boot_heron`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `wartet` \\| `guckt` \\| `beisst` \\| `gummi` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `links` | true/false | `false` | schaut nach links |
+
 ### `teddy`
 
 Teddybär mit Schleife. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `teddybaer`, `kuscheltier`
@@ -19941,6 +20119,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stygisch` | Unterwelt am Totenfluss: fast schwarz, türkisgrünes Licht von unten, violette Schatten. | – |
 | `sumpftag` | Heller Tag am Teich, klare Gesichter. | – |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
+| `tauchhoch` | Leuchtender Himmel über den Wolken, Gesichter klar. | – |
+| `tauchtag` | Heller Tag am Fluss im Regenwald, Gesichter klar. | – |
+| `tauchtief` | Klares türkises Wasser im Flussbett, Gesichter klar. | – |
 | `tempelglut` | Im Tempel der Athena: warmes Feuerlicht von unten, dunkelblaue Tiefe. | – |
 | `tiefsee_alarm` | Meer bei Gefahr: dunkler, violettblau, rotes Randlicht. | – |
 | `tiefseelampe` | Tiefsee mit eingeschalteter Laterne: dunkelblaues Wasser, warmes goldenes Licht von vorn oben, gut lesbar. | – |
