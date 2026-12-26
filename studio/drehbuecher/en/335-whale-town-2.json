@@ -1,0 +1,2089 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The Squid Has a Price List 🐋 Part 2",
+ "geschichte": "en/335-whale-town-2",
+ "zufall": 3352,
+ "figuren": {
+  "pia": {
+   "name": "Pia",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#e0702a",
+   "oberteil": "#36c88a",
+   "hose": "#ffd23a",
+   "schuhe": "#ff5a7a",
+   "motiv": "stern",
+   "motivfarbe": "#ffffff",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#ffb03a",
+   "hose": "#5a4ac8",
+   "extras": [
+    "bart",
+    "fliege"
+   ],
+   "extra_farbe": "#ff5a4a",
+   "schuhe": "#ffffff"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "hochzopf",
+   "haarfarbe": "#e8e4f4",
+   "oberteil": "#ff6a9a",
+   "unterteil": "rock",
+   "hose": "#fff0a8",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#36a8f0",
+   "schuhe": "#36a8f0"
+  },
+  "leo": {
+   "name": "Boy",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#241418",
+   "oberteil": "#ff6a4a",
+   "hose": "#36a8f0",
+   "schuhe": "#ffffff",
+   "motiv": "blitz",
+   "motivfarbe": "#ffe23a"
+  },
+  "nia": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "bob",
+   "haarfarbe": "#3a1c10",
+   "oberteil": "#8a5af0",
+   "hose": "#ffffff",
+   "schuhe": "#ffd23a",
+   "motiv": "herz",
+   "motivfarbe": "#ffb0d0"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tu",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "handtuch"
+    },
+    {
+     "id": "gt",
+     "typ": "stadtwal",
+     "pos": [
+      -0.35,
+      0.05,
+      0
+     ],
+     "offen": 0,
+     "haltung": "liegt",
+     "seite": 22,
+     "miene": "wonne",
+     "flecken": true
+    },
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0.2,
+      1.5,
+      -2.7
+     ],
+     "offen": 0,
+     "massiert": true,
+     "miene": "sanft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH...",
+     "von": 0.08,
+     "bis": 1.1,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.4,
+       12.4
+      ],
+      "blick": [
+       0.1,
+       3.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.15,
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": 1.2,
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT FIGHTING?!",
+     "von": 1.2,
+     "bis": 1.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuch",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tu",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "handtuch"
+    },
+    {
+     "id": "gt",
+     "typ": "stadtwal",
+     "pos": [
+      -0.3,
+      0.05,
+      0
+     ],
+     "offen": 0,
+     "haltung": "liegt",
+     "seite": 35,
+     "miene": "wonne",
+     "flecken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A TOWEL",
+     "von": "S02~towel-0.2",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.0,
+       13.0
+      ],
+      "blick": [
+       0.2,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "massage",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "tu",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "handtuch"
+    },
+    {
+     "id": "gt",
+     "typ": "stadtwal",
+     "pos": [
+      -0.35,
+      0.05,
+      0
+     ],
+     "offen": 0,
+     "haltung": "liegt",
+     "seite": 22,
+     "miene": "wonne",
+     "flecken": true
+    },
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0.2,
+      1.5,
+      -2.7
+     ],
+     "offen": 0,
+     "massiert": true,
+     "miene": "sanft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A MASSAGE?!",
+     "von": "S03~massage-0.25",
+     "bis": 6.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.6,
+       13.6
+      ],
+      "blick": [
+       0.2,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "massiert": true,
+     "miene": "sanft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 ARMS",
+     "von": "S04~ten-0.15",
+     "bis": 7.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "musik",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "radio"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOFT MUSIC",
+     "von": "S05~soft-0.1",
+     "bis": 9.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kerze",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "offen": 0,
+     "art": "kerze"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A CANDLE",
+     "von": "S06~candle-0.25",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.05,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unter",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      0.72,
+      0,
+      2.8
+     ],
+     "offen": 0,
+     "art": "kerze"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S07-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UNDER WATER?!",
+     "von": "S07~water-0.2",
+     "bis": 11.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wie",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "wasser": true
+   },
+   "licht": "walwasser",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      2.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "schulterzucken",
+     "von": "S08~know-0.3",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S08~know-0.1",
+     "dauer": 1.1,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO IDEA",
+     "von": "S08~know-0.1",
+     "bis": 12.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "napf",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwal",
+     "pos": [
+      0,
+      0.05,
+      0
+     ],
+     "offen": 0,
+     "haltung": "liegt",
+     "seite": 62,
+     "miene": "wonne",
+     "flecken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP POP POP",
+     "von": "S09~suckers-0.35",
+     "bis": 14.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.8,
+       10.6
+      ],
+      "blick": [
+       0.3,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liste",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.05,
+      0,
+      2.9
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      0.55,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "liste",
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S10~saw-0.1",
+     "dauer": 1.3,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S10~saw-0.1",
+     "bis": 16.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "preis",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "liste"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 HOUSE?!",
+     "von": "S11~house-0.2",
+     "bis": 18.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       9.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "pia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "umschauen",
+     "von": "S12~where-0.1",
+     "dauer": 1.6,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL GONE",
+     "von": "S12~houses-0.1",
+     "bis": 21.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wind",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S13~thought-0.1",
+     "dauer": 1.3,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS",
+     "von": "S13~wind-0.15",
+     "bis": 23.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wut",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    },
+    "leo": {
+     "pos": [
+      0.95,
+      0,
+      2.9
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "anime_stampfen",
+     "von": "S14-0.05",
+     "dauer": 1.3,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "leo",
+     "was": "faust_heben",
+     "von": "S14+0.1",
+     "dauer": 1.2,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRRRRR!",
+     "von": "S14~so-0.1",
+     "bis": 24.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -1.25,
+      0,
+      4.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "oma": {
+     "pos": [
+      1.25,
+      0,
+      4.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": -150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "faust_heben",
+     "von": "S15~yelled-0.15",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "oma",
+     "was": "faust_heben",
+     "von": "S15~yelled-0.05",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIVE THEM BACK!",
+     "von": "S15~yelled-0.1",
+     "bis": 27.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       13.8
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S16~nothing-0.1",
+     "bis": 28.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       10.0
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schulter",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "wasser": true
+   },
+   "licht": "walwasser",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      2.8
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "umschauen",
+     "von": "S17~looked-0.1",
+     "dauer": 1.4,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHOULDERS...",
+     "von": "S17~shoulders-0.2",
+     "bis": 30.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arme",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "sanft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AWWWWW",
+     "von": "S18~oh-0.1",
+     "bis": 33.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gq",
+     "von": "S18~oh-0.15",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stunden",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      -0.0,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "haufen"
+    },
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "4 HOURS LATER",
+     "von": "S19~four-0.05",
+     "bis": "S19~we-0.05",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0 HOUSES",
+     "von": "S19~no-0.1",
+     "bis": 35.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       13.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toll",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    },
+    "leo": {
+     "pos": [
+      0.95,
+      0,
+      2.9
+     ],
+     "ausdruck": "vertraeumt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WORTH IT.",
+     "von": "S20~amazing-0.2",
+     "bis": 37.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bett",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      -1.35,
+      0.82,
+      0.75
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "oma": {
+     "pos": [
+      -0.45,
+      0.82,
+      0.6
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "pia": {
+     "pos": [
+      0.45,
+      0.82,
+      0.75
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    },
+    "nia": {
+     "pos": [
+      1.35,
+      0.82,
+      0.6
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "riesenbett",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVE OVER",
+     "von": "S21~one-0.1",
+     "bis": 39.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S22~happy-0.2",
+     "dauer": 1.1,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO RELAXED",
+     "von": "S22~happy-0.2",
+     "bis": 41.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "massagen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      1.0,
+      0.4
+     ],
+     "ausdruck": "vertraeumt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "tu",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "handtuch"
+    },
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0,
+      1.0,
+      -2.0
+     ],
+     "offen": 0,
+     "massiert": true,
+     "miene": "sanft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 MASSAGES",
+     "von": "S23~ten-0.15",
+     "bis": 42.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "walkram",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "art": "haufen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 HOUSES",
+     "von": "S24~nine-0.15",
+     "bis": 45.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wieso",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 30
+    },
+    "opa": {
+     "pos": [
+      0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pia",
+     "was": "nicken",
+     "von": "S25~pay-0.2",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NUMBER 10?",
+     "von": "S25~number-0.1",
+     "bis": 47.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuhe",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "walstrasse",
+    "kahl": true
+   },
+   "licht": "waltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S26~shoes-0.3",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S26~shoes-0.2",
+     "bis": 49.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       6.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wal",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "walmeer"
+   },
+   "licht": "waltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtwal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 66,
+     "miene": "schock",
+     "flecken": true,
+     "leer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE WHALE?!",
+     "von": "S27~whale-0.15",
+     "bis": 51.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.7,
+       11.4
+      ],
+      "blick": [
+       0.3,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalmar",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "walblau",
+    "boden": true
+   },
+   "licht": "waltief",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gq",
+     "typ": "stadtkalmar",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "stadt": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW HOME",
+     "von": "S28~squid-0.3",
+     "bis": "S28.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gq",
+     "von": "S28~live-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S28.ende+0.6",
+   "ort": {
+    "name": "walstrasse",
+    "wasser": true,
+    "kalmar": true
+   },
+   "licht": "walwasser",
+   "figuren": {
+    "pia": {
+     "pos": [
+      -0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S28.ende+0.8",
+     "dauer": 1.8,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "pia",
+     "was": "facepalm",
+     "von": "S28.ende+1.6",
+     "dauer": 1.6,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "oma",
+     "was": "kopfschuetteln",
+     "von": "S28.ende+0.9",
+     "dauer": 2.2,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GREAT HUGS THOUGH",
+     "von": "S28.ende+1.0",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

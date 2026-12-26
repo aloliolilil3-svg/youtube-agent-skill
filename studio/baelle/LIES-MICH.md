@@ -75,4 +75,5 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - `kipp.js` (328): jeder Treffer dreht die Schwerkraft um, der zerbissene Ball wird zu Krümeln, die auf die andere Seite rieseln; am Ende saugt das Maul alles ein. `suche2.cjs` sucht ohne Krümel (schneller, gleicher Verlauf).
 - `fuellt.js` (330): jeder Biss macht aus dem Ball eine Schicht Saft, der Kreis füllt sich bis zum Rand; Auftrieb trägt den Ball; am Schluss Strudel ins Maul.
 - `blume.js` (332): der Kreis ist die Mitte einer Blume mit 17 Blättern; jeder Biss reißt ein Blatt ab („loves me“ / „loves me not“); beim letzten Blatt fliegen Herzen, die Blume wächst neu.
+- `uhr.js` (334): der Kreis ist eine Uhr mit 12 geraden Strichen; jeder Biss rückt den Zeiger eine Stunde weiter; bei 12 gerades Linien-Feuerwerk und „HAPPY NEW YEAR!“, dann läuft der Zeiger zurück (Schleife).
 - **halb.js (315):** eine große Kugel, jeder Treffer schneidet sie in zwei Hälften (je kleiner, desto andere Farbe; `schwer: 1` = Masse nach Größe). Ab 100 Stücken saugt das Maul alles ein und klebt die große Kugel wieder zusammen. Suche: `node suche2.cjs halb 140 11 222`.
