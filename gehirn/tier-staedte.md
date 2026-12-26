@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 392 (Ball) und 391 (Tier) geschickt; 393 Wüstenfuchs und 395 Seegurke in Arbeit. Nächstes Tier: 397.
+**Stand 26.12.:** bis 394 (Ball) und 393 (Tier) geschickt; 395 Seegurke rechnet, 397 Rentier in Arbeit. Nächstes Tier: 399.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -280,3 +280,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Im Po des Planeten brennt Licht. Dort sitzt ein Fisch mit Sofa, Fernseher und neun Jahren Pizzakartons. Er ist der Klempner und findet den Ausgang nicht. Dann fällt hinter uns die Tür zu.
 - Teil 2: Eingesperrt, die Karte sagt nur „Help“. Die Rechnung für neun Jahre erschreckt den Planeten, er wirft alles raus. Schluss: Alles wächst nach, auch ein neuer Klempner, und der fragt nach dem Ausgang (Schleife zu Teil 1).
 - Eigener Look: orange mit türkisen Noppen, pinker Tentakelkranz, rote Haustür mit Markise am Hinterteil; Klempner-Fisch mint mit Stirnlampe und Hausschuhen (keine rote Mütze, kein Schnurrbart).
+
+## Rentier (397)
+- Rentiere werfen ihr Geweih jedes Jahr ab, es wächst nach ([PBS](https://www.pbs.org/wnet/nature/blog/reindeer-fact-sheet)); ihre Augen schimmern im Sommer golden und im Winter blau, damit sie im Dunkeln besser sehen ([Science News](https://www.sciencenews.org/blog/wild-things/reindeer-eyes-change-color-winter-darkness)); beim Laufen klicken Sehnen in den Füßen, vermutlich hilft das der Herde im Nebel ([Ohio State](https://u.osu.edu/sustainability/2016/12/15/8-tiny-facts-about-reindeer-no-4-reindeer-do-go-click-click-click/)).
+- Teil 1: Die Schule fällt mit dem Geweih ab. Im Nebel klickt es, aber der Planet steht still: Es sind Opas Knie. Neun riesige Rentiere schauen Opa an.
+- Teil 2: Die Herde hält Opa für den Chef und folgt ihm bis vors Klo. Opa ölt die Knie, alle verlaufen sich, dann folgen sie drei Tage lang einem lauten Klicken. Schluss: ein Junge, der bei den Hausaufgaben mit dem Kugelschreiber klickt. „If that is you, please stop.“
+- Eigener Look: flieder mit cremeweißer Mähne, gelbes Geweih mit Häusern, rosa-weißer Nasenwärmer, gelbe Schneestiefel (keine rote Nase); Herde in Mint, Pfirsich, Blau, Rosa.

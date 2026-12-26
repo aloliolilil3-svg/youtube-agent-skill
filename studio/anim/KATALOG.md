@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 223 · Requisit: 575 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 216 · Übergang: 5
+Stand: Ort: 226 · Requisit: 577 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 219 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4910,6 +4910,91 @@ Art: **außen** · Standardlicht: `raupentag` · Aliase: `caterpillar_back` · K
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Rücken von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `rentierschnee`
+
+Weites Schneefeld mit Tannen an den Seiten und Hügeln hinten, es schneit leicht. nacht: Polarlicht; nebel: dichter Nebel. Mitte frei.
+
+Art: **außen** · Standardlicht: `rentag` · Aliase: `reindeer_snow` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Sterne und grünes Polarlicht statt Wolken |
+| `nebel` | true/false | `false` | dichter weicher Nebel hinten und an den Seiten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `rentierstrasse`
+
+Straße auf dem Rücken des Rentiers: fliederfarbenes Fell mit Schneeflecken, verschneiter Weg, bunte Häuser mit Schneedächern, hinten zwei riesige gelbe Geweihstangen mit Häusern. kahl: Geweih ist abgefallen; nacht, nebel. Mitte frei.
+
+Art: **außen** · Standardlicht: `rentag` · Aliase: `reindeer_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Sterne und grünes Polarlicht statt Wolken |
+| `nebel` | true/false | `false` | dichter weicher Nebel hinten und an den Seiten |
+| `kahl` | true/false | `false` | Geweih ist abgefallen, nur Stümpfe |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `rentierzimmer`
+
+Buntes Kinderzimmer: hellblaue Wand mit Sternen, Fenster mit Schnee, Regal, Lampe, Holzboden. Mitte frei.
+
+Art: **innen** · Standardlicht: `renzimmer` · Aliase: `reindeer_room` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10646,6 +10731,16 @@ Die ganze Stadt rennt in Blickrichtung +Z auf die Kamera zu (bunte Leute 1.7 m, 
 | `steht` | true/false | `false` | drängelt auf der Stelle |
 | `haeufung` | Zahl (≥ 0, ≤ 1.5) | `0` | steigt nach hinten an |
 
+### `rentierkram`
+
+Kram für die Rentier-Stadt: schule (Schule an einer Geweihstange fällt vom Himmel, offen 0 = hoch oben, 1 = im Schnee), knie (riesiges Block-Knie beugt sich und klickt), warten (Klohäuschen, darum vier riesige Rentierköpfe; offen > 0 = ein Huf klopft), koepfe (nur die vier riesigen Köpfe, Figur steht davor), oel (Ölkanne tropft), stuhl (Stuhl und Tisch mit Pfannkuchen, Sitzhöhe 0.62), herde (fünf kleine Rentiere laufen nach rechts), kreis (Rentiere rennen im Kreis), stift (riesige Hand klickt einen Kugelschreiber, unten staunen kleine Rentiere), tisch (Schreibtisch mit Heft, kleinen Rentieren und Kugelschreiber; Figur steht dahinter), plakat (Tafel, schrift mit \|), spur (Hufabdrücke im Schnee). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `reindeer_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `schule` \\| `knie` \\| `warten` \\| `koepfe` \\| `oel` \\| `stuhl` \\| `herde` \\| `kreis` \\| `stift` \\| `tisch` \\| `plakat` \\| `spur` | `schule` | was |
+| `schrift` | Text | `THREE DAYS\|LATER` | Text, Zeilen mit \| |
+
 ### `replaywand`
 
 Riesige Stadion-Videowand (6.4 × 5.4 m, Bildmitte y 3.6, Blick +Z) zeigt eine Wiederholung: bild kartoffel\|socke\|wasch, hinten steht immer der kleine Postbote Pip. oeffnen = roter Kreis springt um Pip. schatten = hinter ihm steht ein Schatten mit Krone. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `video_replay`
@@ -12440,6 +12535,20 @@ Riesige unsterbliche Qualle (schwebt, Blick nach vorn +Z, Glocke y 3 bis 5.5, Fa
 | `zittert` | true/false | `false` | erschrickt (oeffnen) |
 | `leer` | true/false | `false` | ohne Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` | `wach` | Gesicht |
+
+### `stadtrentier`
+
+Riesiges Rentier mit Häusern im gelben Geweih und auf dem Rücken, rosa-weiß gestrickter Nasenwärmer, gelbe Schneestiefel, etwa 8 breit, 9 hoch; Kopf rechts (Mitte x 1.75, y 4.75). tut: steht \| geht (Füße klicken, Sternchen) \| redet \| zittert \| horcht \| panik (rennt auf der Stelle) \| verliert (offen = Geweih fällt ab) \| augen (offen = Augen werden von gold zu blau) \| froh. farbe: lila (mit Stadt) \| mint \| pfirsich \| blau \| rosa (Herde ohne Stadt); blau = Augen schon blau; ohne = kein Geweih; links = gespiegelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `reindeer_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `geht` \\| `redet` \\| `zittert` \\| `horcht` \\| `panik` \\| `verliert` \\| `augen` \\| `froh` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `farbe` | `lila` \\| `mint` \\| `pfirsich` \\| `blau` \\| `rosa` | `lila` | Fellfarbe |
+| `blau` | true/false | `false` | blaue Winteraugen |
+| `ohne` | true/false | `false` | kein Geweih |
+| `links` | true/false | `false` | schaut nach links |
 
 ### `stadtschild_100`
 
@@ -18074,6 +18183,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `raupenabend` | Abend im Blütenbaum: Violett und Orange. | – |
 | `raupentag` | Frühlingstag: klares Hellblau, warme Sonne, rosa Blüten. | – |
 | `regenwetter` | Regentag, aber freundlich: grauer Himmel und kühles, flaches Licht, dazu warmes Fülllicht von vorn – Gesichter und Kleidung behalten ihre Farben (anders als bei „sturm“). | `regentag`, `regen_freundlich` |
+| `rennacht` | Violettblaue Winternacht, hell genug für Gesichter. | – |
+| `rentag` | Klarer heller Wintertag, klare Gesichter. | – |
+| `renzimmer` | Warmes Zimmerlicht, Gesichter gut sichtbar. | – |
 | `riesendaemmerung` | Lila Dämmerung mit hellem Vordergrund: der Himmel wie „daemmerung“, aber Riesen, Bäume und Kinder bleiben klar zu sehen. | `giant_dusk` |
 | `riesenfeuer` | Halle der Riesen: warmes Feuerlicht, dunkelblaue Höhe. | – |
 | `riesennacht` | Helle Mondnacht für dunkle Riesen: tiefblauer Sternenhimmel, kräftiges Mondlicht von der Seite – Fels, Moos und Gesichter bleiben auch auf dem Handy gut zu sehen. | `giant_night` |
