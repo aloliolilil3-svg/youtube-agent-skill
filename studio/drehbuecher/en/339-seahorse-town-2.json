@@ -1,0 +1,1947 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "One Thousand Babies 🌊 Part 2",
+ "geschichte": "en/339-seahorse-town-2",
+ "zufall": 3392,
+ "figuren": {
+  "lou": {
+   "name": "Lou",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "bob",
+   "haarfarbe": "#6a2ab8",
+   "oberteil": "#ffe03a",
+   "hose": "#36a8f0",
+   "schuhe": "#ff5a7a",
+   "motiv": "fussball",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#ff5a5a",
+   "hose": "#3a4a8a",
+   "extras": [
+    "schnurrbart",
+    "kappe"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#8a5a34"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#e8e4f4",
+   "oberteil": "#36c88a",
+   "unterteil": "rock",
+   "hose": "#8a5af0",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#ff5a9a",
+   "schuhe": "#ffd23a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      -0.2,
+      0
+     ],
+     "offen": 0.3,
+     "art": "schwarm"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP! POP! POP!",
+     "von": 0.05,
+     "bis": 0.8,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "bb",
+     "von": 0.02,
+     "dauer": 0.81,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       11.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 0.85,
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "orange"
+   },
+   "licht": "seelicht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "zappeln",
+     "von": 0.88,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": 0.9,
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVE!!!",
+     "von": "S01~way-0.1",
+     "bis": 2.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papa",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "seepferdwiese"
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtseepferd",
+     "pos": [
+      -0.8,
+      -1.2,
+      0
+     ],
+     "offen": 0,
+     "seite": 52,
+     "bauch": 1.0,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUPER DAD",
+     "von": "S02~dad-0.15",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       5.1000000000000005,
+       14.4
+      ],
+      "blick": [
+       0.2,
+       4.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "seepferdwiese"
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtseepferd",
+     "pos": [
+      -0.9,
+      -2.6,
+      0
+     ],
+     "offen": 0,
+     "seite": 62,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S03-0.02",
+     "bis": 6.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       5.5,
+       12.0
+      ],
+      "blick": [
+       0.1,
+       4.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.55,
+     "art": "schwarm"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10!",
+     "von": "S04~ten-0.1",
+     "bis": 7.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "bb",
+     "von": "S04-0.05",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       12.0
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tausend",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "viele"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1000!!!",
+     "von": "S05~thousand-0.35",
+     "bis": 9.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       12.0
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "eins",
+     "nr": 2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A TINY HOUSE?",
+     "von": "S06~tiny-0.15",
+     "bis": 12.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gelb",
+    "leer": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "haus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S07~empty-0.15",
+     "bis": 14.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S07~was-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jeder",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gruen",
+    "leer": true
+   },
+   "licht": "seelicht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0.6,
+      0,
+      -0.4
+     ],
+     "offen": 1,
+     "art": "haus",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "jubeln",
+     "von": "S08~everybody-0.1",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MINE!",
+     "von": "S08~own-0.1",
+     "bis": 16.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nachbar",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "ferne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE!",
+     "von": "S09~neighbors-0.2",
+     "bis": 16.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.1,
+       13.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhe",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gruen",
+    "leer": true
+   },
+   "licht": "seelicht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "nicken",
+     "von": "S10-0.05",
+     "dauer": 1.0,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AHHH...",
+     "von": "S10~noise-0.2",
+     "bis": 17.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gruen",
+    "leer": true
+   },
+   "licht": "seelicht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "sternchenaugen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "springen",
+     "von": "S11~best-0.2",
+     "dauer": 1.3,
+     "ausdruck": "sternchenaugen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST DAY EVER",
+     "von": "S11~best-0.1",
+     "bis": 19.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zucker",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gruen",
+    "leer": true
+   },
+   "licht": "seeabend",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0.6,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "zucker",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "kopf_kratzen",
+     "von": "S12~sugar-0.4",
+     "dauer": 1.2,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DAY 2",
+     "von": "S12~day-0.1",
+     "bis": "S12~sugar-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EMPTY",
+     "von": "S12~sugar-0.1",
+     "bis": 22.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemand",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gruen",
+    "leer": true
+   },
+   "licht": "seeabend",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "umschauen",
+     "von": "S13~nobody-0.1",
+     "dauer": 1.2,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLOOO?",
+     "von": "S13~nobody-0.1",
+     "bis": 23.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "witz",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "blau",
+    "leer": true
+   },
+   "licht": "seeabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0.7,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "stein",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S14~joke-0.3",
+     "dauer": 1.4,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HA HA HA",
+     "von": "S14~joke-0.1",
+     "bis": 26.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stein",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "blau",
+    "leer": true
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "stein"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S15~not-0.1",
+     "bis": 27.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       1.7,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dann",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "ferne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOK!",
+     "von": "S16~something-0.2",
+     "bis": 29.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.1,
+       14.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kette",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kette",
+     "laenge": 6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRAB!",
+     "von": "S17~grabbed-0.1",
+     "bis": 31.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt2",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "offen": 0,
+     "art": "kette",
+     "laenge": 3,
+     "groesse": 1.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S18~really-0.1",
+     "bis": 33.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1000000000000005,
+       14.0
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gelb"
+   },
+   "licht": "seelicht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 15
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "jubeln",
+     "von": "S19~town-0.2",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S19~town-0.1",
+     "dauer": 1.3,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOGETHER!",
+     "von": "S19~town-0.1",
+     "bis": 35.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lang",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "art": "kette",
+     "laenge": 16
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOOOONG",
+     "von": "S20~long-0.2",
+     "bis": 37.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schwenk_rechts"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zaehl",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gelb"
+   },
+   "licht": "seeabend",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "nicken",
+     "von": "S21~count-0.1",
+     "dauer": 1.4,
+     "ausdruck": "konzentriert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "997, 998, 999...",
+     "von": "S21~count-0.1",
+     "bis": 39.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gelb"
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "zahl",
+     "schrift": "1000"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gelb"
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "zahl",
+     "schrift": "1000"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUH?",
+     "von": "S23~one-0.3",
+     "bis": "S23~thousand+0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "von": "S23~thousand+0.35",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gelb"
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "seekram",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "zahl",
+     "schrift": "1001"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "+1 ?!",
+     "von": "S23~thousand+0.5",
+     "bis": 43.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      -1.4,
+      0.3,
+      -1.5
+     ],
+     "offen": 0,
+     "art": "kette",
+     "laenge": 3
+    },
+    {
+     "id": "ha",
+     "typ": "papphai",
+     "pos": [
+      1.35,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "seite": 30,
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIG BABY",
+     "von": "S24~big-0.2",
+     "bis": 45.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0999999999999996,
+       12.0
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahn",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "papphai",
+     "pos": [
+      -0.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UHHH...",
+     "von": "S25~teeth-0.15",
+     "bis": 47.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ha",
+     "von": "S25~teeth-0.2",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       0.1,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nase",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "papphai",
+     "pos": [
+      -1.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 48,
+     "miene": "schielt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CARDBOARD?!",
+     "von": "S26~cardboard-0.15",
+     "bis": 49.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       3.2,
+       10.4
+      ],
+      "blick": [
+       0.6,
+       2.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "seepferdstrasse",
+    "farbe": "gelb"
+   },
+   "licht": "seeabend",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 15
+    },
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "umschauen",
+     "von": "S27-0.05",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LALALA...",
+     "von": "S27~says-0.2",
+     "bis": 50.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sugar",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seeabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "papphai",
+     "pos": [
+      -0.5,
+      0.3,
+      0
+     ],
+     "offen": 0,
+     "seite": 62,
+     "zucker": true,
+     "miene": "lieb"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUGAR!!!",
+     "von": "S28~sugar-0.15",
+     "bis": "S28.ende+1.0",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ha",
+     "von": "S28~sugar",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.0999999999999996,
+       11.6
+      ],
+      "blick": [
+       0.1,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S28.ende+1.1",
+   "ort": {
+    "name": "seepferdwiese",
+    "frei": true
+   },
+   "licht": "seelicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "bb",
+     "typ": "seepferdbabys",
+     "pos": [
+      -1.3,
+      0.2,
+      -1.2
+     ],
+     "offen": 0,
+     "art": "kette",
+     "laenge": 4
+    },
+    {
+     "id": "ha",
+     "typ": "papphai",
+     "pos": [
+      1.4,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "seite": 25,
+     "groesse": 0.5,
+     "miene": "lieb"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST NEIGHBOR",
+     "von": "S28.ende+1.4",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       13.0
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
