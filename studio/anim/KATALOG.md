@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 185 · Requisit: 543 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 186 · Übergang: 5
+Stand: Ort: 187 · Requisit: 546 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 188 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1454,6 +1454,63 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `five_peak_mountain`, `b
 |---|---|
 | `nah` | der Kopf im Fels |
 | `totale` | der ganze Berg |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `garnelenmeer`
+
+Gelber Sandboden mit Wellenrillen, links hinten ein Sandhügel mit dunklem Höhleneingang und Schild HOME, Korallen in Blau, Lila und Orange, Blasen, Lichtstrahlen; nacht. Mitte frei für die Riesen-Garnele.
+
+Art: **außen** · Standardlicht: `garntag` · Aliase: `shrimp_sea` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Sandboden von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `garnelenstrasse`
+
+Straße auf dem Rücken der Garnele: himbeerroter Panzer mit cremefarbenen Querstreifen, bunte Häuser, hinten Wasser und Korallen; toast = überall liegen Toasts; nacht. Mitte frei.
+
+Art: **außen** · Standardlicht: `garntag` · Aliase: `shrimp_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+| `toast` | true/false | `false` | überall Toast |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -7220,6 +7277,16 @@ Uralte Steintür (Rahmen 4 m breit, 4.4 m hoch, Blick +Z) mit eingemeißeltem sc
 | `klopft` | true/false | `false` | bebt |
 | `glut` | Farbe | `#a070ff` | Licht dahinter |
 
+### `garnelenkram`
+
+Kram für die Garnelen-Stadt: fenster (Haus mit Fenstern; offen = Scheiben springen heraus), toaster (Riesen-Toaster; offen = Toasts springen hoch), blatt (riesiges grünes Blatt schwebt vorbei), tafel (Schild; schrift, \| = neue Zeile), sofa (so sah der Fisch den Planeten: himbeerrotes Ringel-Sofa mit Topfhandschuh-Kissen, darauf der Fisch), berg (Berg aus Toast), kostuem (Papa im Fischkostüm; offen = wackelt), schatten (großer dunkler Schatten mit zwei Augen; offen = kommt näher), blick (Blick durch zwei Brillengläser auf die winkende Stadt), brillen (Opas Brille auf einem Kissen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shrimp_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `fenster` \\| `toaster` \\| `blatt` \\| `tafel` \\| `sofa` \\| `berg` \\| `kostuem` \\| `schatten` \\| `blick` \\| `brillen` | `fenster` | was |
+| `schrift` | Text | `WIGGLE = HIDE` | Aufschrift, \| = neue Zeile |
+
 ### `gartenhand`
 
 Riesige Menschenhand mit Gartenhandschuh, kommt von oben (Fingerspitzen bei y 0 = Ansatzpunkt, Finger zeigen nach unten, Arm geht bis y 20 nach oben). art dame = gelber Handschuh mit rosa Blümchen-Ärmel, art herr = grüner Handschuh mit rot kariertem Ärmel und Tomatenflecken. offen 0..1 = greift zu (Finger schließen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `garden_hand`
@@ -10864,6 +10931,18 @@ Riesiger rotbrauner Waldfrosch (Blick nach rechts +X, 6 m lang, 5 m hoch) mit du
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `wach` \\| `zu` \\| `leer` \\| `schock` \\| `froh` \\| `muede` | `wach` | Gesicht |
 
+### `stadtgarnele`
+
+Riesige himbeerrote Pistolengarnele (Kopf rechts, etwa 9 breit, 6 hoch) mit Häusern auf dem Rücken und türkisem Ofenhandschuh über der großen Schere. tut: steht \| redet \| schnippt (offen = Schere schnappt zu, glühende Blase knallt) \| hebt (offen = hebt die große Schere) \| tastet (ein Fühler tippt nach rechts auf den Fisch) \| versteckt (offen = taucht in den Sand ab) \| dreht (offen = Kopf dreht sich zur eigenen Stadt um). brille = trägt eine Brille. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shrimp_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `schnippt` \\| `hebt` \\| `tastet` \\| `versteckt` \\| `dreht` | `steht` | was sie tut |
+| `brille` | true/false | `false` | Brille |
+| `stadt` | true/false | `true` | Häuser |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
 ### `stadtguertel`
 
 Riesiges Gürteltier von vorn, Blick +Z (Sohlen y 0, Kopf Mitte y 1.9, Panzer bis y 4.6, Stadt bis 6.2): mintgrüner Panzer mit neun dunkleren Gürteln, lange Ohren und Schnauze, gelbe Gummistiefel. oeffnen 0..1 = ein Schreck-Sprung senkrecht hoch (3 m) und Landung; seite = zeigt sich schräg von der Seite (Grad); laeuft = geht auf der Stelle; dick = mit Luft gefüllt wie ein Ballon, schwebt; nummer = Farbzahl vorn auf dem Panzer; miene froh\|schock\|zu\|angst; luft = hält die Luft an (dicke Backen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `armadillo_town`
@@ -11783,6 +11862,19 @@ Mama Magma: Vulkan und Oma zugleich (3.2 m breit, 3.6 m hoch, Blick +Z): dunkle 
 | `miene` | `lieb` \\| `wuetend` \\| `entsetzt` | `lieb` | Gesicht |
 | `aus` | true/false | `false` | Lava aus |
 | `hickst` | true/false | `false` | Schluckauf |
+
+### `wachfisch`
+
+Gelber Wachfisch mit blauen Streifen und roter Portiersmütze (schaut nach rechts, etwa 4 breit). tut: wacht \| wackelt (Schwanz zittert wild) \| koffer (Koffer in der Flosse) \| flieht (offen = schwimmt nach rechts weg) \| kommt (offen = kommt von rechts). brille = Opas Brille; links = schaut nach links. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `guard_goby`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `wacht` \\| `wackelt` \\| `koffer` \\| `flieht` \\| `kommt` | `wacht` | was er tut |
+| `brille` | true/false | `false` | Brille |
+| `links` | true/false | `false` | schaut nach links |
+| `koffer` | true/false | `false` | mit Koffer |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `waldbaum`
 
@@ -16563,6 +16655,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `froschwinter` | Kalter heller Wintertag, blaues Licht, Gesichter klar. | – |
 | `frostnacht` | Die Nacht von Black Frost: schwarzblauer Himmel, kaltes Mondlicht, Gesichter gut lesbar. | – |
 | `gaehnnacht` | The Yawn ist da: violette Nacht, alles schläfrig und unheimlich, Gesichter gut lesbar. | – |
+| `garnnacht` | Nacht unter Wasser, dunkles Blaugrün, Gesichter gut sichtbar. | – |
+| `garntag` | Helles türkisgrünes Wasser über gelbem Sand, klare Gesichter. | – |
 | `geckonacht` | Wohnzimmer in der Nacht: blaues Mondlicht, warme Fensterchen. | – |
 | `geckotag` | Wohnzimmer am Tag: warme Sonne durchs große Fenster. | – |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |

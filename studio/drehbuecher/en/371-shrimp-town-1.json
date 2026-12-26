@@ -1,0 +1,1717 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Planet Claps With One Hand 💥 Part 1",
+ "geschichte": "en/371-shrimp-town-1",
+ "zufall": 3711,
+ "figuren": {
+  "lia": {
+   "name": "Lia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zoepfe",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ffd23a",
+   "hose": "#2a8ad0",
+   "unterteil": "hose",
+   "aermel": "lang",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "motivfarbe": "#ff6ab0"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#b04ae0",
+   "hose": "#4a5a7a",
+   "schuhe": "#2ac8c0",
+   "extras": [
+    "brille"
+   ]
+  },
+  "opao": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#b04ae0",
+   "hose": "#4a5a7a",
+   "schuhe": "#2ac8c0"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0.44,
+     "tut": "schnippt",
+     "groesse": 1,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLAP!",
+     "von": 0.05,
+     "bis": 1.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": 0.03,
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       18.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~clapped",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "panikarme",
+     "von": "S01~clapped",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY EARS!!!",
+     "von": "S01~clapped+0.1",
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fenster",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "art": "fenster"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRASH!",
+     "von": "S02~windows-0.2",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S02~all-0.05",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 1,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOME",
+     "von": "S03~giant-0.1",
+     "bis": 6.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       18.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "scheren",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "hebt",
+     "groesse": 1,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SMALL",
+     "von": "S04~small-0.1",
+     "bis": "S04~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT SMALL",
+     "von": "S04~very-0.05",
+     "bis": 9.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#5af0e8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S04~very-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.1,
+       18.2
+      ],
+      "blick": [
+       0.3,
+       1.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heiss",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schnippt",
+     "groesse": 1,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNAP!",
+     "von": "S05~snaps-0.05",
+     "bis": "S05~bubble-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO HOT!",
+     "von": "S05~hot-0.15",
+     "bis": 13.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S05~snaps-0.3",
+     "dauer": 2.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.7,
+       18.2
+      ],
+      "blick": [
+       0.3,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "nicken",
+     "von": "S06-0.1",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06-0.1",
+     "bis": 14.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "toast",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.7
+     ],
+     "ausdruck": "froh",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      0.7,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "toaster",
+     "groesse": 0.78
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S07~toast-0.2",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DING!",
+     "von": "S07~toast-0.15",
+     "bis": 16.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S07~make-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       13.6
+      ],
+      "blick": [
+       0,
+       1.5499999999999998,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blind",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IS THAT A CHAIR?",
+     "von": "S08~hardly-0.1",
+     "bis": 18.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.5,
+       3.1999999999999997,
+       11.0
+      ],
+      "blick": [
+       1.5,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fisch",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wacht",
+     "groesse": 1,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI, ROOMIE!",
+     "von": "S09~fish-0.4",
+     "bis": 20.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beide",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -1.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.66,
+     "miene": "froh"
+    },
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      3.0,
+      0.2,
+      0.6
+     ],
+     "offen": 0,
+     "tut": "wacht",
+     "groesse": 0.6,
+     "miene": "wach",
+     "links": true,
+     "brille": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOKOUT",
+     "von": "S10~looks-0.1",
+     "bis": 23.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       2.1,
+       18.6
+      ],
+      "blick": [
+       0.2,
+       0.6000000000000001,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuehler",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -1.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tastet",
+     "groesse": 0.66,
+     "miene": "froh"
+    },
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      3.0,
+      0.2,
+      0.6
+     ],
+     "offen": 0,
+     "tut": "wacht",
+     "groesse": 0.6,
+     "miene": "wach",
+     "links": true,
+     "brille": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL THERE?",
+     "von": "S11~feeler-0.4",
+     "bis": 26.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ab8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       2.1,
+       17.6
+      ],
+      "blick": [
+       0.4,
+       0.6000000000000001,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt2",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "nicken",
+     "von": "S12-0.1",
+     "dauer": 0.9,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT, TOO",
+     "von": "S12-0.1",
+     "bis": 27.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wackelt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wackelt",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WIGGLE WIGGLE!",
+     "von": "S13~wiggles-0.1",
+     "bis": "S13~everybody-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S13~everybody-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgarnele",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "versteckt",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIDE!!!",
+     "von": "S13~hides-0.1",
+     "bis": 29.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S13~everybody",
+     "dauer": 0.73,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       18.6
+      ],
+      "blick": [
+       0,
+       1.2000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elf",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garnnacht",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -1.25,
+      0,
+      3.0
+     ],
+     "ausdruck": "muede",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      0.7,
+      0,
+      -0.3
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "groesse": 0.74,
+     "schrift": "ALARMS TONIGHT:|11"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "kopfschuetteln",
+     "von": "S14~wiggled",
+     "dauer": 1.3,
+     "ausdruck": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ELEVEN!",
+     "von": "S14~eleven-0.1",
+     "bis": 31.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1999999999999997,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blatt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "blatt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A LEAF.",
+     "von": "S15~leaf-0.2",
+     "bis": 32.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7af08a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3000000000000003,
+       12.4
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blatt2",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garnnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      1.35,
+      0.2,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "blatt",
+     "groesse": 0.7
+    },
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      -1.6,
+      0.3,
+      0.4
+     ],
+     "offen": 0,
+     "tut": "wackelt",
+     "groesse": 0.72,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS BACK!",
+     "von": "S16~same-0.2",
+     "bis": 34.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garnnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S17-0.1",
+     "dauer": 1.4,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH, BOY...",
+     "von": "S17~glasses-0.2",
+     "bis": 36.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brille",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {
+    "opao": {
+     "pos": [
+      -1.25,
+      0,
+      2.8
+     ],
+     "ausdruck": "froh",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "brillen",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opao",
+     "was": "winken",
+     "von": "S18-0.1",
+     "dauer": 1.5,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAKE MINE",
+     "von": "S18~gave-0.1",
+     "bis": 38.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1999999999999997,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieht",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wacht",
+     "groesse": 1,
+     "miene": "wach",
+     "brille": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WOOOW!",
+     "von": "S19~see-0.15",
+     "bis": 40.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "guckt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      1.35,
+      0.2,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "blatt",
+     "groesse": 0.7
+    },
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      -1.6,
+      0.3,
+      0.4
+     ],
+     "offen": 0,
+     "tut": "wacht",
+     "groesse": 0.72,
+     "miene": "genervt",
+     "brille": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH.",
+     "von": "S20~leaf-0.15",
+     "bis": 42.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "garnelenkram",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "art": "blick"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLOOO!",
+     "von": "S21~planet-0.25",
+     "bis": 43.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koffer",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      -0.15,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "koffer",
+     "groesse": 1,
+     "miene": "traurig",
+     "brille": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE.",
+     "von": "S22~packed-0.1",
+     "bis": 46.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "kopf_kratzen",
+     "von": "S23-0.1",
+     "dauer": 1.5,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY?",
+     "von": "S23~something-0.1",
+     "bis": "S23.ende+0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flieht",
+   "von": "S23.ende+0.3",
+   "ort": {
+    "name": "garnelenmeer"
+   },
+   "licht": "garntag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gf",
+     "typ": "wachfisch",
+     "pos": [
+      -1.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "flieht",
+     "groesse": 1,
+     "miene": "traurig",
+     "brille": true,
+     "koffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT!!!",
+     "von": "S23.ende+0.5",
+     "bis": "S23.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gf",
+     "von": "S23.ende+0.7",
+     "dauer": 1.28,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S23.ende+2.0",
+   "ort": {
+    "name": "garnelenstrasse"
+   },
+   "licht": "garntag",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "angstsprung",
+     "von": "S23.ende+2.1",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S23.ende+2.2",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
