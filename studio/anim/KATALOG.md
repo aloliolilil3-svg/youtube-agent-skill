@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 263 · Requisit: 612 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 253 · Übergang: 5
+Stand: Ort: 266 · Requisit: 615 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 256 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2858,6 +2858,90 @@ _keine_
 Straße auf dem braunen Federrücken, heller Weg, bunte Häuser, hinten der Hinterkopf mit riesigem orangem Irokesen, Wald. Mitte frei.
 
 Art: **außen** · Standardlicht: `hoatzintag` · Aliase: `stinkbird_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hornfeuer`
+
+Nacht in den Hügeln: Sterne, Mond, hinten sitzen dreißig bunte Schlangen im Halbkreis und schaukeln. enthuellt = alle haben die Hauben ab und sind Eichhörnchen, sie hüpfen. leer = ohne Schlangen. Mitte frei.
+
+Art: **außen** · Standardlicht: `hornglut` · Aliase: `snake_campfire_circle` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `enthuellt` | true/false | `false` | Hauben ab, Eichhörnchen |
+| `leer` | true/false | `false` | ohne Schlangen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hornstrasse`
+
+Straße auf der lila Baskenmütze: lila Filz, bunte Häuser, Wimpel; hinten ragt der riesige kupferrote Schwanz auf und zwei Ohren. glut = der Schwanz glüht. duft = grüne Duftwolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `horntag` · Aliase: `beret_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `glut` | true/false | `false` | Schwanz glüht |
+| `duft` | true/false | `false` | grüne Wolken |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `horntal`
+
+Goldene Hügel mit Eichen, lila Felsen, Gras und Blumen, Wolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `horntag` · Aliase: `golden_squirrel_hills` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
 
 **Parameter**
 
@@ -10004,6 +10088,16 @@ Holzkiste mit Querlatten. · Größe ≈ 0.6 m · Halten: mit beiden Händen · 
 |---|---|---|---|
 | `kante` | Zahl (≥ 0.2, ≤ 2) | `0.6` | Kantenlänge in m |
 
+### `hornkram`
+
+Kram: haut (alte Schlangenhaut am Boden, 7 breit) \| parfuem (große Flasche mit schrift, 6 hoch, sprüht) \| wanne (Badewanne mit grünem Schaum, 4.4 breit, Rand y 1.7) \| dusche (Duschkabine, Wasser läuft, 5.4 hoch) \| regler (Heiz-Regler, 5.6 hoch, offen = Zeiger von 0 auf 100) \| popcorn (Eimer, offen = Popcorn springt) \| ring (Ringschachtel, offen = Deckel auf) \| marshmallow (Spieß mit Marshmallows) \| schwanz (flauschiger Schwanz, 3 hoch, offen = fliegt hoch). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snake_perfume_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `haut` \\| `parfuem` \\| `wanne` \\| `dusche` \\| `regler` \\| `popcorn` \\| `ring` \\| `marshmallow` \\| `schwanz` | `haut` | was |
+| `schrift` | Text | `SNAKE\|PERFUME` | Text auf der Flasche |
+
 ### `hundeauge`
 
 Riesige Nahaufnahme eines Hundeauges (6 × 10 m Wand aus Fell-Würfeln, Auge Mitte (0,5,0), Blick +Z). In der Pupille spiegelt sich ein Mensch; oeffnen = daneben taucht die lange Gestalt mit Hut auf (Augen glimmen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `dog_eye`
@@ -11836,6 +11930,20 @@ Turmhohe goldene Tafel mit einer Rangliste (Zeilen mit „\|“, je Zeile „Num
 | `farbe` | Farbe | `#7a1f1c` | Tafel |
 | `rahmen` | true/false | `true` | leuchtender Rahmen |
 
+### `rasselschlange`
+
+Riesige Klapperschlange von vorn, aufgerollt (etwa 6.4 breit, 8 hoch; Augen y 6.9). art: mann (grün-pink, Zylinder) \| frau (pink-lila, Perlen, Lippenstift, Schleife) \| kostuem (blasse alte Haut mit Nähten und Eichhörnchen-Schwanz) \| freundin (türkis-gelb, Blume). tut: steht (züngelt) \| riecht (Kopf nach rechts, links = nach links, offen = wie weit) \| redet \| boese (rasselt, Zähne) \| schmachtet \| kommt (offen = 8 nach vorn) \| mund (offen = Maul geht auf) \| lacht \| enthuellt (offen = Kopfhaube klappt nach hinten, darunter ein Eichhörnchen). brille: Sonnenbrille. fuesse: Eichhörnchen-Füße schauen heraus. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_rattlesnake_couple`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `mann` \\| `frau` \\| `kostuem` \\| `freundin` | `mann` | wer |
+| `tut` | `steht` \\| `riecht` \\| `redet` \\| `boese` \\| `schmachtet` \\| `kommt` \\| `mund` \\| `lacht` \\| `enthuellt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `links` | true/false | `false` | riecht links |
+| `brille` | true/false | `false` | Sonnenbrille |
+| `fuesse` | true/false | `false` | Füße |
+
 ### `regal`
 
 Regal mit Büchern oder Spielzeug. · Größe ≈ 1.9 m · Halten: mit beiden Händen · Aliase: `buecherregal`, `shelf`
@@ -13586,6 +13694,19 @@ Riesiges Erdhörnchen, liegt auf dem Bauch und umarmt eine rote Wärmflasche (Ko
 | `tut` | `friert` \\| `warm` \\| `zittert` \\| `gefriert` \\| `decke` | `friert` | was es tut |
 | `stadt` | true/false | `true` | Häuser |
 | `miene` | `zu` \\| `wach` \\| `froh` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `zu` | Gesicht |
+
+### `stadthorn`
+
+Riesiges kupferrotes Eichhörnchen, aufrecht von vorn (etwa 8 breit mit Schwanz rechts, 10 hoch; Augen y 6.2 bei x −1.6, Schwanz bei x 1 bis 4, Ring y 5.9). Lila Baskenmütze mit Stadt, gelber Schal. tut: steht \| redet \| angst \| weint \| schreit \| kaut (alte Schlangenhaut) \| reibt (reibt Haut ins Fell) \| zeigt (hält Haut) \| heizt (offen = Schwanz glüht) \| jubelt \| schaut. ring: riesiger Ring am Schwanz. duft: grüne Duftwolken. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snake_perfume_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `angst` \\| `weint` \\| `schreit` \\| `kaut` \\| `reibt` \\| `zeigt` \\| `heizt` \\| `jubelt` \\| `schaut` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `ring` | true/false | `false` | Ring am Schwanz |
+| `duft` | true/false | `false` | Duftwolken |
+| `stadt` | true/false | `true` | Häuser auf der Mütze |
 
 ### `stadthund`
 
@@ -19557,6 +19678,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `hoatzinabend` | Warmer Abend im Dschungel, Gesichter gut hell. | – |
 | `hoatzintag` | Heller feuchter Dschungeltag. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
+| `hornabend` | Abend in den Hügeln, Gesichter klar. | – |
+| `hornglut` | Nacht am glühenden Schwanz, warm von vorn. | – |
+| `horntag` | Heller Tag in den Hügeln, Gesichter klar. | – |
 | `igelabend` | Romantischer rosa Abend, Gesichter klar. | – |
 | `igeltag` | Goldener Herbsttag mit klaren Farben. | – |
 | `innen_gemuetlich` | Gemütlich drinnen: warmes Lampenlicht, Sonne fällt durchs Fenster. | `cozy`, `innen` |

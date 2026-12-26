@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 426 (Ball, Hängebrücke) und 419 (Erdmännchen, beide Teile) geschickt und im Ordner. Nächstes Tier: 421 (Eichhörnchen, Schlangen-Parfüm).
+**Stand 26.12.:** bis 428 (Ball, Farben-Maschine) und 421 (Eichhörnchen, beide Teile) geschickt und im Ordner. Nächstes Tier: 423 (Kugelfisch, Sandkreis).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
