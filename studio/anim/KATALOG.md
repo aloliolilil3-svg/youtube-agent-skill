@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 202 · Requisit: 555 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 201 · Übergang: 5
+Stand: Ort: 206 · Requisit: 558 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 204 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1187,6 +1187,34 @@ _keine Parameter_
 
 _keine_
 
+### `elchkueche`
+
+Warme Küche der Elche: gelbe Wand mit orangem Karo, Fenster mit Sommerbaum, Holzboden; tisch = wir stehen auf dem Küchentisch (karierte Tischdecke). Mitte frei.
+
+Art: **innen** · Standardlicht: `kuechenlicht` · Aliase: `moose_kitchen` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tisch` | true/false | `false` | auf dem Tisch |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `erdnacht`
 
 Die Erde der ersten Menschen bei Nacht: weite, dunkle Hügel mit Kiefern unter dem Sternenhimmel, ohne ein einziges Licht (dazu das Requisit „feuerdorf“). „schnee“ = Winter.
@@ -1590,6 +1618,60 @@ Art: **außen** · Standardlicht: `froschtag` · Aliase: `frog_street` · Kamera
 
 _keine_
 
+### `frostfeld`
+
+Verschneites Feld, dahinter eine seltsam glatte Eiswand mit Rippen, Eiszapfen von oben, Flocken. Mitte frei.
+
+Art: **außen** · Standardlicht: `frosttag` · Aliase: `freezer_field` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `froststrasse`
+
+Straße auf dem hellblau gefrorenen Fell, heller Weg, bunte Häuser mit Schnee, Flocken, hinten die Eiswand. bebt = Häuser wackeln stark. Mitte frei.
+
+Art: **außen** · Standardlicht: `frosttag` · Aliase: `freezer_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `bebt` | true/false | `false` | Erdbeben |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `fuenfgipfelberg`
 
 Berg-Gefängnis: riesiger Felsberg mit fünf Gipfeln wie Finger, unten ein Felsspalt, aus dem nur der Kopf des Affenkönigs schaut (Spot „kopf“: Figur mit y ≈ −1.12, der Körper steckt im Boden), rechts daneben ein Loch für die Hand. „wald“ lässt Pfirsichbäume wachsen, „schnee“ und „herbst“ wechseln die Jahreszeit, „gesprengt“ = nach der Befreiung.
@@ -1755,6 +1837,32 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haus_mit_garten`,
 | Fläche | Beschreibung |
 |---|---|
 | `huette` | Namensschild über der Tür der Hundehütte (0.62 × 0.18 m), ohne Text unsichtbar – z. B. „BUDDY“ |
+
+### `gefrierfach`
+
+Oberes Fach im Gefrierschrank: weißes Gitterfach, gerippte Rückwand, Eiszapfen, Erbsen liegen herum. Mitte frei.
+
+Art: **innen** · Standardlicht: `frosttag` · Aliase: `freezer_shelf` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `goetterofen`
 
@@ -7671,6 +7779,17 @@ Kleinkram für die Frosch-Stadt: anzeige (Tafel HEART/BRAIN/LEGS, schrift = drei
 | `art` | `anzeige` \\| `herz` \\| `popcorn` \\| `kranz` \\| `zucker` \\| `schneemann` \\| `foehn` \\| `foehne` \\| `torte` \\| `auge` \\| `creme` \\| `kalender` \\| `rezept` \\| `bogen` \\| `schule` | `anzeige` | was |
 | `schrift` | Text | `100` | Aufschrift |
 
+### `frostkram`
+
+Kram für die Gefrierschrank-Stadt: leim (Tisch mit Suppe, angeklebt, Riesentube GLUE), katze (Katze klebt auf dem Tisch), thermo (Thermometer; offen = fällt auf −3), sonne (Glühbirne von oben; offen = geht an), leiter (sehr lange Leiter), erbsen (Riesenbeutel PEAS), stapel (Fischstäbchen und Eis), hand (Hufhand von oben greift das Eis; offen = nimmt es mit hoch), schrank (Gefrierschrank von außen mit uns darin; offen = Tür auf), strand (Liegestuhl und Sonnenschirm neben der Butter; Sitzhöhe 0.62), tafel (Schild; schrift, \| = neue Zeile). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `freezer_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `leim` \\| `katze` \\| `thermo` \\| `sonne` \\| `leiter` \\| `erbsen` \\| `stapel` \\| `hand` \\| `schrank` \\| `strand` \\| `tafel` | `leim` | was |
+| `schrift` | Text | `EARTHQUAKE\|2 PM` | Aufschrift, \| = neue Zeile |
+| `augen` | true/false | `false` | Erbsenbeutel hat Augen und Mund; offen = Augen gehen auf |
+
 ### `fussball`
 
 Fußball, weiß mit schwarzen Fünfecken. · Größe ≈ 0.22 m · Halten: mit einer Hand · Aliase: `ball`, `football`, `soccer_ball`
@@ -10042,6 +10161,17 @@ Die größte Decke der Welt: Flickendecke (10 m breit, 9 m hoch, hängt senkrech
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
+### `riesenelch`
+
+Riesiger Elch von vorn (etwa 5 breit, 7 hoch). wer: kind (blauer Schlafanzug mit Punkten, kleines Geweih) \| mama (gelbes Kleid, rotes Kopftuch mit Punkten, Ohrringe). tut: steht \| redet \| haelt (Eisbecher) \| schaut (nach unten). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_moose`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `kind` \\| `mama` | `kind` | wer |
+| `tut` | `steht` \\| `redet` \\| `haelt` \\| `schaut` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
 ### `riesenflocke`
 
 Einzelnes großes Stück (1 m Radius bei groesse 1, Mitte = Ursprung, Blick +Z, dreht sich langsam): art eis (Schneeflocke) oder stern (Zimtstern mit weißem Guss). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_flake`
@@ -11437,6 +11567,17 @@ Riesiges Gürteltier von vorn, Blick +Z (Sohlen y 0, Kopf Mitte y 1.9, Panzer bi
 | `luft` | true/false | `false` | dicke Backen |
 | `nummer` | Text | "" | Zahl auf dem Panzer |
 | `miene` | `froh` \\| `schock` \\| `zu` \\| `angst` | `froh` | Gesicht |
+
+### `stadthoernchen`
+
+Riesiges Erdhörnchen, liegt auf dem Bauch und umarmt eine rote Wärmflasche (Kopf rechts, etwa 7.5 breit, 5.3 hoch), Häuser auf dem Rücken. tut: friert (hellblau, Eiszapfen) \| warm (sandfarben) \| zittert (offen 0–1: aus hellblau wird sandfarben, starkes Zittern) \| gefriert (offen 0–1: sandfarben wird hellblau) \| decke (offen 0–1: rosa Decke kommt von oben). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `squirrel_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `friert` \\| `warm` \\| `zittert` \\| `gefriert` \\| `decke` | `friert` | was es tut |
+| `stadt` | true/false | `true` | Häuser |
+| `miene` | `zu` \\| `wach` \\| `froh` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `zu` | Gesicht |
 
 ### `stadthund`
 
@@ -17168,7 +17309,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `flicklicht` | Gemütliche Werkstatt am Abend: warmes Lampenlicht, Gesichter hell. | – |
 | `froschtag` | Warmer Frühlingstag mit klaren Farben. | – |
 | `froschwinter` | Kalter heller Wintertag, blaues Licht, Gesichter klar. | – |
+| `frostdunkel` | Dunkelblau, das Licht ist aus, Gesichter noch gut sichtbar. | – |
 | `frostnacht` | Die Nacht von Black Frost: schwarzblauer Himmel, kaltes Mondlicht, Gesichter gut lesbar. | – |
+| `frosttag` | Kaltes helles Licht, klare Gesichter. | – |
 | `gaehnnacht` | The Yawn ist da: violette Nacht, alles schläfrig und unheimlich, Gesichter gut lesbar. | – |
 | `garnnacht` | Nacht unter Wasser, dunkles Blaugrün, Gesichter gut sichtbar. | – |
 | `garntag` | Helles türkisgrünes Wasser über gelbem Sand, klare Gesichter. | – |
@@ -17205,6 +17348,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kraehabend` | Glühender Abendhimmel in Orange und Violett, klare Gesichter. | – |
 | `kraehinnen` | Warmes Küchenlicht, klare Gesichter. | – |
 | `kraehtag` | Heller Herbsttag, blassblauer Himmel, klare Gesichter. | – |
+| `kuechenlicht` | Warme Küche am Morgen, klare Gesichter. | – |
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
 | `laterne_schwach` | Die Laterne ist fast aus: dunkles Violettblau, nur Umrisse und Gesichter bleiben lesbar. | – |
 | `laterne_tausend` | Die Laterne strahlt mit voller Kraft: warmes Goldlicht überall. | – |

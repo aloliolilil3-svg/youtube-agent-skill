@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 10:05 UTC:** bis 375 Laubenvogel (beide Teile) geschickt. 377 Krähe rechnet. 379 Bombardierkäfer: Stimmen werden gesprochen. Nächstes Tier: 381.
+**Stand 26.12., 10:30 UTC:** bis 377 Krähe (beide Teile) und 379 Käfer Teil 1 geschickt. 379 Teil 2 rechnet. 381 Erdhörnchen: Stimmen werden gesprochen. Nächstes Tier: 383.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -232,3 +232,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Eine Kröte frisst uns. Opa findet den Bauch gemütlich und kauft ein Sofa, die Miete ist billig. Jemand muss den Planeten erschrecken: Ballon.
 - Teil 2: Knall, Kröte rot, lila, wir fliegen raus. Sie hatte gar keinen Hunger, es war eine Schärfe-Wette, wir waren Nummer zehn. Jetzt stehen alle Kröten Schlange. Ein uralter Frosch frisst uns, blinzelt nicht: „Needs salt.“
 - Eigener Look: orange mit türkisen Flügeln, roter Feuerwehrhelm, gelbe Stiefel; Kröte senfgelb mit karierter Serviette, alter Frosch mit Schnurrbart, Brille und Stock.
+
+## Arktisches Erdhörnchen (381)
+- Es schläft 7–8 Monate, der Körper wird bis −2.9 °C kalt; alle 2–3 Wochen zittert es sich 12–15 Stunden lang wieder warm ([NPS](https://www.nps.gov/articles/000/arctic-ground-squirrel.htm), [UAF](https://uaf.edu/centennial/uaf100/ideas/frozen-squirrels.php), [Guinness](https://www.guinnessworldrecords.com/world-records/79891-lowest-body-temperature-recorded-in-a-mammal)).
+- Teil 1: Das Zittern ist unser Erdbeben, alles ist festgeklebt. Heute kommt es nicht, und die Sonne geht aus. Hoch auf der Leiter: Die Sonne ist eine Glühbirne, daneben Erbsen. Wir leben im Gefrierschrank.
+- Teil 2: Elchkind schreit, Mama: „I know, he pays rent.“ Aus Mitleid auf den Küchentisch, Opa macht Strand neben der Butter. Planet wacht auf, wütend: acht Monate bezahlt! Zurück ins Fach, rosa Decke. Dann macht der Erbsenbeutel die Augen auf: „I want a blanket, too.“
+- Eigener Look: sandfarben, gefroren hellblau, rote Wärmflasche; Elchkind im blauen Punkte-Schlafanzug, Elchmama mit gelbem Kleid und rotem Kopftuch (nicht wie Scrat aus Ice Age, nicht wie Bullwinkle).
