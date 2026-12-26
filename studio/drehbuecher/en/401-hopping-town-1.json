@@ -1,0 +1,1911 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Just Swallowed a Fish! 🐟 Part 1",
+ "geschichte": "en/401-hopping-town-1",
+ "zufall": 4011,
+ "figuren": {
+  "mia": {
+   "name": "Pia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#c2571a",
+   "oberteil": "#1fc4a0",
+   "hose": "#ffffff",
+   "unterteil": "hose",
+   "schuhe": "#ff8a2a",
+   "motiv": "stern"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#ffc42a",
+   "hose": "#3a3a5a",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#7a4a2a",
+   "motiv": "karo",
+   "motivfarbe": "#e0402f"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "watschelriff",
+    "rosa": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.36,
+     "tut": "schluckt",
+     "miene": "wach",
+     "beute": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP!!!",
+     "von": 0.35,
+     "bis": "S01~swallowed+0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wf",
+     "von": 0.05,
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       16.4
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~swallowed+0.4",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~swallowed+0.45",
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S01~swallowed+0.5",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT WAS THAT?!",
+     "von": "S01~swallowed+0.45",
+     "bis": 3.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.9
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verpasst",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "watschelriff",
+    "rosa": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "schluckt",
+     "miene": "wach",
+     "beute": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN!",
+     "von": "S02-0.1",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wf",
+     "von": "S02~did",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnell",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "anime_augen_zu",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S03-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO FAST!",
+     "von": "S03~fast-0.15",
+     "bis": 7.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "watschelriff",
+    "rosa": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S04~giant-0.1",
+     "bis": 9.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       18.4
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laeuft",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "watschelriff",
+    "rosa": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "huepft",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOP. HOP.",
+     "von": "S05~rather-0.2",
+     "bis": 12.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       18.8
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S06-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06-0.1",
+     "bis": 13.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "huepf",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "watschelstrasse",
+    "huepft": true
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "springen",
+     "von": "S07-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "springen",
+     "von": "S07-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHEEE!",
+     "von": "S07~town-0.1",
+     "bis": 14.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.2
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gurt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "watschelstrasse",
+    "huepft": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "gurt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAFETY SOUP",
+     "von": "S08~seat-0.1",
+     "bis": 17.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fels",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "watschelriff",
+    "rosa": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST A ROCK...",
+     "von": "S09~lumpy-0.1",
+     "bis": 19.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       14.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gulp",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "watschelriff",
+    "rosa": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "schluckt",
+     "miene": "wach",
+     "beute": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP!",
+     "von": "S10~gulp-0.1",
+     "bis": 21.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wf",
+     "von": "S10~gulp-0.45",
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       17.2
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blinzel",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "watschelriff",
+    "rosa": true
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.97,
+     "tut": "schluckt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BURP.",
+     "von": "S11~blink-0.15",
+     "bis": 22.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keller",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "luke"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S12~something-0.1",
+     "bis": 25.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rohre",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "luke",
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S13-0.1",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST PIPES!",
+     "von": "S13~pipes-0.4",
+     "bis": 27.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neu",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      -1.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "huepft",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wf",
+     "von": "S14-0.1",
+     "dauer": 1.8,
+     "nach": [
+      0.3,
+      0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW REEF!",
+     "von": "S14~new-0.1",
+     "bis": 30.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       18.8
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blau",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO BLUE!",
+     "von": "S15~blue-0.3",
+     "bis": 31.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       22
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pink",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE PINK!!!",
+     "von": "S16-0.1",
+     "bis": 33.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "farbe",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "steht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...LOADING...",
+     "von": "S17~takes-0.3",
+     "bis": 36.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wf",
+     "von": "S17~change",
+     "dauer": 1.2,
+     "weit": 0.28,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt2",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S18-0.1",
+     "dauer": 0.7,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S18-0.1",
+     "bis": 37.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.3,
+      0,
+      2.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kalender",
+     "groesse": 0.66,
+     "schrift": "WEEK|1"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S19-0.1",
+     "dauer": 0.8,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PINK.",
+     "von": "S19~pink-0.15",
+     "bis": 38.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kalender",
+     "groesse": 0.66,
+     "schrift": "WEEK|2"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S20-0.1",
+     "dauer": 0.9,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL PINK.",
+     "von": "S20~still-0.1",
+     "bis": 40.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "malen",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S21~said",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PAINT HIM!",
+     "von": "S21~paint-0.15",
+     "bis": 42.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keine",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S22-0.1",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO PAINT...",
+     "von": "S22-0.1",
+     "bis": 43.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glaeser",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "glaeser"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "400 JARS!",
+     "von": "S23~four-0.05",
+     "bis": "S23~blueberry-0.25",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#b8a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glas",
+   "von": "S23~blueberry-0.15",
+   "ort": {
+    "name": "watschelstrasse"
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.35,
+      0,
+      2.6
+     ],
+     "ausdruck": "frech",
+     "richtung": 14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0.65,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "glas",
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S23~blueberry",
+     "dauer": 0.9,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PERFECT.",
+     "von": "S23~jam-0.1",
+     "bis": 46.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#b8a0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       12.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fertig",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz",
+     "saft": true,
+     "blau": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TA-DA!",
+     "von": "S24~blue-0.4",
+     "bis": 48.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       17.6
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unsichtbar",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "watschelstrasse",
+    "blau": true
+   },
+   "licht": "watscheltag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kichern",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S25-0.1",
+     "dauer": 1.0,
+     "ausdruck": "kichern"
+    },
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S25-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "INVISIBLE!",
+     "von": "S25-0.1",
+     "bis": 50.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "watschelkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "fels"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HUH?",
+     "von": "S26~opened-0.05",
+     "bis": 53.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wk",
+     "von": "S26~opened",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mmm",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wn",
+     "typ": "stadtwatschel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "art": "nachbarin",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MMM...",
+     "von": "S27~mmm-0.1",
+     "bis": "S27~blueberry-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#b8a0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLUEBERRY!!!",
+     "von": "S27~blueberry-0.02",
+     "bis": "S27.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       13.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S27.ende+0.6",
+   "ort": {
+    "name": "watschelriff"
+   },
+   "licht": "watscheltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wn",
+     "typ": "stadtwatschel",
+     "pos": [
+      2.35,
+      0,
+      -0.5
+     ],
+     "offen": 0.05,
+     "tut": "schluckt",
+     "art": "nachbarin",
+     "groesse": 0.62,
+     "miene": "verliebt",
+     "richtung": -22
+    },
+    {
+     "id": "wf",
+     "typ": "stadtwatschel",
+     "pos": [
+      -2.3,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "groesse": 0.52,
+     "saft": true,
+     "blau": true,
+     "miene": "schock",
+     "richtung": 10
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "wf",
+     "von": "S27.ende+1.6",
+     "dauer": 1.4,
+     "nach": [
+      -2.6,
+      0,
+      1.0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S27.ende+0.75",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "wn",
+     "von": "S27.ende+0.9",
+     "dauer": 2.2,
+     "weit": 0.5,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.2,
+       17.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

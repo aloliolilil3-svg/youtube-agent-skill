@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 229 · Requisit: 580 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 221 · Übergang: 5
+Stand: Ort: 232 · Requisit: 582 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 223 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6848,6 +6848,90 @@ Art: **innen** · Standardlicht: `hoehlenlicht` · Aliase: `water_curtain_cave`,
 
 _keine_
 
+### `watschelbauch`
+
+Dunkler lila Fischbauch mit dicken Ringen, leuchtenden Punkten und einer Pfütze. Mitte frei.
+
+Art: **innen** · Standardlicht: `watscheldunkel` · Aliase: `frogfish_belly` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `watschelriff`
+
+Korallenriff ganz in Blau (rosa: ganz in Pink), an den Seiten Korallen und runde Felsen, Blasen. Mitte frei.
+
+Art: **außen** · Standardlicht: `watscheltag` · Aliase: `one_color_reef` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `rosa` | true/false | `false` | alles pink statt blau |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `watschelstrasse`
+
+Straße oben auf dem Froschfisch: warzige Haut (pink, blau: blau), heller Weg, bunte Häuser, hinten die riesige Angel mit Wackelwurm. huepft: alles hüpft im Takt. bauch: ringsum ein dunkler lila Bauch. Mitte frei.
+
+Art: **außen** · Standardlicht: `watscheltag` · Aliase: `frogfish_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `blau` | true/false | `false` | Haut blau |
+| `bauch` | true/false | `false` | im Bauch eines größeren Fisches |
+| `huepft` | true/false | `false` | Häuser und Warzen hüpfen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `watthimmel`
 
 Weit oben in der Luft: nur Himmel und Wolken, die vorbeiziehen (hoch = 1 nach unten = es geht hoch; hoch = -1 = es geht runter; 0.1 = fast Stillstand).
@@ -12818,6 +12902,21 @@ Riesiger blauer Wal (Mitte y 2.4, Länge 8.6, Blick nach rechts +X) mit roter Ba
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `froh` \\| `backen` \\| `zu` \\| `wonne` \\| `schock` | `froh` | Gesicht |
 
+### `stadtwatschel`
+
+Riesiger Froschfisch von vorn, etwa 7.5 breit, 7 hoch: runder warziger Klops, mürrischer Mund, Flossen-Beine mit Ringelstulpen, Wackelwurm an der Stirn. art: held (pink bis blau, Häuser), nachbarin (blauer Fels mit Lockenwicklern, ohne Häuser), klein (grün, eigene Häuser). tut: steht \| huepft \| redet \| zittert \| duese (Wasserstrahl unten) \| klopft (Bauch beult im Takt) \| schluckt (offen 0 = Mund zu, .45 = riesig offen, 1 = zu mit vollem Bauch). Sonst ist offen = Farbe (0 pink, 1 blau); ton legt die Farbe fest vor, wenn offen anders gebraucht wird. beute: beim Schlucken fliegt der kleine grüne Froschfisch samt Stadt (oder der pinke, wenn die Nachbarin schluckt) in den Mund; raus = umgekehrt, er fliegt heraus. saft: Marmeladen-Kleckse. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `frogfish_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `held` \\| `nachbarin` \\| `klein` | `held` | welcher |
+| `tut` | `steht` \\| `huepft` \\| `redet` \\| `zittert` \\| `duese` \\| `klopft` \\| `schluckt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `blau` | true/false | `false` | Farbe blau statt pink |
+| `saft` | true/false | `false` | mit Marmelade bekleckst |
+| `beute` | true/false | `false` | schluckt den anderen |
+| `raus` | true/false | `false` | spuckt den anderen aus |
+
 ### `stadtwombat`
 
 Riesiger Wombat (schaut nach rechts, etwa 7 breit, 6 hoch mit Stadt) mit lila Bauchtasche und mintgrünem Schweißband, Stadt aus braunen Würfeln auf dem Rücken. tut: steht \| laeuft \| plumpst (Würfel fallen hinten heraus) \| frisst (Pizzen fliegen ins Maul). sie = cremeweiße Wombat-Dame mit gelber Schleife, schaut nach links; traene = weint; herzen = Herzen steigen auf; miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `wombat_town`
@@ -13530,6 +13629,16 @@ Großer, glänzender Regentropfen, der in der Luft hängt (Zeit angehalten) – 
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.01, ≤ 1) | `0.04` | Radius des runden Teils (m); hängt mit der Unterseite auf „pos“ |
 | `farbe` | Farbe | `#a8d8ff` | Farbe |
+
+### `watschelkram`
+
+Kram für die Froschfisch-Stadt: glas (riesiges Marmeladenglas mit Blaubeeren, etwa 4 hoch), glaeser (Pyramide aus sechs Gläsern), kalender (Abreißkalender, schrift mit \|, wackelt), plakat (Tafel, schrift mit \|), luke (Kellerklappe im Boden, klopft und hüpft; offen = Klappe auf, Licht und winkende Hände), fels (ein echter Fels; offen = ein Auge geht auf), torte (Blaubeerkuchen), gurt (Tisch mit Sicherheitsgurt und Suppe), lampe (Lichtschalter-Schild mit Glühbirne, offen = an). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `frogfish_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `glas` \\| `glaeser` \\| `kalender` \\| `plakat` \\| `luke` \\| `fels` \\| `torte` \\| `gurt` \\| `lampe` | `glas` | was |
+| `schrift` | Text | `WEEK\|1` | Text, Zeilen mit \| |
 
 ### `wattkram`
 
@@ -18371,6 +18480,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `waltag` | Klarer Morgen auf dem Meer, zart gelber Horizont, helle Gesichter. | – |
 | `waltief` | Dunkles Violettblau tief unten, warmes Kerzenlicht, Figuren gut zu sehen. | – |
 | `walwasser` | Unter Wasser, leuchtendes Blaugrün, Gesichter hell. | – |
+| `watscheldunkel` | Dunkler lila Bauch, Gesichter gut sichtbar. | – |
+| `watscheltag` | Heller klarer Unterwassertag. | – |
 | `wattabend` | Rosa Abend am Strand, warm und hell genug für Gesichter. | – |
 | `watttag` | Heller Tag am Schlammstrand, klare Gesichter. | – |
 | `weckgold` | Goldene Weck-Welle: warmes Goldlicht über Schnee. | – |
