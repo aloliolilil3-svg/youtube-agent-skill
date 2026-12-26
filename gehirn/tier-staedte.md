@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 412 (Ball, doppelt so groß) und 405 (Hoatzin-Küken, beide Teile) geschickt. Nächstes Tier: 407 (Nacktmull, rechnet).
+**Stand 26.12.:** bis 412 (Ball, doppelt so groß) und 407 Teil 1 (Nacktmull) geschickt. Nächstes Tier: 409 (Kragenechse, Stimmen).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -317,3 +317,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Stadt rast rückwärts, Opas Pullover (4 Jahre) wird gefressen, falscher Tunnel, Palast. Opa nimmt den Hut ab: keine Haare, Falten, zwei Zähne. Königin: „My baby!“
 - Teil 2: Opa als Wickelkind, er liebt es. Der Schnurrbart verrät ihn. Schluss: Unser „Hund“ Fluffy (kein Fell, läuft rückwärts, bellt nie) ist das echte Baby. Hinweise schon in Teil 1. Opa: „Can I still stay?“
 - Eigener Look: rosa, gelber Grubenhelm mit Lampe; Königin mit Krone und lila Umhang. Nichts wie Rufus (Kim Possible).
+
+## Kragenechse (409)
+- Der Kragen hängt über Knorpelstäbe am Maul: Maul auf = Kragen auf. Bei Gefahr rennt sie auf zwei Beinen, lebt meist auf Bäumen ([Animal Diversity Web](https://animaldiversity.org/accounts/chlamydosaurus_kingii), [National Geographic](https://www.nationalgeographic.com/animals/reptiles/facts/frilled-lizard), [Denver Zoo](https://denverzoo.org/animals/frilled-lizard/)). „90 % der Zeit“ ist nicht belegt, darum nur „most of their life“.
+- Teil 1: Stadt steht rund um den Kragen, wird beim Gähnen zum Rad, Opa wohnt unten kopfüber. Riesiger Schatten im Busch: ein Sonnenschirm. Sie verliebt sich. „Hello, beautiful.“
+- Teil 2: Opa spricht im Maul für sie. Hinweis: Mond, Suppe, kaputte Knie. Schluss: Hinter dem Schirm steht eine winzige Echse, in deren Maul eine Oma mit Megafon spricht. Opa heiratet die Oma. Die zwei Echsen fragen: „Who are you?“
+- Eigener Look: limettengrün, orange-gelber Fächer mit pinkem Rand, pinke Turnschuhe; er blau mit gelben Schuhen und blau-weißem Schirm. Kein Dilophosaurus, nichts aus Rango.

@@ -1,0 +1,1859 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Opens Like an UMBRELLA! ☂️ Part 1",
+ "geschichte": "en/409-umbrella-town-1",
+ "zufall": 4091,
+ "figuren": {
+  "mia": {
+   "name": "Nino",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#d8552a",
+   "oberteil": "#3ab0ff",
+   "hose": "#2a9a5a",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "rakete",
+   "extras": [
+    "sommersprossen"
+   ]
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#ff8a2e",
+   "hose": "#4a5a8a",
+   "extras": [
+    "brille",
+    "kochmuetze"
+   ],
+   "schuhe": "#3a2a2a",
+   "motiv": "blume",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.3,
+     "tut": "faucht",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!!!",
+     "von": 0.12,
+     "bis": "S01~popped-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ho",
+     "von": 0.04,
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.4
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~popped-0.05",
+   "ort": {
+    "name": "kragenstrasse",
+    "wackelt": true
+   },
+   "licht": "kragentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~popped",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHOOOA!",
+     "von": "S01~popped+0.05",
+     "bis": 2.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopfueber",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "kragenstrasse"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "kragenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kopfueber"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!",
+     "von": "S02~grandpa-0.1",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       15.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zuhause",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "miene": "froh",
+     "auf": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S03~collar-0.2",
+     "bis": "S03~giant-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FRILLED LIZARD",
+     "von": "S03~frilled",
+     "bis": 7.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       19.0
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maul",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOUTH OPEN...",
+     "von": "S04~mouth-0.15",
+     "bis": "S04~collar-0.25",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...COLLAR OPEN!",
+     "von": "S04~collar-0.05",
+     "bis": 10.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ho",
+     "von": "S04~mouth",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.4
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kragenstrasse"
+   },
+   "licht": "kragentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S05~real-0.2",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05~real-0.15",
+     "bis": 11.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaehnen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YAAAAWN...",
+     "von": "S06~yawns-0.3",
+     "bis": "S06~boom-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ho",
+     "von": "S06~yawns-0.25",
+     "dauer": 0.43,
+     "weit": 0.35,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boom",
+   "von": "S06~boom-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "tut": "faucht",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOOM!",
+     "von": "S06~boom-0.05",
+     "bis": "S06~whole-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A WHEEL!",
+     "von": "S06~turns-0.1",
+     "bis": 15.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ho",
+     "von": "S06~boom-0.05",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.6
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz",
+     "auf": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOP TOWN",
+     "von": "S07~rich-0.1",
+     "bis": 17.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.0,
+       8.6
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unten",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz",
+     "auf": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOTTOM TOWN",
+     "von": "S08-0.1",
+     "bis": 19.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.2,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       1.6,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kragenstrasse"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "kragenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kopfueber"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DRIP. DROP.",
+     "von": "S09~never-0.1",
+     "bis": 22.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       13.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    },
+    {
+     "von": "S09~stayed-0.05",
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       12.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kragenbusch",
+    "laeuft": true
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "schock",
+     "auf": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN RUN RUN!",
+     "von": "S10~runs-0.3",
+     "bis": 25.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.4
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auchecht",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kragenstrasse",
+    "wackelt": true
+   },
+   "licht": "kragentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S11-0.1",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALSO REAL!",
+     "von": "S11~real-0.15",
+     "bis": 26.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYTHING.",
+     "von": "S12~everything-0.1",
+     "bis": 28.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       10.8
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blatt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "kragenbusch",
+    "laeuft": true
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      1.7,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "schock",
+     "auf": true,
+     "groesse": 0.7
+    },
+    {
+     "id": "wk",
+     "typ": "kragenkram",
+     "pos": [
+      -2.0,
+      0.4,
+      2.0
+     ],
+     "offen": 0,
+     "art": "blatt",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A LEAF!!!",
+     "von": "S13~leaf-0.1",
+     "bis": 29.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       16.0
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falter",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "kragenbusch",
+    "laeuft": true
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      1.7,
+      0,
+      -1.2
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "schock",
+     "auf": true,
+     "groesse": 0.7
+    },
+    {
+     "id": "wk",
+     "typ": "kragenkram",
+     "pos": [
+      -2.0,
+      0.4,
+      2.0
+     ],
+     "offen": 0,
+     "art": "falter",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAH!!!",
+     "von": "S14~butterfly-0.1",
+     "bis": 30.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       16.0
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "singt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kragenstrasse",
+    "wackelt": true
+   },
+   "licht": "kragentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S15-0.1",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LA LA LAAA!",
+     "von": "S15~singing-0.15",
+     "bis": 31.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "busch",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "kragenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "busch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUSTLE...",
+     "von": "S16~bush-0.1",
+     "bis": 33.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4000000000000004,
+       13.4
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faucht",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "tut": "faucht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HISSSSS!",
+     "von": "S17~hissed-0.25",
+     "bis": 35.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ho",
+     "von": "S17~opened-0.05",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.2
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "wk",
+     "typ": "kragenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "busch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HISSSSS?",
+     "von": "S18~hissed-0.1",
+     "bis": 36.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5999999999999996,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schatten",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "schirmherr",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "auf": false,
+     "dunkel": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FWOOOMP!",
+     "von": "S19~collar-0.2",
+     "bis": 38.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sh",
+     "von": "S19~opened-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.8
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "groesser",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      -2.75,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock",
+     "auf": true,
+     "groesse": 0.4
+    },
+    {
+     "id": "sh",
+     "typ": "schirmherr",
+     "pos": [
+      1.0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "dunkel": true,
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "3X BIGGER!",
+     "von": "S20~three-0.1",
+     "bis": 40.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       4.7,
+       19.6
+      ],
+      "blick": [
+       -0.2,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kragenstrasse"
+   },
+   "licht": "kragentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "panik",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S21-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S21-0.1",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAAH!",
+     "von": "S21~all-0.1",
+     "bis": 41.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bleibt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "auf": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HUH?",
+     "von": "S22~not-0.05",
+     "bis": 43.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.0
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "verliebt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*BLUSH*",
+     "von": "S23~turned-0.1",
+     "bis": 44.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       10.4
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnein",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "kragenstrasse"
+   },
+   "licht": "kragentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S24-0.1",
+     "dauer": 1.0,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S24~oh-0.05",
+     "bis": 45.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ho",
+     "typ": "stadtkragen",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "verliebt",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN LOVE!",
+     "von": "S25~love-0.15",
+     "bis": 47.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schirm",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "schirmherr",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A WHAT?!",
+     "von": "S26~beach-0.1",
+     "bis": 48.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       18.8
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hallo",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "kragenbusch"
+   },
+   "licht": "kragentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sh",
+     "typ": "schirmherr",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO,",
+     "von": "S27~hello-0.05",
+     "bis": "S27~beautiful-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEAUTIFUL!",
+     "von": "S27~beautiful-0.05",
+     "bis": "S27.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1,
+       17.4
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S27.ende+0.6",
+   "ort": {
+    "name": "kragenstrasse"
+   },
+   "licht": "kragentag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S27.ende+0.7",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT TALKS?!?!",
+     "von": "S27.ende+0.7",
+     "bis": "S27.ende+1.8",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S27.ende+2.0",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
