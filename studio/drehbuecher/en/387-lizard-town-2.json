@@ -1,0 +1,1422 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "It Is Right BEHIND Us! 😱 Part 2",
+ "geschichte": "en/387-lizard-town-2",
+ "zufall": 3872,
+ "figuren": {
+  "zoe": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zoepfe",
+   "haarfarbe": "#2a1a18",
+   "oberteil": "#ff8a2e",
+   "hose": "#3f6fd0",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#8a4fd6",
+   "hose": "#3a3f6a",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#e0402f",
+   "motiv": "sonne",
+   "motivfarbe": "#ffd42e"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "echsenmeer"
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEEEEY!!!",
+     "von": 0.05,
+     "bis": 1.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       10.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "echsenstrasse"
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "panikarme",
+     "von": "S02-0.1",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S02-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS HUGE!",
+     "von": "S02~big-0.1",
+     "bis": 2.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.4
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nass",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "echsenmeer"
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLASH! SPLASH!",
+     "von": "S03~wet-0.2",
+     "bis": 3.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreit",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "echsenmeer"
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOOOOP!",
+     "von": "S04~yelling-0.2",
+     "bis": 5.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schneller",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "echsenmeer"
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtechse",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schneller",
+     "groesse": 0.92,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TURBO!!!",
+     "von": "S05~faster-0.2",
+     "bis": 6.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.8,
+       16.4
+      ],
+      "blick": [
+       0.1,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "echsenmeer"
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtechse",
+     "pos": [
+      1.3,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "schneller",
+     "groesse": 0.72,
+     "miene": "schock"
+    },
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      -1.7,
+      0,
+      -8
+     ],
+     "offen": 0,
+     "tut": "rennt",
+     "groesse": 1.05,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO, TURBO TOO!",
+     "von": "S06~faster-0.2",
+     "bis": 8.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krampf",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtechse",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "krampf",
+     "groesse": 0.92,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OW! OW! OW!",
+     "von": "S07~cramp-0.2",
+     "bis": 10.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.8,
+       15.6
+      ],
+      "blick": [
+       0.1,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopp",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "echsenstrasse",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -8
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...OH NO.",
+     "von": "S08~stopped-0.1",
+     "bis": 11.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "echsenstrasse",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "anime_augen_zu",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, WORLD!",
+     "von": "S09~closed-0.2",
+     "bis": 13.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtechse",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.92,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HUH?",
+     "von": "S10~not-0.1",
+     "bis": 15.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.6,
+       4.3999999999999995,
+       9.8
+      ],
+      "blick": [
+       1.6,
+       3.0999999999999996,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knoechel",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true,
+    "becken": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "echsenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fuesse"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TWO INCHES?!",
+     "von": "S11~ankles-0.4",
+     "bis": 17.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1999999999999997,
+       12.6
+      ],
+      "blick": [
+       0,
+       2.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ozean",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "echsenstrasse",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "baff",
+     "richtung": -8
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE ME?!",
+     "von": "S12~ocean-0.2",
+     "bis": 19.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "becken",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "echsenwiese"
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "echsenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "becken"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A KIDDIE POOL!",
+     "von": "S13~kiddie-0.1",
+     "bis": 21.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.6,
+       14.6
+      ],
+      "blick": [
+       0,
+       -0.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kreise",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "echsenwiese"
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "echsenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "becken"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAP 4,000,000",
+     "von": "S14~circles-0.2",
+     "bis": 24.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.0,
+       13.4
+      ],
+      "blick": [
+       0,
+       -0.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "palme",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true,
+    "becken": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "echsenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "palme"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU AGAIN?!",
+     "von": "S15~same-0.2",
+     "bis": 26.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       13.8
+      ],
+      "blick": [
+       0,
+       2.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "monster",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true,
+    "becken": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "keucht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOTCHA!",
+     "von": "S16~caught-0.1",
+     "bis": 28.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muede",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true,
+    "becken": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "keucht",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUFF... PUFF...",
+     "von": "S17~tired-0.3",
+     "bis": 30.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       8.6
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "echsenstrasse",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAKE YOUR TIME",
+     "von": "S18~ten-0.2",
+     "bis": 32.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "retter",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true,
+    "becken": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOOOOH!",
+     "von": "S19~lifeguard-0.2",
+     "bis": 33.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true,
+    "becken": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gw",
+     "typ": "walross",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zeigt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO RUNNING!!!",
+     "von": "S20~running-0.2",
+     "bis": 36.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geht",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "echsenmeer",
+    "ruhig": true,
+    "becken": true
+   },
+   "licht": "echsentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtechse",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "groesse": 0.92,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "0.1 MPH",
+     "von": "S21~walks-0.1",
+     "bis": 39.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       3.8,
+       16.0
+      ],
+      "blick": [
+       0.1,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "echsenstrasse",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -1.3,
+      0,
+      2.6
+     ],
+     "ausdruck": "lecker",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "echsenkram",
+     "pos": [
+      0.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "suppe",
+     "ruhig": true,
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "jubeln",
+     "von": "S23~soup-0.2",
+     "dauer": 1.2,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NINE YEARS OLD!",
+     "von": "S23~finished-0.1",
+     "bis": 40.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffae5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.2,
+       2.7,
+       12.6
+      ],
+      "blick": [
+       -0.2,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faellt",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "echsenstrasse",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "echsenkram",
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "offen": 0,
+     "art": "kaffee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH, MY COFFEE!",
+     "von": "S24~coffee-0.2",
+     "bis": "S24~down-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S24~back",
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S24.ende+0.35",
+   "ort": {
+    "name": "echsenstrasse",
+    "ruhig": true
+   },
+   "licht": "echsentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "echsenkram",
+     "pos": [
+      0,
+      0,
+      2.5
+     ],
+     "offen": 1,
+     "art": "kaffee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLASH.",
+     "von": "S24.ende+0.45",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d89a5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

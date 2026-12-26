@@ -3,7 +3,7 @@
 import * as K from './kern.js';
 const { MX, klemm, lerp, glatt, zwischen, rgba, mix, zieh, schein } = K;
 const U = 30, REIHEN = 40, HOCH = 39, SCHRITTE = 155, TK = 0.27, OBEN = 392, ZIEL = OBEN + (HOCH + 2) * U, RB = 17, LAUF = SCHRITTE * TK, NACH = 2.0, VOR = 0.45;
-export const eigen = true, dauer = +(LAUF + NACH - VOR + 0.35).toFixed(3);
+export const eigen = true, dauer = +(LAUF + NACH).toFixed(3);
 const zufall = (s) => () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
 // Jede Farbe hat ihren großen Moment (Mitte als Anteil des Weges): dort ist ihr Weg kurz fast gerade, davor und danach dicht gewickelt.
 const PR = [['RED', '#ff4a5e', 0, 0.68], ['YELLOW', '#ffd83a', 2, 0.13], ['GREEN', '#3fe07a', 4, 0.87], ['BLUE', '#3aa8ff', 7, 0.31], ['PINK', '#ff6ad8', 9, 0.49]];
@@ -36,11 +36,11 @@ export function male(c, w) {
   const t = zeit(w), pu = w.puls2 || 0, nach = t - LAUF, neuS = Math.max(0, nach - NACH) / TK, weg = klemm((nach - 1.1) / 0.8), s = nach < 0 ? t / TK : SCHRITTE; K.grund(c, w, '#0f1a38'); c.save(); K.ruettel(c, w);
   const V = w.vorn >= 0 && nach < 0 ? WEGE[w.vorn] : null, T = nach > NACH - 0.1 || t < 3.8 ? ['PICK A COLOR!', '#ffffff', t < 3.8 ? klemm((3.8 - t) / 0.3) : klemm((nach - NACH + 0.1) / 0.2)] : nach >= 0 ? ['EVERYBODY WINS!', '#fff2a8', klemm((1.8 - nach) / 0.2)] : V ? [V.name + ' LEADS', V.f, 1] : null;
   if (T) { const z = 1 + 0.16 * Math.exp(-(t - (nach >= 0 ? LAUF : w.wechsel)) * 6) * (t > 3.8 ? 1 : 0); c.save(); c.textAlign = 'center'; c.textBaseline = 'middle'; c.translate(MX, 276); c.scale(z, z); c.font = '900 66px Zahl'; c.letterSpacing = '3px'; c.shadowColor = rgba(T[1], 0.6); c.shadowBlur = 28; c.globalAlpha = klemm(T[2]); c.fillStyle = mix(T[1], '#ffffff', 0.3); c.fillText(T[0], 0, 0); c.restore(); }
-  c.lineJoin = 'round'; c.lineCap = 'round'; const hell = 0.2 + 0.3 * Math.exp(-w.t * 1.2) + (nach > 1 ? 0.3 * klemm((nach - 1) / (NACH - 0.65)) : 0);
+  c.lineJoin = 'round'; c.lineCap = 'round'; const hell = 0.2 + 0.3 * Math.exp(-w.t * 1.2) + (nach > 1 ? 0.3 * klemm((nach - 1) / (NACH - 0.55)) : 0);
   // Ziellinie
   { const p = new Path2D(`M90,${ZIEL} L990,${ZIEL}`); c.globalCompositeOperation = 'lighter'; zieh(c, p, `rgba(255,255,255,${0.1 + 0.5 * pu})`, 26); c.globalCompositeOperation = 'source-over'; zieh(c, p, `rgba(255,255,255,${0.55 + 0.45 * pu})`, 5); }
   for (const W of WEGE) { zieh(c, W.p, rgba(W.f, hell), 5); if (weg < 1) { const [x, y, i] = ort(W, s), q = new Path2D(); W.P.slice(0, i).forEach(([a, b], k) => q[k ? 'lineTo' : 'moveTo'](a, b)); q.lineTo(x, y); const al = 1 - weg; c.globalCompositeOperation = 'lighter'; zieh(c, q, rgba(W.f, (0.13 + 0.2 * pu) * al), 17); c.globalCompositeOperation = 'source-over'; zieh(c, q, rgba(mix(W.f, '#ffffff', 0.12 + 0.6 * pu), 0.95 * al), 7); } }
-  for (const W of WEGE) { if (nach > NACH - 0.35) { const u = klemm((nach - NACH + 0.35) / 0.3), [x, y] = ort(W, neuS); if (neuS > 0) { const q = new Path2D(`M${W.mx},${OBEN} L${x},${y}`); zieh(c, q, W.f, 7); } schein(c, x, y, RB * 4.2 * u, W.f, 0.7); K.maleKugel(c, x, y, RB * u, mix(W.f, '#ffffff', 0.2)); }
+  for (const W of WEGE) { if (nach > NACH - 0.35) { const u = klemm((nach - NACH + 0.35) / 0.3), [x, y, i] = ort(W, neuS); if (neuS > 0) { const q = new Path2D(); W.P.slice(0, i).forEach(([a, b], k) => q[k ? 'lineTo' : 'moveTo'](a, b)); q.lineTo(x, y); zieh(c, q, W.f, 7); } schein(c, x, y, RB * 4.2 * u, W.f, 0.7); K.maleKugel(c, x, y, RB * u, mix(W.f, '#ffffff', 0.2)); }
     if (weg < 1) { const [x, y] = ort(W, s), r = RB * (1 - weg) * (1 + (V === W ? 0.18 : 0) + 0.5 * pu); schein(c, x, y, r * 4.2, W.f, 0.7); K.maleKugel(c, x, y, r, mix(W.f, '#ffffff', 0.2)); } }
   K.davor(c, w); c.restore();
 }
