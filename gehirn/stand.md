@@ -3,7 +3,7 @@
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
 **★★★ FESTE STIMME (25.12.):** ab jetzt in JEDEM neuen Video genau die Erzählstimme und Erzählweise vom Oktopus (294), ohne Akzent, ohne Hall (FORMAT.md „FESTE ERZÄHLSTIMME“). Zu jedem Video Titel, Text, Hashtags in einem Kopier-Block mitschicken. „Das Video ist super, mach mir weitere davon“ = Tier-Städte (294).
-**★★★ NEUESTER WUNSCH (25.12.): „Tier-Städte“ und „Stadt auf einem Riesentier“** (Plan, Regeln, Folgen und aktueller Stand: `gehirn/tier-staedte.md`, Zeile 3). Geschickt und im Ordner bis 377 Krähe (beide Teile) und 379 Käfer Teil 1. Ball-Videos: bis 378 (Schwerkraft dreht) geschickt, 380 (sechs Formen) rechnet. 379 Teil 2 rechnet, 381 Erdhörnchen wird gesprochen. Nächste Nummer: 382 (Ball), 383 (Tier).
+**★★★ NEUESTER WUNSCH (25.12.): „Tier-Städte“ und „Stadt auf einem Riesentier“** (Plan, Regeln, Folgen und aktueller Stand: `gehirn/tier-staedte.md`, Zeile 3). Geschickt und im Ordner bis 379 Käfer (beide Teile) und 381 Erdhörnchen Teil 1. Ball-Videos: bis 382 (Stern aus acht Linien) geschickt. 381 Teil 2 rechnet, 383 Tagschläfer wird gesprochen. Nächste Nummer: 384 (Ball), 385 (Tier).
 **295 Beiß-Video (Goldzahn, 41 s)** geschickt und im Ordner.
 
 **★★ Satisfying (25.12., 15:00 UTC):** keine Ninja-/Samurai-/Zwiebel-Sachen mehr, ganz genau wie das erste Beispiel, länger. 293 Stern-Linien geschickt und im Ordner, 292 aus dem Ordner genommen, 295 „Gebiss mit Goldzahn“ (40,7 s) wird fertig.
