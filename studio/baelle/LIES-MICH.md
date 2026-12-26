@@ -82,4 +82,5 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - `mund.js` (342): jeder Biss lässt außen am Kreis ein weiteres hungriges kleines Maul aufploppen (bis 11); am Ende tut das große unschuldig und rülpst.
 - `akku.js` (344): das Maul ist grau und müde; jeder Biss lädt den geraden Akku-Balken um 10 % (rot, gelb, grün); bei 100 % gerade Blitze, dann ist er sofort wieder leer.
 - `lampe.js` (346): es ist dunkel; jeder Biss macht eine Lampe am Kreis an und zieht eine gerade Lichtlinie; nach zehn Lampen steht der ganze Stern, dann fliegt die Sicherung raus und nur die Augen blinzeln.
+- `liebe.js` (348): jeder Biss zieht 14 schnurgerade Linien; aus 140 Tangenten entsteht ein ganzes Herz ohne einen einzigen Bogen, es schlägt zweimal, dann saugt das Maul alle Linien ein.
 - **halb.js (315):** eine große Kugel, jeder Treffer schneidet sie in zwei Hälften (je kleiner, desto andere Farbe; `schwer: 1` = Masse nach Größe). Ab 100 Stücken saugt das Maul alles ein und klebt die große Kugel wieder zusammen. Suche: `node suche2.cjs halb 140 11 222`.

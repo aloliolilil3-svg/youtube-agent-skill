@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 158 · Requisit: 517 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 157 · Übergang: 5
+Stand: Ort: 161 · Requisit: 519 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 161 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3355,6 +3355,92 @@ Art: **außen** · Standardlicht: `puppenlicht` · Aliase: `inside_chrysalis` ·
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Höhle von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `quallenklasse`
+
+Klassenzimmer auf der Qualle: rosa Wand mit runden Fenstern ins Meer, große Tafel (tafel = Text, \| = neue Zeile), Tische links und rechts; Mitte frei. party = Girlanden.
+
+Art: **innen** · Standardlicht: `quallenklasse` · Aliase: `jelly_classroom` · Kamera bleibt im Raum: x -6…6, y 0.1…9, z -4…22
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `tafel` | Text | `1st GRADE` | Text auf der Tafel |
+| `party` | true/false | `false` | Girlanden |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Klasse von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `quallenmeer`
+
+Tiefblaues Meer mit Lichtstrahlen, Blasen und kleinen Fischen; Mitte frei. boden = Meeresboden auf y 0 mit Korallen und Steinen, sonst offenes Wasser.
+
+Art: **außen** · Standardlicht: `quallentag` · Aliase: `jelly_sea` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -12…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `boden` | true/false | `false` | Meeresboden |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Meer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `quallenstrasse`
+
+Straße auf der Glocke der Qualle: gewölbter lila-rosa Geleeboden mit leuchtenden Punkten, heller Weg (Mitte frei), Häuser, Blasen, Fische am Himmel. schrumpf = Häuser schrumpfen immer wieder; bebt = Boden und Häuser hüpfen.
+
+Art: **außen** · Standardlicht: `quallentag` · Aliase: `jelly_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schrumpf` | true/false | `false` | Häuser schrumpfen |
+| `bebt` | true/false | `false` | Häuser hüpfen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8468,6 +8554,16 @@ Schwere Prunkwaffe des Drachenkönigs: „art“ dreizack \| hellebarde \| hamme
 | `schaft` | Farbe | `#24506a` | Schaft |
 | `neigen` | Zahl (≥ 0, ≤ 1) | `0.9` | wie stark sie dem Arm folgt |
 
+### `quallenkram`
+
+Kleinkram für die Quallen-Stadt: geschenke (hoher Berg Geschenke), tafel (grüne Schultafel auf Beinen, schrift mit \| als Zeilenumbruch), zettel (großes weißes Blatt mit Klammer, schrift), verdaechtig (Pinnwand mit drei Verdächtigen und Fragezeichen), krabbe (türkise Krabbe mit lila Fliege; oeffnen = Scheren hoch), verboten (Pfosten mit drei Verbotsschildern Ballon, Trommel, kurze Hose), kuehlschrank (wackelt, Kissen schaut heraus; oeffnen = Tür auf), schatten (dunkle Gestalt mit rotem Apfel; oeffnen = beugt sich vor und holt Luft), stift (riesiger neuer Bleistift), party (Banner SURPRISE! mit Ballons und Torte; oeffnen = springt hoch), taschenlampe (große Lampe mit Lichtkegel). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `jelly_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `geschenke` \\| `tafel` \\| `zettel` \\| `verdaechtig` \\| `krabbe` \\| `verboten` \\| `kuehlschrank` \\| `schatten` \\| `stift` \\| `party` \\| `taschenlampe` | `geschenke` | was |
+| `schrift` | Text | `1 + 1\|= ?` | Aufschrift, \| = neue Zeile |
+
 ### `rakete`
 
 Rakete mit Flossen und Bullauge (optional mit Flamme). · Größe ≈ 2.6 m · Halten: mit beiden Händen · Aliase: `rocket`
@@ -10033,6 +10129,20 @@ Riesiger Pinguin-Papa (steht, Blick nach vorn +Z, 5.6 m hoch) mit runder Brille,
 | `schritt` | true/false | `false` | kleine Schritte |
 | `tasche` | true/false | `false` | Tasche mit Fisch |
 | `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` | `wach` | Gesicht |
+
+### `stadtqualle`
+
+Riesige unsterbliche Qualle (schwebt, Blick nach vorn +Z, Glocke y 3 bis 5.5, Fangarme bis y 0.3) mit Häusern auf der Glocke. form = opa (grauer Schnurrbart), baby (klein, Schnuller), klumpen (kleiner Klumpen am Boden; oeffnen = streckt sich). wandel = oeffnen verwandelt opa in baby; zittert = erschrickt (oeffnen); seite = Drehung in Grad; miene wach\|froh\|zu\|schock\|traurig\|muede\|genervt; leer = ohne Häuser. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `jelly_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `form` | `opa` \\| `baby` \\| `klumpen` | `opa` | Gestalt |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `wandel` | true/false | `false` | oeffnen: opa wird baby |
+| `zittert` | true/false | `false` | erschrickt (oeffnen) |
+| `leer` | true/false | `false` | ohne Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` | `wach` | Gesicht |
 
 ### `stadtschild_100`
@@ -15489,6 +15599,10 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `possumabend` | Waldlichtung im Abendlicht: rosa-violetter Himmel, goldene Sonne, gut lesbar. | – |
 | `possumtag` | Waldlichtung am Tag: hellblauer Himmel, warme Sonne, sattes Grün. | – |
 | `puppenlicht` | In der Puppe: honiggoldenes Licht durch die grüne Wand. | – |
+| `quallendunkel` | Fast dunkel, nur Umrisse und Augen. | – |
+| `quallenklasse` | Freundliches Klassenlicht. | – |
+| `quallennacht` | Dunkles Nachtmeer, Gesichter gut sichtbar. | – |
+| `quallentag` | Helles blaues Meer, klare Gesichter. | – |
 | `raupenabend` | Abend im Blütenbaum: Violett und Orange. | – |
 | `raupentag` | Frühlingstag: klares Hellblau, warme Sonne, rosa Blüten. | – |
 | `regenwetter` | Regentag, aber freundlich: grauer Himmel und kühles, flaches Licht, dazu warmes Fülllicht von vorn – Gesichter und Kleidung behalten ihre Farben (anders als bei „sturm“). | `regentag`, `regen_freundlich` |

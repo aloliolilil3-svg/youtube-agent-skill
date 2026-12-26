@@ -1,0 +1,1964 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Who Keeps Scaring Our Home? 🪼 Part 2",
+ "geschichte": "en/347-jelly-town-2",
+ "zufall": 3472,
+ "figuren": {
+  "lou": {
+   "name": "Lou",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zoepfe",
+   "haarfarbe": "#2a1812",
+   "oberteil": "#ffd23a",
+   "unterteil": "rock",
+   "hose": "#ff5a8a",
+   "schuhe": "#ffffff",
+   "extras": [
+    "rucksack"
+   ],
+   "extra_farbe": "#36c8b0",
+   "motiv": "stern",
+   "motivfarbe": "#ff5a8a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#2ab0a0",
+   "unterteil": "shorts",
+   "hose": "#ff8a3a",
+   "extras": [
+    "bart"
+   ],
+   "extra_farbe": "#f4f4f4",
+   "schuhe": "#5a3a2a"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#d8d4e8",
+   "oberteil": "#ff7a4a",
+   "unterteil": "rock",
+   "hose": "#8a3ab8",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#36b8f0",
+   "schuhe": "#4a2a5a"
+  },
+  "miss": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "hochzopf",
+   "haarfarbe": "#b8442a",
+   "oberteil": "#3a6af0",
+   "unterteil": "rock",
+   "hose": "#2a2a5a",
+   "extras": [
+    "brille"
+   ],
+   "extra_farbe": "#2a1c18",
+   "schuhe": "#2a1c18",
+   "aermel": "lang"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "quallenmeer"
+   },
+   "licht": "quallennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "schatten"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOO!",
+     "von": 0.04,
+     "bis": 0.85,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       8.5
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 0.9,
+   "ort": {
+    "name": "quallenmeer"
+   },
+   "licht": "quallennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtqualle",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "schock",
+     "zittert": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!",
+     "von": 0.98,
+     "bis": "S01~purpose-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.4,
+       12.0
+      ],
+      "blick": [
+       0.1,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "absicht",
+   "von": "S01~purpose-0.1",
+   "ort": {
+    "name": "quallenstrasse",
+    "bebt": true
+   },
+   "licht": "quallennacht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "faust_heben",
+     "von": "S01~purpose",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO DID IT?!",
+     "von": "S01~purpose-0.02",
+     "bis": 2.69,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.55,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "immer",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallennacht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -1.3,
+      0,
+      2.6
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0.5,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "groesse": 0.85,
+     "schrift": "TOMORROW:|2nd GRADE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "nicken",
+     "von": "S02~always-0.1",
+     "dauer": 1.3,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY TIME!",
+     "von": "S02~before-0.1",
+     "bis": 5.28,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       13.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liste",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "art": "verdaechtig"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       10.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S04~paid-0.3",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "600 YEARS!",
+     "von": "S04~six-0.1",
+     "bis": 10.66,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "miete",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.7
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0.65,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "art": "zettel",
+     "groesse": 0.88,
+     "schrift": "RENT|$ 0.00|START OVER"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S05~bill-0.4",
+     "dauer": 1.3,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHA-CHING!",
+     "von": "S05~bill-0.1",
+     "bis": 13.19,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       13.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hm1",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "pfeifen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S06-0.05",
+     "dauer": 1.1,
+     "ausdruck": "pfeifen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMMM.",
+     "von": "S06~Suspicious-0.05",
+     "bis": 14.33,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S07~seventy-0.2",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HAPPY 70!",
+     "von": "S07~seventy-0.1",
+     "bis": "S07~nine-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...AGAIN!",
+     "von": "S07~nine",
+     "bis": 16.96,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geschenke",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -1.35,
+      0,
+      2.4
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0.75,
+      0,
+      0.2
+     ],
+     "offen": 0,
+     "art": "geschenke",
+     "groesse": 0.82
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S08~keeps-0.1",
+     "dauer": 1.4,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL MINE!",
+     "von": "S08~all-0.1",
+     "bis": 18.99,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       13.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hm2",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "hochnaesig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S09-0.05",
+     "dauer": 1.1,
+     "ausdruck": "hochnaesig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMMMMMM.",
+     "von": "S09~suspicious-0.05",
+     "bis": 20.46,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krabbe",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "krabbe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S10~nothing-0.1",
+     "bis": 22.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schuldig",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "krabbe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GUILTY!",
+     "von": "S11~guilty-0.1",
+     "bis": 24.84,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S11~guilty-0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wach",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallennacht",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      1.0,
+      0.1,
+      1.6
+     ],
+     "offen": 0,
+     "art": "taschenlampe",
+     "groesse": 0.55
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "nicken",
+     "von": "S12~awake-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STAKEOUT",
+     "von": "S12~awake-0.1",
+     "bis": 27.2,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "atem",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "quallenmeer"
+   },
+   "licht": "quallennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtqualle",
+     "pos": [
+      0.5,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "miene": "zu"
+    },
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      -1.75,
+      2.0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "schatten",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HHHHHHH...",
+     "von": "S13~deep-0.1",
+     "bis": 30.24,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S13~deep-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       14.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "licht",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallennacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      -0.3,
+      0.4,
+      0.6
+     ],
+     "offen": 0,
+     "art": "taschenlampe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK!",
+     "von": "S14~light-0.05",
+     "bis": 31.66,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S14~turned",
+     "dauer": 0.12,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       8.8
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehrerin",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "miss": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "miss",
+     "was": "angstsprung",
+     "von": "S15-0.02",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAAAT?!",
+     "von": "S15~teacher-0.1",
+     "bis": 32.84,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallennacht",
+   "figuren": {
+    "miss": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "miss",
+     "was": "weinen",
+     "von": "S16-0.02",
+     "dauer": 1.6,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOO-HOO!",
+     "von": "S16~cry-0.1",
+     "bis": 34.46,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ad8ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mathe",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "quallenklasse",
+    "tafel": "2 x 2|= ???"
+   },
+   "licht": "quallenklasse",
+   "figuren": {
+    "miss": {
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "miss",
+     "was": "kopfschuetteln",
+     "von": "S17~cannot-0.1",
+     "dauer": 1.5,
+     "ausdruck": "den_traenen_nah"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.2,
+       10.8
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lernen",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "quallenklasse",
+    "tafel": "2 x 2|= 4"
+   },
+   "licht": "quallenklasse",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.75,
+      0,
+      2.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    },
+    "miss": {
+     "pos": [
+      0.75,
+      0,
+      2.2
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "winken",
+     "von": "S18~taught-0.2",
+     "dauer": 1.1,
+     "ausdruck": "stolz"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elf",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "quallenklasse",
+    "tafel": "LESSON|NO. 4,015"
+   },
+   "licht": "quallenklasse",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.75,
+      0,
+      2.2
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    },
+    "miss": {
+     "pos": [
+      0.75,
+      0,
+      2.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "miss",
+     "was": "jubeln",
+     "von": "S19~eleven-0.1",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "lou",
+     "was": "kopf_kratzen",
+     "von": "S19~took",
+     "dauer": 1.4,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "11 YEARS",
+     "von": "S19~eleven-0.1",
+     "bis": 40.36,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tag",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "quallenmeer"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtqualle",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "miene": "froh",
+     "seite": 10
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE BIG DAY!",
+     "von": "S20~big-0.1",
+     "bis": 42.18,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.4,
+       13.0
+      ],
+      "blick": [
+       0.1,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweite",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {
+    "lou": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0.95,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "stift",
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "springen",
+     "von": "S21~second-0.2",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SECOND GRADE!",
+     "von": "S21~second-0.1",
+     "bis": 44.68,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "quallenklasse",
+    "tafel": "2nd GRADE"
+   },
+   "licht": "quallendunkel",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "umschauen",
+     "von": "S22~opened",
+     "dauer": 1.8,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S22~dark-0.1",
+     "bis": 46.95,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "party",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "quallenklasse",
+    "tafel": " ",
+    "party": true
+   },
+   "licht": "quallenklasse",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -1.25,
+      0,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      -0.05,
+      0.0,
+      1.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "miss": {
+     "pos": [
+      1.25,
+      0,
+      2.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0,
+      0.5,
+      -1.6
+     ],
+     "offen": 0,
+     "art": "party"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "jubeln",
+     "von": "S23~jumped-0.1",
+     "dauer": 1.8,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "springen",
+     "von": "S23~jumped",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "miss",
+     "was": "jubeln",
+     "von": "S23~jumped-0.05",
+     "dauer": 1.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S23~whole-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.6,
+       14.2
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohje",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "quallenmeer"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtqualle",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "miene": "schock",
+     "zittert": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S24~who-0.05",
+     "bis": "S24~surprises-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.4,
+       12.0
+      ],
+      "blick": [
+       0.1,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poof",
+   "von": "S24~surprises-0.1",
+   "ort": {
+    "name": "quallenmeer"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtqualle",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "wandel": true,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOF!",
+     "von": "S24~surprises+0.1",
+     "bis": 52.21,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S24~surprises-0.08",
+     "dauer": 0.75,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.4,
+       12.4
+      ],
+      "blick": [
+       0.1,
+       3.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "morgen",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "quallenklasse",
+    "tafel": "1st GRADE|AGAIN"
+   },
+   "licht": "quallenklasse",
+   "figuren": {
+    "miss": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "miss",
+     "was": "winken",
+     "von": "S25~morning-0.2",
+     "dauer": 1.5,
+     "ausdruck": "froh"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.0,
+       10.8
+      ],
+      "blick": [
+       0,
+       2.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "quallenklasse",
+    "tafel": "1st GRADE|AGAIN"
+   },
+   "licht": "quallenklasse",
+   "figuren": {
+    "lou": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "leer",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lou",
+     "was": "facepalm",
+     "von": "S26~grade",
+     "dauer": 1.2,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...KEVIN?!",
+     "von": "S26.ende+0.1",
+     "bis": "S26.ende+0.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.9,
+       9.8
+      ],
+      "blick": [
+       0,
+       2.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krabbe2",
+   "von": "S26.ende+1.0",
+   "ort": {
+    "name": "quallenstrasse"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "quallenkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 1,
+     "art": "krabbe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOLD YOU!",
+     "von": "S26.ende+1.1",
+     "bis": "S26.ende+2.0",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S26.ende+2.1",
+   "ort": {
+    "name": "quallenmeer"
+   },
+   "licht": "quallentag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtqualle",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "form": "baby",
+     "miene": "traurig",
+     "zittert": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAAAAH!",
+     "von": "S26.ende+2.2",
+     "bis": "S26.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
