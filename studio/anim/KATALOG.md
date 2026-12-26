@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 135 · Requisit: 502 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 139 · Übergang: 5
+Stand: Ort: 139 · Requisit: 504 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 141 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1383,6 +1383,118 @@ Art: **außen** · Standardlicht: `gruselnacht` · Aliase: `spooky_town`, `geist
 |---|---|
 | `totale` | die ganze Gasse mit Uhrturm |
 | `turm` | Blick hinauf zum Uhrturm |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `guertelfluss`
+
+Flussgrund unter Wasser (Boden y 0, Mitte frei ±7 m): Kiesel, Steine, Wasserpflanzen, Lichtstrahlen, Blasen, kleine Fische, die staunend vorbeischwimmen.
+
+Art: **außen** · Standardlicht: `guertelwasser` · Aliase: `river_bottom` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Flussgrund |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `guertelstrasse`
+
+Straße auf dem Panzer (mintgrüner Boden mit dunkleren Gürteln quer, y 0, Mitte frei): Häuser links/rechts, dahinter Herbsthügel, Bäume, Wolken. sprung = die Landschaft hinten saust im Takt hoch und runter, als würde die Stadt springen; wasser = Fluss statt Himmel (Blasen, Pflanzen); nass = Pfützen.
+
+Art: **außen** · Standardlicht: `guerteltag` · Aliase: `armadillo_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `sprung` | true/false | `false` | Stadt springt |
+| `wasser` | true/false | `false` | unter Wasser |
+| `nass` | true/false | `false` | Pfützen |
+| `leer` | true/false | `false` | nur Seitenhäuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `guertelstube`
+
+Wohnzimmer (Boden y 0, Mitte frei; Rückwand z -2.6, Decke y 4.3) mit rosa Tapete und Fenster in die Herbstlandschaft; an der Decke kleben Pfannkuchen, Sirup tropft.
+
+Art: **innen** · Standardlicht: `guerteltag` · Aliase: `pancake_room` · Kamera bleibt im Raum: x -4…4, y 0.2…5.4, z -2…14
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,1]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `guertelwiese`
+
+Herbstwiese (Boden y 0, Mitte frei ±8 m): Hügel, bunte Bäume, Wolken; fluss = breiter blauer Fluss vorn quer (z 4 bis 8).
+
+Art: **außen** · Standardlicht: `guerteltag` · Aliase: `autumn_meadow` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fluss` | true/false | `false` | Fluss vorn |
+| `laeuft` | true/false | `false` | Hintergrund zieht vorbei |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wiese von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -5995,6 +6107,17 @@ Genervter Hai (5 m lang, Kopf bei +X, Bauch unten, Mitte y 0): klebt am Saugnapf
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
+### `guertelkram`
+
+Kleinkram für die Gürteltier-Stadt: blatt (rotes Herbstblatt 1 m; oeffnen = schwebt aus 5 m Höhe schaukelnd zu Boden), vogel (kleiner gelber Vogel), ballon (roter Luftballon an Schnur), schwanz (geringelte Schwanzspitze schaut herein und wedelt), topf (Suppentopf mit Deckel auf Tisch; oeffnen = Deckel springt hoch und fällt zurück), schluessel (großer goldener Schlüssel 1.6 m, dreht), eimer (Farbeimer mit Pinsel), zahl (nasse Farbzahl auf Panzerplatte 2 m, schrift), foto (Bilderrahmen: Familie mit Katze auf dem Sofa), sofa (blaues Sofa 2.6 m; katze = rote Katze darauf), katze (rote Katze allein), tuer (Haustür mit Rahmen 2.6 m; oeffnen = geht auf), stoppuhr (große Stoppuhr, Zeiger läuft). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `armadillo_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `blatt` \\| `vogel` \\| `ballon` \\| `schwanz` \\| `topf` \\| `schluessel` \\| `eimer` \\| `zahl` \\| `foto` \\| `sofa` \\| `katze` \\| `tuer` \\| `stoppuhr` | `blatt` | was |
+| `katze` | true/false | `false` | Katze auf dem Sofa; bei topf: ohne Deckel |
+| `schrift` | Text | `1` | Zahl |
+
 ### `gurke`
 
 Salatgurke zum Essen; „bisse“ 0–3 macht sie kürzer (helle Schnittfläche) · Größe ≈ 0.36 m · Halten: mit einer Hand · Aliase: `cucumber`
@@ -9174,6 +9297,20 @@ Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur 
 | `miene` | `froh` \\| `schlaf` \\| `muede` \\| `schock` \\| `lieb` | `lieb` | Gesicht |
 | `stadt` | true/false | `true` | Häuser |
 | `armvoll` | true/false | `false` | Leute und Häuser auf der Hand |
+
+### `stadtguertel`
+
+Riesiges Gürteltier von vorn, Blick +Z (Sohlen y 0, Kopf Mitte y 1.9, Panzer bis y 4.6, Stadt bis 6.2): mintgrüner Panzer mit neun dunkleren Gürteln, lange Ohren und Schnauze, gelbe Gummistiefel. oeffnen 0..1 = ein Schreck-Sprung senkrecht hoch (3 m) und Landung; seite = zeigt sich schräg von der Seite (Grad); laeuft = geht auf der Stelle; dick = mit Luft gefüllt wie ein Ballon, schwebt; nummer = Farbzahl vorn auf dem Panzer; miene froh\|schock\|zu\|angst; luft = hält die Luft an (dicke Backen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `armadillo_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `laeuft` | true/false | `false` | geht |
+| `dick` | true/false | `false` | Ballon |
+| `luft` | true/false | `false` | dicke Backen |
+| `nummer` | Text | "" | Zahl auf dem Panzer |
+| `miene` | `froh` \\| `schock` \\| `zu` \\| `angst` | `froh` | Gesicht |
 
 ### `stadthund`
 
@@ -14577,6 +14714,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `goldriss` | Kampf-Nacht: tiefes Nachtblau, goldenes Streiflicht von hinten (der Himmel ist aufgerissen), dunkelblauer Nebel in der Tiefe, warmes Licht auf den Gesichtern. | – |
 | `gruselabend` | Unheimlicher Abend: glühend oranger Horizont unter violettem Himmel, lange Schatten, erste Lichter in den Fenstern. | – |
 | `gruselnacht` | Grusel-Nacht: tiefvioletter Himmel mit Magenta am Horizont, Mondlicht als Streiflicht von hinten, violetter Nebel, leuchtende Fenster – KEINE Sterne. | – |
+| `guerteltag` | Klarer Herbsttag, warm und freundlich, hellblauer Himmel. | – |
+| `guertelwasser` | Grünblaues Flusswasser, helles Licht von oben. | – |
 | `hasentag` | Klarer, kühler Wintertag mit warmer Sonne. | – |
 | `himmelslicht` | Himmelspalast: türkis-rosa-goldener Himmel, weiches helles Licht von überall, Gold glänzt. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
