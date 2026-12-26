@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 08:55 UTC:** bis 369 Schleimaal geschickt (beide Teile). 371 Pistolengarnele rechnet. 373 Bärtierchen: Stimmen werden gesprochen, Bausteine und Drehbücher fertig. Nächstes Tier: 375.
+**Stand 26.12., 09:20 UTC:** bis 371 Pistolengarnele geschickt (beide Teile). 373 Bärtierchen rechnet (beide Teile). 375 Laubenvogel: Stimmen werden gesprochen. Nächstes Tier: 377.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
