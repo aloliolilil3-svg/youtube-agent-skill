@@ -84,7 +84,7 @@
      "stil": "label",
      "text": "STOP THIEF!",
      "von": 0.05,
-     "bis": 1.77,
+     "bis": 1.2,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -104,6 +104,65 @@
        0
       ],
       "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 1.25,
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 7
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "panikarme",
+     "von": 1.3,
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HEEEELP!",
+     "von": 1.35,
+     "bis": 2.66,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
       "bewegung": "wackeln"
      }
     }
@@ -175,7 +234,7 @@
      "stil": "label",
      "text": "WE LIVE HERE!",
      "von": "S02~us-0.15",
-     "bis": 3.22,
+     "bis": 3.78,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -231,7 +290,7 @@
      "stil": "label",
      "text": "WHO IS THAT?!",
      "von": "S03~another-0.1",
-     "bis": 4.67,
+     "bis": 5.25,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -290,7 +349,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S04~really-0.1",
-     "bis": 7.32,
+     "bis": 9.01,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -344,7 +403,7 @@
      "stil": "label",
      "text": "MY BALL!!!",
      "von": "S05~ran-0.1",
-     "bis": 9.07,
+     "bis": 10.71,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -398,7 +457,7 @@
      "stil": "label",
      "text": "1,000 TIMES!",
      "von": "S06~thousand-0.1",
-     "bis": "S06~weight+0.2",
+     "bis": "S06~own-0.2",
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -418,6 +477,65 @@
        0
       ],
       "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stark2",
+   "von": "S06~own-0.15",
+   "ort": {
+    "name": "kugelstrasse",
+    "tempo": 0
+   },
+   "licht": "kaefertag",
+   "figuren": {
+    "jojo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "wow",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "jojo",
+     "was": "angstsprung",
+     "von": "S06~own",
+     "dauer": 0.9,
+     "ausdruck": "wow"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06~own-0.05",
+     "bis": 14.89,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.45,
+       0
+      ],
+      "fov": 42,
       "bewegung": "ranfahren"
      }
     }
@@ -470,7 +588,7 @@
      "stil": "label",
      "text": "6 BUSES!",
      "von": "S07~six-0.1",
-     "bis": 14.67,
+     "bis": 17.18,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -524,7 +642,7 @@
      "stil": "label",
      "text": "MINE! NO, MINE!",
      "von": "S08~fought-0.1",
-     "bis": 16.72,
+     "bis": 19.41,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -596,7 +714,7 @@
      "stil": "label",
      "text": "$9 EACH!",
      "von": "S09~popcorn-0.1",
-     "bis": 17.87,
+     "bis": 21.1,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -650,7 +768,7 @@
      "stil": "label",
      "text": "...UH-OH.",
      "von": "S10~let-0.1",
-     "bis": 19.92,
+     "bis": 22.98,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -734,7 +852,7 @@
      "stil": "label",
      "text": "AAAAAAH!",
      "von": "S11-0.1",
-     "bis": 20.47,
+     "bis": 24.24,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -800,7 +918,7 @@
      "stil": "label",
      "text": "BYE, TRAIN!",
      "von": "S12~train-0.1",
-     "bis": 21.92,
+     "bis": 25.74,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -809,7 +927,7 @@
      "typ": "oeffnen",
      "requisit": "gk",
      "von": "S12-0.1",
-     "dauer": 1.43,
+     "dauer": 1.48,
      "weit": 1,
      "federn": false
     }
@@ -861,7 +979,7 @@
      "stil": "label",
      "text": "CRACK!",
      "von": "S13~crack-0.05",
-     "bis": 22.77,
+     "bis": 27.32,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -870,7 +988,7 @@
      "typ": "oeffnen",
      "requisit": "gk",
      "von": "S13~crack-0.05",
-     "dauer": 0.48,
+     "dauer": 0.5,
      "weit": 0.25,
      "federn": false
     }
@@ -942,7 +1060,7 @@
      "stil": "label",
      "text": "MY HOUSE!",
      "von": "S14~half-0.2",
-     "bis": 24.52,
+     "bis": 29.39,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1003,7 +1121,7 @@
      "stil": "label",
      "text": "HI!",
      "von": "S15~baby-0.1",
-     "bis": 26.27,
+     "bis": 31.92,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff9ac8"
@@ -1070,7 +1188,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S16~really-0.1",
-     "bis": 29.22,
+     "bis": 34.54,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1134,7 +1252,7 @@
      "stil": "label",
      "text": "A CRIB?!",
      "von": "S17~crib-0.05",
-     "bis": 31.27,
+     "bis": 36.82,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff9ac8"
@@ -1188,7 +1306,7 @@
      "stil": "label",
      "text": "NOM NOM",
      "von": "S18~lunch-0.15",
-     "bis": 32.72,
+     "bis": 38.46,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1241,7 +1359,7 @@
      "stil": "label",
      "text": "MOMMY!",
      "von": "S19~Mommy-0.1",
-     "bis": 35.67,
+     "bis": 41.51,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff9ac8"
@@ -1297,7 +1415,7 @@
      "stil": "label",
      "text": "WAIT. WHAT?!",
      "von": "S20-0.1",
-     "bis": 36.22,
+     "bis": 42.3,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1306,7 +1424,7 @@
      "typ": "oeffnen",
      "requisit": "gt",
      "von": "S20~wait+0.05",
-     "dauer": 0.38,
+     "dauer": 0.5,
      "weit": 1,
      "federn": false
     }
@@ -1359,7 +1477,7 @@
      "stil": "label",
      "text": "AND YOU?!",
      "von": "S21~our-0.1",
-     "bis": 37.97,
+     "bis": 43.85,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1412,7 +1530,7 @@
      "stil": "label",
      "text": "...",
      "von": "S22~looked-0.1",
-     "bis": 39.72,
+     "bis": 45.69,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1485,7 +1603,7 @@
      "stil": "label",
      "text": "IT WAS HIM!!!",
      "von": "S23~stole-0.1",
-     "bis": 41.77,
+     "bis": 47.37,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1549,7 +1667,7 @@
      "stil": "label",
      "text": "NEW PLANET!",
      "von": "S24~new-0.15",
-     "bis": 44.72,
+     "bis": 49.97,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1622,7 +1740,7 @@
      "stil": "label",
      "text": "TRUST ME.",
      "von": "S25~really-0.1",
-     "bis": 47.37,
+     "bis": 53.28,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
