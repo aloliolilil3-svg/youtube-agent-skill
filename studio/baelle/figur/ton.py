@@ -81,6 +81,8 @@ def schnitt(a, p, n): t = u(0.5); s = sum(np.sin(2 * np.pi * f * t) for f in (26
 def scheide(a, p, n): y, t = gleit(1800, 3400, 0.7); return [((filt(rausch(0.7), 2500, 9000) * 0.5 + y * 0.06) * np.sin(np.pi * t / 0.7), 0.5, 0.2)]
 def klick(a, p, n): return [(glas(2100, 0.12, 1.5), 0.9, 0.5), (tief(300, 140, 0.1, 40), 1.0, 0.3)]
 def rutsch(a, p, n): y, t = gleit(900, 260, 0.9); return [(y * np.sin(np.pi * t / 0.9) * 0.35 + filt(rausch(0.9), 500, 2500) * 0.25 * np.sin(np.pi * t / 0.9), 0.6, 0.2)]
+def sand(a, p, n): t = u(0.24); return [(filt(rausch(0.24), 1400, 5200) * np.sin(np.pi * t / 0.24) ** 2, 0.09, 0.05)]  # Kugel rollt durch Sand: leises Rauschen, alle 0,1 s eins
+def wisch(a, p, n): t = u(0.95); return [(filt(rausch(0.95), 500, 3800) * np.sin(np.pi * t / 0.95), 0.34, 0.1)]  # Holzleiste streicht den Sand glatt
 def rieseln(a, p, n):
     aus = []
     for i in range(130): aus.append((np.concatenate([np.zeros(int(2.0 * rng.random() * SR)), glas(note(rng.integers(4, 17)), 0.3)]), 0.1, 0.4))
