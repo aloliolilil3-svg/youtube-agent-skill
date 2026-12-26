@@ -14,26 +14,34 @@ from pathlib import Path
 
 ZIEL = Path(__file__).resolve().parent.parent / "work" / "viral"
 BEREICHE = {
-    "satisfying": ["satisfying ball bounce", "satisfying animation loop", "oddly satisfying simulation"],
+    "satisfying": ["satisfying ball bounce", "satisfying ball simulation", "bouncing ball every bounce", "marble satisfying animation"],
     "tiere": ["animal facts animation", "giant animal town animation", "weird animal facts 3d"],
     "bloecke": ["in this town animation", "blocky animation story", "everyone except me animation"],
     "legenden": ["scary legend animation", "scary folklore story animated"],
     "tipps": ["life hack 3d animation", "you are doing it wrong animation"],
     "kaempfe": ["battle animation", "power level animation"],
 }
-FILTER = "CAMSBAgDEAk="  # nach Aufrufen, diese Woche, nur Shorts
+FILTER = "EgQIAxAJ"  # diese Woche, nur Shorts (nach Aufrufen sortieren wir selbst)
 KOPF = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)", "Accept-Language": "en-US,en;q=0.9", "Cookie": "SOCS=CAI; PREF=hl=en&gl=US"}
 
 
+class Gesperrt(OSError):
+    """YouTube bittet um eine Pause (Weiterleitung zur Kontrollseite) – dann hören wir auf, statt es weiter zu versuchen."""
+
+
+class KeineUmleitung(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if urllib.parse.urlparse(newurl).hostname not in ("www.youtube.com", "youtube.com"):
+            raise Gesperrt("YouTube möchte eine Pause")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+OEFFNER = urllib.request.build_opener(KeineUmleitung)
+
+
 def hole(url):
-    for v in range(3):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=KOPF), timeout=30) as r:
-                return r.read().decode("utf-8", "replace")
-        except OSError as e:
-            fehler = e
-            time.sleep(2 + 3 * v)
-    raise fehler
+    with OEFFNER.open(urllib.request.Request(url, headers=KOPF), timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
 
 
 def daten(seite, name):
@@ -71,7 +79,8 @@ def suche(wort):
         i = next((x.get("videoId") for x in alle(s, "reelWatchEndpoint")), None)
         o = s.get("overlayMetadata", {})
         if i:
-            aus[i] = {"id": i, "titel": o.get("primaryText", {}).get("content", ""), "aufrufe": zahl(o.get("secondaryText", {}).get("content", ""))}
+            vor = re.search(r"([\d.,]+\s*(?:thousand|million|billion|K|M|B)?)\s+views", s.get("accessibilityText", ""), re.I)
+            aus[i] = {"id": i, "titel": o.get("primaryText", {}).get("content") or s.get("accessibilityText", "").split(", ")[0], "aufrufe": zahl(o.get("secondaryText", {}).get("content", "")) or zahl(vor.group(1) if vor else "")}
     for s in alle(d, "videoRenderer"):
         i, l = s.get("videoId"), s.get("lengthText", {}).get("simpleText", "")
         if i and re.fullmatch(r"[0-3]:\d\d", l):
@@ -92,28 +101,43 @@ def genau(v):
 
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("--bereich", choices=BEREICHE); a.add_argument("--anzahl", type=int, default=8); a = a.parse_args()
-    bericht, leer = {}, 0
+    a = argparse.ArgumentParser(); a.add_argument("--bereich", choices=BEREICHE); a.add_argument("--anzahl", type=int, default=10); a.add_argument("--genau", type=int, default=2, help="von so vielen je Bereich auch Länge, Alter und Hashtags lesen"); a = a.parse_args()
+    bericht, leer, pause = {}, 0, False
     for b, worte in BEREICHE.items():
         if a.bereich and b != a.bereich:
             continue
         f = {}
         for w in worte:
             try:
+                if pause:
+                    break
                 for v in suche(w):
                     f.setdefault(v["id"], v)
+            except Gesperrt as e:
+                pause = True; print(f"{e} – Rest heute nicht mehr.", file=sys.stderr)
             except (OSError, ValueError) as e:
                 print(f"Suche „{w}“ ging nicht: {e}", file=sys.stderr)
-            time.sleep(1)
+            time.sleep(4)
         top = []
-        for v in sorted(f.values(), key=lambda v: -v["aufrufe"])[: a.anzahl]:
-            try:
-                top.append(genau(v))
-            except (OSError, ValueError) as e:
-                print(f"Video {v['id']} ging nicht: {e}", file=sys.stderr); top.append(v)
-            time.sleep(0.7)
+        top = sorted(f.values(), key=lambda v: -v["aufrufe"])[: a.anzahl]
+        for v in top:
+            v["hashtags"] = re.findall(r"#\w+", v["titel"])
         bericht[b] = top; leer += not top
-        print(f"\n== {b} ({len(f)} gefunden)")
+        print(f"{b}: {len(f)} gefunden")
+    # erst wenn alle Suchen fertig sind: Länge, Alter, Likes, Hashtags der stärksten Videos (höchstens so viele, wie YouTube zulässt)
+    for i in range(a.genau):
+        for top in bericht.values():
+            if pause or i >= len(top):
+                continue
+            try:
+                genau(top[i])
+            except Gesperrt as e:
+                pause = True; print(f"{e} – nur noch Titel und Aufrufe.", file=sys.stderr)
+            except (OSError, ValueError) as e:
+                print(f"Video {top[i]['id']} ging nicht: {e}", file=sys.stderr)
+            time.sleep(4)
+    for b, top in bericht.items():
+        print(f"\n== {b}")
         for v in top:
             print(f"{v['aufrufe']:>11,} | {v.get('pro_stunde', 0):>7,}/h | {v.get('sekunden', 0):>3} s | {v.get('datum', '')[:10]} | {v['titel'][:80]} | {' '.join(v.get('hashtags', [])[:6])} | {v['id']}")
     ZIEL.mkdir(parents=True, exist_ok=True)
