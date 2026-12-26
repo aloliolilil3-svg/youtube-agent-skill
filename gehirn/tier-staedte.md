@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 10:50 UTC:** bis 379 Käfer (beide Teile) und 381 Erdhörnchen Teil 1 geschickt. 381 Teil 2 rechnet. 383 Tagschläfer: Stimmen werden gesprochen. Nächstes Tier: 385.
+**Stand 26.12., 11:15 UTC:** bis 381 Erdhörnchen (beide Teile) und 383 Tagschläfer Teil 1 geschickt. 383 Teil 2 rechnet. 385 Seeotter und 387 Basilisk: Drehbuch fertig, Stimmen werden gesprochen. Nächstes Tier: 389.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -250,3 +250,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Der Planet hält eine Hand im Nebel (Pizza von drüben: 2 Minuten mit Hand, 9 Monate ohne). Er zerschlägt Muscheln auf seinem Lieblingsstein, und der Stein sagt „ouch“.
 - Teil 2: Der Stein ist eine Schildkröte, die neun Jahre lang nicht unhöflich sein wollte. Sie bekommt die Tasche als Zimmer, Opas steinharter Kuchen ersetzt den Stein. Am Morgen ist der Nebel weg: Die Hand gehört einem Krokodil. „Please, do not tell the other crocodiles.“
 - Eigener Look: rot-weiß gestreifter Badeanzug, gelbe Schnorchelbrille; Schildkröte hellgrün mit grauem Panzer und Pflaster; Krokodil mit rosa Schwimmbrille und Schwimmring.
+
+## Basilisk-Echse (387)
+- Manche Basilisken rennen auf den Hinterbeinen etwa 15 Fuß (4,5 m) weit übers Wasser, dann sinken sie ein und schwimmen; Hautlappen an den Zehen helfen dabei ([National Geographic](https://www.nationalgeographic.com/animals/article/news-jesus-lizards-basilisks-walk-water), [National Zoo](https://nationalzoo.si.edu/node/10001)).
+- Teil 1: Der Planet rennt seit neun Jahren, sonst gehen alle unter. Keiner hat je eine Suppe aufgegessen, Opas Kaffee schwebt noch in der Luft, immer wieder eine Palme. Opa setzt die gute Brille auf: Jemand jagt uns die ganze Zeit.
+- Teil 2: Krampf, er bleibt stehen, und keiner sinkt: Es ist ein Kinderbecken, zwei Zoll tief, immer dieselbe Palme. Das „Monster“ ist der Bademeister: „No running at the pool.“ Dann kommt der Kaffee wieder runter, auf Opas Kopf.
+- Eigener Look: türkise Echse mit rosa Kamm, roter Laufhose und Startnummer 9; Walross mit gelbem Hemd, roter Kappe und Rettungsring.
