@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 249 · Requisit: 598 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 167 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 240 · Übergang: 5
+Stand: Ort: 252 · Requisit: 602 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 243 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -5621,6 +5621,89 @@ Art: **außen** · Standardlicht: `geckotag` · Aliase: `giant_living_room` · K
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `salatmeer`
+
+Tangwald unter Wasser: heller Sandboden, hohe wogende Tangpflanzen links, rechts und hinten, Steine, Blasen. Mitte frei.
+
+Art: **außen** · Standardlicht: `salattag` · Aliase: `kelp_forest_sea` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `salatstrasse`
+
+Straße auf dem Rücken des Fetzenfischs: hellgrüne Haut, heller Weg, bunte Häuser, große Tang-Blätter wie Bäume. kueche = hinten statt Tangwald eine riesige Küche mit Fenster und Lampe. wackelt = alles bebt. Mitte frei.
+
+Art: **außen** · Standardlicht: `salattag` · Aliase: `dragon_leaf_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kueche` | true/false | `false` | Riesen-Küche im Hintergrund |
+| `wackelt` | true/false | `false` | alles bebt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `salatteller`
+
+Riesiger weißer Teller mit blauem Rand auf einem Holztisch: Salatblätter, Tomaten, Gurkenscheiben und Zwiebelringe am Rand, hinten die warme Küche mit Fenster. leer = Teller ohne Gemüse. Mitte frei.
+
+Art: **innen** · Standardlicht: `salatkueche` · Aliase: `giant_plate` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | Teller ohne Gemüse |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -12032,6 +12115,36 @@ Lustiges Sagen-Telefon ans Ohr: „art“ muschel (Drachenkönig) \| knochen (K�
 |---|---|---|---|
 | `art` | `muschel` \\| `knochen` \\| `gold` | `muschel` | Form |
 
+### `salathai`
+
+Großer blauer Hai von vorn mit Lätzchen (etwa 7 breit, 6 hoch). tut: guckt (kommt näher) \| gruebelt (Kopf schief) \| geht (gelangweilt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `confused_shark`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `guckt` \\| `gruebelt` \\| `geht` | `guckt` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `salatkind`
+
+Riesiges Kind (Block-Stil) hinter dem Tisch, nur Kopf, Schultern und Hände (etwa 10 breit, 10 hoch, Kopfmitte y 6.2). tut: guckt \| ekel (Zunge raus, grüne Backen) \| schiebt (Hand schiebt nach rechts, offen) \| freut \| gabel (hält Gabel hoch; offen = Gabel sinkt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_kid_table`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `guckt` \\| `ekel` \\| `schiebt` \\| `freut` \\| `gabel` | `guckt` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `salatkram`
+
+Kram für die Salat-Stadt: gabel (Riesengabel, offen = saust von oben herab), crouton (Schule, offen = riesiger Brotwürfel fällt darauf), regen (dicke Tropfen Salatsoße), pfuetze (Soßenpfütze mit Flasche), ei (großes rosa Ei, offen = springt auf, Baby hüpft heraus), babys (neun kleine Drachen, offen = spielen Radieschen), pudding (großer grüner Wackelpudding mit Kirsche, offen = kleine Fenster gehen an, Augen schauen), hund (Riesenhund von vorn, offen = streckt angeekelt die Zunge raus), pizza (vermooste Pizzaschachtel), schild (Tafel, schrift), scheinwerfer (Bühnenlicht mit Stern). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `salad_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `gabel` \\| `crouton` \\| `regen` \\| `pfuetze` \\| `ei` \\| `babys` \\| `pudding` \\| `hund` \\| `pizza` \\| `schild` \\| `scheinwerfer` | `gabel` | was |
+| `schrift` | Text | `SALAD\|TOWN` | Text, Zeilen mit \| |
+
 ### `salzturm`
 
 Riesiger Salzstreuer (2.4 m hoch, Fuß y 0) mit Aufschrift SALT. oeffnen = kippt nach vorn (+X) und Salz rieselt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_salt`
@@ -12961,6 +13074,19 @@ Faultier mit bemoostem Fell und bunter Stadt auf dem Rücken, Gesicht immer zur 
 | `miene` | `froh` \\| `schlaf` \\| `muede` \\| `schock` \\| `lieb` | `lieb` | Gesicht |
 | `stadt` | true/false | `true` | Häuser |
 | `armvoll` | true/false | `false` | Leute und Häuser auf der Hand |
+
+### `stadtfetzen`
+
+Riesiger gelbgrüner Fetzenfisch mit grünen Tang-Blättern, roter Fliege und Häusern auf dem Rücken, schaut schräg nach links (etwa 9 breit, 7.6 hoch, Kopf bei x -2.5, y 5.3). tut: steht \| schwimmt \| salat (ganz starr, offen = Blätter werden groß) \| redet \| stolz \| weint \| schock \| dreht (offen = Kopf zur Kamera) \| verbeugt. eier: rosa Eier am Schwanz. flossen: die durchsichtigen Flossen leuchten. einauge: nur ein Auge offen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `leafy_dragon_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `schwimmt` \\| `salat` \\| `redet` \\| `stolz` \\| `weint` \\| `schock` \\| `dreht` \\| `verbeugt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `eier` | true/false | `false` | rosa Eier am Schwanz |
+| `flossen` | true/false | `false` | durchsichtige Flossen leuchten |
+| `einauge` | true/false | `false` | nur ein Auge offen |
 
 ### `stadtflamingo`
 
@@ -18736,6 +18862,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `goldreif` | kopf | Goldener Stirnreif (der Zauberreif des Affenkönigs) mit zwei Schnörkeln. |
 | `goldruestung` | koerper | Goldene Sagen-Rüstung mit roten Kanten: Brustplatte, Schulterstücke, Armschienen, Plattenrock (Affenkönig). |
 | `gorgonenfluegel` | koerper | Zwei goldbraune Fledermaus-Flügel mit Krallen (die unsterblichen Schwestern der Medusa). |
+| `gurkenscheibe` | kopf | Gurken-Kostüm: große Gurkenscheibe hinter dem Kopf. |
 | `handklinge` | koerper | Leuchtendes Schwert in der rechten Hand (Leuchtfarbe: extra_farbe). |
 | `hauer` | kopf | Zwei kleine Eberzähne am Unterkiefer (Gorgonen). |
 | `heiligenschein` | kopf | Leuchtender goldener Heiligenschein über dem Kopf („Ich war’s nicht!“). |
@@ -18841,6 +18968,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stubenfliege` | kopf | Kleine Stubenfliege, die oben auf dem Kopf sitzt (versteckter Hinweis). |
 | `tarnhelm` | kopf | Dunkler Helm des Totenkönigs mit violettem Glimmen; das Gesicht bleibt frei (Perseus). |
 | `tigerrock` | koerper | Kurzer Rock aus Tigerfell (orange mit schwarzen Streifen) und Gürtel. |
+| `tomatenbauch` | koerper | Tomaten-Kostüm: große rote Kugel um den Bauch. |
+| `tomatenblatt` | kopf | Grüner Tomaten-Stern mit Stiel auf dem Kopf. |
 | `totenkrone` | kopf | Hohe schwarze Krone mit Goldzacken und violetten Steinen. |
 | `tunika` | koerper | Griechische Tunika: Faltenrock in „extra_farbe“, Bronzegürtel und Stoffbahn über einer Schulter. |
 | `uhrkette` | koerper | Goldene Uhrkette quer über die Weste bis in die Westentasche (passt zu „mantel“ und Motiv „weste“). |
@@ -19093,6 +19222,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `riesennacht` | Helle Mondnacht für dunkle Riesen: tiefblauer Sternenhimmel, kräftiges Mondlicht von der Seite – Fels, Moos und Gesichter bleiben auch auf dem Handy gut zu sehen. | `giant_night` |
 | `rotalarm` | Mitternacht-Alarm: fast schwarzer Himmel, blutroter Horizont, rotes Streiflicht (alle Zahlen werden rot). | – |
 | `sagentag` | Märchenhafter Sagen-Tag: tiefblauer Himmel, warmer Horizont, klare Sonne, satte Farben. | – |
+| `salatabend` | Dunkles Wasser, Gesichter klar. | – |
+| `salatkueche` | Warme Küche, Gesichter klar. | – |
+| `salattag` | Heller Tangwald, Gesichter klar. | – |
 | `savannenabend` | Abendrot: oranger Himmel, violette Schatten. | – |
 | `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
 | `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
