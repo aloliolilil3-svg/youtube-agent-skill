@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 187 · Requisit: 546 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 188 · Übergang: 5
+Stand: Ort: 192 · Requisit: 548 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 192 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -475,6 +475,146 @@ Art: **außen** · Standardlicht: `baertag` · Aliase: `bear_street` · Kamera b
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `baertierall`
+
+Weltraum mit Sternen und der Erde hinten links. Mitte frei zum Schweben.
+
+Art: **außen** · Standardlicht: `baerall` · Aliase: `waterbear_space` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `baertierkueche`
+
+Küche mit gelber Wand, Regal, Schüsseln und Fenster; raum = Küche im Raumschiff: weiße Wände mit Leuchtstreifen, runde Fenster mit Sternen und Erde. Mitte frei.
+
+Art: **außen** · Standardlicht: `baertag` · Aliase: `muffin_kitchen` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `raum` | true/false | `false` | im Raumschiff |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `baertiermoos`
+
+Riesiges grünes Mooskissen mit Wassertropfen; trocken = gelbbraun mit Rissen, ohne Tropfen. Mitte frei.
+
+Art: **außen** · Standardlicht: `baertag` · Aliase: `waterbear_moss` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `trocken` | true/false | `false` | vertrocknet |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `baertierstrasse`
+
+Straße auf dem Rücken des Bärtierchens, fliederfarben mit hellen Falten, bunte Häuser; eng = als Rosine: dunkelrot, tiefe Falten, die Häuser stehen schief und dicht gedrängt; sterne = Nachthimmel mit Sternen. Mitte frei.
+
+Art: **außen** · Standardlicht: `baertag` · Aliase: `waterbear_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `eng` | true/false | `false` | als Rosine geschrumpft |
+| `sterne` | true/false | `false` | Sternenhimmel |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `baertierteig`
+
+Im Inneren eines Muffins: goldgelbe Krümelwände mit Luftlöchern, andere Rosinen im Teig; ofen = glühende Heizstäbe oben, Dampf; frost = Eiszapfen und Schneeflocken. Mitte frei.
+
+Art: **außen** · Standardlicht: `baerglut` · Aliase: `muffin_inside` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `ofen` | true/false | `false` | im Ofen |
+| `frost` | true/false | `false` | im Gefrierfach |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -6442,6 +6582,18 @@ Kleinkram für die Eisbär-Stadt: haar (riesiges hohles Haar als aufgeschnittene
 | `leer` | true/false | `false` | haar: nur eine durchsichtige Röhre, ohne Leute |
 | `schrift` | Text | `OCCUPIED` | Aufschrift, \| = neue Zeile |
 
+### `baertierkram`
+
+Kram für die Bärtierchen-Stadt: haus (ein Haus, aus dem überall Leute schauen; offen = wackelt), schlange (lange Warteschlange vor der Badezimmertür), tafel (Schild; schrift, \| = neue Zeile), hand (Riesenhand kommt von oben; offen = nah), muffin (Muffin mit neun Rosinen, unsere mit Häusern; offen = acht Sockenbeine wachsen, er steht auf), neun (offen = alle neun Rosinen wachen auf), kekse (Teller mit Schoko-Keksen; offen = die Schokostücke machen Augen auf), milch (Milch gießt auf den Muffin; offen), traene (eine Träne landet in einem Eimer), wolke (dunkle Wolke mit Blitz). tisch = steht auf einem Tisch; schwebt = dreht sich schwebend. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `waterbear_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `haus` \\| `schlange` \\| `tafel` \\| `hand` \\| `muffin` \\| `neun` \\| `kekse` \\| `milch` \\| `traene` \\| `wolke` | `haus` | was |
+| `tisch` | true/false | `false` | auf einem Tisch |
+| `schwebt` | true/false | `false` | schwebt |
+| `schrift` | Text | `BATHROOM LINE` | Aufschrift, \| = neue Zeile |
+
 ### `baeumchen`
 
 Winzige Klötzchen-Zeder (Stufen aus Würfeln) mit braunem Wurzelballen, die von innen grün leuchtet – der letzte kleine Baum, den jemand beschützt (in einer Hand, auf dem Boden eingepflanzt). · Größe ≈ 0.5 m · Halten: mit einer Hand · Aliase: `setzling`, `mini_zeder`, `letzter_baum`, `sapling`
@@ -10816,6 +10968,17 @@ Riesiger Eisbär, sitzt (Blick +Z, etwa 7 hoch) mit Häusern auf dem Kopf, gelbe
 | `schnueffelt` | true/false | `false` | Nase wackelt |
 | `mama` | true/false | `false` | Bärenmama |
 | `leer` | true/false | `false` | ohne Häuser |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtbaertier`
+
+Riesiges fliederfarbenes Bärtierchen (Kopf rechts, etwa 8 breit, 6 hoch) mit acht verschiedenen Socken und Häusern auf dem Rücken. tut: steht \| redet \| winkt \| trocknet (offen 0–1: zieht Beine und Kopf ein, schrumpft zur dunkelroten Rosine) \| schnarcht (ist schon Rosine, Schlafblase) \| streckt (offen 0–1: aus der Rosine wieder groß). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `waterbear_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `winkt` \\| `trocknet` \\| `schnarcht` \\| `streckt` | `steht` | was es tut |
+| `stadt` | true/false | `true` | Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtbaum`
@@ -16628,6 +16791,10 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
 | `baerabend` | Abend im Zoo, rosa Himmel, Gesichter gut sichtbar. | – |
+| `baerall` | Weltraum: dunkles Blau, Figuren hell beleuchtet. | – |
+| `baerdurst` | Heiße trockene Sonne, gelb-orange, klare Gesichter. | – |
+| `baerfrost` | Im Gefrierfach: eisiges Blau, Gesichter gut sichtbar. | – |
+| `baerglut` | Im Ofen: warmes oranges Glühen, Gesichter gut sichtbar. | – |
 | `baertag` | Klarer Tag, warme Gesichter. | – |
 | `beutellicht` | Im Beutel: warmes Rosa mit Lampenschein, dunkle Ecken. | – |
 | `blattabend` | Partyabend im Baum: Orange und Violett. | – |

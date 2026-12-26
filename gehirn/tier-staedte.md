@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 08:50 UTC:** bis 369 Schleimaal Teil 1 geschickt und im Ordner; 369 Teil 2 rechnet; 371 Pistolengarnele: Stimmen werden gesprochen, Bausteine und Drehbücher fertig; nächste Nummern 372 (Ball), 373 (Tier).
+**Stand 26.12., 08:55 UTC:** bis 369 Schleimaal geschickt (beide Teile). 371 Pistolengarnele rechnet. 373 Bärtierchen: Stimmen werden gesprochen, Bausteine und Drehbücher fertig. Nächstes Tier: 375.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -207,3 +207,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Neun Jahre lang hielt er uns für ein Sofa. Papa springt im Fischkostüm ein und wackelt, weil es juckt. Der Fisch kommt zurück, er vermisst sein Sofa. Dann bekommt auch der Planet eine Brille, dreht sich um und sieht uns zum ersten Mal: „Who are all these people?“ – und hebt die Schere.
 - Versteckter Hinweis: In Teil 1 steht im Meer schon ein Kissen-Muster wie der Planet: Der Handschuh ist im Sofa-Bild das Kissen.
 - Eigener Look: himbeerrot mit cremefarbenen Ringeln, türkiser Ofenhandschuh mit Punkten; Fisch gelb mit blauen Streifen und roter Portiersmütze. Nicht wie Jacques aus Findet Nemo.
+
+## Bärtierchen (373)
+- Trocknet es aus, zieht es Kopf und Beine ein und wird zu einem kleinen Fässchen („Tönnchen“); dabei verliert es über 95 % seines Wassers. So wurden Tiere nach mehr als 30 Jahren wieder wach ([Live Science](https://www.livescience.com/57985-tardigrade-facts.html), [ScienceAlert](https://sciencealert.com/scientists-have-uncovered-another-secret-to-the-tardigrades-near-indestructibility)).
+- Als Tönnchen hält es kurz mehr Hitze aus als kochendes Wasser und übersteht tiefen Frost; 2007 überlebten einige auch zehn Tage im offenen Weltraum ([Smithsonian](https://www.smithsonianmag.com/science-nature/how-does-the-tiny-waterbear-survive-in-outer-space-30891298/), [National Geographic](https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space)).
+- Teil 1: Planet schrumpft zur Rosine, zwei Millionen Leute in einem Haus, Opa seit Dienstag im einzigen Bad. Statt Regen kommt eine Riesenhand: „I was missing one raisin.“
+- Teil 2: Ofen, Gefrierfach, Weltraum – er schnarcht. Nach neun Jahren gießt die Astronautin Milch über den Muffin: Er bekommt Beine, und keine der neun Rosinen war eine Rosine. Sie nimmt lieber einen Keks – die Schokostücke schauen zurück.
+- Eigener Look: fliederfarben, acht verschiedene Socken, rosa Rundmund. Als Rosine dunkelrot mit Schlafblase.

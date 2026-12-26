@@ -86,7 +86,7 @@
      "stil": "label",
      "text": "GOODBYE!",
      "von": 0.05,
-     "bis": 1.0,
+     "bis": 0.82,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -95,7 +95,7 @@
      "typ": "oeffnen",
      "requisit": "gf",
      "von": 0.02,
-     "dauer": 1.01,
+     "dauer": 0.81,
      "weit": 0.45,
      "federn": false
     }
@@ -152,7 +152,7 @@
      "stil": "label",
      "text": "COME BACK!",
      "von": "S01~moving+0.1",
-     "bis": 1.77,
+     "bis": 2.03,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -272,7 +272,7 @@
      "stil": "label",
      "text": "COMFY!",
      "von": "S02~sofa-0.2",
-     "bis": 5.02,
+     "bis": 4.8,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -324,7 +324,7 @@
      "stil": "label",
      "text": "NOT A SOFA.",
      "von": "S03~knows-0.2",
-     "bis": 6.17,
+     "bis": 6.13,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -378,7 +378,7 @@
      "stil": "label",
      "text": "HELLO...?",
      "von": "S04~alone-0.1",
-     "bis": 8.82,
+     "bis": 8.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -432,7 +432,7 @@
      "stil": "label",
      "text": "SNAP!",
      "von": "S05~snapped-0.05",
-     "bis": 10.27,
+     "bis": 10.05,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -440,8 +440,8 @@
     {
      "typ": "oeffnen",
      "requisit": "gt",
-     "von": "S05~snapped-0.25",
-     "dauer": 1.28,
+     "von": "S05-0.1",
+     "dauer": 1.4,
      "weit": 1,
      "federn": false
     }
@@ -492,7 +492,7 @@
      "stil": "label",
      "text": "NEW WINDOWS!",
      "von": "S06~bubble-0.3",
-     "bis": 12.02,
+     "bis": 11.78,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#8fe0ff"
@@ -554,7 +554,7 @@
      "stil": "label",
      "text": "OUCH!",
      "von": "S07~foot-0.1",
-     "bis": 14.07,
+     "bis": 13.84,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -627,7 +627,7 @@
      "stil": "label",
      "text": "TOAST. AGAIN.",
      "von": "S08~toast-0.1",
-     "bis": 16.12,
+     "bis": 16.4,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd890"
@@ -703,7 +703,7 @@
      "stil": "label",
      "text": "WHY ME?",
      "von": "S09~fish-0.4",
-     "bis": 18.17,
+     "bis": 18.19,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -756,7 +756,7 @@
      "stil": "label",
      "text": "BLUB?",
      "von": "S10~costume-0.2",
-     "bis": 20.22,
+     "bis": 20.3,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -871,7 +871,7 @@
      "stil": "label",
      "text": "HIDE!!!",
      "von": "S11~hid-0.15",
-     "bis": 21.97,
+     "bis": 22.86,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -880,7 +880,7 @@
      "typ": "oeffnen",
      "requisit": "gt",
      "von": "S11~everybody",
-     "dauer": 0.73,
+     "dauer": 0.8,
      "weit": 1,
      "federn": false
     }
@@ -932,7 +932,7 @@
      "stil": "label",
      "text": "SOOO ITCHY",
      "von": "S12~itch-0.25",
-     "bis": 23.72,
+     "bis": 24.22,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -984,7 +984,7 @@
      "stil": "label",
      "text": "KNOCK. KNOCK.",
      "von": "S13~stood-0.1",
-     "bis": 26.07,
+     "bis": 26.74,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1065,7 +1065,7 @@
      "stil": "label",
      "text": "DAAAD!",
      "von": "S14~dad-0.1",
-     "bis": 28.42,
+     "bis": 29.57,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1119,7 +1119,7 @@
      "stil": "label",
      "text": "READY...",
      "von": "S15~lifted-0.05",
-     "bis": 30.47,
+     "bis": 32.15,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#5af0e8"
@@ -1181,7 +1181,7 @@
      "stil": "label",
      "text": "TAP.",
      "von": "S16~tap-0.1",
-     "bis": 32.82,
+     "bis": 34.68,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1236,7 +1236,7 @@
      "stil": "label",
      "text": "IT IS ME!",
      "von": "S17~fish-0.3",
-     "bis": 34.27,
+     "bis": 36.06,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1305,7 +1305,7 @@
      "stil": "label",
      "text": "MY SOFA!",
      "von": "S18~sofa-0.3",
-     "bis": 35.72,
+     "bis": 37.62,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ad0"
@@ -1377,7 +1377,7 @@
      "stil": "label",
      "text": "EXTRA LARGE",
      "von": "S19~glasses-0.2",
-     "bis": 37.77,
+     "bis": 40.02,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1447,7 +1447,7 @@
      "stil": "label",
      "text": "HI, BUDDY!",
      "von": "S20~fish-0.3",
-     "bis": 39.22,
+     "bis": 41.13,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1502,7 +1502,7 @@
      "stil": "label",
      "text": "SO BLUE!",
      "von": "S21~sea-0.25",
-     "bis": 40.67,
+     "bis": 42.59,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8fe0ff"
@@ -1557,7 +1557,7 @@
      "stil": "label",
      "text": "UH-OH.",
      "von": "S22~saw-0.1",
-     "bis": 43.02,
+     "bis": 45.2,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1620,7 +1620,7 @@
      "stil": "label",
      "text": "AAAH! PEOPLE!",
      "von": "S23~people-0.2",
-     "bis": 45.37,
+     "bis": 47.23,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1675,7 +1675,7 @@
      "stil": "label",
      "text": "NO NO NO!",
      "von": "S24~big-0.1",
-     "bis": 47.72,
+     "bis": 49.63,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
