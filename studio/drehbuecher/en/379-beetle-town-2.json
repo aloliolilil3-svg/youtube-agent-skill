@@ -1,0 +1,1686 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Were Number Ten 🌶️ Part 2",
+ "geschichte": "en/379-beetle-town-2",
+ "zufall": 3792,
+ "figuren": {
+  "nora": {
+   "name": "Nora",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#3a1a5a",
+   "oberteil": "#5a7aff",
+   "hose": "#ffffff",
+   "unterteil": "shorts",
+   "schuhe": "#ffd42e",
+   "motiv": "stern",
+   "motivfarbe": "#ffd42e"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#ffb02e",
+   "hose": "#3a3f6a",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#5a7aff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kroetenbauch"
+   },
+   "licht": "bauchlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      0,
+      -0.4,
+      0
+     ],
+     "offen": 0.12,
+     "art": "platzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!!!",
+     "von": 0.05,
+     "bis": 1.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": 0.05,
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       15.6
+      ],
+      "blick": [
+       0,
+       2.6999999999999997,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~inside",
+   "ort": {
+    "name": "kroetenbauch"
+   },
+   "licht": "bauchlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtdampfkaefer",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "groesse": 0.9,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!!!",
+     "von": "S01~inside+0.05",
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.7,
+       3.0,
+       11.0
+      ],
+      "blick": [
+       1.7,
+       1.8000000000000003,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bumm",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "kroetenbauch"
+   },
+   "licht": "bauchlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtdampfkaefer",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schiesst",
+     "groesse": 0.82,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PFFFFFT!!!",
+     "von": "S02~scared-0.2",
+     "bis": 4.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S02~got-0.2",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       18.2
+      ],
+      "blick": [
+       0,
+       1.2000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "brennt",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH.",
+     "von": "S03~turned-0.1",
+     "bis": 5.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S03~toad-0.2",
+     "dauer": 0.7,
+     "weit": 0.55,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.6
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lila",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.55,
+     "tut": "brennt",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOT! HOT!",
+     "von": "S04~turned-0.1",
+     "bis": 7.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8a0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S04~turned-0.2",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.0
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "dampfstrasse",
+    "bauch": true
+   },
+   "licht": "bauchlicht",
+   "figuren": {
+    "nora": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      1.1,
+      0,
+      2.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -18
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nora",
+     "was": "angstsprung",
+     "von": "S05~opened-0.1",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOLD ON!!!",
+     "von": "S05~opened-0.1",
+     "bis": 8.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.55,
+       1.95,
+       9.8
+      ],
+      "blick": [
+       0.5,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "spuckt",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLEEEH!!!",
+     "von": "S06~out-0.2",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S06-0.1",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.3000000000000003,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirklich",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "dampfstrasse"
+   },
+   "licht": "sumpftag",
+   "figuren": {
+    "nora": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "nora",
+     "was": "nicken",
+     "von": "S07~really-0.1",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPIT TAXI",
+     "von": "S07~really-0.1",
+     "bis": 11.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.9
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "sitzt",
+     "groesse": 1,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S08-0.1",
+     "bis": 12.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.2
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nass",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtdampfkaefer",
+     "pos": [
+      -2.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "groesse": 0.85,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DRIP. DRIP.",
+     "von": "S09~little-0.3",
+     "bis": 14.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S09-0.1",
+     "dauer": 2.33,
+     "weit": 0.7,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       18.2
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "groesse": 1,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOB!",
+     "von": "S10~crying-0.2",
+     "bis": 16.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.4
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laechelt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "groesse": 1,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT, WHAT?",
+     "von": "S11~smiling-0.2",
+     "bis": 18.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       15.6
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "freund",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DUDE!!!",
+     "von": "S12~friend-0.2",
+     "bis": "S12~did-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.6
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "film",
+   "von": "S12~did-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "wer": "blau",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOT IT!",
+     "von": "S12~film-0.1",
+     "bis": 21.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.0
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wette",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "schrift": "HOT SAUCE|CHALLENGE"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE ME?!",
+     "von": "S13~challenge-0.2",
+     "bis": 23.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.85,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      -0.1,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "teller"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXTRA HOT",
+     "von": "S14~ten-0.3",
+     "bis": 24.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.2000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "likes",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "handy"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FAMOUS!",
+     "von": "S15~million-0.1",
+     "bis": 26.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6999999999999997,
+       15.0
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlange",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schlange"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEXT!",
+     "von": "S16~line-0.2",
+     "bis": 28.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       16.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jede",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "sumpfwiese"
+   },
+   "licht": "sumpftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "wer": "rosa",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ME! ME! ME!",
+     "von": "S17~wants-0.2",
+     "bis": 30.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.2
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "karte",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "dampfstrasse"
+   },
+   "licht": "sumpftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.3,
+      0,
+      2.9
+     ],
+     "ausdruck": "stolz",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      0.65,
+      0,
+      -0.3
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "groesse": 0.72,
+     "schrift": "TODAY:|HOT US"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S18~menu-0.4",
+     "dauer": 1.1,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": "S18~menu-0.1",
+     "bis": 32.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "sitzt",
+     "groesse": 1,
+     "wer": "alt",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGE: 104",
+     "von": "S19~old-0.1",
+     "bis": 34.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.8
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frisst",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "tut": "schluckt",
+     "groesse": 1,
+     "wer": "alt",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLURP.",
+     "von": "S20~ate-0.1",
+     "bis": 36.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S20-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.8
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kroetenbauch"
+   },
+   "licht": "bauchlicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtdampfkaefer",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schiesst",
+     "groesse": 0.82,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAXIMUM BOOM!",
+     "von": "S21~biggest-0.1",
+     "bis": 38.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S21~did-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       18.2
+      ],
+      "blick": [
+       0,
+       1.2000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blinzelt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "dampft",
+     "groesse": 1,
+     "wer": "alt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S22~even-0.1",
+     "bis": 40.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S22-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.4
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaut",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "dampft",
+     "groesse": 1,
+     "wer": "alt",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MUNCH... MUNCH...",
+     "von": "S23~chewed-0.1",
+     "bis": 42.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       13.6
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "salz",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "riesenkroete",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "wer": "alt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEEDS SALT.",
+     "von": "S24~needs-0.05",
+     "bis": "S24.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.7000000000000002,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "streut",
+   "von": "S24.ende+0.6",
+   "ort": {
+    "name": "schaerfestudio"
+   },
+   "licht": "studiolicht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      -0.3,
+      0,
+      0
+     ],
+     "offen": 0.15,
+     "art": "salz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH, COME ON!",
+     "von": "S24.ende+0.9",
+     "bis": "S24.ende+2.0",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S24.ende+0.6",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       18.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S24.ende+2.1",
+   "ort": {
+    "name": "kroetenbauch"
+   },
+   "licht": "bauchlicht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.3,
+      0.76,
+      0.35
+     ],
+     "ausdruck": "froh",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "dampfkram",
+     "pos": [
+      -0.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sofa",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S24.ende+2.2",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAME SOFA!",
+     "von": "S24.ende+2.2",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       2.3,
+       11.6
+      ],
+      "blick": [
+       0.1,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
