@@ -1,0 +1,1944 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Two Planets, One Knot 🪢 Part 2",
+ "geschichte": "en/369-hagfish-town-2",
+ "zufall": 3692,
+ "figuren": {
+  "theo": {
+   "name": "Theo",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "tolle",
+   "haarfarbe": "#e07a2a",
+   "oberteil": "#ffd23a",
+   "hose": "#3a5ad0",
+   "unterteil": "hose",
+   "aermel": "lang",
+   "schuhe": "#ffffff",
+   "motiv": "fussball",
+   "motivfarbe": "#3a5ad0"
+  },
+  "dad": {
+   "name": "Dad",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#a85a1a",
+   "oberteil": "#3ab87a",
+   "hose": "#3a3f5a",
+   "extras": [
+    "schnurrbart"
+   ],
+   "extra_farbe": "#a85a1a",
+   "schuhe": "#8a4a2a"
+  },
+  "mom": {
+   "name": "Mom",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ff7a3a",
+   "unterteil": "rock",
+   "hose": "#3a5ad0",
+   "schuhe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#3a8ae0",
+   "hose": "#6a5a4a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#e8402f"
+  },
+  "opa2": {
+   "name": "The other Grandpa",
+   "alter": "senior",
+   "haut": "dunkel",
+   "haare": "haarkranz",
+   "haarfarbe": "#eef0f8",
+   "oberteil": "#b04ae0",
+   "hose": "#4a4a6a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#ffd23a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "paar",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO TIED THIS?!",
+     "von": 0.05,
+     "bis": 1.0,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       18.8
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~planets",
+   "ort": {
+    "name": "schleimstrasse",
+    "schief": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "theo",
+     "was": "panikarme",
+     "von": "S01~planets",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TWO?!",
+     "von": "S01~planets+0.1",
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dame",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "groesse": 1,
+     "dame": true,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO THERE",
+     "von": "S02~pretty-0.2",
+     "bis": 4.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       17.8
+      ],
+      "blick": [
+       0,
+       0.3999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sauber",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "tut": "wischt",
+     "groesse": 1,
+     "dame": true,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCRUB SCRUB",
+     "von": "S03~wanted-0.2",
+     "bis": 6.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S03-0.1",
+     "dauer": 1.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       17.8
+      ],
+      "blick": [
+       0,
+       0.6999999999999997,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "paar",
+     "groesse": 1,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AWKWARD.",
+     "von": "S04~stuck-0.1",
+     "bis": 9.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       19.0
+      ],
+      "blick": [
+       0,
+       0.8999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hi1",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI.",
+     "von": "S05~hi-0.1",
+     "bis": 10.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ab8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       2.6,
+       1.9000000000000001,
+       10.8
+      ],
+      "blick": [
+       2.6,
+       0.7500000000000002,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hi2",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "dame": true,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI.",
+     "von": "S06~hi-0.1",
+     "bis": 11.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8af0cc"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -2.6,
+       1.9000000000000001,
+       10.8
+      ],
+      "blick": [
+       -2.6,
+       0.7500000000000002,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "paar",
+     "groesse": 1,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": ". . .",
+     "von": "S07~quiet-0.2",
+     "bis": 13.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       19.0
+      ],
+      "blick": [
+       0,
+       0.8999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "er",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schleimt",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLOOP!",
+     "von": "S08~slime-0.15",
+     "bis": 15.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f07a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S08~made-0.1",
+     "dauer": 0.8,
+     "weit": 0.6,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       17.8
+      ],
+      "blick": [
+       0,
+       0.7999999999999998,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sie",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "schleimmeer",
+    "schleim": true
+   },
+   "licht": "schleimnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0.45,
+      0,
+      0
+     ],
+     "offen": 0.3,
+     "tut": "schleimt",
+     "groesse": 1,
+     "dame": true,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLOOOOOP!!!",
+     "von": "S09~made-0.1",
+     "bis": 17.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f07a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S09~made-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       17.4
+      ],
+      "blick": [
+       0,
+       0.7999999999999998,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hai",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "schleimmeer",
+    "schleim": true
+   },
+   "licht": "schleimnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gh",
+     "typ": "schleimhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "tut": "beisst",
+     "groesse": 1,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIM AGAIN!",
+     "von": "S10~shark-0.1",
+     "bis": 19.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gh",
+     "von": "S10~shark-0.1",
+     "dauer": 0.5,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       15.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrei",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "schleim": true
+   },
+   "licht": "schleimnacht",
+   "figuren": {
+    "dad": {
+     "pos": [
+      -1.0,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "mom": {
+     "pos": [
+      1.0,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "dad",
+     "was": "angstsprung",
+     "von": "S11-0.1",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "mom",
+     "was": "angstsprung",
+     "von": "S11~screamed-0.1",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "theo",
+     "was": "angstsprung",
+     "von": "S11~screamed",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAAH!",
+     "von": "S11-0.1",
+     "bis": 20.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "will",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "schleimmeer",
+    "schleim": true
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gh",
+     "typ": "schleimhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "groesse": 1,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORE, PLEASE!",
+     "von": "S12~more-0.2",
+     "bis": 22.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.1,
+       15.0
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haar",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gh",
+     "typ": "schleimhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "frisur",
+     "groesse": 1,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO FLUFFY!",
+     "von": "S13~hair-0.1",
+     "bis": 24.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfarrer",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gh",
+     "typ": "schleimhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "pfarrer",
+     "groesse": 1,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND BIRTHDAYS",
+     "von": "S14~weddings-0.05",
+     "bis": 26.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       14.8
+      ],
+      "blick": [
+       0,
+       1.7999999999999998,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "torte",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "schleim": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "mom": {
+     "pos": [
+      -1.25,
+      0,
+      2.9
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schleimkram",
+     "pos": [
+      0.65,
+      0,
+      -0.3
+     ],
+     "offen": 0,
+     "art": "torte",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mom",
+     "was": "jubeln",
+     "von": "S15~baked-0.1",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLIME FLAVOR",
+     "von": "S15~cake-0.2",
+     "bis": 28.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f07a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       13.2
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gh",
+     "typ": "schleimhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "pfarrer",
+     "groesse": 1,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANYBODY?",
+     "von": "S16~object-0.2",
+     "bis": 30.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       14.2
+      ],
+      "blick": [
+       0,
+       1.7999999999999998,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keiner",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "schief": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "dad": {
+     "pos": [
+      -1.0,
+      0,
+      2.7
+     ],
+     "ausdruck": "schaut_rechts",
+     "richtung": 0
+    },
+    "mom": {
+     "pos": [
+      1.0,
+      0,
+      2.7
+     ],
+     "ausdruck": "schaut_links",
+     "richtung": 0
+    },
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.3
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH!",
+     "von": "S17-0.1",
+     "bis": 31.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "schief": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "verbeugen",
+     "von": "S18~grandpa+0.2",
+     "dauer": 1.5,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SHOE...",
+     "von": "S18~bent-0.1",
+     "bis": 32.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "senkel",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "schief": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.25,
+      0,
+      2.8
+     ],
+     "ausdruck": "froh",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schleimkram",
+     "pos": [
+      0.75,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "senkel",
+     "groesse": 0.66
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S19~shoelace-0.3",
+     "dauer": 1.3,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THERE IT IS!",
+     "von": "S19~shoelace-0.1",
+     "bis": 34.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1999999999999997,
+       13.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "das",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "schief": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "theo",
+     "was": "angstsprung",
+     "von": "S20-0.1",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": "S20~knot-0.1",
+     "bis": 35.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hielt",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schleimkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "senkel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE SHOELACE",
+     "von": "S21~shoelace-0.1",
+     "bis": 38.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       14.0
+      ],
+      "blick": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zug",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schleimkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "senkel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S22~pulled-0.15",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S22~they-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "auf",
+     "groesse": 1,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOOOO!",
+     "von": "S22~slipped-0.1",
+     "bis": 40.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S22~they",
+     "dauer": 1.03,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       18.4
+      ],
+      "blick": [
+       0,
+       0.7999999999999998,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tschuess",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "mint": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "theo",
+     "was": "winken",
+     "von": "S23~waved-0.2",
+     "dauer": 1.7,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, PRETTY PLANET!",
+     "von": "S23~goodbye-0.1",
+     "bis": 42.67,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschleimaal",
+     "pos": [
+      -0.45,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "groesse": 1,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S24~house-0.1",
+     "bis": 45.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.0,
+       17.4
+      ],
+      "blick": [
+       0,
+       0.3999999999999999,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "falsch",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "mint": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "theo",
+     "was": "panikarme",
+     "von": "S25~wrong-0.3",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COME BACK!!!",
+     "von": "S25~wrong-0.1",
+     "bis": 47.67,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schoen",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "mint": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "theo",
+     "was": "umschauen",
+     "von": "S26-0.1",
+     "dauer": 1.6,
+     "ausdruck": "erleichtert"
+    },
+    {
+     "wer": "theo",
+     "was": "nicken",
+     "von": "S26~nobody",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO SOUP!",
+     "von": "S26~sells-0.1",
+     "bis": 50.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "schleimstrasse",
+    "mint": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "opa2": {
+     "pos": [
+      -1.25,
+      0,
+      2.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schleimkram",
+     "pos": [
+      0.75,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "suppe",
+     "groesse": 0.78
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa2",
+     "was": "winken",
+     "von": "S27~dollar-0.1",
+     "dauer": 1.5,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FRESH!",
+     "von": "S27~dollar",
+     "bis": "S27.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f07a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1999999999999997,
+       13.2
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neee",
+   "von": "S27.ende+0.6",
+   "ort": {
+    "name": "schleimstrasse",
+    "mint": true
+   },
+   "licht": "schleimtag",
+   "figuren": {
+    "theo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "theo",
+     "was": "facepalm",
+     "von": "S27.ende+0.9",
+     "dauer": 1.1,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!",
+     "von": "S27.ende+0.7",
+     "bis": "S27.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+2.0",
+   "ort": {
+    "name": "schleimmeer"
+   },
+   "licht": "schleimtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gh",
+     "typ": "schleimhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "frisur",
+     "groesse": 1,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE SOUP, PLEASE!",
+     "von": "S27.ende+2.2",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.5,
+       14.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

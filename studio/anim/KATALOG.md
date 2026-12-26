@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 183 · Requisit: 540 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 184 · Übergang: 5
+Stand: Ort: 185 · Requisit: 543 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 186 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4200,6 +4200,66 @@ Art: **außen** · Standardlicht: `schlangenbauchlicht` · Aliase: `inside_the_s
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Tunnel mit Rippen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schleimmeer`
+
+Meeresboden in Blau-Lila mit Röhrenschwämmen in Orange, Gelb und Lila, Blasen, Lichtstrahlen; nacht; schleim = überall grüner Schleim. Mitte frei für das Riesentier.
+
+Art: **außen** · Standardlicht: `schleimtag` · Aliase: `slime_sea` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+| `schleim` | true/false | `false` | voller Schleim |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Meer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schleimstrasse`
+
+Straße auf dem Rücken des Schleimaals: glänzend rosa mit Tupfen, Häuser links und rechts, hinten Wasser; schleim = grüner Schleim überall; schief = die Häuser stehen kreuz und quer (nach dem Knoten); mint = Rücken der Dame; nacht. Mitte frei.
+
+Art: **außen** · Standardlicht: `schleimtag` · Aliase: `slime_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht |
+| `schleim` | true/false | `false` | voller Schleim |
+| `schief` | true/false | `false` | Häuser kreuz und quer |
+| `mint` | true/false | `false` | mintgrün |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10040,6 +10100,27 @@ Dichter Schilfbusch am Ufer (Ursprung unten Mitte, Breite entlang x): Halme, Bl�
 | `kolben` | true/false | `true` | braune Rohrkolben an den Spitzen |
 | `kolbenfarbe` | Farbe | `#6b4426` |  |
 
+### `schleimhai`
+
+Dunkelblauer Hai von der Seite (schaut nach rechts, etwa 6 breit), cremefarbener Bauch. tut: schwimmt \| beisst (offen = Maul weit auf) \| voll (Maul voller Schleim, grün im Gesicht) \| frisur (Schleim als schicke Tolle) \| pfarrer (Tolle, Fliege und Buch) \| flieht (offen: schwimmt links weg). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hair_gel_shark`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `schwimmt` \\| `beisst` \\| `voll` \\| `frisur` \\| `pfarrer` \\| `flieht` | `schwimmt` | was er tut |
+| `links` | true/false | `false` | schaut nach links |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `schleimkram`
+
+Kram für die Schleim-Stadt: hund (Hund schwebt in Schleimblase), suppe (Topf mit Schleimsuppe und Schild), bett (Bett steckt senkrecht in der Straße), tafel (Schild; schrift, \| = neue Zeile), loeffel (Löffel; offen = Schleim wächst riesig heraus), schwaenze (zwei Schwänze, rosa und mint, Nummern; offen = der zweite kommt), senkel (riesige Schleife zwischen zwei Laternen, Opas Schuh; offen = geht auf), torte (Hochzeitstorte), mond (Mond wird von Schleim getroffen; offen), drueben (andere Stadt hängt kopfüber von oben, Leute winken). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `slime_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `hund` \\| `suppe` \\| `bett` \\| `tafel` \\| `loeffel` \\| `schwaenze` \\| `senkel` \\| `torte` \\| `mond` \\| `drueben` | `hund` | was |
+| `schrift` | Text | `NO SCHOOL\|SLIME DAY` | Aufschrift, \| = neue Zeile |
+
 ### `schlinger`
 
 Der Schlinger, eine Riesenschlange (Kopf 9 m breit, offen 10 m hoch, Blick nach +Z): nachtviolette Würfel-Schuppen, türkise Punkte, zwei runde gelbe Augen, stumpfe weiße Zähne, rosa Zunge; dahinter Körperbögen. oeffnen = Maul geht auf. wach false = Augen zu, das offene Maul sieht aus wie ein dunkles Tor. stimmung: hungrig, traurig, froh, niesen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `the_swallower`
@@ -11004,6 +11085,18 @@ Altes Stadtschild aus Holz auf zwei Pfosten: „OUR TOWN“ und groß „100 YEA
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Zahl leuchtet |
+
+### `stadtschleimaal`
+
+Riesiger Schleimaal von der Seite (Kopf rechts, etwa 9 breit) mit Häusern auf dem Rücken und gelber Duschhaube; dame = mint mit pinker Schleife (Kopf links). tut: schwimmt \| redet \| schleimt (offen = Schleim füllt alles) \| knotet (offen 0–1: schlingt sich zur Brezel) \| wischt (offen: Knoten rutscht vom Schwanz zum Kopf und schiebt Schleim weg) \| fest (Knoten sitzt, er zieht) \| paar (beide im Knoten, Herzen mit offen) \| auf (beide; offen = gehen auseinander). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `hagfish_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `schwimmt` \\| `redet` \\| `schleimt` \\| `knotet` \\| `wischt` \\| `fest` \\| `paar` \\| `auf` | `schwimmt` | was er tut |
+| `dame` | true/false | `false` | die mintgrüne Dame |
+| `stadt` | true/false | `true` | Häuser |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtschnabel`
 
@@ -16552,6 +16645,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
 | `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
 | `schlangenbauchlicht` | Im Bauch der Schlange: warmes Magenta mit goldenem Laternenlicht. | – |
+| `schleimnacht` | Nacht unter Wasser, dunkelblau, Gesichter gut sichtbar. | – |
+| `schleimtag` | Helles, blaues Wasser, klare Gesichter. | – |
 | `schnabelnacht` | Ganz dunkle Stadt, nur Kerzen; Figuren gut zu sehen. | – |
 | `schnabeltag` | Heller Vormittag am Fluss, frisches Grün, Gesichter hell. | – |
 | `schnabelwasser` | Grünes Flusswasser mit Sonnenstrahlen. | – |
