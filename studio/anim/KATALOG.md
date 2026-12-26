@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 215 · Requisit: 568 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 210 · Übergang: 5
+Stand: Ort: 218 · Requisit: 570 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 212 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6541,6 +6541,88 @@ Art: **innen** · Standardlicht: `hoehlenlicht` · Aliase: `water_curtain_cave`,
 
 _keine_
 
+### `watthimmel`
+
+Weit oben in der Luft: nur Himmel und Wolken, die vorbeiziehen (hoch = 1 nach unten = es geht hoch; hoch = -1 = es geht runter; 0.1 = fast Stillstand).
+
+Art: **außen** · Standardlicht: `watttag` · Aliase: `mudskipper_sky` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoch` | Zahl (≥ -1, ≤ 1) | `1` | 1 = es geht hoch, -1 = es geht runter |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `wattstrasse`
+
+Straße auf dem Rücken des Schlammspringers: blaue Haut mit gelben Punkten, heller Weg, kleine orange Flossen als Zaun, bunte Häuser. hoch = 1: weit oben in der Luft (Wolken ziehen nach unten vorbei), hoch = -1: es geht abwärts. Mitte frei.
+
+Art: **außen** · Standardlicht: `watttag` · Aliase: `mudskipper_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `hoch` | Zahl (≥ -1, ≤ 1) | `0` | 1 = es geht hoch, -1 = es geht runter |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `wattufer`
+
+Schlammstrand mit glänzenden Pfützen, Mangroven an den Seiten, hinten das blaue Meer. Mitte frei.
+
+Art: **außen** · Standardlicht: `watttag` · Aliase: `mudskipper_shore` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `weltall`
 
 Offenes Weltall mit buntem Nebel-Himmel und Sternen; links ein kleiner Feuerplanet mit Lava und Vulkanen, rechts ein kleiner Eisplanet, auf denen Figuren stehen – in der Mitte viel Platz (z. B. für den „riesentropfen“).
@@ -12265,6 +12347,20 @@ Riesiger Specht, aufrecht, Blick +Z (Füße y 0.3, Bauch bis 3.2, Kopf Mitte y 4
 | `bus` | true/false | `false` | Bus auf der Zunge |
 | `miene` | `froh` \\| `wuetend` \\| `schock` \\| `zu` \\| `brav` | `froh` | Gesicht |
 
+### `stadtspringer`
+
+Riesiger Schlammspringer (Fisch, der an Land läuft) mit Stadt auf dem Rücken, etwa 8 breit, 5.6 hoch; Kopf rechts (Mitte etwa x 2, y 2.3, Augen y 3.4). tut: steht \| geht \| huepft (springt immer wieder) \| fliegt (in der Luft) \| redet \| lacht (Wasser spritzt aus dem Maul) \| platt (flach auf dem Boden) \| blinzelt (Augen sinken immer wieder in den Kopf). offen 0–1 = Augen im Kopf versunken; voll = dicke Backen voll Wasser; dame = die grüne Dame mit Sonnenhut (ohne Stadt); winkt; links = gespiegelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `mudskipper_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `geht` \\| `huepft` \\| `fliegt` \\| `redet` \\| `lacht` \\| `platt` \\| `blinzelt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `voll` | Zahl (≥ 0, ≤ 1) | `0` | Backen voll Wasser |
+| `dame` | true/false | `false` | die grüne Dame |
+| `winkt` | true/false | `false` | winkt mit einer Flosse |
+| `links` | true/false | `false` | schaut nach links |
+
 ### `stadtstern`
 
 Riesenseestern (flach auf dem Boden, 5 Arme je 4.4 m, Mitte y 1; kipp = Grad, um die er sich zur Kamera aufrichtet) mit einer Straße pro Arm, Rathaus in der Mitte und einem großen Auge an jeder Armspitze. Arm 5 zeigt nach vorn rechts. art ganz \| abwurf (oeffnen: Arm 5 fällt ab, hüpft nach rechts weg) \| vier (Arm 5 fehlt, heller Stumpf) \| nachwachsen (oeffnen: Arm 5 wächst neu) \| komet (nur EIN großer Arm mit Straße nach hinten, oeffnen: vier kleine Arme mit kleinen Häusern wachsen). farbe violett\|orange\|gruen\|rot. miene wach\|muede\|schock\|froh. laeuft = Arme schlängeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `starfish_town`
@@ -13015,6 +13111,17 @@ Großer, glänzender Regentropfen, der in der Luft hängt (Zeit angehalten) – 
 |---|---|---|---|
 | `radius` | Zahl (≥ 0.01, ≤ 1) | `0.04` | Radius des runden Teils (m); hängt mit der Unterseite auf „pos“ |
 | `farbe` | Farbe | `#a8d8ff` | Farbe |
+
+### `wattkram`
+
+Kram für die Schlammspringer-Stadt: becken (Schwimmbad in der Backe, mit Ente und Zähnen), baum (Badewanne im Baum), bett (Bett fällt auf den Küchenherd, offen = gelandet), kuchen (Stapel Pfannkuchen, einer fliegt), vogel (Vogel mit Landkarte und Fliegerbrille in der Luft), pizza (offene Pizzaschachtel), pfuetze (Pfütze mit Schnorchel und Blasen), meer (große Welle mit Gesicht; miene), flossen (zwei Flossen halten sich, Herz), tafel (Schild, schrift mit \|). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `mudskipper_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `becken` \\| `baum` \\| `bett` \\| `kuchen` \\| `vogel` \\| `pizza` \\| `pfuetze` \\| `meer` \\| `flossen` \\| `tafel` | `becken` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `schrift` | Text | `OCEAN\|OPEN` | Text, Zeilen mit \| |
 
 ### `wecker_drei`
 
@@ -17836,6 +17943,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `waltag` | Klarer Morgen auf dem Meer, zart gelber Horizont, helle Gesichter. | – |
 | `waltief` | Dunkles Violettblau tief unten, warmes Kerzenlicht, Figuren gut zu sehen. | – |
 | `walwasser` | Unter Wasser, leuchtendes Blaugrün, Gesichter hell. | – |
+| `wattabend` | Rosa Abend am Strand, warm und hell genug für Gesichter. | – |
+| `watttag` | Heller Tag am Schlammstrand, klare Gesichter. | – |
 | `weckgold` | Goldene Weck-Welle: warmes Goldlicht über Schnee. | – |
 | `weihnachtsnacht` | Drinnen mitten in der Nacht: Lampen fast aus, nur Weihnachtsbaum und Lichterketten glühen warm, draußen tiefe Nacht. | `baumlicht`, `lichterglanz` |
 | `weltall` | Offenes Weltall: kühles, klares Hauptlicht, violettes Fülllicht, dunkler Himmel, leuchtende Farben (passt zum Ort „weltall“). | `outer_space`, `sternenlicht` |

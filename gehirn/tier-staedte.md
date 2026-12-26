@@ -262,3 +262,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Der falsche Kopf hat kein Gehirn, also ist er Bürgermeister (neun Wahlen gewonnen). Der Fluss fließt bergauf, Opa angelt auf der Treppe. Da öffnet der Bürgermeister ein Auge: „I have a few questions.“
 - Teil 2: Opa sagt ihm die Wahrheit („You are a bump“). Ein Riesengeier kommt, die Beule sagt „excuse me“, der Geier wird Vegetarier. Der echte Kopf kommt nicht mehr raus: „Wait. I thought I was the fake one.“ Wer hat dann neun Jahre gelenkt? Opa, ohne Führerschein.
 - Eigener Look: gelber Dornteufel mit rostroten Flecken und türkisem Schal, Beule mit Klebeaugen, rotem Stift-Lächeln und Zylinder; lila Geier mit Lätzchen und Gabel.
+
+## Schlammspringer (391)
+- Der Schlammspringer ist ein Fisch, der auf seinen Brustflossen über Land läuft; er trägt Wasser in den Kiemenkammern mit, zieht zum Blinzeln die Augen in den Kopf, und die Männchen springen hoch, um Weibchen zu beeindrucken ([Wikipedia](https://en.wikipedia.org/wiki/Mudskipper), [KQED](https://www.kqed.org/science/2001332/this-fish-walks-on-land-and-leaps-for-love), [Discover](https://www.discovermagazine.com/meet-the-mudskipper-the-fish-that-walks-on-land-44915)).
+- Teil 1: Beide Augen fallen in den Kopf, so blinzelt er. Das Schwimmbad ist in seinen Backen (nie einen Witz erzählen!). Jeden Abend springt er für eine Dame, die nie hinschaut. Heute zu hoch: „We have not come down yet.“
+- Teil 2: Ein Vogel fragt nach dem Weg, der Pizzabote sagt Nein. Platsch vor der Dame. Sie mag Schwimmen, er ist ein Fisch und kann es nicht. Sie auch nicht. Beide sitzen am Strand, und das Meer fragt: „Is anybody ever coming in?“
+- Eigener Look: himmelblau mit gelben Punkten, orange Segelflosse, rote Krawatte; Dame hellgrün mit lila Punkten und gelbem Sonnenhut; das Meer hat ein Gesicht und winkt.
