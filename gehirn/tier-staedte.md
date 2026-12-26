@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 11:15 UTC:** bis 381 Erdhörnchen (beide Teile) und 383 Tagschläfer Teil 1 geschickt. 383 Teil 2 rechnet. 385 Seeotter und 387 Basilisk: Drehbuch fertig, Stimmen werden gesprochen. Nächstes Tier: 389.
+**Stand 26.12., 11:40 UTC:** bis 383 Tagschläfer (beide Teile) und 385 Seeotter Teil 1 geschickt. 385 Teil 2 und 387 Basilisk rechnen. Nächstes Tier: 389 Dornteufel.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -256,3 +256,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Der Planet rennt seit neun Jahren, sonst gehen alle unter. Keiner hat je eine Suppe aufgegessen, Opas Kaffee schwebt noch in der Luft, immer wieder eine Palme. Opa setzt die gute Brille auf: Jemand jagt uns die ganze Zeit.
 - Teil 2: Krampf, er bleibt stehen, und keiner sinkt: Es ist ein Kinderbecken, zwei Zoll tief, immer dieselbe Palme. Das „Monster“ ist der Bademeister: „No running at the pool.“ Dann kommt der Kaffee wieder runter, auf Opas Kopf.
 - Eigener Look: türkise Echse mit rosa Kamm, roter Laufhose und Startnummer 9; Walross mit gelbem Hemd, roter Kappe und Rettungsring.
+
+## Dornteufel (389)
+- Der Dornteufel hat im Nacken eine Beule, die wie ein zweiter Kopf aussieht; bei Gefahr steckt er den echten Kopf zwischen die Vorderbeine. Durch feine Rillen in der Haut wandert Wasser von den Füßen bis zum Maul ([Live Science](https://www.livescience.com/animals/lizards/thorny-devil-the-spike-covered-lizard-that-sucks-water-from-sand-through-its-skin), [Smithsonian](https://www.smithsonianmag.com/science-nature/spiky-lizard-drinks-sand-its-skin-180961002/), [Wikipedia](https://en.wikipedia.org/wiki/Thorny_devil)).
+- Teil 1: Der falsche Kopf hat kein Gehirn, also ist er Bürgermeister (neun Wahlen gewonnen). Der Fluss fließt bergauf, Opa angelt auf der Treppe. Da öffnet der Bürgermeister ein Auge: „I have a few questions.“
+- Teil 2: Opa sagt ihm die Wahrheit („You are a bump“). Ein Riesengeier kommt, die Beule sagt „excuse me“, der Geier wird Vegetarier. Der echte Kopf kommt nicht mehr raus: „Wait. I thought I was the fake one.“ Wer hat dann neun Jahre gelenkt? Opa, ohne Führerschein.
+- Eigener Look: gelber Dornteufel mit rostroten Flecken und türkisem Schal, Beule mit Klebeaugen, rotem Stift-Lächeln und Zylinder; lila Geier mit Lätzchen und Gabel.
