@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 281 · Requisit: 628 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 265 · Übergang: 5
+Stand: Ort: 285 · Requisit: 631 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 266 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3398,6 +3398,114 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classr
 |---|---|
 | `plakat` | Plakat an der rechten Wand (1.0 × 0.7 m) |
 | `tafel` | die grüne Tafel (3.2 × 1.25 m) – Kreideschrift, z. B. „2 + 2 = ?“ |
+
+### `koalbank`
+
+Riesen-Bank: Marmorboden mit Karos, violette Säulen mit Gold, hohe Fenster mit Mond, Absperr-Band. alarm = rote Lampen drehen sich. Mitte frei.
+
+Art: **innen** · Standardlicht: `koaltag` · Aliase: `giant_night_bank` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `alarm` | true/false | `false` | rote Alarm-Lampen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `koalhoehle`
+
+Gemütliches Riesen-Schlafzimmer: warme Holzwand, Lichterketten, Sternen-Mobile, Mondfenster, weicher Teppich. Mitte frei.
+
+Art: **innen** · Standardlicht: `koaltag` · Aliase: `koala_bedroom` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `koalstrasse`
+
+Straße im lila Koala-Fell: weicher Fell-Boden mit Büscheln, bunte Häuser, hinten zwei riesige Fluff-Ohren, die wackeln. leer = ohne Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `koaltag` · Aliase: `koala_fur_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `koalwald`
+
+Eukalyptus-Wald: weiße Stämme mit bunten Flecken, türkise Kronen, helle Lichtung. Mitte frei.
+
+Art: **außen** · Standardlicht: `koaltag` · Aliase: `eucalyptus_forest` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `kolihimmel`
 
@@ -10807,6 +10915,37 @@ Riesiger Leder-Proviantbeutel (2.4 m) mit einem absurd dicken Knoten. oeffnen = 
 |---|---|---|---|
 | `farbe` | Farbe | `#a8713d` | Leder |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | wie stark gezerrt wird |
+
+### `koalkram`
+
+Krimi-Kram: schellen (Riesen-Handschellen um ein Haus, offen = klick zu) \| tresor (runde Tresortür, offen = schwingt auf, innen Gold und Geld) \| regal (drei Fächer MONEY voll, GOLD voll, PILLOWS leer) \| abdruck (Fingerabdruck auf Karte, Lupe wandert) \| doppel (Koala- und Menschen-Abdruck nebeneinander, offen = schieben sich übereinander) \| match (Prüf-Maschine, offen = großes grünes Häkchen) \| kissen (Kissen-Berg mit schlafenden Koala-Babys, offen = Babys heben die Arme) \| tasse (Kaffeetasse mit Abdruck) \| pfote (Riesen-Pfote mit zwei Daumen, offen = Daumen leuchten nacheinander) \| blatt (Eukalyptus-Zweig mit Gift-Warnschild) \| baum (kühler blauer Baum mit Schneeflocken). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `koala_crime_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `schellen` \\| `tresor` \\| `regal` \\| `abdruck` \\| `doppel` \\| `match` \\| `kissen` \\| `tasse` \\| `pfote` \\| `blatt` \\| `baum` | `schellen` | was |
+
+### `koalmann`
+
+Der echte Riesen-Detektiv, ganze Figur (6 breit, 14 hoch; Augen y 10.7), blauer Mantel, gelber Stern, orange Bart. tut: steht \| redet \| ruft (Arm nach vorn) \| baum (elf Koala-Babys hängen an ihm). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `real_giant_detective`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `ruft` \\| `baum` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `koalriese`
+
+Riesen-Koala von vorn (9 breit, 11 hoch; Augen y 7.4). dieb = false: lila mit rosa Schlafmaske und Stadt auf Kopf und Schultern. dieb = true: Detektiv mit Mantel, Hut, Brille, Bart (Menschen-Maske), offen = Maske und Hut fliegen weg, türkiser Koala mit Fluff-Ohren kommt heraus. tut: steht \| redet \| schlaeft (Z Z Z) \| isst \| haende (Hände hoch) \| gaehnt \| schnuppert \| jubelt \| angst \| weint \| rennt (sehr langsam) \| umarmt \| zeigt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_koala_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `schlaeft` \\| `isst` \\| `haende` \\| `gaehnt` \\| `schnuppert` \\| `jubelt` \\| `angst` \\| `weint` \\| `rennt` \\| `umarmt` \\| `zeigt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `dieb` | true/false | `false` | Detektiv-Verkleidung |
+| `stadt` | true/false | `true` | Häuser im Fell |
 
 ### `koenigsschloss`
 
@@ -20259,6 +20398,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
 | `kickinnen` | Warmes helles Büro-Licht, Gesichter klar. | – |
 | `kicktag` | Heller Tag im hohen Gras, Gesichter klar. | – |
+| `koaltag` | Heller Tag, Gesichter klar. | – |
 | `kolinacht` | Mondnacht, Gesichter gut sichtbar. | – |
 | `kolitag` | Heller Sommermorgen, klare Gesichter. | – |
 | `krabnacht` | Nacht unter Wasser, violettblau, Gesichter gut sichtbar. | – |

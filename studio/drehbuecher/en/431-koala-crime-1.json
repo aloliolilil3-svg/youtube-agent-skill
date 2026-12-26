@@ -1,0 +1,2060 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Koala ROBBED a BANK 🐨 Part 1",
+ "geschichte": "en/431-koala-crime-1",
+ "zufall": 4311,
+ "figuren": {
+  "mia": {
+   "name": "Bea",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "dauerwelle",
+   "haarfarbe": "#6a2a1a",
+   "oberteil": "#3ac8ff",
+   "hose": "#ffd83a",
+   "schuhe": "#ffffff",
+   "motiv": "rakete",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ff5a5a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#f04a5a",
+   "hose": "#4a4ad0",
+   "extras": [
+    "brille",
+    "dickbart",
+    "fliege",
+    "hut"
+   ],
+   "schuhe": "#3a2a2a",
+   "motiv": "streifen"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "#c08050",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#9a4af0",
+   "hose": "#3a2a6a",
+   "extras": [
+    "krawatte",
+    "bart"
+   ],
+   "extra_farbe": "#ffd82a",
+   "schuhe": "#2a2a2a"
+  },
+  "leh": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#b84a1a",
+   "oberteil": "#3ad88a",
+   "hose": "#ff8a4a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#ffffff",
+   "motiv": "punkte"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "koalstrasse"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.45,
+     "art": "schellen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ARRESTED!!!",
+     "von": 0,
+     "bis": "S01~arrested-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": 0.08,
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~arrested",
+   "ort": {
+    "name": "koalstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~arrested+0.05",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S01~arrested+0.05",
+     "dauer": 1.1,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?!",
+     "von": "S01~arrested+0.1",
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~arrested+0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "koalwald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haende",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HANDS UP!!!",
+     "von": "S02~hands-0.05",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~hands-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S02~hands-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "koalwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A TOWN ON A KOALA",
+     "von": "S03~town-0.1",
+     "bis": 5.87,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.4,
+       14.6
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raub",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "koalbank",
+    "alarm": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "tresor",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "BANK ROBBERY",
+     "von": "S04~somebody-0.1",
+     "bis": 8.52,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "LAST NIGHT",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S04~somebody-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       18.0
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "detektiv",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "koalbank",
+    "alarm": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "dieb": true,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE DETECTIVE",
+     "von": "S05~detective-0.1",
+     "bis": "S05~found-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "de",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       20.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "abdruck",
+   "von": "S05~found",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "abdruck"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A CLUE!",
+     "von": "S05~one-0.1",
+     "bis": 10.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05~found",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       15.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ihrer",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "koalwald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "angst",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HERS!!!",
+     "von": "S06~hers-0.15",
+     "bis": 11.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~hers-0.15",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.7,
+       14.8
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "niemals",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "koalstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "anime_stampfen",
+     "von": "S07~that",
+     "dauer": 1.0,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S07~that",
+     "dauer": 1.1,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO WAY!",
+     "von": "S07~impossible-0.1",
+     "bis": 13.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaf",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "koalwald"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaeft",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "20 HOURS A DAY",
+     "von": "S08~twenty-0.1",
+     "bis": 15.22,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "SLEEP POWER",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       20.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "isst",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "koalwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "isst",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MUNCH MUNCH",
+     "von": "S09~eats-0.35",
+     "bis": 17.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3,
+       16.4
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muede",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "koalwald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "gaehnt",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO TIRED...",
+     "von": "S10~tired-0.1",
+     "bis": 19.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.5,
+       14.4
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kein",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "koalstrasse"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "arme_verschraenken",
+     "von": "S11~not-0.2",
+     "dauer": 1.2,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT A ROBBER!",
+     "von": "S11~not-0.1",
+     "bis": 21.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kissen",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "koalwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaeft",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO FLUFFY",
+     "von": "S12~pillow-0.1",
+     "bis": 23.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.7,
+       13.6
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "irre",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "koalstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S13~crazy-0.2",
+     "dauer": 1.1,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRAZY PART!",
+     "von": "S13~crazy-0.1",
+     "bis": 25.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "doppel",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "doppel",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ALMOST THE SAME",
+     "von": "S14~almost-0.1",
+     "bis": 27.22,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "SCANNING",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S14~almost-0.1",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       17.0
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "koalstrasse"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S15~real-0.2",
+     "dauer": 0.7,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S15~real-0.15",
+     "bis": 28.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mikro",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "abdruck"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KOALA... OR YOU?",
+     "von": "S16~microscope-0.2",
+     "bis": 31.62,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       13.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jeder",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "koalbank",
+    "alarm": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "de",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "dieb": true,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "IT COULD BE YOU",
+     "von": "S17~anybody-0.3",
+     "bis": 33.67,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WARNING",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "de",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.7,
+       13.8
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mayor",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -1.15,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0.95,
+      0,
+      1.6
+     ],
+     "offen": 0.02,
+     "art": "match",
+     "groesse": 0.33
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "erschrecken",
+     "von": "S18~match-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MATCH!",
+     "von": "S18~match-0.05",
+     "bis": 35.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S18~match-0.1",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.040211938525766204
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehrer",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "leh": {
+     "pos": [
+      -1.15,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0.95,
+      0,
+      1.6
+     ],
+     "offen": 0.02,
+     "art": "match",
+     "groesse": 0.33
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "leh",
+     "was": "panikarme",
+     "von": "S19~match-0.05",
+     "dauer": 0.8,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MATCH!!",
+     "von": "S19~match-0.05",
+     "bis": 37.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S19~match-0.1",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.040211938525766204
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opam",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.15,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0.95,
+      0,
+      1.6
+     ],
+     "offen": 0.02,
+     "art": "match",
+     "groesse": 0.33
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S20~grandpa-0.05",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MATCH!!!",
+     "von": "S20~match-0.05",
+     "bis": 38.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S20~match-0.1",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.040211938525766204
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~match-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S20~match-0.05",
+     "dauer": 0.48
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.3,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rein",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      5.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      5.0
+     ],
+     "ausdruck": "konzentriert",
+     "richtung": -6
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      -3.0
+     ],
+     "offen": 1,
+     "art": "tresor",
+     "groesse": 0.6
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S21~looked-0.1",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LET US CHECK",
+     "von": "S21~looked-0.1",
+     "bis": 40.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.8,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geld",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "regal"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL HERE",
+     "von": "S22~still-0.1",
+     "bis": 42.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -4.0,
+       5.0,
+       12.4
+      ],
+      "blick": [
+       -4.0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "regal"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL HERE TOO",
+     "von": "S23~still-0.1",
+     "bis": 44.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "koalkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "regal"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EMPTY?!",
+     "von": "S24~gone-0.35",
+     "bis": 46.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24~gone-0.35",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       4.0,
+       5.0,
+       12.4
+      ],
+      "blick": [
+       4.0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S25~all",
+     "dauer": 0.9,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO STEALS PILLOWS?",
+     "von": "S25~all-0.02",
+     "bis": 47.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinten",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "koalbank"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S26~behind-0.1",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S26~behind-0.1",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEHIND US?!",
+     "von": "S26~behind-0.1",
+     "bis": "S26~yawned-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YAAAAAWN...",
+     "von": "S26~yawned",
+     "bis": "S26.ende+0.9",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S26.ende+1.0",
+   "ort": {
+    "name": "koalbank",
+    "alarm": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "angst",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S26.ende+1.4",
+     "bis": "S26.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26.ende+1.0",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       19.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

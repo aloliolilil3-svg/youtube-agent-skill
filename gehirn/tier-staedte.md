@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 434 (Ball, Kettenreaktion) und 427 (Kung-Fu-Sekretärvogel, beide Teile) geschickt und im Ordner. Nächstes Tier: 429.
+**Stand 26.12.:** bis 436 (Ball, Eis-Kreislauf) und 429 (Sternnasen-Maulwurf, beide Teile) geschickt und im Ordner. Nächstes Tier: 431 (Koala-Krimi, im Bau).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -385,3 +385,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Jeder Nasenfinger ist eine Straße. Die Nase frisst alles, auch Opas Hose (er trägt jetzt einen runden roten Anzug). Sie gewinnt ein „Wettessen“, aber der Riesen-Bäcker weint.
 - Teil 2: Es war ein Schönheits-Wettbewerb für Torten. Flucht in den See, Blasen durch die Küche. Der Maulwurf backt eine Matschtorte; sie gewinnt, weil es die einzige ist. Die Kirsche oben ist Opa.
 - Eigener Look: königsblauer Maulwurf mit rosa Sternnase, dicker gelber Brille und Stirnlampe; Bäcker mit rosa Mütze und dünnem Zwirbelbart. Keine bekannte Figur.
+
+## Koala-Krimi (431)
+- Echt: Fingerabdrücke von Koalas sehen fast aus wie die von Menschen, auch unter dem Mikroskop ([PBS NOVA](https://www.pbs.org/wgbh/nova/article/koala-fingerprints), [Universität Adelaide](https://digital.library.adelaide.edu.au/dspace/handle/2440/5433)). NICHT belegt: dass sie schon einmal die Polizei verwirrt haben ([Snopes](https://www.snopes.com/fact-check/koala-fingerprints-crime-scene/)), also nie als echt erzählen. Schlaf: 18 bis 22 Stunden am Tag ([National Geographic](https://www.nationalgeographic.com/animals/mammals/k/koala/)). Zwei Daumen an jeder Hand ([San Diego Zoo](https://animals.sandiegozoo.org/node/93)). Sie riechen fast immer erst am Futter, weil Eukalyptus giftig ist ([The Conversation](https://www.theconversation.com/what-does-a-koalas-nose-know-a-bit-about-food-and-a-lot-about-making-friends-117754)). Sie umarmen kühle Bäume gegen Hitze ([Mongabay](https://news.mongabay.com/2014/06/tree-huggers-koalas-cuddle-up-to-keep-cool)).
+- Teil 1: Die Koala-Stadt wird verhaftet, ihr Abdruck war in der Riesen-Bank. Aber alle Abdrücke passen. Geld und Gold sind noch da, nur die Kissen fehlen. Hinter uns gähnt jemand.
+- Teil 2: Der Detektiv hat zwei Daumen an einer Hand, er ist ein Koala mit Maske. Die Kissen waren für hundert Babys. Der echte Detektiv ruft „Hände hoch“, die Babys heben die Arme und umarmen ihn. Er ist jetzt ein Baum.
+- Eigener Look: lila Koala mit rosa Schlafmaske und Blumen-Ohren; türkiser Koala mit gelbbraunem Mantel, Hut und Menschen-Maske; echter Detektiv in Blau mit orangem Bart. Keine bekannte Figur (nicht Blinky Bill, nicht Buster Moon).
