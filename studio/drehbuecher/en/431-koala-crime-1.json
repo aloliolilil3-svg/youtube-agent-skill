@@ -82,15 +82,30 @@
    "figuren": {},
    "requisiten": [
     {
+     "id": "de",
+     "typ": "koalriese",
+     "pos": [
+      0,
+      0,
+      -9
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "dieb": true,
+     "miene": "genervt",
+     "groesse": 1.0
+    },
+    {
      "id": "kr",
      "typ": "koalkram",
      "pos": [
       0,
       0,
-      0
+      1.0
      ],
      "offen": 0.45,
-     "art": "schellen"
+     "art": "schellen",
+     "groesse": 0.62
     }
    ],
    "effekte": [
@@ -113,9 +128,17 @@
      "federn": false
     },
     {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "de",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
      "typ": "anime_druckwelle",
      "von": 0,
-     "dauer": 1.0,
+     "dauer": 0.8,
      "pos": [
       0,
       0.3,
@@ -136,12 +159,12 @@
      "kamera": {
       "pos": [
        0,
-       3.9,
-       14.0
+       3.2,
+       13.6
       ],
       "blick": [
        0,
-       2.9,
+       4.1,
        0
       ],
       "fov": 50,
@@ -199,7 +222,7 @@
      "stil": "label",
      "text": "WHAT?!",
      "von": "S01~arrested+0.1",
-     "bis": 2.37,
+     "bis": 2.49,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -265,7 +288,7 @@
      "stil": "label",
      "text": "HANDS UP!!!",
      "von": "S02~hands-0.05",
-     "bis": 3.52,
+     "bis": 4.07,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -344,7 +367,7 @@
      "stil": "label",
      "text": "A TOWN ON A KOALA",
      "von": "S03~town-0.1",
-     "bis": 5.87,
+     "bis": 6.38,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#8ae0ff"
@@ -406,7 +429,7 @@
      "stil": "system",
      "text": "BANK ROBBERY",
      "von": "S04~somebody-0.1",
-     "bis": 8.52,
+     "bis": 9.12,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "LAST NIGHT",
@@ -530,7 +553,7 @@
      "stil": "label",
      "text": "A CLUE!",
      "von": "S05~one-0.1",
-     "bis": 10.27,
+     "bis": 11.48,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -591,7 +614,7 @@
      "stil": "label",
      "text": "HERS!!!",
      "von": "S06~hers-0.15",
-     "bis": 11.72,
+     "bis": 12.81,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -607,7 +630,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S06~hers-0.15",
-     "dauer": 0.58,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -686,7 +709,7 @@
      "stil": "label",
      "text": "NO WAY!",
      "von": "S07~impossible-0.1",
-     "bis": 13.17,
+     "bis": 14.7,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -739,7 +762,7 @@
      "stil": "system",
      "text": "20 HOURS A DAY",
      "von": "S08~twenty-0.1",
-     "bis": 15.22,
+     "bis": 16.9,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "SLEEP POWER",
@@ -801,7 +824,7 @@
      "stil": "label",
      "text": "MUNCH MUNCH",
      "von": "S09~eats-0.35",
-     "bis": 17.57,
+     "bis": 19.08,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
@@ -862,7 +885,7 @@
      "stil": "label",
      "text": "SO TIRED...",
      "von": "S10~tired-0.1",
-     "bis": 19.62,
+     "bis": 21.41,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -928,7 +951,7 @@
      "stil": "label",
      "text": "NOT A ROBBER!",
      "von": "S11~not-0.1",
-     "bis": 21.37,
+     "bis": 23.26,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -981,7 +1004,7 @@
      "stil": "label",
      "text": "SO FLUFFY",
      "von": "S12~pillow-0.1",
-     "bis": 23.42,
+     "bis": 25.25,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -1047,7 +1070,7 @@
      "stil": "label",
      "text": "CRAZY PART!",
      "von": "S13~crazy-0.1",
-     "bis": 25.17,
+     "bis": 27.18,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1100,7 +1123,7 @@
      "stil": "system",
      "text": "ALMOST THE SAME",
      "von": "S14~almost-0.1",
-     "bis": 27.22,
+     "bis": 29.87,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "SCANNING",
@@ -1167,7 +1190,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S15~real-0.15",
-     "bis": 28.37,
+     "bis": 30.98,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1219,7 +1242,7 @@
      "stil": "label",
      "text": "KOALA... OR YOU?",
      "von": "S16~microscope-0.2",
-     "bis": 31.62,
+     "bis": 34.39,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ff8ac0"
@@ -1282,7 +1305,7 @@
      "stil": "system",
      "text": "IT COULD BE YOU",
      "von": "S17~anybody-0.3",
-     "bis": 33.67,
+     "bis": 36.71,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "WARNING",
@@ -1363,7 +1386,7 @@
      "stil": "label",
      "text": "MATCH!",
      "von": "S18~match-0.05",
-     "bis": 35.42,
+     "bis": 38.64,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
@@ -1451,7 +1474,7 @@
      "stil": "label",
      "text": "MATCH!!",
      "von": "S19~match-0.05",
-     "bis": 37.17,
+     "bis": 40.37,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
@@ -1539,7 +1562,7 @@
      "stil": "label",
      "text": "MATCH!!!",
      "von": "S20~match-0.05",
-     "bis": 38.92,
+     "bis": 42.43,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
@@ -1563,7 +1586,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S20~match-0.05",
-     "dauer": 0.48,
+     "dauer": 0.76,
      "pos": [
       0,
       0.3,
@@ -1576,7 +1599,7 @@
     {
      "typ": "anime_tempolinien",
      "von": "S20~match-0.05",
-     "dauer": 0.48
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -1585,7 +1608,7 @@
       "pos": [
        0.05,
        2.3,
-       11.6
+       12.8
       ],
       "blick": [
        0,
@@ -1654,7 +1677,7 @@
      "stil": "label",
      "text": "LET US CHECK",
      "von": "S21~looked-0.1",
-     "bis": 40.97,
+     "bis": 44.02,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#8ae0ff"
@@ -1706,7 +1729,7 @@
      "stil": "label",
      "text": "STILL HERE",
      "von": "S22~still-0.1",
-     "bis": 42.72,
+     "bis": 45.53,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
@@ -1758,7 +1781,7 @@
      "stil": "label",
      "text": "STILL HERE TOO",
      "von": "S23~still-0.1",
-     "bis": 44.47,
+     "bis": 47.33,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -1810,7 +1833,7 @@
      "stil": "label",
      "text": "EMPTY?!",
      "von": "S24~gone-0.35",
-     "bis": 46.22,
+     "bis": 49.32,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1818,7 +1841,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S24~gone-0.35",
-     "dauer": 0.78,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -1881,7 +1904,7 @@
      "stil": "label",
      "text": "WHO STEALS PILLOWS?",
      "von": "S25~all-0.02",
-     "bis": 47.37,
+     "bis": 50.71,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
