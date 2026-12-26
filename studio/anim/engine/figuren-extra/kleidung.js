@@ -325,6 +325,14 @@ acc({ name: 'riesenhut', ort: 'kopf', beschreibung: 'Übertrieben großer, hoher
   return gruppe(teile);
 } });
 
+acc({ name: 'stubenfliege', ort: 'kopf', beschreibung: 'Kleine Stubenfliege, die oben auf dem Kopf sitzt (versteckter Hinweis).', baue: (c, o) => {
+  const k = o.kopf, kk = c.skala || 1, g = new c.THREE.Group();
+  const leib = kugel(0.06 * kk, '#2a3050', { detail: 2, rau: 0.5 }); leib.scale.set(1.5, 0.9, 1); leib.position.set(0, 0.055 * kk, 0);
+  const kopf = kugel(0.045 * kk, '#4a5480', { detail: 2, rau: 0.5 }); kopf.position.set(0.1 * kk, 0.065 * kk, 0);
+  g.add(leib, kopf); for (const z of [-1, 1]) { const a = kugel(0.026 * kk, '#ff4a5a', { detail: 1 }); a.position.set(0.125 * kk, 0.085 * kk, z * 0.026 * kk); g.add(a); const f = kugel(0.06 * kk, '#d8f0ff', { detail: 1, rau: 0.3 }); f.scale.set(1.4, 0.12, 0.6); f.position.set(-0.06 * kk, 0.115 * kk, z * 0.05 * kk); f.rotation.y = z * 0.4; g.add(f); }
+  g.position.set(0.06 * kk, oben(k), 0.12 * kk); return g;
+} });
+
 acc({ name: 'fliege', ort: 'koerper', beschreibung: 'Fliege am Kragen (Farbe: extra_farbe).', baue: (c, o) => {
   const m = o.masse, s = m.skala, f = o.farbe;
   const teile = [];

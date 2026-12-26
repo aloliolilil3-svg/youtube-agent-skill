@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 171 · Requisit: 530 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 161 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 172 · Übergang: 5
+Stand: Ort: 173 · Requisit: 532 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 162 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 174 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4241,6 +4241,62 @@ Art: **außen** · Standardlicht: `silvesternacht` · Aliase: `snowy_square` · 
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Platz mit Rathaus |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schuetzensee`
+
+Türkiser See mit Mangrovenbäumen auf Wurzelbeinen im Hintergrund, Seerosen und Wellenlichtern; nacht = Mond und Sterne. Mitte frei für den Riesenfisch (Wasser bei y 0,5).
+
+Art: **außen** · Standardlicht: `schuetztag` · Aliase: `mangrove_lake` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Mondnacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | See von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schuetzenstrasse`
+
+Straße aus silber-lila Schuppen auf dem Schützenfisch mit dunklen Streifen quer, orange Rückenflossen hinten, bunte Häuser links und rechts, Pfützen; nacht = Mond und Sterne. Mitte frei.
+
+Art: **außen** · Standardlicht: `schuetztag` · Aliase: `scale_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Mondnacht |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -9765,6 +9821,18 @@ Kleiderschrank mit zwei Türen (öffnen mit „oeffnen“ – zum Verstecken!). 
 | `farbe` | Farbe | `#f2e6d0` |  |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand: 0 = zu, 1 = ganz offen (animiert öffnen: Effekt „oeffnen“) |
 
+### `schuetzenkram`
+
+Kleinkram für die Schützenfisch-Stadt: spritz (Wasserstrahl trifft bei y 2 und platzt; oeffnen über etwa 0,8 s), schirm (kaputter Regenschirm über einer Figur, Fliege oben drauf), duschen (Laden: SHOWERS, eine Spinne im Schaufenster), finger (Feuerwehr-Finger, der zeigt), uhr (12 Uhr mittags), zeugnis (Tafel mit Gesichtern: nur Opa angekreuzt), foto (Bilderrahmen: Opa, Eimer, Fisch; oeffnen = Decke weg), eimer (Fischbaby im Eimer), wanne (Fisch füllt die Badewanne), lupe, kopf (Opas riesige Glatze mit Fliege; stadt = mit Stadt; schuss = Strahlen gehen daneben), fliege (Riesen-Fliege mit winziger Stadt und Schild), brille (Schwimmbecken-Brille), schild (schrift). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `archerfish_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `spritz` \\| `schirm` \\| `duschen` \\| `finger` \\| `uhr` \\| `zeugnis` \\| `foto` \\| `eimer` \\| `wanne` \\| `lupe` \\| `kopf` \\| `fliege` \\| `brille` \\| `schild` | `spritz` | was |
+| `stadt` | true/false | `false` | Stadt auf der Fliege |
+| `schuss` | true/false | `false` | Strahlen daneben |
+| `schrift` | Text | `HELP` | Aufschrift, \| = neue Zeile |
+
 ### `schuhpaar`
 
 Ein Paar Schuhe, ordentlich nebeneinander (Spitzen nach vorn). „art“ kind (bunte Turnschuhe) \| riese (fast ein Meter lange, geflickte Schnabelschuhe des Pfeifers). Effekt „oeffnen“ mit zu=true: der schiefe Schuh rückt gerade. · Größe ≈ 0.45 m · Halten: mit beiden Händen · Aliase: `pair_of_shoes`, `kinderschuhe`
@@ -10633,6 +10701,19 @@ Große Gartenschnecke, kriecht nach rechts (+x), Kopf rechts, Körper etwa 5 lan
 | `blumen` | true/false | `false` | Blumenkranz |
 | `zettel` | true/false | `false` | Zettel |
 | `geht` | true/false | `false` | kriecht |
+
+### `stadtschuetze`
+
+Riesiger Schützenfisch an der Wasseroberfläche (Maul rechts oben, etwa 7 breit, 6 hoch), silber-lila mit dunklen Streifen, orange Flossen und Kopfhörer, Stadt auf dem Rücken. tut: schwimmt \| spuckt (Strahl im hohen Bogen auf den winzigen Opa auf dem Rücken) \| jagt (schießt einen Käfer rechts oben vom Ast) \| zielt (Zittern vor dem Schuss). stadt = Häuser; brille = Brille aus zwei Schwimmbecken; traene = weint; miene (wach = zugekniffene Augen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `archerfish_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `schwimmt` \\| `spuckt` \\| `jagt` \\| `zielt` | `schwimmt` | was er tut |
+| `stadt` | true/false | `true` | Stadt auf dem Rücken |
+| `brille` | true/false | `false` | Schwimmbecken-Brille |
+| `traene` | true/false | `false` | weint |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtseepferd`
 
@@ -15870,6 +15951,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stirnmal` | gesicht | Kleines goldenes Zeichen auf der Stirn (Sagenwesen). |
 | `stirnreif_eisen` | kopf | Schlichter Eisenreif mit Blitz-Rune über der Stirn. |
 | `strohhut_alt` | kopf | Breiter, alter Strohhut mit ausgefranster Krempe und dunklem Band (Llanos). |
+| `stubenfliege` | kopf | Kleine Stubenfliege, die oben auf dem Kopf sitzt (versteckter Hinweis). |
 | `tarnhelm` | kopf | Dunkler Helm des Totenkönigs mit violettem Glimmen; das Gesicht bleibt frei (Perseus). |
 | `tigerrock` | koerper | Kurzer Rock aus Tigerfell (orange mit schwarzen Streifen) und Gürtel. |
 | `totenkrone` | kopf | Hohe schwarze Krone mit Goldzacken und violetten Steinen. |
@@ -16079,6 +16161,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `schneckentag` | Garten am Morgen: klares Blau, warme Sonne. | – |
 | `schneeabend` | Es schneit: weiches Blau-Rosa, ruhig. | – |
 | `schreckdunkel` | Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Licht (Lampen aus, etwas steht im Dunkeln). | – |
+| `schuetznacht` | Mondnacht am Mangrovensee, Gesichter gut sichtbar. | – |
+| `schuetztag` | Sonniger Mangroven-Mittag, klare Gesichter. | – |
 | `seeabend` | Violettes Abendwasser, Gesichter hell. | – |
 | `seelicht` | Klares türkises Wasser am Vormittag, Farben leuchten. | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
