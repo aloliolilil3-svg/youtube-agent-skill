@@ -340,6 +340,14 @@ acc({ name: 'waescheklammer', ort: 'kopf', beschreibung: 'Wäscheklammer auf der
   g.position.set(0, oben(k) - k.h * 0.47, k.t / 2 + 0.06 * kk); return g;
 } });
 
+acc({ name: 'lampenschirm', ort: 'kopf', beschreibung: 'Lampenschirm als Hut, gelb mit pinken Fransen.', baue: (c, o) => {
+  const k = o.kopf, kk = c.skala || 1, y = oben(k), teile = [];
+  const s = zylinder(0.24 * kk, 0.46 * kk, 0.5 * kk, '#ffe48a', { segmente: 36, rau: 0.8 }); s.position.set(0, y + 0.2 * kk, 0); teile.push(s);
+  for (const [r, h] of [[0.47, -0.04], [0.25, 0.44]]) { const b = zylinder(r * kk, r * kk, 0.05 * kk, '#ff4aa0', { segmente: 36, rau: 0.8 }); b.position.set(0, y + h * kk, 0); teile.push(b); }
+  for (let i = 0; i < 18; i++) { const a = i * 0.349, b = kugel(0.035 * kk, '#ff4aa0', { detail: 1, rau: 0.8 }); b.position.set(0.46 * kk * Math.cos(a), y - 0.1 * kk, 0.46 * kk * Math.sin(a)); teile.push(b); }
+  return gruppe(teile);
+} });
+
 acc({ name: 'wuerfelkette', ort: 'koerper', beschreibung: 'Kette aus braunen Würfeln um den Hals.', baue: (c, o) => {
   const m = o.masse, s = m.skala, teile = [], n = 9, B = m.torso.b * 0.36;
   for (let i = 0; i < n; i++) { const a = -1.35 + 2.7 * i / (n - 1), gr = i === 4 ? 0.17 : 0.11, q = kiste(gr * s, gr * s, gr * s, ['#8a5a34', '#a87448', '#7c4e2c'][i % 3], { rund: 0.012 * s, rau: 0.6 }); q.position.set(B * Math.sin(a), m.torso.h - 0.03 * s - 0.26 * s * Math.cos(a), m.torso.t / 2 + 0.06 * s); q.rotation.z = a * 0.5; teile.push(q); }

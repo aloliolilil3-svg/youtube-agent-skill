@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 06:55 UTC:** bis 359 Schützenfisch alles geschickt und im Ordner; 361 Wombat: Bausteine und Drehbücher fertig, Teil 1 rechnet; nächste Nummern 362 (Ball), 363 (Tier).
+**Stand 26.12., 07:15 UTC:** bis 359 Schützenfisch und 361 Wombat Teil 1 geschickt und im Ordner; 361 Teil 2 rechnet; 363 Krabbe: Bausteine und Drehbücher fertig, Stimmen laufen; nächste Nummern 362 (Ball), 365 (Tier).
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -168,3 +168,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Die Stadt ist von oben ein Liebesbrief. Drüben fragt eine Wombat-Dame „MARRY ME?“, unsere Stadt sagte „NOW“ – bis Opa für seine Garage das W nahm: „NO“. Repariert, aber falsch herum: „NOM“. Antwort: „NOM NOM“. Hochzeit in der Pizzeria.
 - Versteckte Hinweise: Der Bürgermeister trägt in Teil 1 immer eine Wäscheklammer auf der Nase; überall Schilder „DO NOT LICK“; Opas Garage hat die Form eines W.
 - Eigener Look: karamellbraun mit lila Bauchtasche und mintgrünem Schweißband; die Dame cremeweiß mit gelber Schleife.
+
+## Dekorier-Krabbe (363)
+- Klebt Algen und Schwämme an winzige Haken-Borsten auf dem Panzer, die wie Klettverschluss halten; die Verkleidung tarnt sie ([Oceana](https://oceana.org/marine-life/decorator-crab/), [Cambridge](https://www.cambridge.org/core/books/animal-camouflage/camouflage-in-decorator-crabs/61579D5EB65EA0B1F52C693E8396EE45)). Kraken fressen sehr gern Krabben ([Scientific American](https://www.scientificamerican.com/blog/octopus-chronicles/mating-octopuses-prefer-crab-legs/)).
+- Teil 1: Unser Planet zieht unsere Häuser aus – in seinem Modeheft steht „TOWNS ARE OUT“. Eine Nacht, um cool zu werden: alles pink, neun Discokugeln, Opa mit Lampenschirm. Die Schere nimmt Opa.
+- Teil 2: Opa ist jetzt ein Hut. Die Krake will uns nicht fressen, sie fragt: „Where did you get that hat?“ Alle wollen einen Opa, am Ende tragen die Babys Bärte. Neues Heft: „CRABS ARE IN“ – ein Wal setzt unseren Planeten als Hut auf.
+- Versteckte Hinweise: Das Modeheft liegt schon früh in Teil 1 im Bild; auf der Rückseite in Teil 2 steht klein „NEXT: CRABS“.
+- Eigener Look: buttergelbe, runde Krabbe mit blau-weiß geringelten Beinen und pinker Federboa; Krake orange mit weißen Punkten und spitzer Sonnenbrille; nicht wie Tamatoa, Sebastian, Mr. Krabs oder Ursula.
