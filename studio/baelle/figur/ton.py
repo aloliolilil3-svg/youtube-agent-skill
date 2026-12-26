@@ -50,6 +50,9 @@ def akkord(a, p, k):  # Ankunft: ein weicher Akkord aus einer Runde von vieren, 
     for i, h in enumerate((v[0] - 12,) + v + (v[1] + 12, v[2] + 12) + ((v[0] + 24, v[1] + 24, v[2] + 24) if k >= 100 else ())): aus.append((np.concatenate([np.zeros(int(0.045 * i * SR)), glocke(261.63 * 2 ** (h / 12), 2.6)]), 0.3 if i < 4 else 0.13, 0.55))
     return aus
 def harfe(a, p, n): return [(glocke(note(3 + n), 0.9), 0.17, 0.55)]
+def taste(a, p, n):  # Klaviertaste: Dur-Tonleiter ab c' (n = 0 … 7, tiefer mit negativen Zahlen), weicher Hammer, klingt aus
+    hz = 261.63 * 2 ** (([0, 2, 4, 5, 7, 9, 11][int(n) % 7] + 12 * (int(n) // 7)) / 12); t = u(1.7); y = sum(np.sin(2 * np.pi * hz * k * (1 + 0.0004 * k * k) * t) / k ** 1.5 * np.exp(-t * (2.2 + 1.1 * k)) for k in range(1, 8)) * np.clip(t / 0.003, 0, 1)
+    return [(y, 0.42, 0.3), (filt(rausch(0.03), 500, 3500) * np.exp(-u(0.03) * 160), 0.12, 0.1)]
 def herz(a, p, n): return [(tief(110, 42, 0.45, 9), 1.5, 0.15), (filt(rausch(0.08), 100, 700) * np.exp(-u(0.08) * 50), 0.8, 0.1)]
 def druck(a, p, n):
     s = n / 1000 if n else 2.55; t = u(s); k = t / s; hz = 55 * 2 ** (1.6 * k); ph = 2 * np.pi * np.cumsum(hz) / SR
