@@ -122,3 +122,8 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 ## Unsterbliche Qualle (347)
 - Echte Art: Turritopsis dohrnii. Bei Verletzung, Hunger oder Stress wird aus der Qualle wieder ein Klumpen und dann ein Polyp am Meeresboden; sie fängt von vorn an ([Natural History Museum](https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html), [AMNH](https://www.amnh.org/explore/news-blogs/research-posts/the-immortal-jellyfish)).
 - Eigenes Aussehen: lila Glocke, roter leuchtender Magen, grauer Schnurrbart (alt) oder Schnuller (Baby).
+
+## Fledermaus (349)
+- Schläft kopfüber; Sehnen in den Füßen rasten von selbst ein, Hängen kostet keine Kraft ([Live Science](https://www.livescience.com/animals/why-do-bats-hang-upside-down-to-sleep), [Gulbenkian](https://gulbenkian.pt/en/read-watch-listen/why-do-bats-roost-upside-down)). Nicht alle Arten schlafen so.
+- Manche Nachtfalter klicken zurück und stören das Echo ([Science 2009](https://ui.adsabs.harvard.edu/abs/2009Sci...325..325C), [Smithsonian](https://www.smithsonianmag.com/science-nature/how-one-moth-species-can-jam-bats-sonar-systems-10208105/)).
+- Witz: Suppe fällt in den Himmel; Schluss: der Nachbar von unten klopft am Himmel, neun Jahre Suppe auf dem Kopf, trägt Opas Hose. Eigener Look: orangefarbenes Fell, gelbe Schlafmaske mit Punkten (nicht wie Bartok, Stellaluna, Batman).
