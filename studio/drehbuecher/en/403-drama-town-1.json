@@ -1,0 +1,1792 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Is the World's WORST Actor! 🐍 Part 1",
+ "geschichte": "en/403-drama-town-1",
+ "zufall": 4031,
+ "figuren": {
+  "mia": {
+   "name": "Lia",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zopf",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#ff8a2a",
+   "hose": "#3a4ab8",
+   "unterteil": "hose",
+   "schuhe": "#ffffff",
+   "motiv": "herz",
+   "extras": [
+    "schleife"
+   ],
+   "extra_farbe": "#ffd23a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#e0304a",
+   "hose": "#4a4a62",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#3a2a2a",
+   "motiv": "streifen",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.5,
+     "tut": "stirbt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH...!",
+     "von": 0.1,
+     "bis": "S01~dropped-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": 0.03,
+     "dauer": 0.85,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       16.8
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~dropped",
+   "ort": {
+    "name": "natterzimmer"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S01~dropped+0.02",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S01~dropped+0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!",
+     "von": "S01~dead-0.15",
+     "bis": 2.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.4
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "tot",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "*WINK*",
+     "von": "S02~acting-0.2",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": "S02~only-0.1",
+     "dauer": 0.35,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       2.9,
+       13.6
+      ],
+      "blick": [
+       -0.7,
+       1.7,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S03~giant-0.1",
+     "bis": 6.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drama",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH, THE PAIN!",
+     "von": "S04~drama-0.1",
+     "bis": 8.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       4.7,
+       11.6
+      ],
+      "blick": [
+       -0.3,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "natterstrasse"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S05-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05-0.1",
+     "bis": 10.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EEEK!",
+     "von": "S06~scared-0.1",
+     "bis": "S06~plays-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kobra",
+   "von": "S06~plays",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zischt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOTALLY A COBRA",
+     "von": "S06~cobra-0.15",
+     "bis": 12.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flach",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zischt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HISSSSS!",
+     "von": "S07~hisses-0.15",
+     "bis": 15.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.3,
+       4.7,
+       11.0
+      ],
+      "blick": [
+       -0.3,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beisst",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "natterstrasse"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S08-0.1",
+     "dauer": 1.1,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL TALK.",
+     "von": "S08~never-0.1",
+     "bis": 17.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stirbt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "stirbt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOODBYE, WORLD!",
+     "von": "S09~work-0.35",
+     "bis": 19.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": "S09~not",
+     "dauer": 1.33,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       17.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zunge",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLEH.",
+     "von": "S10~tongue-0.15",
+     "bis": 22.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       2.9,
+       13.6
+      ],
+      "blick": [
+       -0.7,
+       1.7,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kopf",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "natterzimmer"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S11-0.1",
+     "dauer": 1.4,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "10 MINUTES",
+     "von": "S11~ten-0.1",
+     "bis": 25.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       3.0,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "natterzimmer"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S12~soup",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLUED SOUP!",
+     "von": "S12~soup-0.05",
+     "bis": 28.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       11.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "natterstrasse"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S13-0.1",
+     "dauer": 1.2,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALSO REAL!",
+     "von": "S13~real-0.2",
+     "bis": 31.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plumps",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "dreht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S14~flops-0.1",
+     "bis": 34.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": "S14~turn-0.05",
+     "dauer": 2.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       17.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klar",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "tot",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I AM DEAD.",
+     "von": "S15~dead-0.1",
+     "bis": "S15~back-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": "S15~lie",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       2.9,
+       13.6
+      ],
+      "blick": [
+       -0.7,
+       1.7,
+       1.5
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klar2",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "natterstrasse"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S16-0.1",
+     "dauer": 0.9,
+     "ausdruck": "gelangweilt"
+    },
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S16-0.1",
+     "dauer": 0.9,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DUH.",
+     "von": "S16-0.1",
+     "bis": 37.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "habicht",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "riesenhabicht",
+     "pos": [
+      0,
+      4.0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "ha",
+     "von": "S17-0.1",
+     "dauer": 1.2,
+     "nach": [
+      0,
+      0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THUMP!",
+     "von": "S17~landed-0.1",
+     "bis": 39.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kobra2",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      -1.7,
+      0,
+      0.4
+     ],
+     "offen": 0,
+     "tut": "zischt",
+     "groesse": 0.58,
+     "miene": "genervt"
+    },
+    {
+     "id": "ha",
+     "typ": "riesenhabicht",
+     "pos": [
+      2.35,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HISSS!",
+     "von": "S18~cobra-0.2",
+     "bis": 41.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaehnt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "riesenhabicht",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "gaehnt",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YAAAWN.",
+     "von": "S19~yawned-0.15",
+     "bis": 42.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       12.4
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stirbt2",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.12,
+     "tut": "stirbt",
+     "miene": "traurig",
+     "dreh": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FAREWELL!!!",
+     "von": "S20-0.1",
+     "bis": 43.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": "S20-0.1",
+     "dauer": 1.13,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beste",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tot"
+    },
+    {
+     "id": "ro",
+     "typ": "natterkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "rosen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRAVO!",
+     "von": "S21~best-0.1",
+     "bis": 45.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "natterstrasse"
+   },
+   "licht": "nattertag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "weinen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "weinen",
+     "von": "S22-0.1",
+     "dauer": 1.0,
+     "ausdruck": "weinen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO MOVING!",
+     "von": "S22-0.1",
+     "bis": 46.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bleibt",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "offen": 0.05,
+     "tut": "tot",
+     "groesse": 0.56,
+     "miene": "schock"
+    },
+    {
+     "id": "ha",
+     "typ": "riesenhabicht",
+     "pos": [
+      2.35,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY IS IT STILL HERE?",
+     "von": "S23~did-0.1",
+     "bis": 48.37,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": "S23~not",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heft",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "riesenhabicht",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach",
+     "heft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM...",
+     "von": "S24~notebook-0.1",
+     "bis": 50.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       12.0
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreibt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ha",
+     "typ": "riesenhabicht",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schreibt",
+     "miene": "genervt"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "note",
+   "von": "S25~four-0.12",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "nk",
+     "typ": "natterkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "note",
+     "schrift": "4/10"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOUR?!?!",
+     "von": "S25~four",
+     "bis": "S25.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       12.6
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S25.ende+0.6",
+   "ort": {
+    "name": "natterwiese"
+   },
+   "licht": "nattertag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "na",
+     "typ": "stadtnatter",
+     "pos": [
+      -1.6,
+      0,
+      0.6
+     ],
+     "offen": 0.05,
+     "tut": "tot",
+     "groesse": 0.56,
+     "miene": "schock"
+    },
+    {
+     "id": "ha",
+     "typ": "riesenhabicht",
+     "pos": [
+      2.35,
+      0,
+      -0.4
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "miene": "stolz",
+     "heft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE ME?!",
+     "von": "S25.ende+0.7",
+     "bis": "S25.ende+1.8",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S25.ende+2.05",
+     "bis": "S25.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "na",
+     "von": "S25.ende+0.8",
+     "dauer": 0.25,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

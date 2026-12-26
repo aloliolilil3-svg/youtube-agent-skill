@@ -177,7 +177,7 @@
      "stil": "label",
      "text": "EWWW!!!",
      "von": "S01~licked-0.1",
-     "bis": 2.97,
+     "bis": 2.75,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -231,7 +231,7 @@
      "stil": "label",
      "text": "NICE HAIR.",
      "von": "S02~frogfish-0.2",
-     "bis": 4.72,
+     "bis": 4.77,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff6ab0"
@@ -286,7 +286,7 @@
      "stil": "label",
      "text": "LUNCH!",
      "von": "S03~eat-0.1",
-     "bis": 6.47,
+     "bis": 7.22,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -353,7 +353,7 @@
      "stil": "label",
      "text": "REAL FACT",
      "von": "S04-0.1",
-     "bis": 7.62,
+     "bis": 8.55,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -407,7 +407,7 @@
      "typ": "bewegen",
      "requisit": "wf",
      "von": "S05-0.1",
-     "dauer": 1.13,
+     "dauer": 1.2,
      "nach": [
       -0.4,
       0,
@@ -420,7 +420,7 @@
      "stil": "label",
      "text": "RUN!!!",
      "von": "S05-0.1",
-     "bis": 8.77,
+     "bis": 9.77,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -495,7 +495,7 @@
      "stil": "label",
      "text": "UH OH.",
      "von": "S06~swim-0.2",
-     "bis": 10.82,
+     "bis": 11.42,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -564,7 +564,7 @@
      "typ": "bewegen",
      "requisit": "wf",
      "von": "S07-0.1",
-     "dauer": 2.4,
+     "dauer": 2.38,
      "nach": [
       -2.75,
       0,
@@ -576,7 +576,7 @@
      "typ": "bewegen",
      "requisit": "wn",
      "von": "S07-0.1",
-     "dauer": 2.4,
+     "dauer": 2.38,
      "nach": [
       1.75,
       0,
@@ -589,7 +589,7 @@
      "stil": "label",
      "text": "0.1 MPH",
      "von": "S07~slowest-0.1",
-     "bis": 13.47,
+     "bis": 13.81,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -712,7 +712,7 @@
      "stil": "label",
      "text": "TEA BREAK",
      "von": "S08~tea-0.05",
-     "bis": 15.22,
+     "bis": 15.97,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -767,7 +767,7 @@
      "stil": "label",
      "text": "GULP!!!",
      "von": "S09~gulp-0.1",
-     "bis": 17.57,
+     "bis": 18.14,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -830,7 +830,7 @@
      "stil": "label",
      "text": "SO DARK...",
      "von": "S10~went-0.1",
-     "bis": 18.72,
+     "bis": 20.5,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#b8a0ff"
@@ -867,7 +867,7 @@
    "figuren": {
     "opa": {
      "pos": [
-      -1.3,
+      -1.1,
       0,
       2.6
      ],
@@ -904,7 +904,7 @@
      "stil": "label",
      "text": "NOT ME!",
      "von": "S11~bill-0.2",
-     "bis": 21.07,
+     "bis": 22.9,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -938,68 +938,8 @@
    ]
   },
   {
-   "id": "hoert",
-   "von": "S12-0.1",
-   "ort": {
-    "name": "watschelstrasse",
-    "blau": true,
-    "bauch": true
-   },
-   "licht": "watscheldunkel",
-   "figuren": {
-    "mia": {
-     "pos": [
-      0,
-      0,
-      3.0
-     ],
-     "ausdruck": "angst",
-     "richtung": 0
-    }
-   },
-   "aktionen": [
-    {
-     "wer": "mia",
-     "was": "umschauen",
-     "von": "S12-0.1",
-     "dauer": 1.2,
-     "ausdruck": "angst"
-    }
-   ],
-   "effekte": [
-    {
-     "typ": "meme",
-     "stil": "label",
-     "text": "SHHH!",
-     "von": "S12-0.1",
-     "bis": 22.82,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#8ae0ff"
-    }
-   ],
-   "einstellungen": [
-    {
-     "kamera": {
-      "pos": [
-       0.05,
-       1.75,
-       7.6
-      ],
-      "blick": [
-       0,
-       1.02,
-       0
-      ],
-      "fov": 42,
-      "bewegung": "ranfahren"
-     }
-    }
-   ]
-  },
-  {
    "id": "klopf",
-   "von": "S13-0.1",
+   "von": "S12-0.1",
    "ort": {
     "name": "watschelstrasse",
     "blau": true,
@@ -1025,8 +965,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "KNOCK KNOCK",
-     "von": "S13-0.1",
-     "bis": 23.67,
+     "von": "S12-0.1",
+     "bis": 23.82,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1053,7 +993,7 @@
   },
   {
    "id": "nicht",
-   "von": "S14-0.1",
+   "von": "S13-0.1",
    "ort": {
     "name": "watschelstrasse",
     "blau": true,
@@ -1084,14 +1024,14 @@
     {
      "wer": "mia",
      "was": "kopfschuetteln",
-     "von": "S14-0.1",
+     "von": "S13-0.1",
      "dauer": 1.0,
      "ausdruck": "wuetend"
     },
     {
      "wer": "opa",
      "was": "schulterzucken",
-     "von": "S14-0.1",
+     "von": "S13-0.1",
      "dauer": 1.0,
      "ausdruck": "peinlich"
     }
@@ -1101,8 +1041,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "PIPES, HUH?",
-     "von": "S14~pipes-0.3",
-     "bis": 25.42,
+     "von": "S13~pipes-0.3",
+     "bis": 25.35,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1129,7 +1069,7 @@
   },
   {
    "id": "klappe",
-   "von": "S15-0.1",
+   "von": "S14-0.1",
    "ort": {
     "name": "watschelstrasse",
     "blau": true,
@@ -1139,7 +1079,7 @@
    "figuren": {
     "opa": {
      "pos": [
-      -1.3,
+      -1.1,
       0,
       2.6
      ],
@@ -1152,7 +1092,7 @@
      "id": "wk",
      "typ": "watschelkram",
      "pos": [
-      0.75,
+      0.85,
       0,
       0
      ],
@@ -1165,7 +1105,7 @@
     {
      "wer": "opa",
      "was": "angstsprung",
-     "von": "S15~basement-0.1",
+     "von": "S14~basement-0.1",
      "dauer": 0.8,
      "ausdruck": "schock"
     }
@@ -1175,8 +1115,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "CREEEAK...",
-     "von": "S15~opened-0.05",
-     "bis": 26.87,
+     "von": "S14~opened-0.05",
+     "bis": 27.16,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#b8a0ff"
@@ -1184,7 +1124,7 @@
     {
      "typ": "oeffnen",
      "requisit": "wk",
-     "von": "S15~opened",
+     "von": "S14~opened",
      "dauer": 0.8,
      "weit": 1,
      "federn": false
@@ -1211,7 +1151,7 @@
   },
   {
    "id": "stadt",
-   "von": "S16-0.1",
+   "von": "S15-0.1",
    "ort": {
     "name": "watschelbauch"
    },
@@ -1237,8 +1177,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "ANOTHER TOWN?!",
-     "von": "S16~another-0.15",
-     "bis": 28.92,
+     "von": "S15~another-0.15",
+     "bis": 29.67,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7ce38b"
@@ -1265,7 +1205,7 @@
   },
   {
    "id": "endlich",
-   "von": "S17-0.1",
+   "von": "S16-0.1",
    "ort": {
     "name": "watschelstrasse",
     "blau": true,
@@ -1287,7 +1227,7 @@
     {
      "wer": "nob",
      "was": "faust_heben",
-     "von": "S17-0.1",
+     "von": "S16-0.1",
      "dauer": 1.0,
      "ausdruck": "wuetend"
     }
@@ -1297,8 +1237,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "FINALLY!!!",
-     "von": "S17~finally-0.1",
-     "bis": 30.07,
+     "von": "S16~finally-0.1",
+     "bis": 31.62,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1325,7 +1265,7 @@
   },
   {
    "id": "wochen",
-   "von": "S18-0.1",
+   "von": "S17-0.1",
    "ort": {
     "name": "watschelriff",
     "rosa": true
@@ -1352,8 +1292,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "3 WEEKS AGO",
-     "von": "S18~three-0.4",
-     "bis": 32.12,
+     "von": "S17~three-0.4",
+     "bis": 33.58,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -1361,7 +1301,7 @@
     {
      "typ": "oeffnen",
      "requisit": "wf",
-     "von": "S18~ate-0.1",
+     "von": "S17~ate-0.1",
      "dauer": 1.0,
      "weit": 1,
      "federn": false
@@ -1388,7 +1328,7 @@
   },
   {
    "id": "sorry",
-   "von": "S19-0.1",
+   "von": "S18-0.1",
    "ort": {
     "name": "watschelstrasse",
     "blau": true,
@@ -1410,7 +1350,7 @@
     {
      "wer": "opa",
      "was": "schulterzucken",
-     "von": "S19~sorry",
+     "von": "S18~sorry",
      "dauer": 1.4,
      "ausdruck": "unschuldig"
     }
@@ -1420,8 +1360,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "OOPS.",
-     "von": "S19~sorry-0.05",
-     "bis": "S19~dinner-0.15",
+     "von": "S18~sorry-0.05",
+     "bis": "S18~dinner-0.15",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff6ab0"
@@ -1448,7 +1388,7 @@
   },
   {
    "id": "trick",
-   "von": "S20-0.1",
+   "von": "S19-0.1",
    "ort": {
     "name": "watschelstrasse",
     "blau": true,
@@ -1470,7 +1410,7 @@
     {
      "wer": "mia",
      "was": "faust_heben",
-     "von": "S20~one",
+     "von": "S19~one",
      "dauer": 1.0,
      "ausdruck": "idee"
     }
@@ -1480,8 +1420,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "REAL TRICK",
-     "von": "S20~real-0.1",
-     "bis": 36.82,
+     "von": "S19~real-0.1",
+     "bis": 38.82,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1508,7 +1448,7 @@
   },
   {
    "id": "duese",
-   "von": "S21-0.1",
+   "von": "S20-0.1",
    "ort": {
     "name": "watschelbauch"
    },
@@ -1535,8 +1475,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "JET MODE!",
-     "von": "S21~jet-0.3",
-     "bis": 39.17,
+     "von": "S20~jet-0.3",
+     "bis": 40.71,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -1563,7 +1503,7 @@
   },
   {
    "id": "drei",
-   "von": "S22-0.1",
+   "von": "S21-0.1",
    "ort": {
     "name": "watschelstrasse",
     "blau": true,
@@ -1594,14 +1534,14 @@
     {
      "wer": "mia",
      "was": "faust_heben",
-     "von": "S22-0.1",
+     "von": "S21-0.1",
      "dauer": 1.0,
      "ausdruck": "jubel"
     },
     {
      "wer": "opa",
      "was": "panikarme",
-     "von": "S22-0.1",
+     "von": "S21-0.1",
      "dauer": 1.0,
      "ausdruck": "anime_augen_zu"
     }
@@ -1611,8 +1551,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "3...",
-     "von": "S22-0.1",
-     "bis": "S22~two-0.08",
+     "von": "S21-0.1",
+     "bis": "S21~two-0.08",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1621,8 +1561,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "2...",
-     "von": "S22~two-0.02",
-     "bis": "S22~one-0.08",
+     "von": "S21~two-0.02",
+     "bis": "S21~one-0.08",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1631,8 +1571,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "1...",
-     "von": "S22~one-0.02",
-     "bis": "S22~whoosh-0.12",
+     "von": "S21~one-0.02",
+     "bis": "S21~whoosh-0.12",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1659,7 +1599,7 @@
   },
   {
    "id": "whoosh",
-   "von": "S22~whoosh-0.08",
+   "von": "S21~whoosh-0.08",
    "ort": {
     "name": "watschelriff"
    },
@@ -1686,8 +1626,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "WHOOSH!!!",
-     "von": "S22~whoosh-0.02",
-     "bis": 40.62,
+     "von": "S21~whoosh-0.02",
+     "bis": 43.45,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -1695,8 +1635,8 @@
     {
      "typ": "oeffnen",
      "requisit": "wn",
-     "von": "S22~whoosh-0.05",
-     "dauer": 0.48,
+     "von": "S21~whoosh-0.05",
+     "dauer": 0.74,
      "weit": 0.72,
      "federn": false
     }
@@ -1722,7 +1662,7 @@
   },
   {
    "id": "kern",
-   "von": "S23-0.1",
+   "von": "S22-0.1",
    "ort": {
     "name": "watschelriff",
     "rosa": true
@@ -1747,7 +1687,7 @@
     {
      "typ": "bewegen",
      "requisit": "wf",
-     "von": "S23-0.1",
+     "von": "S22-0.1",
      "dauer": 1.8,
      "nach": [
       0.6,
@@ -1760,8 +1700,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "CLEAN AGAIN!",
-     "von": "S23~wet-0.1",
-     "bis": 43.27,
+     "von": "S22~wet-0.1",
+     "bis": 45.79,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff6ab0"
@@ -1788,7 +1728,7 @@
   },
   {
    "id": "raus",
-   "von": "S24-0.1",
+   "von": "S23-0.1",
    "ort": {
     "name": "watschelriff",
     "rosa": true
@@ -1815,8 +1755,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "PLOP!",
-     "von": "S24~flew-0.1",
-     "bis": 45.92,
+     "von": "S23~flew-0.1",
+     "bis": 47.85,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1824,7 +1764,7 @@
     {
      "typ": "oeffnen",
      "requisit": "wf",
-     "von": "S24~flew-0.4",
+     "von": "S23~flew-0.4",
      "dauer": 1.1,
      "weit": 0.74,
      "federn": false
@@ -1851,7 +1791,7 @@
   },
   {
    "id": "kuchen",
-   "von": "S25-0.1",
+   "von": "S24-0.1",
    "ort": {
     "name": "watschelstrasse"
    },
@@ -1859,7 +1799,7 @@
    "figuren": {
     "opa": {
      "pos": [
-      -1.35,
+      -1.15,
       0,
       2.6
      ],
@@ -1894,14 +1834,14 @@
     {
      "wer": "opa",
      "was": "winken",
-     "von": "S25-0.1",
+     "von": "S24-0.1",
      "dauer": 1.4,
      "ausdruck": "geruehrt"
     },
     {
      "wer": "nob",
      "was": "nicken",
-     "von": "S25~blueberry",
+     "von": "S24~blueberry",
      "dauer": 0.9,
      "ausdruck": "lecker"
     }
@@ -1911,8 +1851,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "SORRY PIE",
-     "von": "S25~sorry-0.05",
-     "bis": 47.97,
+     "von": "S24~sorry-0.05",
+     "bis": 50.09,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#b8a0ff"
@@ -1939,7 +1879,7 @@
   },
   {
    "id": "auch",
-   "von": "S26-0.1",
+   "von": "S25-0.1",
    "ort": {
     "name": "watschelriff",
     "rosa": true
@@ -1966,8 +1906,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "KNOCK KNOCK",
-     "von": "S26~knock-0.05",
-     "bis": 50.02,
+     "von": "S25~knock-0.05",
+     "bis": 52.2,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1994,7 +1934,7 @@
   },
   {
    "id": "blick",
-   "von": "S27-0.1",
+   "von": "S26-0.1",
    "ort": {
     "name": "watschelstrasse"
    },
@@ -2032,7 +1972,7 @@
     {
      "wer": "nob",
      "was": "schulterzucken",
-     "von": "S27~tiny",
+     "von": "S26~tiny",
      "dauer": 1.1,
      "ausdruck": "peinlich"
     }
@@ -2042,8 +1982,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "...HELLO?",
-     "von": "S27~tiny-0.1",
-     "bis": "S27~could-0.12",
+     "von": "S26~tiny-0.1",
+     "bis": "S26~could-0.12",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -2070,7 +2010,7 @@
   },
   {
    "id": "schluss",
-   "von": "S27~could-0.08",
+   "von": "S26~could-0.08",
    "ort": {
     "name": "watschelriff",
     "rosa": true
@@ -2097,8 +2037,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "WE JUST ATE!",
-     "von": "S27~keep-0.1",
-     "bis": "S27.ende+1.3",
+     "von": "S26~keep-0.1",
+     "bis": "S26.ende+1.3",
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -2107,8 +2047,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "HOW MANY TOWNS?!",
-     "von": "S27.ende+1.5",
-     "bis": "S27.ende+3.2",
+     "von": "S26.ende+1.5",
+     "bis": "S26.ende+3.2",
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -2132,7 +2072,7 @@
      }
     },
     {
-     "von": "S27.ende+1.4",
+     "von": "S26.ende+1.4",
      "kamera": {
       "pos": [
        0,

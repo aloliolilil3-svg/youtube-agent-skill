@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 232 · Requisit: 582 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 223 · Übergang: 5
+Stand: Ort: 236 · Requisit: 585 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 225 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4445,6 +4445,110 @@ Art: **innen** · Standardlicht: `kerzenhuette` · Aliase: `cabin_night` · Kame
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Hütte von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `natterbuehne`
+
+Große Theaterbühne: Holzboden, roter Vorhang mit goldenen Fransen, Lampenkette am Bühnenrand, Sterne im Hintergrund. Mitte frei.
+
+Art: **innen** · Standardlicht: `natternacht` · Aliase: `drama_stage` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `natterstrasse`
+
+Straße auf dem türkisen Schlangenrücken mit lila Flecken, heller Weg, bunte Häuser, hinten der riesige Hals mit rosa Federboa. Mitte frei.
+
+Art: **außen** · Standardlicht: `nattertag` · Aliase: `drama_snake_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `natterwiese`
+
+Goldene Prärie: heller Sand, Grasbüschel, hinten orange Tafelberge und Wolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `nattertag` · Aliase: `drama_prairie` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `natterzimmer`
+
+Wohnzimmer verkehrt herum: Boden = Zimmerdecke mit stehender Lampe, oben hängen Teppich, Tisch mit festgeklebter Suppe, Stühle, Sofa und Topfpflanze kopfüber, Tür und Bild stehen auf dem Kopf. Mitte frei (Lampe hinten links).
+
+Art: **innen** · Standardlicht: `nattertag` · Aliase: `ceiling_living_room` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10506,6 +10610,16 @@ Kleines Giebelhaus (2.4 m breit, 3.5 m hoch, Tür +Z, Fuß y 0) auf dem Knie. wa
 | `dach` | Farbe | `#d8433a` | Dach |
 | `licht` | Zahl (≥ 0, ≤ 1) | `0` | Fenster leuchten |
 
+### `natterkram`
+
+Kram für die Schauspiel-Schlange: note (Punktetafel am Stab, schrift, federt), plakat (Theaterplakat mit goldenem Rahmen, schrift mit \|), pokal (goldener Pokal: eine kleine goldene Schlange, aufgerollt; offen = sie plumpst mit Zunge raus auf den Rücken), publikum (acht kleine Habichte mit Popcorn in zwei Reihen, hüpfen und jubeln), nebel (Nebelmaschine, offen = Menge), scheinwerfer (großer Bühnenscheinwerfer), rosen (Rosen regnen), eier (drei Eier mit Schleife im Nest). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `drama_snake_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `note` \\| `plakat` \\| `pokal` \\| `publikum` \\| `nebel` \\| `scheinwerfer` \\| `rosen` \\| `eier` | `note` | was |
+| `schrift` | Text | `4\|OUT OF 10` | Text, Zeilen mit \| |
+
 ### `nichtswand`
 
 „The Blank“: eine riesige weiße Wand aus Nichts (40 × 26 m, Blick +Z), die alles dahinter verschluckt. Vorderkante aus zuckenden weißen Würfeln und schwebenden Pixeln mit violettem Rand. oeffnen = kommt um 6 m näher. hunger = zwei leere dunkle Augen und ein Maul in der Wand. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `the_blank`
@@ -11069,6 +11183,17 @@ Riesen-Giraffe (13 m hoch, Kopf bei +X, Füße y 0, Mitte des Leibs bei x 0) mit
 | `zunge` | Zahl (≥ 0, ≤ 1) | `0` | Zunge draußen |
 | `licht` | Zahl (≥ 0, ≤ 1) | `0` | Fenster leuchten |
 | `stadt` | true/false | `true` | Häuser |
+
+### `riesenhabicht`
+
+Riesiger Habicht als Theaterkritiker von vorn (Baskenmütze, runde Brille, blauer Schal), etwa 5.4 breit, 7.4 hoch (Kopf y 5.3). tut: steht \| redet \| gaehnt \| schreibt (mit Heft) \| klatscht \| weint \| lacht \| fliegt. heft = hält Notizheft und Bleistift. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `critic_hawk`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `gaehnt` \\| `schreibt` \\| `klatscht` \\| `weint` \\| `lacht` \\| `fliegt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `heft` | true/false | `false` | mit Notizheft |
 
 ### `riesenhai`
 
@@ -12675,6 +12800,17 @@ Graue Maus von vorn, 2.9 hoch (mit Häuschen auf dem Kopf 3.4), rot-weiße Ringe
 | `haus` | true/false | `false` | Häuschen auf dem Kopf |
 | `koffer` | true/false | `false` | Koffer |
 | `socken` | true/false | `true` | Ringelsocken |
+
+### `stadtnatter`
+
+Riesige Hakennasennatter mit Häusern auf dem Rücken, etwa 8 breit, 7 hoch (Kopf links der Mitte, y 5.3), türkis-lila, rosa Federboa, Wimpern. tut: steht \| redet \| zischt (Kobra-Schild, Zunge) \| zittert \| weint \| verbeugt \| stirbt (offen 0 = steht, 1 = liegt „tot“ auf dem Rücken, Häuser unten) \| tot (liegt tot; offen über .4 = ein Auge blinzelt) \| dreht (offen 0 = tot, .5 = richtig herum gedreht, 1 = wieder zurückgeplumpst). dreh = beim Sterben zwei Pirouetten. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `drama_snake_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `zischt` \\| `zittert` \\| `weint` \\| `verbeugt` \\| `stirbt` \\| `tot` \\| `dreht` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `dreh` | true/false | `false` | Pirouette beim Sterben |
 
 ### `stadtopossum`
 
@@ -18387,6 +18523,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `muscheltag` | Strahlender Strandtag: tiefes Himmelblau, warme Sonne. | – |
 | `nacht` | Nacht: dunkelblau, Mondlicht, Sterne, leuchtende Fenster und Laternen. | `night` |
 | `nachtfahrt` | Fluss unter der Erde: tiefes Blau, kühles Streiflicht, Gesichter gut lesbar, Gold leuchtet. | – |
+| `natternacht` | Theaterlicht: dunkler Saal, Bühne und Gesichter hell. | – |
+| `nattertag` | Warmer heller Prärietag. | – |
 | `neonabend` | Neon-Look: lila-pinker Abendhimmel, warmes Gold auf den Gesichtern, pinke und blaue Leuchtkanten (Arena, Turnier). | – |
 | `neonboss` | Neon-Look: dunkles Violett, rote und blaue Leuchtkanten (Endgegner, größter Kampf). | – |
 | `neongold` | Neon-Look: dunkler Saal, goldenes Licht, blaue Gegenkante (Sieg, Krone, Thron, Happy End). | – |

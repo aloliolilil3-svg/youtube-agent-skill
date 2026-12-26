@@ -298,3 +298,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Stadt schluckt in Sekunde 1 einen grünen Fisch (man sieht kurz: Auch der hat Häuser!). Seitdem klopft es im Keller, Opa sagt „die Rohre“. Neues Riff ist blau, wir sind pink, der Farbwechsel dauert Wochen, also malen sie ihn mit Blaubeermarmelade an. Der Fels nebenan öffnet ein Auge: „mmm, blueberry“.
 - Teil 2: Langsamste Verfolgung der Welt (hüpf, hüpf, Teepause), sie schluckt uns, es klopft wieder: In unserem Fisch sitzt die Stadt von Teil 1. Düsenstrahl, alle fliegen raus, Blaubeerkuchen. Schluss: Bei der anderen Stadt klopft es auch im Keller.
 - Eigener Look: runder pinker Klops mit warziger Haut, mürrischer Mund, gelb-lila Ringelstulpen, Wackelwurm; Nachbarin blau mit Lockenwicklern; kleine Stadt grün mit rot-weißen Stulpen.
+
+## Hakennasennatter (403)
+- Bei Gefahr macht sie den Hals flach wie eine Kobra und zischt; Bisse sind nur gespielt. Hilft das nicht, rollt sie sich auf den Rücken, lässt die Zunge heraushängen und stellt sich tot. Dreht man sie richtig herum, rollt sie sich wieder auf den Rücken ([National Park Service](https://home.nps.gov/caco/learn/nature/eastern-hog-nosed-snake.htm), [Missouri Dept. of Conservation](https://mdc.mo.gov/discover-nature/field-guide/eastern-hog-nosed-snake), [Florida Museum](https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-hog-nosed-snake/)).
+- Teil 1: Stadt „stirbt“ in Sekunde 1. Leben auf dem Kopf (Suppe festgeklebt), Zurückplumpsen, dann landet ein Riesen-Habicht: ein Theaterkritiker, „4 von 10“.
+- Teil 2: Sie übt, die ganze Stadt hilft (Nebel, Licht), 10 von 10, Saal voller Habichte. Vor Freude fällt sie um, eine Stunde lang, der Habicht dreht sie um: Sie plumpst zurück, alles nur gespielt. Schluss: Der goldene Pokal erschrickt und stellt sich auch tot, er war eine Schlange.
+- Anders als das Opossum (319): Dort fällt sie aus Angst um, hier ist es Theater mit Noten.
+- Eigener Look: türkis mit lila Flecken, rosa Federboa, lange Wimpern, Stupsnase; Habicht mit roter Baskenmütze und runder Brille.
