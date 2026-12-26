@@ -2,13 +2,71 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 165 · Requisit: 524 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 165 · Übergang: 5
+Stand: Ort: 167 · Requisit: 526 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 168 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
 ## Orte
 
 Im Drehbuch: `"ort": "name"` oder `"ort": {"name": "…", <Parameter>}`. Spots sind feste Plätze (Stehen, Sitzen, Liegen, Ablage) – mit Name statt Koordinaten ansprechen. Richtung in Grad: 0 = schaut nach +Z (zur Standard-Kamera), 90 = nach +X (Bild rechts), 180 = weg, 270/−90 = nach −X.
+
+### `aalstrasse`
+
+Straße auf dem Rücken des Zitteraals: glatte dunkelblaue Haut mit gelben Leuchtpunkten, gelber Weg (Mitte frei), Häuser, Straßenlampen, viele Kabel, oben bunte Sterne. strom an\|aus\|flackern; bebt = Häuser hüpfen.
+
+Art: **außen** · Standardlicht: `aaltag` · Aliase: `eel_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `strom` | `an` \\| `aus` \\| `flackern` | `an` | Strom |
+| `bebt` | true/false | `false` | Häuser hüpfen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `aalstube`
+
+Wohnzimmer der Riesenfamilie: Holzboden, Teppich, rote Wand, Fenster, Kalender (schrift, z. B. MARCH), Bilder; Mitte frei.
+
+Art: **innen** · Standardlicht: `aalstube` · Aliase: `eel_livingroom` · Kamera bleibt im Raum: x -9…9, y 0.1…9, z -4…24
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kalender` | true/false | `false` | Kalender an der Wand |
+| `schrift` | Text | `MARCH` | Kalenderblatt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `adlerkopf`
 
@@ -5607,6 +5665,17 @@ _keine_
 
 Im Drehbuch unter `"requisiten"` einer Szene: `{"id": "kuchen1", "typ": "kuchen", "spot": "tisch"}` (oder `"pos"`, oder `"an": "mia.hand_rechts"`), dazu die Parameter flach im selben Objekt. Allgemeine Felder: `id`, `typ`, `spot`, `pos`, `richtung`, `groesse` (Faktor), `an`, `von`, `bis`, `notiz`.
 
+### `aalkram`
+
+Kleinkram für die Zitteraal-Stadt: tuer (Haustür mit Funken am Griff, Schild; oeffnen = Riesenblitz), kuchen (oeffnen = Teig wird in einem Blitz zur Torte), bart (Hausdach mit qualmendem weißem Schnurrbart), plan (Schnittbild des Aals als Tafel: Herz und Magen vorn, Rest Batterie; oeffnen = Batterie leuchtet), fruehstueck (Teller; oeffnen = alles schwebt nach oben), lichter (Riesenknäuel bunter Lichter mit Stecker; oeffnen = geht an), schalter (großer Hebel; oeffnen = kippt), augen (viele Augenpaare im Dunkeln; oeffnen = gehen auf), babys (drei Baby-Aale mit Schnuller; handys = jedes hält ein Handy), handy (Riesenhandy mit 1 %), pool (Schaumbecken mit Ring), stecker (Steckerleiste mit vielen Steckern), pulli (Wollpullover reibt hin und her, Funken), gesicht (riesiger Block-Kinderkopf schaut herein), baum (Christbaum; oeffnen = Lichter an), aquarium (Becken mit kleinem Zitteraal und Stadt), preis (Schild; schrift). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `eel_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tuer` \\| `kuchen` \\| `bart` \\| `plan` \\| `fruehstueck` \\| `lichter` \\| `schalter` \\| `augen` \\| `babys` \\| `handy` \\| `pool` \\| `stecker` \\| `pulli` \\| `gesicht` \\| `baum` \\| `aquarium` \\| `preis` | `tuer` | was |
+| `handys` | true/false | `false` | babys halten Handys |
+| `schrift` | Text | `NO KISSING` | Aufschrift, \| = neue Zeile |
+
 ### `abendsonne`
 
 Große eckige Abendsonne (8 m, Mitte y 9, Blick +Z) mit Neonstreifen. oeffnen = sinkt um 9 m und wird rot. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `setting_sun`
@@ -10015,6 +10084,20 @@ Flacher Sportwagen (≈ 4.3 m) in glänzendem Gold mit rotem Rennstreifen, Hecks
 | `farbe` | Farbe | `#f2bf2a` | Lack (Gold) |
 | `streifen` | Farbe | `#e2412f` | Rennstreifen |
 | `felgen` | Farbe | `#ffe07a` | Felgen |
+
+### `stadtaal`
+
+Riesiger dunkelblauer Zitteraal mit gelbem Bauch (Blick +Z, etwa 7.5 hoch, Körper liegt in Schlangenlinien dahinter), Häuser auf Kopf und Rücken, orange Zipfelmütze auf der Schwanzspitze, Leuchtpunkte am Körper. strom: an\|aus\|wechsel (oeffnen schaltet aus)\|start (oeffnen schaltet an); blitz = Blitze um den Kopf; lampen = bunte Christbaumlichter am Körper; leer = ohne Häuser; seite; miene. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `eel_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `strom` | `an` \\| `aus` \\| `wechsel` \\| `start` | `an` | Strom |
+| `blitz` | true/false | `false` | Blitze um den Kopf |
+| `lampen` | true/false | `false` | bunte Lichter |
+| `leer` | true/false | `false` | ohne Häuser |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtangler`
 
@@ -15699,6 +15782,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 
 | Stimmung | Beschreibung | Aliase |
 |---|---|---|
+| `aaldunkel` | Stromausfall: dunkles Blau, Gesichter gut sichtbar. | – |
+| `aalstube` | Gemütliches Wohnzimmer am Abend. | – |
+| `aaltag` | Blaues Meer, helle warme Gesichter. | – |
 | `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
 | `adlerschatten` | Der Adler steht vor der Sonne: Himmel tief blau-lila, hartes Licht von hinten. | – |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
