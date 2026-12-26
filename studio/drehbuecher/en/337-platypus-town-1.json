@@ -1,0 +1,1830 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Never Turn On a Lamp Here 🦆 Part 1",
+ "geschichte": "en/337-platypus-town-1",
+ "zufall": 3371,
+ "figuren": {
+  "tom": {
+   "name": "Tom",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "topfschnitt",
+   "haarfarbe": "#2a1a10",
+   "oberteil": "#ffd23a",
+   "hose": "#3a6af0",
+   "schuhe": "#ff5a5a",
+   "motiv": "dino",
+   "motivfarbe": "#2fa05a"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#36b8a0",
+   "hose": "#6a4a3a",
+   "extras": [
+    "brille",
+    "krawatte"
+   ],
+   "extra_farbe": "#ff6a4a",
+   "schuhe": "#ffffff"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dauerwelle",
+   "haarfarbe": "#c8a8f0",
+   "oberteil": "#8a5af0",
+   "unterteil": "rock",
+   "hose": "#ffb0d0",
+   "extras": [
+    "schal"
+   ],
+   "extra_farbe": "#ffe03a",
+   "schuhe": "#ff8a3a"
+  },
+  "mia": {
+   "name": "Girl",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1c1210",
+   "oberteil": "#ff7ab8",
+   "hose": "#ffffff",
+   "schuhe": "#8a5af0",
+   "motiv": "herz",
+   "motivfarbe": "#ffffff"
+  },
+  "ben": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "afro",
+   "haarfarbe": "#1c1210",
+   "oberteil": "#ff7a3a",
+   "hose": "#3a4a8a",
+   "schuhe": "#ffd23a",
+   "motiv": "blitz",
+   "motivfarbe": "#fff0a0"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.72,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0.72,
+      0,
+      2.6
+     ],
+     "offen": 1,
+     "art": "lampe",
+     "groesse": 0.82
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "panikarme",
+     "von": 0.02,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOOO!",
+     "von": 0.06,
+     "bis": 0.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 0.74,
+   "ort": {
+    "name": "schnabelfluss"
+   },
+   "licht": "schnabelwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschnabel",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "seite": 62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LIGHT = LUNCH",
+     "von": "S01~that",
+     "bis": 1.76,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": 0.8,
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.5,
+       12.4
+      ],
+      "blick": [
+       0.4,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "mia": {
+     "pos": [
+      0.62,
+      0,
+      2.9
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "zappeln",
+     "von": "S02-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S02~eat-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHOMP!",
+     "von": "S02~eat-0.1",
+     "bis": 3.26,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leben",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schnabelfluss",
+    "ufer": true
+   },
+   "licht": "schnabeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschnabel",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 42,
+     "haltung": "steht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOME",
+     "von": "S03~live-0.1",
+     "bis": 5.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       3.2,
+       15.8
+      ],
+      "blick": [
+       0.8,
+       2.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zu",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schnabelfluss",
+    "garnelen": true
+   },
+   "licht": "schnabelwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschnabel",
+     "pos": [
+      -0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 50,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EYES CLOSED",
+     "von": "S04~eyes-0.15",
+     "bis": 7.84,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       3.5,
+       13.0
+      ],
+      "blick": [
+       0.5,
+       2.7,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "schnabelfluss"
+   },
+   "licht": "schnabelwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschnabel",
+     "pos": [
+      -1.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 66,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05-0.02",
+     "bis": 9.18,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       3.7,
+       9.6
+      ],
+      "blick": [
+       0.3,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strom",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "schnabelfluss",
+    "garnelen": true
+   },
+   "licht": "schnabelwasser",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschnabel",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 40,
+     "sucht": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BZZZ...",
+     "von": "S06~dinner-0.1",
+     "bis": "S06~electricity-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOUND YOU",
+     "von": "S06~electricity-0.05",
+     "bis": 11.53,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S06~electricity-0.1",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       3.3,
+       14.4
+      ],
+      "blick": [
+       0.6,
+       2.5,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "handy",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.75,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0.6,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "handy",
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S07~charge-0.2",
+     "dauer": 0.9,
+     "ausdruck": "grinsen"
+    },
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S07~shrimp-0.15",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1% ...",
+     "von": "S07~charge-0.15",
+     "bis": "S07~shrimp-0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHRIMP!",
+     "von": "S07~shrimp-0.15",
+     "bis": 14.38,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S07~charge-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verbot",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "schnabelstrasse"
+   },
+   "licht": "schnabeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "verbot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOWN RULES",
+     "von": "S08~lights-0.2",
+     "bis": 17.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       10.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kerze",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -1.0,
+      0,
+      2.3
+     ],
+     "ausdruck": "vertraeumt",
+     "richtung": 30
+    },
+    "mia": {
+     "pos": [
+      1.0,
+      0,
+      2.3
+     ],
+     "ausdruck": "vertraeumt",
+     "richtung": -30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      2.9
+     ],
+     "offen": 0,
+     "art": "kerze",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOVIE NIGHT",
+     "von": "S09~watch-0.15",
+     "bis": 19.43,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "den_traenen_nah",
+     "richtung": 0
+    },
+    "ben": {
+     "pos": [
+      0.68,
+      0,
+      2.7
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "weinen",
+     "von": "S10~really-0.4",
+     "dauer": 1.6,
+     "ausdruck": "den_traenen_nah"
+    },
+    {
+     "wer": "ben",
+     "was": "nicken",
+     "von": "S10~really-0.2",
+     "dauer": 1.3,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO GOOD",
+     "von": "S10~really-0.1",
+     "bis": 22.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnabel",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "schnabelfluss",
+    "ufer": true
+   },
+   "licht": "schnabeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "schnabelteil"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DUCK",
+     "von": "S11~duck-0.35",
+     "bis": 24.11,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwanz",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "schnabelfluss",
+    "ufer": true
+   },
+   "licht": "schnabeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "schwanz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEAVER",
+     "von": "S12~beaver-0.3",
+     "bis": 26.3,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuesse",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "schnabelfluss",
+    "ufer": true
+   },
+   "licht": "schnabeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "fuesse"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OTTER",
+     "von": "S13~otter-0.3",
+     "bis": 28.99,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schnabelstrasse"
+   },
+   "licht": "schnabeltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    },
+    "oma": {
+     "pos": [
+      0.62,
+      0,
+      2.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "schulterzucken",
+     "von": "S14-0.05",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "oma",
+     "was": "schulterzucken",
+     "von": "S14+0.1",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "???",
+     "von": "S14~why-0.1",
+     "bis": 30.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "schnabelfluss",
+    "ufer": true
+   },
+   "licht": "schnabeltag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtschnabel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 58,
+     "haltung": "steht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUSPICIOUS",
+     "von": "S15~never-0.1",
+     "bis": 32.01,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.7,
+       3.0,
+       12.6
+      ],
+      "blick": [
+       0.7,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dose",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "schnabelstrasse"
+   },
+   "licht": "schnabeltag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0.72,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "dose",
+     "groesse": 0.62
+    },
+    {
+     "id": "gb",
+     "typ": "schnabelkram",
+     "pos": [
+      -0.74,
+      1.47,
+      3.4699999999999998
+     ],
+     "offen": 0,
+     "art": "gebiss",
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRUNCH!",
+     "von": "S16~teeth-0.25",
+     "bis": 34.53,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "schnabelstrasse"
+   },
+   "licht": "schnabeltag",
+   "figuren": {
+    "tom": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "kopf_kratzen",
+     "von": "S17~asked-0.3",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMM.",
+     "von": "S17~asked-0.1",
+     "bis": 36.94,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "schnabelstube"
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.05,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0.55,
+      0,
+      0.2
+     ],
+     "offen": 0,
+     "art": "bett",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S18~blanket-0.3",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ELECTRIC?!",
+     "von": "S18~electric-0.1",
+     "bis": 39.06,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S18~blanket-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "minuten",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schnabelstube"
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.95,
+      0.55
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "bett"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S19~only-0.1",
+     "dauer": 1.2,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "5 MINUTES",
+     "von": "S19~five-0.15",
+     "bis": 41.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vier",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "schnabelstube"
+   },
+   "licht": "schnabelnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "uhr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO LATE",
+     "von": "S20~four-0.1",
+     "bis": 44.01,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.2,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drueber",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "schnabelstube"
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0.95,
+      0.75
+     ],
+     "ausdruck": "schock",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "bett"
+    },
+    {
+     "id": "sn",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0.5,
+      0.2
+     ],
+     "offen": 0,
+     "art": "schnabel"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S21~stopped",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP",
+     "von": "S21~bed-0.2",
+     "bis": 46.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sn",
+     "von": "S21~stopped-0.2",
+     "dauer": 0.9,
+     "weit": 0.9,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       12.8
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klopf",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -1.15,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0.45,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "tuer",
+     "groesse": 0.92
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "angstsprung",
+     "von": "S22~knocked-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "KNOCK KNOCK",
+     "von": "S22~knocked-0.1",
+     "bis": 48.94,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       10.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ente",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "schnabelkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "tuer"
+    },
+    {
+     "id": "ente",
+     "typ": "schnabelgast",
+     "pos": [
+      0,
+      0.14,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "ente",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A DUCK?",
+     "von": "S23~duck-0.1",
+     "bis": 50.14,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S23-0.05",
+     "dauer": 0.45,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohne",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true,
+    "leer": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ente",
+     "typ": "schnabelgast",
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "offen": 0,
+     "art": "ente"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO BEAK!!!",
+     "von": "S24~no-0.05",
+     "bis": "S24.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       6.2
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S24.ende+0.7",
+   "ort": {
+    "name": "schnabelstrasse",
+    "nacht": true
+   },
+   "licht": "schnabelnacht",
+   "figuren": {
+    "tom": {
+     "pos": [
+      -0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    },
+    "oma": {
+     "pos": [
+      0.0,
+      0,
+      2.5
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "mia": {
+     "pos": [
+      0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tom",
+     "was": "angstsprung",
+     "von": "S24.ende+0.75",
+     "dauer": 0.8,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S24.ende+0.9",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S24.ende+0.8",
+     "bis": "S24.ende+1.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S24.ende+1.9",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

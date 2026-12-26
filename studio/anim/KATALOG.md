@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 150 · Requisit: 513 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 150 · Übergang: 5
+Stand: Ort: 153 · Requisit: 516 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 153 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3620,6 +3620,90 @@ Art: **außen** · Standardlicht: `schlangenbauchlicht` · Aliase: `inside_the_s
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Tunnel mit Rippen |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schnabelfluss`
+
+Unter Wasser im Fluss: Kiesboden y 0, runde Steine, hohe wehende Wasserpflanzen links und rechts, Lichtstrahlen, Blasen; garnelen = kleine rote Garnelen huschen vorbei. ufer = stattdessen Wiese am Ufer mit Bäumen und Fluss dahinter (für das Treffen der Tiere, Licht schnabeltag).
+
+Art: **außen** · Standardlicht: `schnabelwasser` · Aliase: `river_underwater` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `garnelen` | true/false | `false` | Garnelen |
+| `ufer` | true/false | `false` | Wiese am Ufer |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Fluss von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schnabelstrasse`
+
+Straße auf dem Rücken des Schnabeltiers: braunes Fell mit Büscheln, heller Weg in der Mitte (frei), Häuser links/rechts, dahinter Fluss und Bäume. nacht = Sterne, warmes Kerzenlicht in den Fenstern (Licht schnabelnacht); leer = nur vordere Häuser.
+
+Art: **außen** · Standardlicht: `schnabeltag` · Aliase: `platypus_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Nacht mit Kerzen |
+| `leer` | true/false | `false` | nur vordere Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schnabelstube`
+
+Zimmer ohne Dach bei Nacht (Boden y 0, Rückwand z −3.2, Wände x ±4.2, Höhe 4.2): Holzboden, blaue Tapete mit geraden Streifen, Fenster mit Mond, Sterne oben; Mitte frei.
+
+Art: **innen** · Standardlicht: `schnabelnacht` · Aliase: `platypus_bedroom` · Kamera bleibt im Raum: x -6…6, y 0.1…9, z -3…16
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,2]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Zimmer von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -9077,6 +9161,27 @@ Schmetterlingsnetz am langen Stiel. · Größe ≈ 1.4 m · Halten: mit einer Ha
 | `farbe` | Farbe | `#ffffff` | Netz |
 | `stiel` | Farbe | `#b9834f` |  |
 
+### `schnabelgast`
+
+Gast (2.7 m hoch, Blick +Z), der sein Teil zurückwill: ente (weiß, blauer Matrosenhut; teil = Schnabel), biber (braun, grüne Latzhose, große Zähne; teil = Schwanz, sonst Pflaster am Po), otter (schmal, Schnurrhaare; teil = Schwimmfüße, sonst rosa Hasen-Pantoffeln). miene boese\|froh\|weich; oeffnen = schimpft mit den Armen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `part_owner`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `ente` \\| `biber` \\| `otter` | `ente` | wer |
+| `teil` | true/false | `false` | hat sein Teil |
+| `miene` | `boese` \\| `froh` \\| `weich` | `boese` | Gesicht |
+
+### `schnabelkram`
+
+Kleinkram für die Schnabeltier-Stadt: lampe (Stehlampe 2.6 m, oeffnen = geht an), handy (Riesenhandy 2.4 m am Kabel mit Batterie; oeffnen = lädt), verbot (Tafel: Lampe, Toaster, Fernseher durchgestrichen), kerze (Kerze auf Hocker), dose (Konservendosen mit Biss-Spuren), bett (Bett mit elektrischer Heizdecke, Kabel; oeffnen = glüht), schnabel (Riesenschnabel von oben über y 3; oeffnen = senkt sich 2 m), uhr (Wecker mit Aufschrift schrift), tuer (Haustür im Rahmen; oeffnen = geht auf), zettel (Mietvertrag), rechnung (Rechnung mit Betrag schrift), gebiss (große Biberzähne 0.5 m breit, vor den Mund setzen), teile (Schnabel, Schwanz und Füße auf einem Haufen), fuesse\|schwanz\|schnabelteil (einzelnes Teil auf Podest), schatten (große Schnabelspur auf dem Boden). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `platypus_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `lampe` \\| `handy` \\| `verbot` \\| `kerze` \\| `dose` \\| `bett` \\| `schnabel` \\| `uhr` \\| `tuer` \\| `zettel` \\| `rechnung` \\| `gebiss` \\| `teile` \\| `fuesse` \\| `schwanz` \\| `schnabelteil` | `lampe` | was |
+| `schrift` | Text | `4:00` | Aufschrift |
+
 ### `schneckenkram`
 
 Kleinkram der Schneckenstadt. art gurt = orangefarbener Haltegurt mit Schnalle quer vor drei stehenden Leuten (3.4 breit, Höhe y 0.85, an zwei Pfosten; davor stellen, z +0.35). art suppe = großer Suppentopf (1.1 breit) mit Deckel und Klammern, Deckel klappert; offen = Deckel fliegt hoch, Suppe spritzt. art tuer = Schleimtür von innen, 3 m hoch, durchscheinend, tropft; offen = bemalt sich von unten nach oben rosa mit Blumen. art medaille = Goldmedaille mit rotem Band (0.8 breit). art salat = Salatkopf (1.6 breit). art tomate = angebissene Riesentomate (1.6 breit). art ringkissen = Kissen mit zwei Ringen. art laufblume = Gänseblümchen auf zwei Beinen mit Turnschuhen (2.6 hoch); offen 0..1 = rennt von links (x -4) nach rechts (x 4) vorbei. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `snail_stuff`
@@ -9764,6 +9869,22 @@ Altes Stadtschild aus Holz auf zwei Pfosten: „OUR TOWN“ und groß „100 YEA
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Zahl leuchtet |
+
+### `stadtschnabel`
+
+Riesiges Schnabeltier (Länge 8, Blick nach rechts +X, Mitte y 1.75 stehend, 2.7 schwimmend) mit Stadt auf dem Rücken, Augen beim Schwimmen zu, gelbe Schwimmflügel an den Vorderbeinen. haltung schwimmt\|steht; seite = Drehung in Grad (35 = halb zur Kamera, 90 = nach vorn); sucht = Kopf pendelt; oeffnen = Schnabel auf; schnabel/schwanz/fuesse = false nimmt das Teil weg (ohne Schnabel: großer Hamster mit Ohren und Backen); leer = ohne Stadt; miene zu\|froh\|traurig\|schock. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `platypus_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `haltung` | `schwimmt` \\| `steht` | `schwimmt` | Haltung |
+| `sucht` | true/false | `false` | Kopf pendelt |
+| `schnabel` | true/false | `true` | Schnabel |
+| `schwanz` | true/false | `true` | Schwanz |
+| `fuesse` | true/false | `true` | Füße |
+| `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `zu` \\| `froh` \\| `traurig` \\| `schock` | `zu` | Gesicht |
 
 ### `stadtschnecke`
 
@@ -15196,6 +15317,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
 | `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
 | `schlangenbauchlicht` | Im Bauch der Schlange: warmes Magenta mit goldenem Laternenlicht. | – |
+| `schnabelnacht` | Ganz dunkle Stadt, nur Kerzen; Figuren gut zu sehen. | – |
+| `schnabeltag` | Heller Vormittag am Fluss, frisches Grün, Gesichter hell. | – |
+| `schnabelwasser` | Grünes Flusswasser mit Sonnenstrahlen. | – |
 | `schneckennacht` | Garten bei Mondlicht: tiefes Blau, trotzdem gut lesbar. | – |
 | `schneckentag` | Garten am Morgen: klares Blau, warme Sonne. | – |
 | `schneeabend` | Es schneit: weiches Blau-Rosa, ruhig. | – |
