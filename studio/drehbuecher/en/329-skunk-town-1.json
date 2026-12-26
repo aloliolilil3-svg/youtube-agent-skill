@@ -174,7 +174,7 @@
      "stil": "label",
      "text": "HEEELP!",
      "von": "S01~head-0.1",
-     "bis": 2.67,
+     "bis": 2.49,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -242,7 +242,7 @@
      "stil": "label",
      "text": "THE GOOD PART",
      "von": "S02~good-0.2",
-     "bis": 4.72,
+     "bis": 4.21,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -254,7 +254,7 @@
       "pos": [
        0.05,
        2.2,
-       8.8
+       10.2
       ],
       "blick": [
        0,
@@ -294,7 +294,7 @@
      "stil": "label",
      "text": "A SKUNK!",
      "von": "S03~skunk-0.15",
-     "bis": 6.47,
+     "bis": 6.04,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -347,7 +347,7 @@
      "stil": "label",
      "text": "HANDSTAND!",
      "von": "S04~handstand-0.15",
-     "bis": 9.12,
+     "bis": 8.4,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -412,7 +412,7 @@
      "stil": "label",
      "text": "GO AWAY!!!",
      "von": "S05~go-0.08",
-     "bis": 10.57,
+     "bis": 10.6,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -460,12 +460,13 @@
      "id": "gk",
      "typ": "stinkkram",
      "pos": [
-      0.55,
+      0.6,
       0,
-      2.8
+      2.6
      ],
      "offen": 0,
-     "art": "leim"
+     "art": "leim",
+     "groesse": 0.75
     }
    ],
    "aktionen": [
@@ -483,7 +484,7 @@
      "stil": "label",
      "text": "GLUE EVERYTHING",
      "von": "S06~glued-0.15",
-     "bis": 12.92,
+     "bis": 12.68,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ffa94a"
@@ -495,7 +496,7 @@
       "pos": [
        0.05,
        1.9,
-       9.4
+       10.6
       ],
       "blick": [
        0,
@@ -536,7 +537,7 @@
      "stil": "label",
      "text": "BEDS",
      "von": "S07-0.05",
-     "bis": 13.77,
+     "bis": 13.85,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -548,7 +549,7 @@
       "pos": [
        0,
        2.5,
-       8.8
+       10.6
       ],
       "blick": [
        0,
@@ -589,7 +590,7 @@
      "stil": "label",
      "text": "SOUP",
      "von": "S08-0.05",
-     "bis": 14.62,
+     "bis": 14.78,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -648,7 +649,7 @@
      "stil": "label",
      "text": "GRANDPA",
      "von": "S09-0.05",
-     "bis": 15.17,
+     "bis": 15.73,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -701,7 +702,7 @@
      "stil": "label",
      "text": "PSSSHHHT!",
      "von": "S10~sprays-0.2",
-     "bis": 18.12,
+     "bis": 19.42,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -756,7 +757,8 @@
       2.0
      ],
      "offen": 0,
-     "art": "blumen"
+     "art": "blumen",
+     "groesse": 0.8
     }
    ],
    "effekte": [
@@ -765,7 +767,7 @@
      "stil": "label",
      "text": "1 MILE AWAY",
      "von": "S11~mile-0.2",
-     "bis": 20.47,
+     "bis": 22.17,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -775,7 +777,7 @@
      "requisit": "bl",
      "von": "S11~smell-0.1",
      "dauer": 0.9,
-     "weit": 1,
+     "weit": 0.8,
      "federn": false
     }
    ],
@@ -785,7 +787,7 @@
       "pos": [
        0,
        2.3,
-       9.0
+       10.6
       ],
       "blick": [
        0,
@@ -841,7 +843,7 @@
      "stil": "label",
      "text": "SMELL WHAT?",
      "von": "S12~years-0.3",
-     "bis": 22.52,
+     "bis": 24.19,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -853,7 +855,7 @@
       "pos": [
        0.05,
        2.2,
-       8.8
+       10.0
       ],
       "blick": [
        0,
@@ -905,7 +907,7 @@
      "stil": "label",
      "text": "LIKE FLOWERS",
      "von": "S13~flowers-0.2",
-     "bis": 24.57,
+     "bis": 26.03,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff9ac8"
@@ -914,7 +916,7 @@
      "typ": "oeffnen",
      "requisit": "gk",
      "von": "S13~flowers-0.1",
-     "dauer": 0.53,
+     "dauer": 0.9,
      "weit": 1,
      "federn": false
     }
@@ -981,7 +983,7 @@
      "stil": "label",
      "text": "0 VISITORS",
      "von": "S14~nobody-0.1",
-     "bis": 26.32,
+     "bis": 28.71,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1033,7 +1035,7 @@
      "stil": "label",
      "text": "NO MAIL",
      "von": "S15-0.05",
-     "bis": 27.17,
+     "bis": 29.89,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce3e8"
@@ -1092,7 +1094,7 @@
      "stil": "label",
      "text": "EWWW!",
      "von": "S16-0.05",
-     "bis": 28.02,
+     "bis": 31.09,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#7ce38b"
@@ -1157,7 +1159,7 @@
      "stil": "label",
      "text": "NOPE.",
      "von": "S17~around-0.2",
-     "bis": 29.77,
+     "bis": 33.14,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1166,7 +1168,7 @@
      "typ": "oeffnen",
      "requisit": "wo",
      "von": "S17~clouds-0.05",
-     "dauer": 1.08,
+     "dauer": 1.4,
      "weit": 1,
      "federn": false
     }
@@ -1236,7 +1238,7 @@
      "stil": "label",
      "text": "KNOCK KNOCK",
      "von": "S18~knocked-0.2",
-     "bis": 31.52,
+     "bis": 35.14,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1284,12 +1286,13 @@
      "id": "gk",
      "typ": "stinkkram",
      "pos": [
-      0.55,
+      0.6,
       0,
-      2.8
+      2.6
      ],
      "offen": 0,
-     "art": "kuchen"
+     "art": "kuchen",
+     "groesse": 0.8
     }
    ],
    "aktionen": [
@@ -1307,7 +1310,7 @@
      "stil": "label",
      "text": "A VISITOR!!!",
      "von": "S19~baked-0.2",
-     "bis": 32.97,
+     "bis": 36.84,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff9ac8"
@@ -1319,7 +1322,7 @@
       "pos": [
        0.05,
        2.2,
-       9.6
+       10.4
       ],
       "blick": [
        0,
@@ -1369,7 +1372,7 @@
      "stil": "label",
      "text": "HELLO?",
      "von": "S20~door-0.1",
-     "bis": 34.42,
+     "bis": 38.29,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1389,7 +1392,7 @@
       "pos": [
        0,
        2.3,
-       10.4
+       11.2
       ],
       "blick": [
        0,
@@ -1435,7 +1438,7 @@
      "stil": "label",
      "text": "A GIANT OWL!",
      "von": "S21~owl-0.15",
-     "bis": 36.17,
+     "bis": 39.87,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
@@ -1487,7 +1490,7 @@
      "stil": "label",
      "text": "GO AWAY!!!",
      "von": "S22~handstand-0.2",
-     "bis": 37.92,
+     "bis": 42.07,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1561,7 +1564,7 @@
      "stil": "label",
      "text": "CLOSER...",
      "von": "S23~closer-0.2",
-     "bis": 39.07,
+     "bis": 43.41,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1619,7 +1622,7 @@
      "stil": "label",
      "text": "PSSSHHHHT!!!",
      "von": "S24~sprayed-0.1",
-     "bis": 40.22,
+     "bis": 44.78,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#7ce38b"
@@ -1696,7 +1699,7 @@
      "stil": "label",
      "text": "EVERYTHING!",
      "von": "S25-0.05",
-     "bis": 40.77,
+     "bis": 45.9,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1740,19 +1743,20 @@
      ],
      "offen": 0,
      "farbe": "braun",
-     "miene": "froh"
+     "miene": "froh",
+     "starr": true
     },
     {
      "id": "d1",
      "typ": "stinkkram",
      "pos": [
       0,
-      0,
+      -0.6,
       3.0
      ],
      "offen": 0,
      "art": "dampf",
-     "groesse": 1.3
+     "groesse": 0.9
     }
    ],
    "effekte": [
@@ -1761,7 +1765,7 @@
      "stil": "label",
      "text": "...",
      "von": "S26~not-0.1",
-     "bis": 42.52,
+     "bis": 47.59,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffffff"
@@ -1836,7 +1840,7 @@
      "stil": "label",
      "text": "CAN'T SMELL US",
      "von": "S27~hardly-0.2",
-     "bis": 45.17,
+     "bis": 50.32,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -1848,7 +1852,7 @@
       "pos": [
        0.05,
        2.2,
-       8.8
+       10.2
       ],
       "blick": [
        0,
@@ -1880,7 +1884,8 @@
      ],
      "offen": 0,
      "farbe": "braun",
-     "miene": "froh"
+     "miene": "froh",
+     "starr": true
     }
    ],
    "effekte": [

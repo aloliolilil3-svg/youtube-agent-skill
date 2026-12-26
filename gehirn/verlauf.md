@@ -269,3 +269,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-26 00:37 UTC: Film 325-owl-town-2 geschickt.
 - 2026-12-26 00:38 UTC: Film 328-every-bite-flips-gravity geschickt.
 - 2026-12-26 00:48 UTC: Film 327-armadillo-town-1 geschickt.
+- 2026-12-26 01:03 UTC: Film 327-armadillo-town-2 geschickt.
+- 2026-12-26 01:04 UTC: Film 330-every-bite-fills-the-circle geschickt.
