@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12., 08:55 UTC:** bis 369 Schleimaal geschickt (beide Teile). 371 Pistolengarnele rechnet. 373 Bärtierchen: Stimmen werden gesprochen, Bausteine und Drehbücher fertig. Nächstes Tier: 375.
+**Stand 26.12., 09:20 UTC:** bis 371 Pistolengarnele geschickt (beide Teile). 373 Bärtierchen rechnet (beide Teile). 375 Laubenvogel: Stimmen werden gesprochen. Nächstes Tier: 377.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -214,3 +214,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Planet schrumpft zur Rosine, zwei Millionen Leute in einem Haus, Opa seit Dienstag im einzigen Bad. Statt Regen kommt eine Riesenhand: „I was missing one raisin.“
 - Teil 2: Ofen, Gefrierfach, Weltraum – er schnarcht. Nach neun Jahren gießt die Astronautin Milch über den Muffin: Er bekommt Beine, und keine der neun Rosinen war eine Rosine. Sie nimmt lieber einen Keks – die Schokostücke schauen zurück.
 - Eigener Look: fliederfarben, acht verschiedene Socken, rosa Rundmund. Als Rosine dunkelrot mit Schlafblase.
+
+## Laubenvogel (375)
+- Männchen des Seidenlaubenvogels sind glänzend blau, bauen eine Laube aus Zweigen und schmücken sie mit blauen Dingen, zum Beispiel Flaschendeckeln und Wäscheklammern; vieles klauen sie aus den Lauben der Nachbarn ([Nature.org](https://blog.nature.org/2021/01/04/bowerbirds-meet-the-bird-worlds-kleptomaniac-love-architects/), [Scientific American](https://www.scientificamerican.com/blog/not-bad-science/what-makes-bowerbirds-such-good-artists/)).
+- Teil 1: Der Planet klaut den Himmel, Eimer, das Polizeiauto und Mamas Sessel mit Mama darin. Die Stadt streicht alles gelb – dann isst Opa einen Heidelbeerkuchen und wird blau. Langsam dreht sich der Planet um.
+- Teil 2: Opa steht in der Sammlung und wird elfmal hin und her geklaut. Die Dame schaut alles an – und nimmt den Vogel selbst mit, denn der ist ja auch blau. „Do you have this in red?“
+- Eigener Look: blau mit orangem Halstuch und grünen Gummistiefeln, Nachbar violett mit rosa Ringelmütze, Dame olivgrün mit rosa Brille.
