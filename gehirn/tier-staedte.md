@@ -199,3 +199,11 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Zwei Planeten verliebt im Knoten; der Hai kommt zurück, weil der Schleim seine Haare schön macht, und hält die Hochzeit. Opa bückt sich nur nach seinem Schnürsenkel – der war der Knoten. Alles rutscht auseinander, und ich stehe auf dem falschen Planeten. Dort verkauft der andere Opa auch Suppe.
 - Versteckter Hinweis: In Teil 1 hängt beim festsitzenden Knoten schon Opas rote Schnürsenkel-Schleife im Bild.
 - Eigener Look: rosa mit gelber Duschhaube und Bartfäden; Dame mintgrün mit pinker Schleife und Perlenkette; Hai dunkelblau mit Schleim-Tolle (nicht wie Bruce).
+
+## Pistolengarnele (371)
+- Schnappt mit einer riesigen Schere so schnell zu, dass eine Blase entsteht; wenn sie zusammenfällt, knallt es sehr laut und die Blase wird für einen winzigen Moment fast so heiß wie die Oberfläche der Sonne ([WHOI](https://www.whoi.edu/oceanus/feature/snap-chat-eavesdropping-on-snapping-shrimp-communication/), [Wikipedia](https://en.wikipedia.org/wiki/Tiger_pistol_shrimp)).
+- Manche Arten sehen schlecht und wohnen mit einer Grundel zusammen: Die Garnele gräbt, der Fisch hält Wache; sie lässt einen Fühler an ihm, bei Gefahr zuckt er mit dem Schwanz und beide verschwinden ([University of Texas](https://utmsi.utexas.edu/science-and-the-sea/radio-program/cooperation/), [AAAS](https://www.aaas.org/news/weird-wonderful-creatures-randalls-pistol-shrimp)).
+- Teil 1: Klatschen mit einer Hand – alle Fenster weg, dafür Toast für die ganze Stadt. Der Wachfisch warnt elfmal vor demselben Blatt, Opa schenkt ihm seine Brille. Jetzt sieht er unseren Planeten richtig – und packt den Koffer.
+- Teil 2: Neun Jahre lang hielt er uns für ein Sofa. Papa springt im Fischkostüm ein und wackelt, weil es juckt. Der Fisch kommt zurück, er vermisst sein Sofa. Dann bekommt auch der Planet eine Brille, dreht sich um und sieht uns zum ersten Mal: „Who are all these people?“ – und hebt die Schere.
+- Versteckter Hinweis: In Teil 1 steht im Meer schon ein Kissen-Muster wie der Planet: Der Handschuh ist im Sofa-Bild das Kissen.
+- Eigener Look: himbeerrot mit cremefarbenen Ringeln, türkiser Ofenhandschuh mit Punkten; Fisch gelb mit blauen Streifen und roter Portiersmütze. Nicht wie Jacques aus Findet Nemo.
