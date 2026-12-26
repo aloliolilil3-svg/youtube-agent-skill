@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 422 (Ball, Klebe-Ball) und 415 (Ohnmachtsziege, beide Teile) geschickt und im Ordner. Nächstes Tier: 417 (Boxerkrabbe, Anemonen als Pompons).
+**Stand 26.12.:** bis 424 (Ball, 10-mal schwerer) und 417 (Boxerkrabbe, beide Teile) geschickt und im Ordner. Nächstes Tier: 419 (Erdmännchen, Skorpion-Schule).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -343,3 +343,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Stadt kippt ständig um (Stühle geklebt, Suppe mit Gurt, Opa schläft an der Wand). Die Ziege fällt auf den Wolf, er gibt auf, eine Glocke läutet: Sie steht im Boxring.
 - Teil 2: Sie gewinnt jeden Kampf durch Umfallen, immer nach einem „Pop“. Im Finale gegen den Schmetterling bleibt sie stehen, dann „Pop“. Schluss: Opa stand immer mit Luftballon und Nadel dahinter. Sein letzter Ballon platzt, und Opa kippt selbst stocksteif um.
 - Eigener Look: weiß-braune Ziege mit gelben Augen, roten Boxhandschuhen und Goldgürtel; Boxring im Neonlicht. Keine bekannte Ziegenfigur.
+
+## Boxerkrabbe / Pompon-Krabbe (417)
+- Trägt in jeder Schere eine lebende Seeanemone, die brennt. Fehlt eine, reißt sie die andere in zwei Hälften, und beide wachsen nach (Klone). Krabben klauen sich auch gegenseitig Anemonen ([Popular Science](https://www.popsci.com/boxer-crabs-thieving-cloning-anemones/), [Live Science](https://www.livescience.com/57698-pom-pom-crab-clones-sea-anemones.html), [NPR](https://www.npr.org/sections/thetwo-way/2017/02/08/514132920/crab-teases-anemone-anemone-splits-in-two-crab-and-anemone-live-on)).
+- Teil 1: Die Krabbe jubelt mit lebenden Pompons (links Bonbonladen, rechts Schule). Eine Diebin klaut den Bonbonladen; die Krabbe teilt den Rest: jetzt zwei Schulen, zwei Mathelehrer, doppelt Hausaufgaben.
+- Teil 2: Nächtlicher Rückklau, Jubel-Wettkampf, die Diebin bekommt eine Schule. Schluss: Sie feuert den ganzen Tag Opa an, der seit Montag ein Glas öffnet. Es geht auf, der Ozean tobt, Opa: „Wrong jar.“ (ganzes Regal voller Gläser).
+- Eigener Look: cremefarbene Mosaik-Krabbe mit gelber Schleife und Faltenrock, pinke Pompons; Diebin dunkelblau mit Maske. Nicht Mr. Krabs, nicht Tamatoa.
