@@ -1,0 +1,1662 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Do You Have This in Red? 💙 Part 2",
+ "geschichte": "en/375-bowerbird-town-2",
+ "zufall": 3752,
+ "figuren": {
+  "lia": {
+   "name": "Lia",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zoepfe",
+   "haarfarbe": "#a8501a",
+   "oberteil": "#ffc81a",
+   "hose": "#ff5a4a",
+   "unterteil": "latzhose",
+   "aermel": "lang",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "motivfarbe": "#ff6ab0"
+  },
+  "dad": {
+   "name": "Dad",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#a8501a",
+   "oberteil": "#2fc86a",
+   "hose": "#6a4a3a",
+   "extras": [
+    "schnurrbart"
+   ],
+   "extra_farbe": "#a8501a",
+   "schuhe": "#ffffff"
+  },
+  "mom": {
+   "name": "Mom",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "bob",
+   "haarfarbe": "#a8501a",
+   "oberteil": "#ff6ab0",
+   "unterteil": "hose",
+   "hose": "#3a3f6a",
+   "schuhe": "#ffffff"
+  },
+  "opab": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "#4a7af0",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#ffb020",
+   "hose": "#6a4a3a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#ff4a5a"
+  },
+  "opar": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "#f0384a",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#ffb020",
+   "hose": "#6a4a3a",
+   "extras": [
+    "brille"
+   ],
+   "schuhe": "#ff4a5a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubweiss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "klaut",
+     "groesse": 1,
+     "ding": "opa",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPAAA!",
+     "von": 0.05,
+     "bis": 1.0,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       17.0
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~stole",
+   "ort": {
+    "name": "laubenstrasse",
+    "gelb": true
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "panikarme",
+     "von": "S01~stole",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIVE HIM BACK!",
+     "von": "S01~stole+0.1",
+     "bis": 2.07,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sitzt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "opab": {
+     "pos": [
+      -0.2,
+      0,
+      2.2
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "g1",
+     "typ": "laubenkram",
+     "pos": [
+      -2.0,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "eimer",
+     "groesse": 0.62
+    },
+    {
+     "id": "g2",
+     "typ": "laubenkram",
+     "pos": [
+      1.9,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "himmel",
+     "groesse": 0.75
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opab",
+     "was": "winken",
+     "von": "S02~sits-0.1",
+     "dauer": 1.8,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE DO NOT TOUCH",
+     "von": "S02~between-0.1",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.93,
+     "farbe": "#3ab0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "opab": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schlafen",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAH... PEACE.",
+     "von": "S03~quiet-0.3",
+     "bis": 7.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nachbar",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubweiss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "klaut",
+     "groesse": 1,
+     "wer": "nachbar",
+     "links": true,
+     "ding": "opa",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOINK!",
+     "von": "S04~stole-0.1",
+     "bis": 9.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a88aff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubweiss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "klaut",
+     "groesse": 1,
+     "ding": "opa",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOINK BACK!",
+     "von": "S05~stole-0.1",
+     "bis": 11.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#3ab0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elf",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "laubenstrasse",
+    "gelb": true
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "lia": {
+     "pos": [
+      -1.3,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "laubenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.3
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "groesse": 0.74,
+     "schrift": "GRANDPA STOLEN:|11 TIMES"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "facepalm",
+     "von": "S06~eleven-0.2",
+     "dauer": 1.3,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?!",
+     "von": "S06~eleven-0.1",
+     "bis": 12.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.1999999999999997,
+       13.0
+      ],
+      "blick": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "opab": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opab",
+     "was": "schulterzucken",
+     "von": "S07-0.1",
+     "dauer": 1.2,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HM?",
+     "von": "S07~grandpa-0.2",
+     "bis": 13.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuchen",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "opab": {
+     "pos": [
+      -1.3,
+      0,
+      2.9
+     ],
+     "ausdruck": "lecker",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "laubenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "kuchen",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opab",
+     "was": "jubeln",
+     "von": "S08~wanted-0.1",
+     "dauer": 1.3,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MORE PIE!",
+     "von": "S08~more-0.2",
+     "bis": 15.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#3ab0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dame",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -4.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "groesse": 1,
+     "wer": "dame",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS HER!!!",
+     "von": "S09~lady-0.2",
+     "bis": 17.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S09-0.1",
+     "dauer": 1.73,
+     "weit": 0.72,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       18.2
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eimer",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "laubenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "eimer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MEH.",
+     "von": "S10~buckets-0.1",
+     "bis": 19.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "laubenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "auto"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MEH.",
+     "von": "S11~car-0.3",
+     "bis": 21.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "laubenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sessel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM...",
+     "von": "S12~mom-0.3",
+     "bis": 22.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.5499999999999998,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hallo",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {
+    "mom": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mom",
+     "was": "winken",
+     "von": "S13-0.1",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI.",
+     "von": "S13-0.1",
+     "bis": 23.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "dreht",
+     "groesse": 1,
+     "wer": "dame",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH!",
+     "von": "S14~planet-0.2",
+     "bis": 26.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S14~looked-0.2",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.6
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "laubenstrasse",
+    "gelb": true
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "kopf_kratzen",
+     "von": "S15-0.1",
+     "dauer": 1.5,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UHMMM...",
+     "von": "S15~problem-0.2",
+     "bis": 27.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blau",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "groesse": 1,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOK AT ME!",
+     "von": "S16~grows-0.1",
+     "bis": "S16~turns-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#3ab0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO BLUE!",
+     "von": "S16~blue-0.2",
+     "bis": 31.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#3ab0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       17.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "laubenstrasse",
+    "gelb": true
+   },
+   "licht": "laubweiss",
+   "figuren": {
+    "lia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "lia",
+     "was": "nicken",
+     "von": "S17-0.1",
+     "dauer": 0.8,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S17-0.1",
+     "bis": 31.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.7
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nimmt",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "laubenwald"
+   },
+   "licht": "laubtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -1.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "klaut",
+     "groesse": 1,
+     "wer": "dame",
+     "ding": "vogel",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE ME?!",
+     "von": "S18~picked-0.1",
+     "bis": 33.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9000000000000004,
+       17.4
+      ],
+      "blick": [
+       0,
+       2.4000000000000004,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tasche",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "laubengarten"
+   },
+   "licht": "laubabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "laubenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "tasche"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOMMY!",
+     "von": "S19~bag-0.3",
+     "bis": 35.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#3ab0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S19~put-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6999999999999997,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.65,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "garten",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "laubengarten"
+   },
+   "licht": "laubabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      0,
+      0,
+      -0.6
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "groesse": 0.62,
+     "miene": "froh"
+    },
+    {
+     "id": "g1",
+     "typ": "laubenkram",
+     "pos": [
+      -2.7,
+      0,
+      0.8
+     ],
+     "offen": 0,
+     "art": "eimer",
+     "groesse": 0.6
+    },
+    {
+     "id": "g2",
+     "typ": "laubenkram",
+     "pos": [
+      2.6,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "art": "wal",
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW ADDRESS",
+     "von": "S20~garden-0.2",
+     "bis": "S20~whale-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI, WHALE",
+     "von": "S20~whale-0.2",
+     "bis": 39.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#3ab0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       15.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "happy",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "laubengarten"
+   },
+   "licht": "laubabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -0.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "groesse": 1,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST DAY EVER!",
+     "von": "S21~never-0.1",
+     "bis": 41.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "laubengarten"
+   },
+   "licht": "laubabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "groesse": 1,
+     "wer": "dame",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM...",
+     "von": "S22~looked-0.1",
+     "bis": 44.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.6
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rot",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "laubengarten"
+   },
+   "licht": "laubabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtlaube",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "dreht",
+     "groesse": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN RED?!",
+     "von": "S23~red-0.2",
+     "bis": "S23.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.3,
+       4.8,
+       11.4
+      ],
+      "blick": [
+       1.3,
+       3.6,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dad",
+   "von": "S23.ende+0.7",
+   "ort": {
+    "name": "laubenstrasse"
+   },
+   "licht": "laubabend",
+   "figuren": {
+    "dad": {
+     "pos": [
+      -1.3,
+      0,
+      2.9
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "laubenkram",
+     "pos": [
+      0.75,
+      0,
+      -0.2
+     ],
+     "offen": 0,
+     "art": "farbe",
+     "groesse": 0.85,
+     "rot": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "dad",
+     "was": "jubeln",
+     "von": "S23.ende+0.8",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I HAVE PAINT!",
+     "von": "S23.ende+0.8",
+     "bis": "S23.ende+1.9",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       12.8
+      ],
+      "blick": [
+       0,
+       1.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S23.ende+2.0",
+   "ort": {
+    "name": "laubenstrasse"
+   },
+   "licht": "laubabend",
+   "figuren": {
+    "opar": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opar",
+     "was": "winken",
+     "von": "S23.ende+2.1",
+     "dauer": 1.1,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHERRY PIE!",
+     "von": "S23.ende+2.1",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 192 · Requisit: 548 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 192 · Übergang: 5
+Stand: Ort: 195 · Requisit: 550 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 195 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2841,6 +2841,86 @@ Art: **außen** · Standardlicht: `blatttag` · Aliase: `leafy_tree` · Kamera b
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Ast von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `laubengarten`
+
+Garten der Laubenvogel-Dame: Blumenhecke, weißer Zaun, helle Wege. Mitte frei für ihre Sammlung.
+
+Art: **außen** · Standardlicht: `laubabend` · Aliase: `lady_garden` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `laubenstrasse`
+
+Straße auf dem Rücken des Laubenvogels: blauer Federboden, heller Weg, bunte Häuser; gelb = alles gelb angemalt, sogar Boden und Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `laubtag` · Aliase: `bowerbird_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `gelb` | true/false | `false` | alles gelb angemalt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `laubenwald`
+
+Waldlichtung in warmen Farben mit einer Laube aus Zweigen (zwei gebogene Wände) im Hintergrund. Mitte frei.
+
+Art: **außen** · Standardlicht: `laubtag` · Aliase: `bower_forest` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8368,6 +8448,17 @@ Aufgeklappter Laptop mit eigenem Bildschirmtext. · Größe ≈ 0.36 m · Halten
 | `farbe` | Farbe | `#c8ccd4` | Gehäuse |
 | `bildschirm` | Farbe | `#3ec1d3` |  |
 
+### `laubenkram`
+
+Kram für die Laubenvogel-Stadt: eimer (drei blaue Eimer), auto (blaues Polizeiauto mit Blaulicht), sessel (blauer Sessel mit winkender Mama), himmel (zusammengefalteter Himmel), wal (blauer Wal), sammlung (alles nebeneinander), kuchen (Heidelbeerkuchen; offen = wird aufgegessen; kirsche = rot), farbe (gelber Farbeimer mit Klecksen; rot), tasche (rosa Handtasche der Dame, unser Planet schaut heraus; offen = sinkt hinein), tafel (Schild; schrift, \| = neue Zeile). offen hebt eimer/auto/sessel in die Luft. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bowerbird_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `eimer` \\| `auto` \\| `sessel` \\| `himmel` \\| `wal` \\| `sammlung` \\| `kuchen` \\| `farbe` \\| `tasche` \\| `tafel` | `eimer` | was |
+| `rot` | true/false | `false` | Kirschkuchen bzw. rote Farbe |
+| `schrift` | Text | `NOTHING BLUE HERE` | Aufschrift, \| = neue Zeile |
+
 ### `lautkrone`
 
 Die Krone der Lautesten: goldener Reif, dessen fünf Zacken kleine Trichter sind (0.9 m breit), dreht sich langsam. oeffnen = hüpft. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `crown_of_loud`
@@ -11245,6 +11336,21 @@ Riesige buttergelbe Dekorier-Krabbe von vorn (etwa 8 breit, 6 hoch mit Stadt), b
 | `deko` | `stadt` \\| `natur` \\| `leer` \\| `disco` \\| `opa` | `stadt` | was auf dem Rücken klebt |
 | `ding` | `schule` \\| `baeckerei` \\| `haus` \\| `opa` | `schule` | was sie wegnimmt |
 | `hut` | true/false | `false` | Opa als Hut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtlaube`
+
+Riesiger Laubenvogel von der Seite (schaut nach rechts, etwa 6 breit, 6.5 hoch). tut: steht \| redet \| tanzt \| geht (offen 0–1 = läuft 6 weit) \| klaut (hält „ding“ im Schnabel) \| dreht (offen 0–1: Kopf dreht sich langsam von hinten nach vorn zur Kamera). wer: planet (blau, mit Stadt) \| nachbar (violett, Ringelmütze) \| dame (olivgrün, rosa Brille, ohne Stadt). links = schaut nach links; gelb = Häuser gelb gestrichen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bowerbird_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `tanzt` \\| `geht` \\| `klaut` \\| `dreht` | `steht` | was er tut |
+| `wer` | `planet` \\| `nachbar` \\| `dame` | `planet` | wer |
+| `ding` | `himmel` \\| `eimer` \\| `auto` \\| `sessel` \\| `opa` \\| `vogel` | `himmel` | was im Schnabel hängt |
+| `links` | true/false | `false` | schaut nach links |
+| `stadt` | true/false | `true` | Häuser |
+| `gelb` | true/false | `false` | Häuser gelb |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
 ### `stadtleier`
@@ -16857,6 +16963,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
 | `laterne_schwach` | Die Laterne ist fast aus: dunkles Violettblau, nur Umrisse und Gesichter bleiben lesbar. | – |
 | `laterne_tausend` | Die Laterne strahlt mit voller Kraft: warmes Goldlicht überall. | – |
+| `laubabend` | Rosa Abendhimmel im Garten der Dame, klare Gesichter. | – |
+| `laubtag` | Warmer Tag im Wald, blauer Himmel, klare Gesichter. | – |
+| `laubweiss` | Der Himmel ist weg: alles oben schneeweiß, Gesichter klar. | – |
 | `lebens_hitze` | Trickfilm-Studio, Hitze: tiefes Orange, starke warme Sonne. | `studio_hitze` |
 | `lebens_nacht` | Trickfilm-Studio, Nacht: Mondblau mit warmem Restlicht, Gesichter gut lesbar. | `studio_nacht` |
 | `lebens_studio` | Trickfilm-Studio: weiches warmes Hauptlicht von links vorn, kühle Kante von hinten, klare Farben (Lebenstipps in 3D). | `studio_film` |
