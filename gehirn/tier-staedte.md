@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 418 (Ball, Welcher Ball gewinnt) und 411 (Schuppentier, beide Teile) geschickt und im Ordner. Nächstes Tier: 413 (Fetzenfisch, wird gerechnet), danach 415 (Erdmännchen oder Ohnmachtsziege).
+**Stand 26.12.:** bis 420 (Ball, Sand-Bilder) und 413 (Fetzenfisch, beide Teile) geschickt und im Ordner. Nächstes Tier: 415 (Ohnmachtsziege, wird gerechnet), danach 417.
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -337,3 +337,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Bei Gefahr spielt die ganze Stadt Salat (Opa ist die Tomate). Niemand findet die Stadt, auch Pip mit der Pizza nicht. Dann regnet es Salatsoße und eine Riesengabel kommt.
 - Teil 2: Jemand hat den „Salat“ bestellt. Der Riese ist ein Kind, und kein Kind isst Salat: gerettet. Schluss: Der Nachtisch, ein grüner Pudding, hat kleine Fenster, und drinnen flüstert jemand „do not move“. Kinder lieben Pudding.
 - Eigener Look: gelbgrüner Drache mit Fliege, nimmt das Schauspielern sehr ernst. Nichts aus Findet Nemo oder Drachenzähmen.
+
+## Ohnmachtsziege (415)
+- Bei Schreck verkrampfen die Muskeln etwa 10 bis 20 Sekunden, die Ziege kippt um, bleibt aber hellwach ([Mental Floss](https://www.mentalfloss.com/article/557974/why-do-fainting-goats-faint), [NHM](https://nhm.ac.uk/discover/why-do-goats-faint-and-scream.html), [National Geographic](https://www.nationalgeographic.com/animals/article/fainting-goat-fear-response-video)).
+- Teil 1: Die Stadt kippt ständig um (Stühle geklebt, Suppe mit Gurt, Opa schläft an der Wand). Die Ziege fällt auf den Wolf, er gibt auf, eine Glocke läutet: Sie steht im Boxring.
+- Teil 2: Sie gewinnt jeden Kampf durch Umfallen, immer nach einem „Pop“. Im Finale gegen den Schmetterling bleibt sie stehen, dann „Pop“. Schluss: Opa stand immer mit Luftballon und Nadel dahinter. Sein letzter Ballon platzt, und Opa kippt selbst stocksteif um.
+- Eigener Look: weiß-braune Ziege mit gelben Augen, roten Boxhandschuhen und Goldgürtel; Boxring im Neonlicht. Keine bekannte Ziegenfigur.

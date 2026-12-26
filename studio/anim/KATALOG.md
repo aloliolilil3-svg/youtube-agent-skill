@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 252 · Requisit: 602 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 243 · Übergang: 5
+Stand: Ort: 255 · Requisit: 606 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 246 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -906,6 +906,34 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `flower_mountain`, `affe
 | `ei` | Steinei auf dem Podest |
 | `fall` | von der Wiese hoch zum Wasserfall |
 | `totale` | Berg, Wasserfall und Wiese |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `boxring`
+
+Großer Boxring: heller Ringboden mit Stern, vier Eckpfosten, drei bunte Seile hinten und an den Seiten, dahinter volle Ränge mit Leuchtstäben und schwenkende Scheinwerfer. jubel = Publikum springt. Mitte frei.
+
+Art: **innen** · Standardlicht: `ziegring` · Aliase: `boxing_arena` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `jubel` | true/false | `false` | Publikum springt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -7879,6 +7907,61 @@ Art: **außen** · Standardlicht: `schneckentag` · Aliase: `fence_garden` · Ka
 
 _keine_
 
+### `ziegstrasse`
+
+Straße auf dem Rücken der Ziege: weiß-braunes Fell, Fellbüschel, heller Weg, bunte Häuser mit Fahnen. kippt = die Stadt kippt hin und her. ring = hinten die Box-Arena mit Publikum. Mitte frei.
+
+Art: **außen** · Standardlicht: `ziegtag` · Aliase: `goat_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kippt` | true/false | `false` | Stadt kippt hin und her |
+| `ring` | true/false | `false` | Box-Arena im Hintergrund |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `ziegwiese`
+
+Bergwiese: saftiges Gras, Blumen, Holzzaun, Tannen, hinten spitze Berge mit Schnee und Wolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `ziegtag` · Aliase: `mountain_goat_meadow` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `zikaast`
 
 Dicker Ast quer durchs Bild (Oberkante y 0) mit Rinde und Blättern, dahinter Himmel, Wolken und Baumkronen; nacht = Sterne. Mitte frei für das Riesentier.
@@ -8455,6 +8538,18 @@ Glas voller bunter Bonbons mit Deckel. · Größe ≈ 0.35 m · Halten: mit beid
 | `deckel` | Farbe | `#e0403a` |  |
 | `radius` | Zahl (≥ 0.06, ≤ 0.5) | `0.12` |  |
 | `hoehe` | Zahl (≥ 0.1, ≤ 1) | `0.3` |  |
+
+### `boxgegner`
+
+Großer Box-Gegner von vorn (etwa 4.5 breit, 7 hoch): wolf, baer, bulle, roboter. tut: steht (tänzelt, Fäuste vorn) \| bruellt (Maul auf, Arme hoch) \| rennt (offen = kommt 7 näher) \| stolpert (offen = rennt und fällt hin) \| platt (offen = plattgedrückt mit Sternen) \| weint \| tisch (nur roboter: Tischdecke, Blumenvase, Kaffee). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `goat_opponent`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `wolf` \\| `baer` \\| `bulle` \\| `roboter` | `wolf` | wer |
+| `tut` | `steht` \\| `bruellt` \\| `rennt` \\| `stolpert` \\| `platt` \\| `weint` \\| `tisch` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `handschuhe` | true/false | `true` | Boxhandschuhe |
 
 ### `brettermenge`
 
@@ -10915,6 +11010,16 @@ Das Meer steht als Riese auf: Kopf und Schultern (13 m breit, 11 m hoch) aus Was
 | `farbe` | Farbe | `#1f6fae` | Wasser dunkel |
 | `farbe2` | Farbe | `#3f9fdc` | Wasser hell |
 | `augen` | Farbe | `#eafcff` | Augenlicht |
+
+### `meisterfalter`
+
+Schmetterling-Weltmeister: große bunte Flügel, kleiner Körper mit Gesicht, Mini-Boxhandschuhen und Goldgürtel (etwa 5 breit, 4 hoch, Mitte y 2.6; mit groesse klein machen). offen = rückt 4 nach links. sitzt = schlägt langsam mit den Flügeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `champion_butterfly`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `sitzt` | true/false | `false` | Flügel langsam |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
 
 ### `menge`
 
@@ -13702,6 +13807,19 @@ Riesiger Wombat (schaut nach rechts, etwa 7 breit, 6 hoch mit Stadt) mit lila Ba
 | `herzen` | true/false | `false` | Herzen |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
+### `stadtziege`
+
+Riesige weiß-braune Ohnmachtsziege mit Häusern auf dem Rücken, Kopf links (x -1.4, y 6.3), Rücken rechts (etwa 7 breit, 8.3 hoch). tut: steht \| kaut \| redet \| stolz \| zittert \| niest (offen) \| boxt (hüpft, Fäuste) \| rennt \| schaut (offen = Kopf zur Kamera) \| steif (starr; offen = kippt nach links um und liegt steif, wach, Beine zur Seite; liegt dann etwa x -4.5 bis 5, 4 hoch). handschuhe: rote Boxhandschuhe. guertel: Meistergürtel. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fainting_goat_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `kaut` \\| `redet` \\| `stolz` \\| `zittert` \\| `niest` \\| `boxt` \\| `rennt` \\| `schaut` \\| `steif` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `handschuhe` | true/false | `false` | Boxhandschuhe |
+| `guertel` | true/false | `false` | Meistergürtel |
+| `einauge` | true/false | `false` | nur ein Auge offen |
+
 ### `stadtzikade`
 
 Riesige Zikade von der Seite (schaut nach rechts, etwa 6 breit, 4.5 hoch). art: larve (bernstein, Schlafmütze, Stadt auf dem Rücken) \| huelle (leere Hülle mit Stadt und Riss) \| neu (petrolblau, Flügel) \| dame (pfirsich, Ohrenschützer). tut: steht \| schlaeft \| graebt \| haengt (senkrecht am Stamm) \| platzt (offen: Riss geht auf, die neue Zikade steigt heraus) \| singt \| redet \| lacht \| fliegt (offen 0–1: fliegt nach rechts oben weg) \| landet (offen: kommt von rechts oben) \| steckt (Hülle: Po schaut heraus) \| spricht (die Hülle redet). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cicada_town`
@@ -14648,6 +14766,16 @@ Ziege Kevin (0.95 m hoch, Füße y 0, Blick +Z): weiß, Hörner, Ziegenbart, ros
 | `hut` | true/false | `false` | Hut im Maul |
 | `panik` | true/false | `false` | strampelt |
 | `geht` | true/false | `false` | läuft |
+
+### `ziegkram`
+
+Kram für die Kipp-Stadt: suppe (Suppe mit Anschnallgurt auf Tisch; offen = Tisch kippt), wandbett (Bett senkrecht an der Wand, Figur steht davor bei z +0.55 und schläft), stuhl (angeklebter Stuhl mit Tisch und Eimer GLUE), blatt (ein Blatt segelt herab, offen), glocke (goldene Ringglocke, schlägt), ballon (roter Luftballon an Schnur mit Nadel, offen = Nadel sticht, er platzt), ballons (Traube aus sieben Ballons), guertel (Meistergürtel, dreht sich), schild (Tafel, schrift), fetzen (geplatzter Ballon am Boden). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `goat_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `suppe` \\| `wandbett` \\| `stuhl` \\| `blatt` \\| `glocke` \\| `ballon` \\| `ballons` \\| `guertel` \\| `schild` \\| `fetzen` | `suppe` | was |
+| `schrift` | Text | `GOAT\|WINS` | Text, Zeilen mit \| |
 
 ### `ziellinie`
 
@@ -19297,6 +19425,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `wombattag` | Warmer Vormittag in der Graslandschaft, klare Gesichter. | – |
 | `wuestenabend` | Wüste am Abend: violetter Himmel, orange Sonne, gut lesbar. | – |
 | `wuestentag` | Wüste am Tag: türkisblauer Himmel, helle Sonne, warmer Sand. | – |
+| `ziegabend` | Abend auf der Wiese, Gesichter klar. | – |
+| `ziegring` | Arena bei Nacht, Scheinwerfer, Gesichter klar. | – |
+| `ziegtag` | Heller Bergmorgen, Gesichter klar. | – |
 | `zikaabend` | Warmer Abend mit rosa Himmel, Gesichter gut sichtbar. | – |
 | `zikadunkel` | Unter der Erde: dunkel mit warmem Lampenlicht, Gesichter klar. | – |
 | `zikatag` | Heller Sommertag, klare Gesichter. | – |
