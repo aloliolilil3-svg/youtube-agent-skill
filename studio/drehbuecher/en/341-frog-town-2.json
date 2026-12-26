@@ -1,0 +1,1829 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "It Was Never Snow 🐸 Part 2",
+ "geschichte": "en/341-frog-town-2",
+ "zufall": 3412,
+ "figuren": {
+  "zoe": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#1c1210",
+   "oberteil": "#8a5af0",
+   "hose": "#ffd23a",
+   "schuhe": "#36c88a",
+   "motiv": "pfote",
+   "motivfarbe": "#ffffff"
+  },
+  "leo": {
+   "name": "Leo",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "stachel",
+   "haarfarbe": "#d8822a",
+   "oberteil": "#36a8f0",
+   "hose": "#2a3a6a",
+   "schuhe": "#ff5a5a",
+   "motiv": "katze",
+   "motivfarbe": "#ffffff"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "mittel",
+   "haare": "glatze",
+   "haarfarbe": "#f4f4f4",
+   "oberteil": "#36c88a",
+   "hose": "#6a4a2a",
+   "extras": [
+    "schnurrbart",
+    "fliege"
+   ],
+   "extra_farbe": "#ff5a5a",
+   "schuhe": "#4a2c18"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "locken",
+   "haarfarbe": "#dcd8ec",
+   "oberteil": "#ff6ab0",
+   "unterteil": "rock",
+   "hose": "#36a8f0",
+   "extras": [
+    "brille",
+    "schal"
+   ],
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#8a5af0"
+  },
+  "bea": {
+   "name": "Bride",
+   "alter": "erwachsen",
+   "haut": "dunkel",
+   "haare": "hochzopf",
+   "haarfarbe": "#1c1210",
+   "oberteil": "#ffffff",
+   "unterteil": "kleid",
+   "hose": "#ffffff",
+   "extras": [
+    "schleife"
+   ],
+   "extra_farbe": "#ff8ac0",
+   "schuhe": "#ffffff"
+  },
+  "max": {
+   "name": "Groom",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#4a2c18",
+   "oberteil": "#2a2a4a",
+   "hose": "#2a2a4a",
+   "extras": [
+    "fliege"
+   ],
+   "extra_farbe": "#ff8ac0",
+   "schuhe": "#141226"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -0.6,
+      0.8,
+      0
+     ],
+     "offen": 0,
+     "seite": 48,
+     "nase": true,
+     "miene": "leer",
+     "huepft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOP!",
+     "von": 0.05,
+     "bis": 0.8,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       5.4,
+       16.4
+      ],
+      "blick": [
+       0.3,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": 0.85,
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.66,
+      0,
+      2.9
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "springen",
+     "von": 0.86,
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0.86,
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO IS DRIVING?!",
+     "von": 0.85,
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tafel",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -1.15,
+      0,
+      2.7
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      0.5,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "anzeige",
+     "schrift": "101",
+     "groesse": 0.82
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "facepalm",
+     "von": "S02~brain-0.1",
+     "dauer": 1.4,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRAIN: OFF",
+     "von": "S02~brain-0.1",
+     "bis": 5.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      0.1,
+      1.9,
+      -3.2
+     ],
+     "offen": 0,
+     "seite": 35,
+     "nase": true,
+     "miene": "leer",
+     "huepft": true
+    },
+    {
+     "id": "sc",
+     "typ": "froschkram",
+     "pos": [
+      -0.2,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "art": "schule",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY!",
+     "von": "S03~school-0.1",
+     "bis": 7.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       5.199999999999999,
+       17.6
+      ],
+      "blick": [
+       0.2,
+       3.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluss",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -0.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 20,
+     "nase": true,
+     "miene": "leer",
+     "huepft": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPLASH!",
+     "von": "S04~river-0.1",
+     "bis": 8.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       5.199999999999999,
+       18.4
+      ],
+      "blick": [
+       0.4,
+       3.8,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hochzeit",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "max": {
+     "pos": [
+      -0.55,
+      0,
+      2.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    },
+    "bea": {
+     "pos": [
+      0.55,
+      0,
+      2.2
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      0,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "bogen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "max",
+     "was": "angstsprung",
+     "von": "S05~wedding-0.2",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "bea",
+     "was": "angstsprung",
+     "von": "S05~wedding-0.1",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I DO— WHAT?!",
+     "von": "S05~wedding-0.15",
+     "bis": 9.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "torte",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      -0.3,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "torte"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLURP!",
+     "von": "S06~ate-0.1",
+     "bis": 11.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S06-0.05",
+     "dauer": 0.95,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       3.0999999999999996,
+       11.0
+      ],
+      "blick": [
+       0.2,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kalt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -1.0,
+      -0.6,
+      1.2
+     ],
+     "offen": 0,
+     "seite": 62,
+     "nase": true,
+     "miene": "leer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BRRR...",
+     "von": "S07~warm-0.1",
+     "bis": 13.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.3,
+       14.0
+      ],
+      "blick": [
+       0.1,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "foehn",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling",
+    "leer": true
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "foehne",
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "40 HAIR DRYERS",
+     "von": "S08~forty-0.15",
+     "bis": 16.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S08~forty-0.2",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5999999999999996,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muetze",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -0.9,
+      -0.6,
+      1.2
+     ],
+     "offen": 0,
+     "seite": 52,
+     "nase": true,
+     "miene": "leer",
+     "muetze": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO CUTE",
+     "von": "S09~hat-0.2",
+     "bis": 18.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ac8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.2,
+       4.5,
+       14.6
+      ],
+      "blick": [
+       0.2,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling",
+    "leer": true
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S10~told-0.1",
+     "dauer": 1.8,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BACK IN 1962...",
+     "von": "S10~very-0.2",
+     "bis": 20.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaelter",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "winter"
+   },
+   "licht": "froschwinter",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -1.0,
+      -0.6,
+      1.2
+     ],
+     "offen": 0,
+     "seite": 62,
+     "nase": true,
+     "miene": "muede",
+     "muetze": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT HELPING",
+     "von": "S11~colder-0.2",
+     "bis": 21.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.5,
+       14.4
+      ],
+      "blick": [
+       0.1,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling",
+    "leer": true
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "auge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S12~opened-0.25",
+     "dauer": 0.68,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       11.6
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ich",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling",
+    "leer": true
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -1.1,
+      0,
+      3.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      0.35,
+      0,
+      -0.6
+     ],
+     "offen": 1,
+     "art": "auge",
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GULP",
+     "von": "S13~me-0.1",
+     "bis": 24.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "umschauen",
+     "von": "S14~house-0.3",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE?",
+     "von": "S14~house-0.1",
+     "bis": 26.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "worte",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -0.9,
+      -0.6,
+      1.2
+     ],
+     "offen": 0,
+     "seite": 60,
+     "miene": "wach",
+     "muetze": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE CAN TALK?!",
+     "von": "S15~words-0.15",
+     "bis": 29.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.1,
+       4.5,
+       14.6
+      ],
+      "blick": [
+       0.1,
+       3.1,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "was",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -1.0,
+      -1.0,
+      2.2
+     ],
+     "offen": 0,
+     "seite": 68,
+     "miene": "schock",
+     "muetze": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHAT?!",
+     "von": "S16~What-0.05",
+     "bis": "S16~doing-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON MY BACK?!",
+     "von": "S16~my-0.1",
+     "bis": 32.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       4.3,
+       13.4
+      ],
+      "blick": [
+       0.0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    },
+    "zoe": {
+     "pos": [
+      0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "angstsprung",
+     "von": "S17~never-0.1",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "zoe",
+     "was": "winken",
+     "von": "S17~knew-0.2",
+     "dauer": 1.3,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...HI?",
+     "von": "S17~knew-0.1",
+     "bis": 33.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rash",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -0.3,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": 145,
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A RASH?!",
+     "von": "S18~rash-0.15",
+     "bis": 35.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       4.3,
+       15.4
+      ],
+      "blick": [
+       0.0,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "juck",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": -35,
+     "miene": "muede",
+     "kratzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCRATCH SCRATCH",
+     "von": "S19~itching-0.2",
+     "bis": 37.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.3,
+       17.0
+      ],
+      "blick": [
+       0.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arzt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "fruehling"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "rezept"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.8,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "creme",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      -0.3,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "creme"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ITCH CREAM",
+     "von": "S21~cream-0.2",
+     "bis": 41.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce3e8"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9000000000000004,
+       10.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiss",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      -0.3,
+      0,
+      1.6
+     ],
+     "offen": 0,
+     "art": "creme"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHITE...?",
+     "von": "S22~white-0.05",
+     "bis": 43.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S22-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.3,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jul",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "waldwiese",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfrosch",
+     "pos": [
+      -0.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "seite": -35,
+     "miene": "froh",
+     "creme": true,
+     "kratzt": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY JULY",
+     "von": "S23~every-0.1",
+     "bis": 45.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       4.3,
+       17.0
+      ],
+      "blick": [
+       0.4,
+       2.9,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnee",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    },
+    "leo": {
+     "pos": [
+      0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "umschauen",
+     "von": "S24~looked-0.1",
+     "dauer": 1.3,
+     "ausdruck": "nachdenklich"
+    },
+    {
+     "wer": "leo",
+     "was": "umschauen",
+     "von": "S24~looked",
+     "dauer": 1.3,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMM...",
+     "von": "S24~snow-0.2",
+     "bis": 46.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mann",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "froschkram",
+     "pos": [
+      0,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "schneemann"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S25~snowman-0.1",
+     "bis": 48.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S25~snowman+0.15",
+     "dauer": 0.28,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       9.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie2",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "zoe": {
+     "pos": [
+      -0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    },
+    "leo": {
+     "pos": [
+      0.62,
+      0,
+      3.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "zoe",
+     "was": "angstsprung",
+     "von": "S26~never-0.1",
+     "dauer": 0.8,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS CREAM!!!",
+     "von": "S26~never-0.1",
+     "bis": "S26.ende+1.0",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       9.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S26.ende+1.1",
+   "ort": {
+    "name": "froschstrasse",
+    "zeit": "juli"
+   },
+   "licht": "froschtag",
+   "figuren": {
+    "leo": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "leo",
+     "was": "umfallen",
+     "von": "S26.ende+1.9",
+     "dauer": 1.2,
+     "ausdruck": "ko"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I ATE SO MUCH.",
+     "von": "S26.ende+1.2",
+     "bis": "S26.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffffff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
