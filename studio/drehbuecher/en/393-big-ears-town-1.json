@@ -1,0 +1,1473 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "STOP Chewing! He Can Hear You! 👂 Part 1",
+ "geschichte": "en/393-big-ears-town-1",
+ "zufall": 3931,
+ "figuren": {
+  "mia": {
+   "name": "Mila",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "bob",
+   "haarfarbe": "#c8502a",
+   "oberteil": "#1fb8b0",
+   "hose": "#ffffff",
+   "unterteil": "rock",
+   "schuhe": "#ff4a5a",
+   "motiv": "stern",
+   "motivfarbe": "#ffd42e"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#8a4ae0",
+   "hose": "#5a4634",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#2a2a3a",
+   "motiv": "streifen",
+   "motivfarbe": "#ffd42e"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "fuchswueste"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.6,
+     "tut": "horcht",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRUNCH! CRUNCH!",
+     "von": 0.05,
+     "bis": 0.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       12.4
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.25,
+      0,
+      2.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "chips",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S02-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS!",
+     "von": "S02~hear-0.2",
+     "bis": 2.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       2.4,
+       11.6
+      ],
+      "blick": [
+       -0.05,
+       1.1,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "fuchswueste"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "geht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME",
+     "von": "S03~giant-0.1",
+     "bis": 4.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.35,
+       3.9,
+       19.6
+      ],
+      "blick": [
+       -0.35,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohr",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "art": "ohr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EAR: XXXXL",
+     "von": "S04~bigger-0.1",
+     "bis": 7.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.6,
+       16.2
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kaefer",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "fuchswueste"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kaefer"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TAP TAP TAP",
+     "von": "S05~bug-0.1",
+     "bis": 9.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.25,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S06-0.1",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06~real-0.05",
+     "bis": 10.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuehl",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "fuchswueste"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weht",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAH, FRESH!",
+     "von": "S07~keep-0.1",
+     "bis": 13.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       13.6
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winkt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "panik",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S08-0.1",
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S08~waves-0.3",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHOOOSH!",
+     "von": "S08~waves-0.2",
+     "bis": 15.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.2
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "huete",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0,
+      -0.2,
+      -0.4
+     ],
+     "offen": 0,
+     "art": "huete",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S09-0.1",
+     "dauer": 1.4,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, HATS!",
+     "von": "S09~lose-0.1",
+     "bis": 17.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       12.4
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alles",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "fuchswueste"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.4,
+     "tut": "horcht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYTHING!",
+     "von": "S10~everything-0.1",
+     "bis": 19.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       12.6
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "keks",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.3,
+      0,
+      2.5
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kekse",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S11-0.1",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UHM...",
+     "von": "S11~last-0.1",
+     "bis": 21.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       -0.05,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "petzt",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "fuchswueste"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS MILA!",
+     "von": "S12~told-0.1",
+     "bis": 23.12,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       13.0
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruelps",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S13~burped-0.2",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BUUURP!",
+     "von": "S13~burped-0.1",
+     "bis": 24.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoerts",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "fuchswueste"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXCUSE YOU!",
+     "von": "S14~excuse-0.1",
+     "bis": 26.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       12.4
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluester",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 14
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S15-0.1",
+     "dauer": 1.0
+    },
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S15-0.1",
+     "dauer": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "psst psst",
+     "von": "S15~whisper-0.1",
+     "bis": 27.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kissen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0.3,
+      2.9
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0,
+      0,
+      2.75
+     ],
+     "offen": 0,
+     "art": "kissen",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S16-0.1",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOF POOF",
+     "von": "S16~pillows-0.1",
+     "bis": 29.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff9ad0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.6,
+       9.0
+      ],
+      "blick": [
+       0,
+       0.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hund",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "fuchsstrasse"
+   },
+   "licht": "fuchstag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      -0.65,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "hund"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "fuchswueste",
+    "nacht": true
+   },
+   "licht": "fuchsnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUH?",
+     "von": "S18~stopped-0.1",
+     "bis": 32.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.35,
+       3.9,
+       19.0
+      ],
+      "blick": [
+       -0.35,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "fuchswueste",
+    "nacht": true
+   },
+   "licht": "fuchsnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "horcht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH!",
+     "von": "S19~went-0.1",
+     "bis": 33.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S19~went-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       12.8
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herz",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "fuchsstrasse",
+    "nacht": true
+   },
+   "licht": "fuchsnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "angst",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S20-0.1",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S20-0.1",
+     "dauer": 1.4,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BA-BUM",
+     "von": "S20~heartbeat-0.1",
+     "bis": 35.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gross",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "fuchswueste",
+    "nacht": true
+   },
+   "licht": "fuchsnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "horcht",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BA-BUM!!",
+     "von": "S21~big-0.1",
+     "bis": 36.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       11.8
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "fuchswueste",
+    "nacht": true
+   },
+   "licht": "fuchsnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.3,
+     "art": "hub"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BA-BUM!!!",
+     "von": "S22~under-0.1",
+     "bis": 38.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       12.6
+      ],
+      "blick": [
+       0,
+       0.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "fuchswueste",
+    "nacht": true
+   },
+   "licht": "fuchsnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "fuchskram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "hub"
+    },
+    {
+     "id": "gz",
+     "typ": "stadtfuchs",
+     "pos": [
+      -0.3,
+      1.45,
+      -0.2
+     ],
+     "offen": 1,
+     "tut": "zittert",
+     "miene": "schock",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOSER!!!",
+     "von": "S23~closer-0.1",
+     "bis": "S23.ende+0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.35,
+       3.7,
+       14.6
+      ],
+      "blick": [
+       0.35,
+       2.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S23.ende+0.45",
+   "ort": {
+    "name": "fuchswueste",
+    "nacht": true
+   },
+   "licht": "fuchsnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtfuchs",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S23.ende+0.55",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       3.6,
+       12.6
+      ],
+      "blick": [
+       1.95,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -268,3 +268,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Beide Augen fallen in den Kopf, so blinzelt er. Das Schwimmbad ist in seinen Backen (nie einen Witz erzählen!). Jeden Abend springt er für eine Dame, die nie hinschaut. Heute zu hoch: „We have not come down yet.“
 - Teil 2: Ein Vogel fragt nach dem Weg, der Pizzabote sagt Nein. Platsch vor der Dame. Sie mag Schwimmen, er ist ein Fisch und kann es nicht. Sie auch nicht. Beide sitzen am Strand, und das Meer fragt: „Is anybody ever coming in?“
 - Eigener Look: himmelblau mit gelben Punkten, orange Segelflosse, rote Krawatte; Dame hellgrün mit lila Punkten und gelbem Sonnenhut; das Meer hat ein Gesicht und winkt.
+
+## Wüstenfuchs (393)
+- Der Fennek hat im Verhältnis zum Körper die größten Ohren aller Hundeartigen; er hört damit Beute unter dem Sand und gibt über die Ohren Wärme ab ([National Zoo](https://www.nationalzoo.si.edu/animals/fennec-fox), [IFAW](https://www.ifaw.org/animals/fennec-foxes)).
+- Teil 1: „Stop chewing!“ Er hört alles: den letzten Keks, Opas Rülpser. Alle flüstern und laufen auf Kissen. Nachts hört er einen großen Herzschlag unter dem Sand, der näher kommt.
+- Teil 2: Eine Füchsin mit Riesen-Kopfhörern. Er ist verliebt, sie sagt immer „What?“. Schluss: Sie hat ihn schon beim ersten Mal gehört und wollte es nur noch einmal hören. Die Kopfhörer sind wegen Opa, der unter der Dusche singt.
+- Eigener Look: cremeweiß mit korallroten Spitzen, Wäscheleine zwischen den Ohren; Dame graublau, pinke Kopfhörer, gestreifter Schal.
