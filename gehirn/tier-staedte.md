@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 430 (Ball, Riesen-Domino) und 423 (Kugelfisch, beide Teile) geschickt und im Ordner. Nächstes Tier: 425.
+**Stand 26.12.:** bis 432 (Ball, Zufalls-Linie mit 1.000 Bällen) und 425 Teil 1 (Taucher-Echse) geschickt und im Ordner. Nächstes Tier: 427.
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -373,3 +373,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Stadt geht unter, aber keiner ertrinkt. Hotel in der Blase, Opa hatte Zwiebelsuppe. Ein Riesen-Vogel wartet oben. Regel: Blase nie anfassen. Opa streckt den Finger aus.
 - Teil 2: Blase weg, Echse wird blau. Kaugummi-Blase hebt die Stadt aus dem Fluss, der Vogel bekommt auch eine. Dann stoßen wir an den Himmel: Unsere ganze Welt ist eine Blase auf einer Riesen-Nase. Opa streckt den Finger aus.
 - Eigener Look: orange Echse mit blauen Punkten und türkisem Kehl-Lappen, rot-weißer Rettungsring mit Stadt auf dem Kopf; Vogel lila-weiß mit gelbem Schnabel und Gummistiefeln. Keine bekannte Film-Echse.
+
+## Sekretärvogel (427)
+- Echt: Der Sekretärvogel (Afrika) jagt Schlangen zu Fuß und tritt sie. Gemessen an einem Vogel: 195 Newton, etwa fünfmal sein eigenes Gewicht, Fuß-Kontakt im Schnitt nur 15 Millisekunden, rund zehnmal schneller als ein Augenblinzeln ([Royal Veterinary College](https://rvc.ac.uk/research/research-centres-and-facilities/structure-and-motion/news/secretary-birds-can-kick-a-snake-to-death-in-the-blink-of-an-eye), [ScienceDaily](https://sciencedaily.com/releases/2016/01/160125125827.htm)).
+- Teil 1: Die Stadt wohnt auf einem Kung-Fu-Vogel, jeder Tritt ist ein Erdbeben, alles wird festgeklebt, auch Opa. Die neue Schlange hat keine Augen: Es ist ein Gartenschlauch, und jemand sehr Großes hält das andere Ende.
+- Teil 2: Riese wird mit dem Schlauch eingewickelt, weint: Er suchte nur eine Sekretärin. Sie bekommt den Job und tritt jedes Telefon. Der neue Chef ist eine echte Schlange. Opa ruft wieder ein Wort.
+- Eigener Look: mintgrüner Vogel mit orangem Gesicht, langen Wimpern, Buntstiften im Haar und gelben Turnschuhen; Riese mit Strohhut und blauer Latzhose; Chef-Schlange mit Krawatte und Brille. Keine bekannte Figur.
