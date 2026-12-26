@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 236 · Requisit: 585 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 225 · Übergang: 5
+Stand: Ort: 240 · Requisit: 589 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 227 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2631,6 +2631,112 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `cloud_sky`, `flugwelt` 
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Seitenblick auf den Flug |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hoatzinbaum`
+
+Dschungel: dicker Ast als Boden, hinten riesiger Baumstamm mit Rinde, Lianen und Blätter. klettert = kein Ast, die Rinde läuft nach unten (man klettert hoch). Mitte frei.
+
+Art: **außen** · Standardlicht: `hoatzintag` · Aliase: `claw_tree` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `klettert` | true/false | `false` | Rinde läuft nach unten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hoatzinfluss`
+
+Türkiser Dschungelfluss mit Wellen, Seerosen und Blüten, hinten Ufer und Wald. Mitte frei (Wasser bei y 0).
+
+Art: **außen** · Standardlicht: `hoatzintag` · Aliase: `stink_river` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hoatzinnest`
+
+Riesiges Nest hoch über dem Dschungel: Boden aus Zweigen und Federn, hinten dicker Nestrand, Blätter, Himmel mit Wolken. Mitte frei.
+
+Art: **außen** · Standardlicht: `hoatzintag` · Aliase: `giant_nest_top` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hoatzinstrasse`
+
+Straße auf dem braunen Federrücken, heller Weg, bunte Häuser, hinten der Hinterkopf mit riesigem orangem Irokesen, Wald. Mitte frei.
+
+Art: **außen** · Standardlicht: `hoatzintag` · Aliase: `stinkbird_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -9215,6 +9321,16 @@ Die zwölf Sternengötter schauen im Halbkreis vom Himmel herunter (Blick +Z und
 | `neigung` | Zahl (≥ -60, ≤ 90) | `24` | nach unten schauen (Grad) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundzustand |
 
+### `hoatzinkram`
+
+Kram für das Stinkvogel-Küken: klammern (Verkaufsstand mit Riesen-Wäscheklammer, schrift), geld (Münzberg, glitzert), gestank (grüne Stinkwolken mit Fliegen), ei (Riesen-Ei mit Flecken; offen = wackelt, bricht auf, grüne Augen schauen heraus), schatten (riesiger dunkler Zackenschatten, steht senkrecht; offen = kommt näher), platsch (Wasserfontäne, offen 0 bis 1), blaetter (Blätterhaufen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `stinkbird_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `klammern` \\| `geld` \\| `gestank` \\| `ei` \\| `schatten` \\| `platsch` \\| `blaetter` | `klammern` | was |
+| `schrift` | Text | `NOSE CLIPS\|5 COINS` | Text, Zeilen mit \| |
+
 ### `holzkiste`
 
 Holzkiste mit Querlatten. · Größe ≈ 0.6 m · Halten: mit beiden Händen · Aliase: `kiste`, `crate`
@@ -10379,6 +10495,16 @@ Liegestuhl mit gestreiftem Stoff (Sitzhöhe ≈ 0.38 m; Figur mit "haltung": "si
 Übergroßer Limo-Becher (0.75 m breit, 1 m hoch): gelbe Limo, Eiswürfel, Zitronenscheibe und Ringel-Strohhalm; die Eiswürfel schaukeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `big_lemonade`
 
 _keine Parameter_
+
+### `lockenhuhn`
+
+Riesige weiße Hühnermutter mit rosa und lila Lockenwicklern, gepunkteter rosa Schürze und Plüschpantoffeln, etwa 5.6 breit, 8 hoch (Kopf y 6.4). tut: steht \| redet \| stampft. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `curler_hen`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `stampft` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
 
 ### `lotusbluete`
 
@@ -11636,6 +11762,18 @@ Haus in einem riesigen Saugnapf (Ring 4 m, Blick +Z, Boden y 0). oeffnen = der S
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `farbe` | Farbe | `#8fd0ff` | Hausfarbe |
 
+### `saurierkevin`
+
+Kevin, kleiner grüner „Saurier“ mit winzigen Armen und Reißverschluss am Bauch, etwa 3.4 breit, 5.2 hoch. tut: steht \| redet \| winkt \| klatscht (Arme zu kurz) \| bruellt \| frisst (happen im Maul) \| springt \| zittert \| pyjama (offen: Kapuze klappt zurück, gelbes Küken schaut heraus). schale = Eierschale auf dem Kopf. happen: nichts \| briefkasten \| haltestelle. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pajama_dino`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `winkt` \\| `klatscht` \\| `bruellt` \\| `frisst` \\| `springt` \\| `zittert` \\| `pyjama` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `schale` | true/false | `false` | Eierschale auf dem Kopf |
+| `happen` | `nichts` \\| `briefkasten` \\| `haltestelle` | `nichts` | was er im Maul hat |
+
 ### `schattengrinsen`
 
 Schwarzer, zackiger Schatten flach auf dem Boden, in dem ein breiter roter Mund mit Zähnen aufgeht („oeffnen“ 0 = nur Schatten, 1 = Grinsen). Ursprung = Boden, Mund zeigt zur Kamera (+Z). · Größe ≈ 1.4 m · Halten: mit einer Hand · Aliase: `shadow_grin`
@@ -12608,6 +12746,16 @@ Riesige Seegurke mit Stadt auf dem Rücken, pinkem Tentakelkranz und roter Haust
 | `tut` | `steht` \\| `geht` \\| `weich` \\| `hart` \\| `bleich` \\| `redet` \\| `zittert` \\| `atmet` \\| `wirft` \\| `leer` \\| `froh` | `steht` | was sie tut |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
 | `auf` | true/false | `false` | Haustür offen |
+
+### `stadthoatzin`
+
+Riesiges Hoatzin-Küken mit Häusern auf dem Rücken, etwa 7 breit, 7 hoch (Kopf links, x -1.9, y 5), braun, blaues Gesicht, oranger Irokese, Krallen an den Flügeln, gelb-weißer Schwimmring. tut: steht \| redet \| winkt \| zittert \| klettert (senkrecht, Kopf oben rechts) \| faellt (offen 0 = oben im Bild, 1 = unten raus) \| schwimmt (halb im Wasser) \| pyjama (offen: Vogelkopf klappt als Kapuze nach hinten, ein Saurierkopf kommt heraus). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `stinkbird_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `winkt` \\| `zittert` \\| `klettert` \\| `faellt` \\| `schwimmt` \\| `pyjama` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
 
 ### `stadthoernchen`
 
@@ -18478,6 +18626,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `gurktag` | Heller Unterwassertag, klare Gesichter. | – |
 | `hasentag` | Klarer, kühler Wintertag mit warmer Sonne. | – |
 | `himmelslicht` | Himmelspalast: türkis-rosa-goldener Himmel, weiches helles Licht von überall, Gold glänzt. | – |
+| `hoatzinabend` | Warmer Abend im Dschungel, Gesichter gut hell. | – |
+| `hoatzintag` | Heller feuchter Dschungeltag. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
 | `igelabend` | Romantischer rosa Abend, Gesichter klar. | – |
 | `igeltag` | Goldener Herbsttag mit klaren Farben. | – |

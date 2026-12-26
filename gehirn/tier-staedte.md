@@ -305,3 +305,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Sie übt, die ganze Stadt hilft (Nebel, Licht), 10 von 10, Saal voller Habichte. Vor Freude fällt sie um, eine Stunde lang, der Habicht dreht sie um: Sie plumpst zurück, alles nur gespielt. Schluss: Der goldene Pokal erschrickt und stellt sich auch tot, er war eine Schlange.
 - Anders als das Opossum (319): Dort fällt sie aus Angst um, hier ist es Theater mit Noten.
 - Eigener Look: türkis mit lila Flecken, rosa Federboa, lange Wimpern, Stupsnase; Habicht mit roter Baskenmütze und runder Brille.
+
+## Hoatzin-Küken (405)
+- Küken haben zwei Krallen an jedem Flügel. Bei Gefahr lassen sie sich ins Wasser fallen, schwimmen weg und klettern mit den Krallen zurück zum Nest. Sie fressen Blätter, die im Kropf gären; deshalb riechen sie nach Kuhmist ([Live Science](https://www.livescience.com/animals/birds/hoatzin-the-strange-stinkbird-born-with-clawed-wings-that-appears-to-be-an-evolutionary-orphan), [A-Z Animals](https://a-z-animals.com/articles/meet-the-hoatzin-the-smelly-bird-with-claws-on-its-wings/), [Wikipedia](https://en.wikipedia.org/wiki/Hoatzin)).
+- Teil 1: Stadt springt vom Baum. Nasenklammern, Baden sechsmal am Tag, dann falscher Baum: Aus einem Riesen-Ei schaut ein Saurierbaby und sagt „Mommy?“.
+- Teil 2: Kevin (winzige Arme) frisst den Briefkasten, kann nicht brüllen. Die riesige Mutter kommt: ein Huhn mit Lockenwicklern. Kevin zieht den Saurier-Schlafanzug aus: ein Küken. Schluss: Unser Vogel zieht auch den Schlafanzug aus und ist ein echter Saurier (Hinweis von Anfang an: gelber Reißverschluss am Hals).
+- Eigener Look: braun, blaues Gesicht, oranger Irokese, gelb-weißer Schwimmring.
