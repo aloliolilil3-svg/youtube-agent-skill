@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 226 · Requisit: 577 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 219 · Übergang: 5
+Stand: Ort: 229 · Requisit: 580 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 221 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1407,6 +1407,34 @@ Art: **innen** · Standardlicht: `kuechenlicht` · Aliase: `moose_kitchen` · Ka
 
 _keine_
 
+### `elsternest`
+
+Riesiges Vogelnest aus Zweigen hoch über den Wolken; am Rand Löffel, Münzen, Ringe und Schmuck. Mitte frei.
+
+Art: **außen** · Standardlicht: `goldtag` · Aliase: `magpie_nest` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Sterne und Mond statt Wolken |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `erdnacht`
 
 Die Erde der ersten Menschen bei Nacht: weite, dunkle Hügel mit Kiefern unter dem Sternenhimmel, ohne ein einziges Licht (dazu das Requisit „feuerdorf“). „schnee“ = Winter.
@@ -2150,6 +2178,63 @@ Art: **innen** · Standardlicht: `ofenglut` · Aliase: `oven_of_the_gods`, `himm
 | Fläche | Beschreibung |
 |---|---|
 | `schild` | Schild über der Ofentür (nur aussen) |
+
+### `goldstrasse`
+
+Straße auf dem Rücken des Goldkäfers: goldener glatter Boden mit Funkeln, heller Weg, bunte Häuser, hinten die violette Haartolle und zwei Fühler. rot: roter Panzer mit schwarzen Punkten. Mitte frei.
+
+Art: **außen** · Standardlicht: `goldtag` · Aliase: `gold_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Sterne und Mond statt Wolken |
+| `rot` | true/false | `false` | roter Panzer mit schwarzen Punkten |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `goldwiese`
+
+Riesiges grünes Blatt als Boden mit Blattadern und Tautropfen, an den Seiten lila und pinke Winden-Blüten, hinten Hügel. Mitte frei.
+
+Art: **außen** · Standardlicht: `goldtag` · Aliase: `gold_leaf` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Sterne und Mond statt Wolken |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `gruseldaecher`
 
@@ -8592,6 +8677,16 @@ Runde Steinplattform (Ø 9 m) mit goldenem Muster und einem Ring aus hohen golde
 | `kaputt` | true/false | `false` | Loch in den Stäben |
 | `hoehe` | Zahl (≥ 2, ≤ 12) | `6` | Höhe der Stäbe (m) |
 
+### `goldkram`
+
+Kram für die Goldkäfer-Stadt: foto (riesiges gerahmtes Babyfoto: Larve mit Schirm aus Häufchen), baby (die Larve selbst groß), loeffel (Haufen Löffel), disko (sich drehende Diskokugel mit Lichtpunkten), brillen (riesige alte Brille, funkelt), stern (Funkelstern, offen = Größe), torte (Geburtstagstorte mit Kerzen), herz (Tafel mit Komplimenten, schrift mit \|), wuermer (Teller mit drei Würmern), flug (Goldkäfer rot fliegt klein im Bogen davon, offen = Weg), kralle (riesige Vogelkralle greift von oben, offen), plakat (Tafel, schrift). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `gold_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `foto` \\| `baby` \\| `loeffel` \\| `disko` \\| `brillen` \\| `stern` \\| `torte` \\| `herz` \\| `wuermer` \\| `flug` \\| `kralle` \\| `plakat` | `foto` | was |
+| `schrift` | Text | `VERY\|PRETTY` | Text, Zeilen mit \| |
+
 ### `goldloeffel`
 
 Silberner Löffel (1.1 m hoch, aufrecht, Ursprung unten), funkelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `spoon`
@@ -10816,6 +10911,17 @@ Riesiger Elch von vorn (etwa 5 breit, 7 hoch). wer: kind (blauer Schlafanzug mit
 | `tut` | `steht` \\| `redet` \\| `haelt` \\| `schaut` | `steht` | was er tut |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
 
+### `riesenelster`
+
+Riesige Elster von vorn, dunkelblau-weiß, pinke Ohrringe, mintfarbene Handtasche, etwa 6 breit, 7 hoch (Kopf Mitte y 5.1). tut: steht \| redet \| gierig (beugt sich vor) \| fliegt (Flügel schlagen) \| ekelt (schüttelt den Kopf). beute = hält den Goldkäfer in den Krallen (dann alles höher setzen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_magpie`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `gierig` \\| `fliegt` \\| `ekelt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `beute` | true/false | `false` | trägt den Goldkäfer |
+
 ### `riesenflocke`
 
 Einzelnes großes Stück (1 m Radius bei groesse 1, Mitte = Ursprung, Blick +Z, dreht sich langsam): art eis (Schneeflocke) oder stern (Zimtstern mit weißem Guss). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_flake`
@@ -12257,6 +12363,17 @@ Riesige himbeerrote Pistolengarnele (Kopf rechts, etwa 9 breit, 6 hoch) mit Häu
 | `brille` | true/false | `false` | Brille |
 | `stadt` | true/false | `true` | Häuser |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` \\| `stolz` | `wach` | Gesicht |
+
+### `stadtgold`
+
+Riesiger Goldkäfer mit vier Häusern auf dem goldenen Panzer, gläserner Rand, violette Haartolle, weiße Handschuhe an den Füßen, etwa 8 breit, 6 hoch; Kopf rechts (Mitte x 2.75, y 1.95). tut: steht \| geht \| redet \| zittert \| froh (hüpft) \| glaenzt (Strahlen dahinter) \| wuetend \| schaemt (Kopf tief, rote Backen). offen = 0 golden bis 1 rot mit schwarzen Punkten; matt = ohne Funkeln. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `gold_beetle_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `geht` \\| `redet` \\| `zittert` \\| `froh` \\| `glaenzt` \\| `wuetend` \\| `schaemt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `matt` | true/false | `false` | kein Funkeln |
 
 ### `stadtguertel`
 
@@ -18105,7 +18222,9 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `goldene_stunde_hell` | Warmes Sonnenlicht wie „goldene_stunde“, aber ohne schwarze Schatten: Straße, Gesichter und alles unter einem Bus oder Baum bleibt hell – gut für das erste Bild. | `bright_golden_hour` |
 | `goldfriede` | Nach dem Kampf: warmer, goldener Morgen, der Himmel wird hell, sanftes Gegenlicht. | – |
 | `goldhimmel` | Goldener Wunder-Himmel: sattes Gold von oben bis zum Horizont, warmes helles Licht, klare Gesichter. | – |
+| `goldnacht` | Blaue Nacht, hell genug für Gesichter. | – |
 | `goldriss` | Kampf-Nacht: tiefes Nachtblau, goldenes Streiflicht von hinten (der Himmel ist aufgerissen), dunkelblauer Nebel in der Tiefe, warmes Licht auf den Gesichtern. | – |
+| `goldtag` | Heller Sonnentag, klare Gesichter. | – |
 | `gruselabend` | Unheimlicher Abend: glühend oranger Horizont unter violettem Himmel, lange Schatten, erste Lichter in den Fenstern. | – |
 | `gruselnacht` | Grusel-Nacht: tiefvioletter Himmel mit Magenta am Horizont, Mondlicht als Streiflicht von hinten, violetter Nebel, leuchtende Fenster – KEINE Sterne. | – |
 | `guerteltag` | Klarer Herbsttag, warm und freundlich, hellblauer Himmel. | – |
