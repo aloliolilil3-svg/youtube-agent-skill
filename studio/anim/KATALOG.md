@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 153 · Requisit: 516 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 153 · Übergang: 5
+Stand: Ort: 155 · Requisit: 520 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 155 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3934,6 +3934,64 @@ Art: **außen** · Standardlicht: `geckotag` · Aliase: `tail_street` · Kamera 
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `seepferdstrasse`
+
+Straße am Rücken des Seepferdchens unter Wasser: geriffelter Boden in Tierfarbe mit hellen geraden Rillen, heller Weg in der Mitte (frei), Häuser links/rechts, dahinter Wasser, Fische und Seegras-Spitzen. farbe orange\|rosa\|gelb\|gruen\|violett\|blau; leer = keine Häuser (allein auf dem eigenen Tier).
+
+Art: **außen** · Standardlicht: `seelicht` · Aliase: `seahorse_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `orange` \\| `rosa` \\| `gelb` \\| `gruen` \\| `violett` \\| `blau` | `orange` | Bodenfarbe |
+| `leer` | true/false | `false` | keine Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `seepferdwiese`
+
+Seegraswiese unter Wasser: heller Sand (Boden y 0), hohe wehende Halme links/rechts und hinten, bunte Korallen, Fische, Blasen, Lichtstrahlen; Mitte frei. frei = offenes Wasser (kein Boden, für Treiben und Schwärme); fremd = anderes Land: kahler roter Fels und Schilder-Kakteen statt Gras.
+
+Art: **außen** · Standardlicht: `seelicht` · Aliase: `seagrass_meadow` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -10…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `frei` | true/false | `false` | offenes Wasser |
+| `fremd` | true/false | `false` | anderes Land |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Wiese von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -8196,6 +8254,18 @@ Zerknüllte Zeichenblätter (misslungene Bilder mit Bleistift-Krakeln) – eins 
 | `ball` | Zahl (≥ 0.04, ≤ 0.4) | `0.11` | Durchmesser eines Knäuels (m) |
 | `farbe` | Farbe | `#fbf8ef` | Papier |
 
+### `papphai`
+
+Runder türkisgrauer Hai (4.6 m lang, Blick nach rechts +X, Mitte y 2.4) mit vielen Zähnen, der sich als Seepferdchen verkleidet hat: Papprohr als Nase mit Gummiband, Pappkrone. seite = Drehung (35 = halb zur Kamera, 90 = nach vorn); verkleidet = false ohne Pappe; zucker = trägt eine Zuckertüte; oeffnen = grinst breit; miene froh\|lieb\|schielt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cardboard_shark`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `30` | Drehung |
+| `verkleidet` | true/false | `true` | Pappnase und Krone |
+| `zucker` | true/false | `false` | Zuckertüte |
+| `miene` | `froh` \\| `lieb` \\| `schielt` | `froh` | Gesicht |
+
 ### `parkbank`
 
 Parkbank aus Holzlatten (Sitzhöhe 0.45 m). · Größe ≈ 1.8 m · Halten: mit beiden Händen · Aliase: `bank`, `bench`
@@ -9331,6 +9401,17 @@ Riesenschwert, dessen Knauf der Zauberlöffel ist. Ursprung = Griffmitte. laenge
 | `laenge` | Zahl (≥ 2, ≤ 40) | `26` | Klingenlänge |
 | `haengt` | true/false | `false` | Klinge nach unten |
 
+### `seekram`
+
+Kleinkram für die Seepferdchen-Stadt: vorhang (Fenster mit Vorhängen, nr = Farbe 0–5; oeffnen = Farbe wird die nächste), garnele (Riesengarnele 2 m, zappelt), teller (Teller mit einem Salatblatt und Schild DIET), bauch (große Bauchwand 4.4 m; oeffnen = von innen tritt ein Fuß dagegen), stein (runder grauer Stein, schaut nicht), zucker (Zuckerglas, leer; oeffnen = wird voll), haus (leeres Häuschen 3 m, oeffnen = Tür geht auf), zahl (Zähltafel mit Aufschrift schrift), magen (Röntgenbild: Bauch ohne Magen), kringel (Schwanz hält Pflanze; oeffnen = lässt los), herz (Herzen steigen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `seahorse_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `vorhang` \\| `garnele` \\| `teller` \\| `bauch` \\| `stein` \\| `zucker` \\| `haus` \\| `zahl` \\| `magen` \\| `kringel` | `vorhang` | was |
+| `nr` | Zahl (≥ 0, ≤ 5) | `0` | Farbe |
+| `schrift` | Text | `1000` | Aufschrift |
+
 ### `seelenbuch`
 
 Riesiges aufgeschlagenes Buch der Toten (1.7 m breit, Ursprung = Unterkante, zum Betrachter geneigt). Rechte Seite: großer Name („name“) mit Unterzeile („zeile“); „viele“ = beide Seiten voller Namen. Effekt „oeffnen“ zieht den roten Strich durch den Namen (0–1). · Größe ≈ 1.7 m · Halten: mit beiden Händen · Aliase: `book_of_the_dead`, `buch_der_toten`
@@ -9343,6 +9424,18 @@ Riesiges aufgeschlagenes Buch der Toten (1.7 m breit, Ursprung = Unterkante, zum
 | `viele` | true/false | `false` | viele Namen auf beiden Seiten |
 | `neigung` | Zahl (≥ -90, ≤ 90) | `58` | Neigung (0 = flach, 90 = senkrecht) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Strich im Grundzustand |
+
+### `seepferdbabys`
+
+Baby-Seepferdchen mit je einem Häuschen am Rücken. art zehn (10 größere Stück wie schwarm), schwarm (30 Stück wirbeln um die Mitte y 3, oeffnen = strömen aus der Mitte heraus), viele (90 Stück füllen das Bild), eins (ein großes Baby 4.2 m, Farbe nr 0–5), kette (halten sich am Schwanz fest, waagerechte Reihe auf y 2.6, länge = Anzahl), ferne (einzelne, weit verstreut). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `baby_seahorses`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `schwarm` \\| `zehn` \\| `viele` \\| `eins` \\| `kette` \\| `ferne` | `schwarm` | was |
+| `nr` | Zahl (≥ 0, ≤ 5) | `0` | Farbe |
+| `laenge` | Zahl (≥ 1, ≤ 24) | `7` | Anzahl in der Kette |
+| `seite` | Zahl (≥ -180, ≤ 180) | `30` | Drehung |
 
 ### `seeriese`
 
@@ -9905,6 +9998,24 @@ Große Gartenschnecke, kriecht nach rechts (+x), Kopf rechts, Körper etwa 5 lan
 | `blumen` | true/false | `false` | Blumenkranz |
 | `zettel` | true/false | `false` | Zettel |
 | `geht` | true/false | `false` | kriecht |
+
+### `stadtseepferd`
+
+Riesiges Seepferdchen (8.6 m hoch, Blick nach rechts +X) mit Stadt am Rücken und grüner Fliege, Schwanzkringel um eine Pflanze. seite = Drehung in Grad (35 = halb zur Kamera, 90 = nach vorn); farbe/wechsel = Farbe und Farbe nach oeffnen; bauch 0–1 = Babybauch; tanzt = dreht und wippt; pflanze = false ohne Halm; frei = treibt schräg davon; leer = ohne Stadt; tritt = Bauch zappelt; miene froh\|zu\|schock\|muede\|stolz. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `seahorse_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `farbe` | `orange` \\| `rosa` \\| `gelb` \\| `gruen` \\| `violett` \\| `blau` | `orange` | Farbe |
+| `wechsel` | `nein` \\| `orange` \\| `rosa` \\| `gelb` \\| `gruen` \\| `violett` \\| `blau` | `nein` | Farbe nach oeffnen |
+| `bauch` | Zahl (≥ 0, ≤ 1) | `0` | Babybauch |
+| `tanzt` | true/false | `false` | tanzt |
+| `pflanze` | true/false | `true` | Pflanze zum Festhalten |
+| `frei` | true/false | `false` | treibt davon |
+| `tritt` | true/false | `false` | Bauch zappelt |
+| `leer` | true/false | `false` | ohne Stadt |
+| `miene` | `froh` \\| `zu` \\| `schock` \\| `muede` \\| `stolz` | `froh` | Gesicht |
 
 ### `stadtspecht`
 
@@ -15324,6 +15435,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `schneckentag` | Garten am Morgen: klares Blau, warme Sonne. | – |
 | `schneeabend` | Es schneit: weiches Blau-Rosa, ruhig. | – |
 | `schreckdunkel` | Fast ganz dunkel: nur die Gesichter vorn bekommen kaltes Licht (Lampen aus, etwas steht im Dunkeln). | – |
+| `seeabend` | Violettes Abendwasser, Gesichter hell. | – |
+| `seelicht` | Klares türkises Wasser am Vormittag, Farben leuchten. | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
 | `silberstadt` | Wie „silbertag“, aber fast ohne Farben – für das Luftbild der angehaltenen Stadt. | `silberne_stadt`, `silver_city` |
 | `silbertag` | Die Welt steht still: heller, kühler, blasser Tag mit Sternen – für angehaltene Zeit im Garten oder auf der Straße (Kleidung der Hauptfiguren etwas kräftiger wählen, dann bleiben sie die einzigen Farbtupfer). | `stille_welt`, `silver_day` |
