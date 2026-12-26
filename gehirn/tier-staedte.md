@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 436 (Ball, Eis-Kreislauf) und 429 (Sternnasen-Maulwurf, beide Teile) geschickt und im Ordner. Nächstes Tier: 431 (Koala-Krimi, im Bau).
+**Stand 27.12.:** bis 438 (Ball, Labyrinth) und 431 (Koala-Krimi, beide Teile) geschickt und im Ordner. Nächstes Tier: 433 (Netz-Spinne, im Bau).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -391,3 +391,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Koala-Stadt wird verhaftet, ihr Abdruck war in der Riesen-Bank. Aber alle Abdrücke passen. Geld und Gold sind noch da, nur die Kissen fehlen. Hinter uns gähnt jemand.
 - Teil 2: Der Detektiv hat zwei Daumen an einer Hand, er ist ein Koala mit Maske. Die Kissen waren für hundert Babys. Der echte Detektiv ruft „Hände hoch“, die Babys heben die Arme und umarmen ihn. Er ist jetzt ein Baum.
 - Eigener Look: lila Koala mit rosa Schlafmaske und Blumen-Ohren; türkiser Koala mit gelbbraunem Mantel, Hut und Menschen-Maske; echter Detektiv in Blau mit orangem Bart. Keine bekannte Figur (nicht Blinky Bill, nicht Buster Moon).
+
+## Netz-Spinne (433)
+- Echt (Netz-Werfer-Spinnen, Familie Deinopidae): hält ein kleines Netz mit den Vorderbeinen, zieht es zwei- bis dreimal so groß auf und wirft es; macht weiße Kot-Punkte als Ziel ([Australian Museum](https://australian.museum/learn/animals/spiders/rufous-net-casting-spider/)). Baut jede Nacht eine lichtempfindliche Schicht in den Augen neu, morgens wird sie zerstört ([Australian Museum](https://australian.museum/learn/animals/spiders/how-spiders-see-the-world/)). Hört ohne Ohren mit den Beinen, mindestens zwei Meter weit ([University of Nebraska–Lincoln](https://news.unl.edu/article/look-down-listen-up-wide-eyed-spider-relies-on-sound-for-airborne-ambushes)). Tarnt sich tagsüber als Stock.
+- Teil 1: Weiße Punkte sind ihr Ziel, Grandpa parkt darauf. Als Stock liegen zwei Häuser weit auseinander, nachts sind sie wieder Nachbarn. Dann sind Riesen-Punkte unter uns, und über uns strickt jemand.
+- Teil 2: Das Riesen-Netz ist ein Pulli mit acht Ärmeln, die Punkte sind eine Tischdecke. Die Sonne ist ein Wollknäuel, daraus wurde der Pulli gestrickt. Abends holt es die Katze.
+- Eigener Look: pflaumenfarbene Spinne mit acht Ringelsocken, roter Bommelmütze, gelben Augenringen; türkise Riesen-Katze mit pinkem Halsband. Keine bekannte Figur (nicht Lucas the Spider, nicht Charlotte, nicht Garfield).
