@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 208 · Requisit: 560 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 206 · Übergang: 5
+Stand: Ort: 210 · Requisit: 562 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 165 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 208 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -4210,6 +4210,64 @@ Art: **außen** · Standardlicht: `possumtag` · Aliase: `possum_forest` · Kame
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Lichtung von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `ottermeer`
+
+Offenes Meer mit echten Wellen (Wasser etwa y 0.35), Algen, kleine Inseln und Wolken hinten. nacht = Mond und Sterne. Mitte frei.
+
+Art: **außen** · Standardlicht: `ottertag` · Aliase: `otter_sea` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Mond und Sterne |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `otterstrasse`
+
+Straße auf dem Bauch des Otters: rot-weiß gestreifter Badeanzug, heller Weg, bunte Häuser, hinten das Meer. nass = Pfützen, bebt = Häuser hüpfen, nacht = Mond. Mitte frei.
+
+Art: **außen** · Standardlicht: `ottertag` · Aliase: `otter_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nass` | true/false | `false` | Pfützen |
+| `bebt` | true/false | `false` | Häuser hüpfen |
+| `nacht` | true/false | `false` | Mond |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -9821,6 +9879,19 @@ Kleinkram für die Opossum-Stadt (Ursprung unten): blatt (rotes Herbstblatt 0.9 
 | `art` | `blatt` \\| `nase` \\| `erde` \\| `strauss` \\| `stink` \\| `tafel` \\| `loch` \\| `traene` \\| `glocke` | `blatt` | was |
 | `schrift` | Text | `BYE BYE` | Aufschrift |
 
+### `otterkram`
+
+Kram für die Otter-Stadt: hand (Pfote und grüne Schuppenhand halten sich, Nebel; offen = rutscht fast weg), tasche (Fell mit geheimer Tasche; offen = der Stein schaut heraus), stein (großer Stein auf gestreiftem Bauch; schlag = Muschel knallt drauf; offen = Augen auf, Schildkröte), bett (Schildkröte im Taschen-Zimmer mit Kissen und Lampe), kuchen (steinharter Kuchen, kaputte Muscheln; offen = Tisch bricht), krokodil (Krokodil auf dem Rücken mit Schwimmring und Schwimmbrille hält die Pfote), beide (Otter und Krokodil halten Händchen), pizza (Boot mit Pizza), tafel (Schild, schrift). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `otter_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `hand` \\| `tasche` \\| `stein` \\| `bett` \\| `kuchen` \\| `krokodil` \\| `beide` \\| `pizza` \\| `tafel` | `hand` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
+| `redet` | true/false | `false` | Mund bewegt sich |
+| `schlag` | true/false | `false` | Muschel knallt auf den Stein |
+| `schrift` | Text | `DO NOT\|LET GO` | Aufschrift, \| = neue Zeile |
+
 ### `palmhimmel`
 
 Der ganze Himmel – Platz, Palast, Wölkchen, Fähnchen – winzig klein auf einer riesigen, golden leuchtenden offenen Hand (20 m breit, Finger ragen hinten wie fünf Säulen hoch). Ursprung = Mitte der Handfläche. · Größe ≈ 20 m · Halten: mit einer Hand · Aliase: `heaven_in_palm`
@@ -11855,6 +11926,19 @@ Riesenopossum von der Seite (Füße y 0, Kopf links bei x -2.6 schaut in die Kam
 | `stinkt` | true/false | `false` | grüne Wolken |
 | `blumen` | true/false | `false` | Strauß im Maul |
 | `stadt` | true/false | `true` | Häuser |
+
+### `stadtotter`
+
+Riesiger Seeotter schwimmt auf dem Rücken (etwa 7 breit, 3 hoch), Kopf rechts, gestreifter Badeanzug, Stadt auf dem Bauch. tut: ruht \| redet \| schlag (haut eine Muschel auf den Stein) \| weint \| laesst_los (offen 0–1: die grüne Hand treibt weg) \| stein_auf (offen 0–1: der Stein wird zur Schildkröte). stein: stein\|kroete\|kuchen\|ohne. hand = hält eine grüne Hand, nebel = dahinter Nebel. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `otter_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `ruht` \\| `redet` \\| `schlag` \\| `weint` \\| `laesst_los` \\| `stein_auf` | `ruht` | was er tut |
+| `stein` | `ohne` \\| `stein` \\| `kroete` \\| `kuchen` | `ohne` | auf der Brust |
+| `hand` | true/false | `true` | hält eine grüne Hand |
+| `nebel` | true/false | `true` | Nebel rechts |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
 
 ### `stadtpinguin`
 
@@ -17467,6 +17551,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `nordmorgen` | Klarer nordischer Morgen: hellblauer Himmel, frisches Sonnenlicht. | – |
 | `nordnacht` | Nordische Nacht: tiefblau mit grünem Schimmer, helles Mondlicht. | – |
 | `ofenglut` | Feuerschein: glühend rot-oranger Raum, warmes Licht von vorn (Götter-Ofen). | – |
+| `otternacht` | Blaue Nacht am Meer, Gesichter klar. | – |
+| `ottertag` | Heller Tag am Meer, klare Gesichter. | – |
 | `pfauabend` | Garten am Abend: rosa-violetter Himmel, warme Fensterlichter. | – |
 | `pfautag` | Garten am Sommertag: blauer Himmel, warme Sonne. | – |
 | `possumabend` | Waldlichtung im Abendlicht: rosa-violetter Himmel, goldene Sonne, gut lesbar. | – |
