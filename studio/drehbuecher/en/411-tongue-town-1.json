@@ -14,7 +14,16 @@
    "hose": "#ff8a2e",
    "unterteil": "hose",
    "schuhe": "#ffffff",
-   "motiv": "smiley"
+   "motiv": "smiley",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#38d8ff",
+   "aermel": "lang",
+   "groesse": 1.12
   },
   "opa": {
    "name": "Grandpa",
@@ -42,7 +51,7 @@
     "name": "zungenbahn",
     "faehrt": true
    },
-   "licht": "pangobahn",
+   "licht": "kampfboss",
    "figuren": {
     "opa": {
      "pos": [
@@ -88,6 +97,24 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.12,
+     "dauer": 0.56,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.12,
+     "dauer": 0.56
     }
    ],
    "einstellungen": [
@@ -115,7 +142,7 @@
    "ort": {
     "name": "pangowiese"
    },
-   "licht": "pangotag",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -149,6 +176,27 @@
      "dauer": 0.45,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~just-0.05",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~took-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -176,7 +224,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -194,13 +242,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "NEXT STOP: NOSE",
+     "stil": "system",
+     "text": "TONGUE LINE",
      "von": "S02~giant-0.15",
      "bis": 4.42,
-     "bild_y": 0.12,
-     "breite": 0.88,
-     "farbe": "#ffd34d"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "NEXT STOP: NOSE",
+     "balkenfarbe": "#ff4fb4"
     }
    ],
    "einstellungen": [
@@ -228,7 +277,7 @@
    "ort": {
     "name": "pangowiese"
    },
-   "licht": "pangotag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -257,13 +306,22 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "PANGOLIN",
      "von": "S03~pangolin-0.1",
      "bis": 7.37,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ffc83a"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WE LIVE HERE",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -291,7 +349,7 @@
    "ort": {
     "name": "pangowiese"
    },
-   "licht": "pangotag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -325,6 +383,14 @@
      "dauer": 1.1,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -352,7 +418,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampftag",
    "figuren": {
     "mia": {
      "pos": [
@@ -376,13 +442,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "REAL FACT",
      "von": "S05~real-0.15",
      "bis": 10.87,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ffd34d"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "100 % TRUE",
+     "balkenfarbe": "#4ad0ff"
     }
    ],
    "einstellungen": [
@@ -411,7 +478,7 @@
     "name": "zungenbahn",
     "faehrt": true
    },
-   "licht": "pangobahn",
+   "licht": "kampfabend",
    "figuren": {
     "mia": {
      "pos": [
@@ -442,6 +509,24 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~under-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S06~under-0.15",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -469,7 +554,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfabend",
    "figuren": {
     "mia": {
      "pos": [
@@ -493,13 +578,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "RULE NO. 1",
+     "stil": "system",
+     "text": "NEVER SIT DOWN",
      "von": "S07~one-0.1",
      "bis": 14.97,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#8ae0ff"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "RULE NO. 1",
+     "balkenfarbe": "#ff4fb4"
     }
    ],
    "einstellungen": [
@@ -527,7 +613,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -580,7 +666,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -606,6 +692,19 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~sticky-0.15",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -633,7 +732,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfabend",
    "figuren": {
     "opa": {
      "pos": [
@@ -706,7 +805,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfnacht",
    "figuren": {
     "opa": {
      "pos": [
@@ -736,13 +835,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "FRIDAY",
      "von": "S11~friday-0.15",
      "bis": 20.47,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ffa94a"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "DAY 4",
+     "balkenfarbe": "#38e0ff"
     }
    ],
    "einstellungen": [
@@ -770,7 +870,7 @@
    "ort": {
     "name": "pangowiese"
    },
-   "licht": "pangotag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -789,13 +889,22 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "0 TEETH",
+     "stil": "system",
+     "text": "TEETH: 0",
      "von": "S12~no-0.1",
      "bis": 22.22,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#8ae0ff"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "REAL FACT",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -823,7 +932,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -886,7 +995,7 @@
     "name": "zungenbahn",
     "faehrt": true
    },
-   "licht": "pangobahn",
+   "licht": "kampfboss",
    "figuren": {
     "opa": {
      "pos": [
@@ -943,6 +1052,24 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~falling-0.1",
+     "dauer": 0.83,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14~falling-0.1",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -970,7 +1097,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfnacht",
    "figuren": {
     "mia": {
      "pos": [
@@ -1028,7 +1155,7 @@
    "ort": {
     "name": "pangowiese"
    },
-   "licht": "pangotag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -1062,6 +1189,14 @@
      "dauer": 0.6,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1089,7 +1224,7 @@
    "ort": {
     "name": "pangowiese"
    },
-   "licht": "pangotag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -1124,6 +1259,14 @@
      "dauer": 0.35,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1151,7 +1294,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -1188,6 +1331,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffc83a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1215,7 +1366,7 @@
    "ort": {
     "name": "zungenbahn"
    },
-   "licht": "pangobahn",
+   "licht": "kampfnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -1242,6 +1393,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1269,7 +1428,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -1314,6 +1473,27 @@
      "dauer": 0.35,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~wind-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -1341,7 +1521,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -1369,6 +1549,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1396,7 +1584,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfgold",
    "figuren": {},
    "requisiten": [
     {
@@ -1431,6 +1619,14 @@
      "dauer": 0.3,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ffb030",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1458,7 +1654,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfgold",
    "figuren": {},
    "requisiten": [
     {
@@ -1493,6 +1689,14 @@
      "dauer": 0.3,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ffb030",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1520,7 +1724,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfgold",
    "figuren": {},
    "requisiten": [
     {
@@ -1555,6 +1759,14 @@
      "dauer": 0.35,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ffb030",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1583,7 +1795,7 @@
     "name": "schuppenstrasse",
     "wackelt": true
    },
-   "licht": "pangotag",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -1619,6 +1831,32 @@
      "dauer": 0.5,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S25~full-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25~full-0.1",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -1646,7 +1884,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfnacht",
    "figuren": {
     "mia": {
      "pos": [
@@ -1704,7 +1942,7 @@
    "ort": {
     "name": "schuppenstrasse"
    },
-   "licht": "pangotag",
+   "licht": "kampfnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -1733,6 +1971,27 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S27~ants-0.02",
+     "dauer": 0.45,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -1760,7 +2019,7 @@
    "ort": {
     "name": "pangowiese"
    },
-   "licht": "pangoabend",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -1787,6 +2046,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S28-0.1",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1815,7 +2082,7 @@
     "name": "schuppenstrasse",
     "wackelt": true
    },
-   "licht": "pangoabend",
+   "licht": "kampfboss",
    "figuren": {
     "mia": {
      "pos": [
@@ -1873,6 +2140,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S28.ende+0.6",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ff2a50",
+     "dicke": 0.05422176684690384
     }
    ],
    "einstellungen": [

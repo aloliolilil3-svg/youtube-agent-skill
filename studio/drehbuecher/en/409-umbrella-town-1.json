@@ -16,8 +16,14 @@
    "schuhe": "#ffffff",
    "motiv": "rakete",
    "extras": [
-    "sommersprossen"
-   ]
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#3affd8",
+   "aermel": "lang",
+   "groesse": 1.12
   },
   "opa": {
    "name": "Grandpa",
@@ -43,7 +49,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -77,6 +83,32 @@
      "dauer": 0.5,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0.12,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0.12,
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -105,7 +137,7 @@
     "name": "kragenstrasse",
     "wackelt": true
    },
-   "licht": "kragentag",
+   "licht": "kampfboss",
    "figuren": {
     "mia": {
      "pos": [
@@ -136,6 +168,19 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~popped+0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -163,7 +208,7 @@
    "ort": {
     "name": "kragenstrasse"
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -215,7 +260,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -245,13 +290,22 @@
     },
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "FRILLED LIZARD",
      "von": "S03~frilled",
      "bis": 8.81,
-     "bild_y": 0.12,
-     "breite": 0.88,
-     "farbe": "#ff8ac0"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WE LIVE HERE",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -279,7 +333,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -323,6 +377,14 @@
      "dauer": 1.0,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -350,7 +412,7 @@
    "ort": {
     "name": "kragenstrasse"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {
     "mia": {
      "pos": [
@@ -374,13 +436,14 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "REAL FACT",
      "von": "S05~real-0.15",
      "bis": 12.96,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ffd34d"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "100 % TRUE",
+     "balkenfarbe": "#4ad0ff"
     }
    ],
    "einstellungen": [
@@ -408,7 +471,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -442,6 +505,14 @@
      "dauer": 0.7,
      "weit": 0.35,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -469,7 +540,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -513,6 +584,32 @@
      "dauer": 0.3,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06~boom-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~boom-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S06~boom-0.05",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -540,7 +637,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -560,13 +657,22 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "TOP TOWN",
      "von": "S07~rich-0.1",
      "bis": 19.27,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ffc83a"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "RICH PEOPLE",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -594,7 +700,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -614,13 +720,22 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
+     "stil": "system",
      "text": "BOTTOM TOWN",
      "von": "S08-0.1",
      "bis": 21.24,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ffa94a"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "GRANDPA",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -648,7 +763,7 @@
    "ort": {
     "name": "kragenstrasse"
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -718,7 +833,7 @@
     "name": "kragenbusch",
     "laeuft": true
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -745,6 +860,27 @@
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~runs-0.3",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -773,7 +909,7 @@
     "name": "kragenstrasse",
     "wackelt": true
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {
     "mia": {
      "pos": [
@@ -804,6 +940,24 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S11~real-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S11~real-0.15",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -831,7 +985,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -857,6 +1011,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -885,7 +1047,7 @@
     "name": "kragenbusch",
     "laeuft": true
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -925,6 +1087,27 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05856620185738529
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~leaf-0.1",
+     "dauer": 0.89,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -953,7 +1136,7 @@
     "name": "kragenbusch",
     "laeuft": true
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -993,6 +1176,32 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05856620185738529
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14-0.1",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -1021,7 +1230,7 @@
     "name": "kragenstrasse",
     "wackelt": true
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {
     "opa": {
      "pos": [
@@ -1052,6 +1261,19 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffc83a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15~singing-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -1079,7 +1301,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -1131,7 +1353,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -1165,6 +1387,14 @@
      "dauer": 0.4,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1192,7 +1422,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -1217,6 +1447,24 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~hissed-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S18~hissed-0.1",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -1244,7 +1492,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -1279,6 +1527,14 @@
      "dauer": 0.6,
      "weit": 1,
      "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "sh",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1306,7 +1562,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfboss",
    "figuren": {},
    "requisiten": [
     {
@@ -1340,13 +1596,43 @@
    "effekte": [
     {
      "typ": "meme",
-     "stil": "label",
-     "text": "3X BIGGER!",
+     "stil": "system",
+     "text": "3X BIGGER",
      "von": "S20~three-0.1",
      "bis": 43.39,
-     "bild_y": 0.12,
-     "breite": 0.95,
-     "farbe": "#ff5a4a"
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "NEW RIVAL",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#ff2a50",
+     "dicke": 0.04427188724235732
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "sh",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~three-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
     }
    ],
    "einstellungen": [
@@ -1374,7 +1660,7 @@
    "ort": {
     "name": "kragenstrasse"
    },
-   "licht": "kragentag",
+   "licht": "kampfboss",
    "figuren": {
     "mia": {
      "pos": [
@@ -1421,6 +1707,24 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S21~all-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S21~all-0.1",
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -1448,7 +1752,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfnacht",
    "figuren": {},
    "requisiten": [
     {
@@ -1475,6 +1779,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1502,7 +1814,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -1528,6 +1840,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1555,7 +1875,7 @@
    "ort": {
     "name": "kragenstrasse"
    },
-   "licht": "kragentag",
+   "licht": "kampfgold",
    "figuren": {
     "opa": {
      "pos": [
@@ -1613,7 +1933,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampfabend",
    "figuren": {},
    "requisiten": [
     {
@@ -1639,6 +1959,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25-0.1",
+     "dauer": 0.3,
+     "requisit": "ho",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1666,7 +1994,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -1691,6 +2019,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26-0.1",
+     "dauer": 0.3,
+     "requisit": "sh",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1718,7 +2054,7 @@
    "ort": {
     "name": "kragenbusch"
    },
-   "licht": "kragentag",
+   "licht": "kampftag",
    "figuren": {},
    "requisiten": [
     {
@@ -1753,6 +2089,14 @@
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27-0.1",
+     "dauer": 0.3,
+     "requisit": "sh",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
     }
    ],
    "einstellungen": [
@@ -1780,7 +2124,7 @@
    "ort": {
     "name": "kragenstrasse"
    },
-   "licht": "kragentag",
+   "licht": "kampfgold",
    "figuren": {
     "mia": {
      "pos": [
