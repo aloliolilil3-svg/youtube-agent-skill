@@ -7,7 +7,7 @@
   "mia": {
    "name": "Suri",
    "alter": "kind",
-   "haut": "dunkel",
+   "haut": "#c08050",
    "haare": "zwei_dutts",
    "haarfarbe": "#2a1a3a",
    "oberteil": "#ffd82a",
@@ -27,7 +27,7 @@
   "opa": {
    "name": "Grandpa",
    "alter": "senior",
-   "haut": "dunkel",
+   "haut": "#c08050",
    "haare": "haarkranz",
    "haarfarbe": "#e4e8f0",
    "oberteil": "#5ad8c0",
@@ -72,7 +72,7 @@
      "stil": "label",
      "text": "RUN!!!",
      "von": 0,
-     "bis": "S01~kicked-0.05",
+     "bis": "S01~garden-0.05",
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -88,7 +88,7 @@
     {
      "typ": "anime_druckwelle",
      "von": 0,
-     "dauer": 0.43,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -101,7 +101,7 @@
     {
      "typ": "anime_tempolinien",
      "von": 0,
-     "dauer": 0.43
+     "dauer": 0.7
     }
    ],
    "einstellungen": [
@@ -125,7 +125,7 @@
   },
   {
    "id": "hook2",
-   "von": "S01~kicked",
+   "von": "S01~garden",
    "ort": {
     "name": "kickwiese",
     "garten": true
@@ -164,8 +164,8 @@
      "typ": "meme",
      "stil": "label",
      "text": "SPLASH!!!",
-     "von": "S01~kicked+0.1",
-     "bis": 2.07,
+     "von": "S01~garden+0.1",
+     "bis": 2.11,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -173,14 +173,14 @@
     {
      "typ": "oeffnen",
      "requisit": "er",
-     "von": "S01~kicked+0.02",
+     "von": "S01~garden+0.02",
      "dauer": 0.22,
      "weit": 1,
      "federn": false
     },
     {
      "typ": "leuchtrand",
-     "von": "S01~kicked",
+     "von": "S01~garden",
      "dauer": 0.3,
      "requisit": "er",
      "farbe": "#38e0ff",
@@ -188,7 +188,7 @@
     },
     {
      "typ": "leuchtrand",
-     "von": "S01~kicked",
+     "von": "S01~garden",
      "dauer": 0.3,
      "requisit": "sl",
      "farbe": "#38e0ff",
@@ -196,8 +196,8 @@
     },
     {
      "typ": "anime_druckwelle",
-     "von": "S01~kicked+0.1",
-     "dauer": 1.0,
+     "von": "S01~garden+0.1",
+     "dauer": 0.91,
      "pos": [
       0,
       0.3,
@@ -256,7 +256,7 @@
      "stil": "label",
      "text": "SO WET.",
      "von": "S02~wet-0.2",
-     "bis": 3.82,
+     "bis": 3.94,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -337,7 +337,7 @@
      "stil": "system",
      "text": "THE GIANT",
      "von": "S03~big-0.1",
-     "bis": 6.17,
+     "bis": 6.08,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "BOSS",
@@ -400,7 +400,7 @@
      "stil": "label",
      "text": "NOPE NOPE NOPE",
      "von": "S04~bird-0.15",
-     "bis": 7.62,
+     "bis": 7.54,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffd34d"
@@ -416,7 +416,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S04~bird-0.15",
-     "dauer": 0.88,
+     "dauer": 1.0,
      "pos": [
       0,
       0.3,
@@ -479,7 +479,7 @@
      "stil": "system",
      "text": "WATER: ON",
      "von": "S05~water-0.35",
-     "bis": 9.67,
+     "bis": 9.53,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "ATTACK",
@@ -542,7 +542,7 @@
      "stil": "label",
      "text": "MY BED IS A BOAT",
      "von": "S06~bed-0.05",
-     "bis": 11.42,
+     "bis": 11.18,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#ffa94a"
@@ -615,7 +615,7 @@
      "stil": "label",
      "text": "STILL STUCK.",
      "von": "S07~glued-0.1",
-     "bis": 14.07,
+     "bis": 13.05,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffa94a"
@@ -688,7 +688,7 @@
      "stil": "label",
      "text": "GRANDPA?",
      "von": "S08~yelled-0.1",
-     "bis": 15.82,
+     "bis": 15.14,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -761,7 +761,7 @@
      "stil": "label",
      "text": "KICK!!!",
      "von": "S09~kick-0.08",
-     "bis": 16.37,
+     "bis": 15.83,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -769,7 +769,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S09~kick-0.08",
-     "dauer": 0.51,
+     "dauer": 0.66,
      "pos": [
       0,
       0.3,
@@ -958,7 +958,7 @@
      "stil": "label",
      "text": "x1 x2 x3 x4 x5",
      "von": "S10~around-0.1",
-     "bis": 20.52,
+     "bis": 20.04,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ffc83a"
@@ -1028,7 +1028,7 @@
      "stil": "label",
      "text": "MERRY... GIANT?",
      "von": "S11~present-0.25",
-     "bis": 22.57,
+     "bis": 21.68,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#ff8ac0"
@@ -1110,7 +1110,7 @@
      "stil": "label",
      "text": "WE WON!",
      "von": "S12~won-0.1",
-     "bis": 23.42,
+     "bis": 22.73,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1164,7 +1164,7 @@
      "stil": "label",
      "text": "WAAAAH!",
      "von": "S13~cry-0.2",
-     "bis": 25.77,
+     "bis": 24.82,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -1230,7 +1230,7 @@
      "stil": "label",
      "text": "OOPS...",
      "von": "S14~angry-0.2",
-     "bis": 27.82,
+     "bis": 26.8,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffa94a"
@@ -1284,7 +1284,7 @@
      "stil": "label",
      "text": "PLEASE?",
      "von": "S15~ask-0.1",
-     "bis": 30.17,
+     "bis": 28.8,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -1345,7 +1345,7 @@
      "stil": "label",
      "text": "A DESK?",
      "von": "S16~tiny-0.1",
-     "bis": 32.22,
+     "bis": 30.61,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffc83a"
@@ -1399,7 +1399,7 @@
      "stil": "label",
      "text": "RING RING!",
      "von": "S17~tiny-0.1",
-     "bis": 33.67,
+     "bis": 32.12,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -1461,7 +1461,7 @@
      "stil": "system",
      "text": "SECRETARY",
      "von": "S18~secretary-0.1",
-     "bis": 35.12,
+     "bis": 33.59,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "NEW JOB",
@@ -1536,7 +1536,7 @@
      "stil": "label",
      "text": "FIRST DAY!",
      "von": "S19~job-0.35",
-     "bis": 37.77,
+     "bis": 35.73,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1671,7 +1671,7 @@
      "stil": "label",
      "text": "CALL ENDED.",
      "von": "S20~kicks",
-     "bis": 40.12,
+     "bis": 37.65,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ffd34d"
@@ -1703,7 +1703,7 @@
     {
      "typ": "anime_druckwelle",
      "von": "S20~kicks",
-     "dauer": 0.73,
+     "dauer": 0.66,
      "pos": [
       0,
       0.3,
@@ -1779,7 +1779,7 @@
      "stil": "label",
      "text": "40 PHONES A DAY",
      "von": "S21~forty-0.1",
-     "bis": 42.47,
+     "bis": 40.28,
      "bild_y": 0.12,
      "breite": 0.9,
      "farbe": "#8ae0ff"
@@ -1851,7 +1851,7 @@
      "stil": "label",
      "text": "CAKE DAY!",
      "von": "S22~cake-0.35",
-     "bis": 44.52,
+     "bis": 42.39,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff8ac0"
@@ -1917,7 +1917,7 @@
      "stil": "system",
      "text": "THE NEW BOSS",
      "von": "S23~boss-0.25",
-     "bis": 46.87,
+     "bis": 44.5,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "NOW ENTERING",
@@ -1980,7 +1980,7 @@
      "stil": "label",
      "text": "GREEN... LONG...",
      "von": "S24~green-0.1",
-     "bis": 49.22,
+     "bis": 47.85,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#a8f05a"
@@ -1999,16 +1999,16 @@
      "kamera": {
       "pos": [
        0,
-       3.2,
-       14.6
+       1.9,
+       12.6
       ],
       "blick": [
        0,
-       2.2,
+       1.1,
        0
       ],
       "fov": 50,
-      "bewegung": "ranfahren"
+      "bewegung": "schwenk_links"
      }
     }
    ]
@@ -2042,7 +2042,7 @@
      "stil": "system",
      "text": "HE HAS EYES",
      "von": "S25~eyes-0.35",
-     "bis": 50.97,
+     "bis": 49.94,
      "bild_y": 0.13,
      "breite": 0.9,
      "text2": "WARNING",
@@ -2117,9 +2117,9 @@
     {
      "typ": "meme",
      "stil": "label",
-     "text": "...",
+     "text": "UH OH...",
      "von": "S26~looked-0.1",
-     "bis": 52.42,
+     "bis": 51.03,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#8ae0ff"
@@ -2186,9 +2186,9 @@
     {
      "typ": "meme",
      "stil": "label",
-     "text": "......",
+     "text": "VERY ANGRY",
      "von": "S27~looked-0.1",
-     "bis": 53.87,
+     "bis": 52.27,
      "bild_y": 0.12,
      "breite": 0.95,
      "farbe": "#ff5a4a"
@@ -2250,7 +2250,7 @@
      "stil": "label",
      "text": "GOOD MORNING!",
      "von": "S28~good-0.1",
-     "bis": 55.62,
+     "bis": 53.66,
      "bild_y": 0.12,
      "breite": 0.88,
      "farbe": "#a8f05a"
