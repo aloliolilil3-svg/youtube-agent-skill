@@ -106,3 +106,4 @@ Jede Sekunde wird es knapper, und der Ball schafft es trotzdem – im allerletzt
 - `figur/teilt.js` (388): Ein Licht wird 512 – jeder Takt (2,4 s) teilt jedes Licht in zwei, abwechselnd senkrecht und waagrecht; nach neun Takten ein Gitter aus 512 Lichtern, dann genau rückwärts zu einem einzigen (nahtlose Schleife).
 - `figur/regenbogen.js` (390): jeder Biss schiebt ein neues Farbband aus dem Kreis; nach acht Bissen ist der ganze Bildschirm ein Regenbogen, er strömt nach außen und wird wieder eingesaugt.
 - `figur/schloss.js` (392): acht Ringe mit Lücken rasten in jedem Takt ein wie ein Schloss; ein Licht springt genau durch die Lücken, dann 2, dann 4, am Schluss laufen 8 gleichzeitig hinaus (Schleife).
+- `figur/kaugummi.js` (394): jeder Biss in den Ball bläst eine rosa Kaugummiblase größer; nach acht Bissen füllt sie den Kreis und platzt, 40 Kugeln tanzen, Kleckse tropfen, dann wird alles eingesaugt (Schleife).

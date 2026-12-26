@@ -1,0 +1,2060 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Are LOCKED Inside Our Planet! 🚪 Part 2",
+ "geschichte": "en/395-back-door-town-2",
+ "zufall": 3952,
+ "figuren": {
+  "mia": {
+   "name": "Zoe",
+   "alter": "kind",
+   "haut": "dunkel",
+   "haare": "zoepfe",
+   "haarfarbe": "#2a1a14",
+   "oberteil": "#ff5a8a",
+   "hose": "#3f6fe0",
+   "unterteil": "shorts",
+   "schuhe": "#ffffff",
+   "motiv": "sonne",
+   "motivfarbe": "#ffd42e"
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#b8bccc",
+   "oberteil": "#2f7ae0",
+   "hose": "#6a5a4a",
+   "extras": [
+    "brille",
+    "schnurrbart"
+   ],
+   "extra_farbe": "#7a8096",
+   "schuhe": "#2a2a3a",
+   "motiv": "punkte",
+   "motivfarbe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 14
+    },
+    "opa": {
+     "pos": [
+      1.0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": -14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0.35,
+      0
+     ],
+     "offen": 1,
+     "art": "zu"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0.02,
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": 0.02,
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LET US OUT!!!",
+     "von": 0.05,
+     "bis": 0.95,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       11.6
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~inside-0.05",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN HERE!!!",
+     "von": "S01~inside+0.05",
+     "bis": 2.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -4.0,
+       2.7,
+       12.4
+      ],
+      "blick": [
+       -3.6,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RELAX!",
+     "von": "S02~worry-0.2",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.5999999999999996,
+       11.2
+      ],
+      "blick": [
+       0.3,
+       1.9499999999999997,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "karte",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      -1.75,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "stolz",
+     "groesse": 0.72
+    },
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "karte",
+     "groesse": 0.66
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A MAP!",
+     "von": "S03~map-0.1",
+     "bis": 5.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.5,
+       13.4
+      ],
+      "blick": [
+       -0.1,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "selbst",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ARTIST",
+     "von": "S04~drew-0.1",
+     "bis": 6.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       2.8,
+       9.6
+      ],
+      "blick": [
+       0.0,
+       2.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hilfe",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "karte"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THANKS.",
+     "von": "S05~help-0.1",
+     "bis": 8.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.9,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "links",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.2,
+      0,
+      3.0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      1.2,
+      0,
+      2.8
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "tut": "sucht",
+     "groesse": 0.7
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S06-0.1",
+     "dauer": 1.4,
+     "ausdruck": "erschoepft"
+    },
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S06-0.1",
+     "dauer": 1.4,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 HOUR LATER",
+     "von": "S06~hour-0.2",
+     "bis": 10.22,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       12.2
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gleich",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {
+    "mia": {
+     "pos": [
+      1.2,
+      0,
+      2.4
+     ],
+     "ausdruck": "genervt",
+     "richtung": -14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      -0.75,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sofa",
+     "groesse": 0.86
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "facepalm",
+     "von": "S07~same-0.1",
+     "dauer": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?!",
+     "von": "S07~same",
+     "bis": 11.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "idee",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S08-0.1",
+     "dauer": 1.4,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AN IDEA!",
+     "von": "S08~idea-0.2",
+     "bis": 13.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "zittert",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EEEEK!",
+     "von": "S09~scared-0.1",
+     "bis": "S09~throws-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       2.6,
+       11.6
+      ],
+      "blick": [
+       1.95,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wirft",
+   "von": "S09~throws-0.2",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      1.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wirft",
+     "miene": "schock",
+     "groesse": 0.8
+    },
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      -2.6,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "flug",
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYTHING!",
+     "von": "S09~everything-0.1",
+     "bis": 17.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffae5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       3.2,
+       16.4
+      ],
+      "blick": [
+       -0.7,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S10-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S10~real-0.1",
+     "bis": 18.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "frech",
+     "richtung": 14
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "fies",
+     "richtung": -14
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S11-0.1",
+     "dauer": 1.1
+    },
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S11-0.1",
+     "dauer": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCARE HIM!",
+     "von": "S11~scare-0.1",
+     "bis": 20.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       10.8
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "buh",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S12-0.1",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOOOO!!!",
+     "von": "S12~boo-0.1",
+     "bis": 21.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nix",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MEH.",
+     "von": "S13~nothing-0.05",
+     "bis": 22.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       2.6,
+       11.4
+      ],
+      "blick": [
+       1.95,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechnung",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      -1.35,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "stolz",
+     "groesse": 0.76
+    },
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      1.0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "rechnung",
+     "groesse": 0.72
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE BILL",
+     "von": "S14~bill-0.1",
+     "bis": 24.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gk",
+     "von": "S14~showed-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.1,
+       2.6,
+       12.4
+      ],
+      "blick": [
+       -0.1,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "rechnung"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 YEARS!!!",
+     "von": "S15~nine-0.1",
+     "bis": 25.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiss",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "tut": "bleich",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOW MUCH?!",
+     "von": "S16~turned-0.2",
+     "bis": 27.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "gt",
+     "von": "S16~turned-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       2.6,
+       11.2
+      ],
+      "blick": [
+       1.95,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      1.4,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wirft",
+     "miene": "schock",
+     "groesse": 0.8
+    },
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      -2.6,
+      0,
+      1.2
+     ],
+     "offen": 0,
+     "art": "flug",
+     "groesse": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOOOF!",
+     "von": "S17~sofa-0.2",
+     "bis": 29.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffae5a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.7,
+       3.2,
+       16.4
+      ],
+      "blick": [
+       -0.7,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tv",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "offen": 0,
+     "art": "flug"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, TV!",
+     "von": "S18~tv-0.2",
+     "bis": 30.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       3.2,
+       12.6
+      ],
+      "blick": [
+       0.4,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wir",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0.9,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0.6,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S19-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S19-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAAAAH!",
+     "von": "S19~us-0.25",
+     "bis": 31.17,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.5,
+       11.2
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frei",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": -8
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S20-0.1",
+     "dauer": 1.2
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S20-0.1",
+     "dauer": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREEDOM!",
+     "von": "S20~free-0.2",
+     "bis": 32.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0.0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "leer",
+     "miene": "muede"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EMPTY",
+     "von": "S21~empty-0.1",
+     "bis": 34.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       2.8,
+       18.4
+      ],
+      "blick": [
+       -0.4,
+       1.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socke",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "leer",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OLD SOCK",
+     "von": "S22~sock-0.2",
+     "bis": 36.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       1.95,
+       2.0,
+       11.4
+      ],
+      "blick": [
+       1.95,
+       1.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "guetig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S23-0.1",
+     "dauer": 1.6,
+     "ausdruck": "guetig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT GROWS BACK!",
+     "von": "S23~grows-0.2",
+     "bis": 38.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt2",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S24-0.1",
+     "dauer": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 2",
+     "von": "S24~real-0.1",
+     "bis": 39.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wochen",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "plakat"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.3,
+       14.4
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S25~everything-0.1",
+   "ort": {
+    "name": "gurkenmeer"
+   },
+   "licht": "gurktag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gt",
+     "typ": "stadtgurke",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "froh",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL BACK!",
+     "von": "S25~back-0.2",
+     "bis": 41.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#7ce38b"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -0.4,
+       3.4,
+       18.2
+      ],
+      "blick": [
+       -0.4,
+       2.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neusofa",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sofa"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW SOFA!",
+     "von": "S26~sofa-0.1",
+     "bis": 43.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.0,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neutv",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "tv"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW TV!",
+     "von": "S27~tv-0.2",
+     "bis": 44.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.4,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neukl",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "miene": "froh",
+     "zwei": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW PLUMBER?!",
+     "von": "S28~plumber-0.1",
+     "bis": 45.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff6ab0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.3,
+       2.5999999999999996,
+       11.2
+      ],
+      "blick": [
+       0.3,
+       1.9499999999999997,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S29-0.1",
+   "ort": {
+    "name": "gurkenbauch"
+   },
+   "licht": "gurkbauch",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "tut": "sucht",
+     "miene": "wach",
+     "zwei": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHERE IS...",
+     "von": "S29~way-0.2",
+     "bis": "S29.ende+0.25",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.0,
+       2.8,
+       9.6
+      ],
+      "blick": [
+       0.0,
+       2.15,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S29.ende+0.35",
+   "ort": {
+    "name": "gurkenstrasse"
+   },
+   "licht": "gurktag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.4,
+      0,
+      3.0
+     ],
+     "ausdruck": "genervt",
+     "richtung": 14
+    },
+    "opa": {
+     "pos": [
+      1.4,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": -14
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gk",
+     "typ": "gurkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "tuer"
+    },
+    {
+     "id": "kf",
+     "typ": "rohrfisch",
+     "pos": [
+      0.05,
+      0.5,
+      0.75
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "miene": "froh",
+     "zwei": true,
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "facepalm",
+     "von": "S29.ende+0.6",
+     "dauer": 2.2
+    },
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S29.ende+0.9",
+     "dauer": 2.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!!!",
+     "von": "S29.ende+0.45",
+     "bis": "S29.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.7,
+       12.0
+      ],
+      "blick": [
+       0,
+       1.6,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 390 (Ball) und 389 (Tier) geschickt; 391 Schlammspringer rechnet. Nächstes Tier: 393 (Wüstenfuchs).
+**Stand 26.12.:** bis 392 (Ball) und 391 (Tier) geschickt; 393 Wüstenfuchs und 395 Seegurke in Arbeit. Nächstes Tier: 397.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
