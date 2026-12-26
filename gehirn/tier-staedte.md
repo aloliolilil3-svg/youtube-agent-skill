@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 424 (Ball, 10-mal schwerer) und 417 (Boxerkrabbe, beide Teile) geschickt und im Ordner. Nächstes Tier: 419 (Erdmännchen, Skorpion-Schule).
+**Stand 26.12.:** bis 426 (Ball, Hängebrücke) und 419 (Erdmännchen, beide Teile) geschickt und im Ordner. Nächstes Tier: 421 (Eichhörnchen, Schlangen-Parfüm).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -349,3 +349,15 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Krabbe jubelt mit lebenden Pompons (links Bonbonladen, rechts Schule). Eine Diebin klaut den Bonbonladen; die Krabbe teilt den Rest: jetzt zwei Schulen, zwei Mathelehrer, doppelt Hausaufgaben.
 - Teil 2: Nächtlicher Rückklau, Jubel-Wettkampf, die Diebin bekommt eine Schule. Schluss: Sie feuert den ganzen Tag Opa an, der seit Montag ein Glas öffnet. Es geht auf, der Ozean tobt, Opa: „Wrong jar.“ (ganzes Regal voller Gläser).
 - Eigener Look: cremefarbene Mosaik-Krabbe mit gelber Schleife und Faltenrock, pinke Pompons; Diebin dunkelblau mit Maske. Nicht Mr. Krabs, nicht Tamatoa.
+
+## Erdmännchen (419)
+- Echt: Ältere Erdmännchen bringen Jungen das Skorpion-Fressen in Stufen bei: erst tot, dann ohne Stachel, dann lebendig ([Live Science](https://www.livescience.com/4150-hunting-101-meerkats-teach-scorpion-dismemberment.html), [Cambridge](https://www.cam.ac.uk/news/wild-meerkats-school-their-young)). Kriegstanz gegen andere Gruppen: Fell aufplustern, Schwanz hoch, springen ([Popular Science](https://www.popsci.com/story/animals/meerkat-war-dance/), [ScienceDaily](https://www.sciencedaily.com/releases/2019/12/191218173933.htm)). Nicht belegt: Gift-Immunität, Augenflecken gegen Sonne.
+- Teil 1: Skorpion-Schule in drei Stufen, Opa fällt schon bei Stufe eins durch. Alle müssen plötzlich aufs Klo, wir kleben am Stuhl. Tür auf: riesiger Skorpion … mit winziger Schultasche.
+- Teil 2: Auch er ist Schüler („Wie fängt man ein Erdmännchen“). Gespielter Kampf, dann Kriegstanz gegen die großen Kinder. Schluss: altes Foto, beide Lehrer haben früher genauso geschummelt, und hinter ihnen Opa: seit sechzig Jahren in Stufe eins.
+- Eigener Look: sandgelbes Junges mit roter Schulkappe und blauem Halstuch, Stadt auf Kopf und Schultern; Skorpion türkis-violett mit gelber Schultasche. Nicht Timon.
+
+## Eichhörnchen (421)
+- Echt: Kalifornische Ziesel und Felsenziesel (Boden-Eichhörnchen) kauen alte Klapperschlangen-Haut und lecken den Geruch ins Fell ([UC Davis](https://www.ucdavis.edu/news/squirrels-use-snake-scent), [NBC](https://www.nbcnews.com/news/amp/wbna22344034)). Sie können ihren Schwanz aufheizen und warnen damit Klapperschlangen, die Wärme wahrnehmen (UC Davis, gleiche Seite).
+- Teil 1: Schlangen-Parfüm. Die Schlange verliebt sich, Ring am Schwanz, wir sagen vor Freude ja. Dann kommt eine größere Schlange: „That is my husband.“
+- Teil 2: Schwanz heizen, Opa will Popcorn und dreht auf hundert. Die Frau fragt: „Can I warm my feet?“ (Schlangen haben keine Füße!). Schluss: alle vierzig Schlangen sind Eichhörnchen in alter Schlangenhaut. Keine war echt … außer Opas neuer Freundin.
+- Eigener Look: kupferrotes Eichhörnchen mit lila Baskenmütze voller Häuser und riesigem Schwanz; Schlange lindgrün mit pinken Rauten und goldener Rassel, Zylinder; Frau pink mit Perlenkette. Nicht Scrat, nicht Sandy Cheeks, nicht Chip und Chap, nicht Kaa.
