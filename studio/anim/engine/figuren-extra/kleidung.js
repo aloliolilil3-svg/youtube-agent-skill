@@ -443,3 +443,13 @@ acc({ name: 'dickbart', ort: 'gesicht', beschreibung: 'Dicker runder Schnauzer (
 acc({ name: 'zwei_zaehne', ort: 'gesicht', beschreibung: 'Zwei große weiße Vorderzähne unter dem Bart.', baue: (c, o) => {
   const k = o.kopf; return gruppe([-1, 1].map((v) => { const m = kiste(k.b * 0.085, k.h * 0.15, 0.03, '#ffffff', { rund: 0.01 }); m.position.set(v * k.b * 0.05, k.mitte - k.h * 0.25, k.t / 2 + 0.02); return m; }));
 } });
+
+acc({ name: 'tomatenbauch', ort: 'koerper', beschreibung: 'Tomaten-Kostüm: große rote Kugel um den Bauch.', baue: (c, o) => {
+  const m = o.masse, b = kugel(1, '#ff3a2e', { rau: 0.35, ikosaeder: false }), l = kugel(0.12, '#ffd0c8', { ikosaeder: false }); b.scale.set(m.torso.b * 0.92, m.torso.h * 0.74, m.torso.t * 1.35); b.position.set(0, m.torso.h * 0.42, 0); l.scale.set(1.2, 1.7, 0.4); l.position.set(-m.torso.b * 0.38, m.torso.h * 0.66, m.torso.t * 1.1); l.rotation.z = -0.5; return gruppe([b, l]);
+} });
+acc({ name: 'tomatenblatt', ort: 'kopf', beschreibung: 'Grüner Tomaten-Stern mit Stiel auf dem Kopf.', baue: (c, o) => {
+  const k = o.kopf, y = oben(k), T = [zylinder(0.035, 0.05, 0.22, '#2a8a3a', { segmente: 12 })]; T[0].position.set(0, y + 0.12, 0); for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3, m = kugel(1, '#3cb84a', {}); m.scale.set(k.b * 0.42, 0.035, k.b * 0.13); m.position.set(Math.cos(a) * k.b * 0.33, y + 0.02, Math.sin(a) * k.b * 0.33); m.rotation.y = -a; T.push(m); } return gruppe(T);
+} });
+acc({ name: 'gurkenscheibe', ort: 'kopf', beschreibung: 'Gurken-Kostüm: große Gurkenscheibe hinter dem Kopf.', baue: (c, o) => {
+  const k = o.kopf, r = k.b * 1.02, a = zylinder(r, r, 0.09, '#2a9a4a', { segmente: 44 }), b = zylinder(r * 0.88, r * 0.88, 0.1, '#d8f8a8', { segmente: 44 }), T = [a, b]; for (const m of T) { m.rotation.x = Math.PI / 2; m.position.set(0, k.mitte, -k.t * 0.3); } for (let i = 0; i < 10; i++) { const w = i * Math.PI / 5, q = kugel(1, '#f6ffe0', {}); q.scale.set(0.03, 0.06, 0.02); q.position.set(Math.cos(w) * r * 0.76, k.mitte + Math.sin(w) * r * 0.76, -k.t * 0.3 + 0.055); q.rotation.z = w - Math.PI / 2; T.push(q); } return gruppe(T);
+} });

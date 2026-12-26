@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 416 (Ball, Lied erraten) und 409 (Kragenechse, beide Teile, erster Film im Kampf-Look) geschickt. Nächstes Tier: 411 (Schuppentier, wird gerechnet), danach 413 (Fetzenfisch).
+**Stand 26.12.:** bis 418 (Ball, Welcher Ball gewinnt) und 411 (Schuppentier, beide Teile) geschickt und im Ordner. Nächstes Tier: 413 (Fetzenfisch, wird gerechnet), danach 415 (Erdmännchen oder Ohnmachtsziege).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -331,3 +331,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Zunge ist die U-Bahn. Opa sitzt seit Dienstag am klebrigen Sitz fest. Die stillen Leute mit Mänteln und Hüten sind Ameisen, und das Tier frisst Ameisen. Ein Auge geht auf.
 - Teil 2: Ameisen als Banane, Briefkasten, Onkel. Der Bürgermeister wird geschnappt und kommt braun gebrannt zurück. Schluss: Das Kästchen auf dem Kopf ist ein TAXI-Schild, die Uhr läuft seit sechs Jahren. Alle rennen weg, nur Opa klebt noch.
 - Versteckter Hinweis von Anfang an: goldgelbe Schuppen, Karo-Schal, Kästchen mit Karo-Rand. Eigener Look; nichts aus Raya (Tuk Tuk) oder Sandshrew.
+
+## Fetzenfisch (413)
+- Sieht aus wie treibender Tang; die Blätter sind nur Tarnung und helfen nicht beim Schwimmen ([National Geographic](https://nationalgeographic.com/animals/fish/facts/leafy-sea-dragon)). Echte Flossen fast durchsichtig ([Discover Wildlife](https://www.discoverwildlife.com/fish/leafy-seadragon-facts)). Der Vater trägt bis zu etwa 250 rosa Eier am Schwanz.
+- Teil 1: Bei Gefahr spielt die ganze Stadt Salat (Opa ist die Tomate). Niemand findet die Stadt, auch Pip mit der Pizza nicht. Dann regnet es Salatsoße und eine Riesengabel kommt.
+- Teil 2: Jemand hat den „Salat“ bestellt. Der Riese ist ein Kind, und kein Kind isst Salat: gerettet. Schluss: Der Nachtisch, ein grüner Pudding, hat kleine Fenster, und drinnen flüstert jemand „do not move“. Kinder lieben Pudding.
+- Eigener Look: gelbgrüner Drache mit Fliege, nimmt das Schauspielern sehr ernst. Nichts aus Findet Nemo oder Drachenzähmen.
