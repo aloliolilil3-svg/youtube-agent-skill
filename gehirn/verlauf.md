@@ -379,3 +379,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-26 14:26 UTC: Film 399-solid-gold-town-1 geschickt.
 - 2026-12-26 14:34 UTC: Film 399-solid-gold-town-2 geschickt.
 - 2026-12-26 14:39 UTC: Film 404-countdown-balls geschickt.
+- 2026-12-26 14:52 UTC: Film 406-hot-ball geschickt.
