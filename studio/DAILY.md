@@ -364,6 +364,8 @@ EOF
   100 von 10.000 Einheiten pro Tag). Der Pfad des Berichts steht in der Ausgabe.
 - Netzwerkfehler: einmal wiederholen; `quotaExceeded`/403: nicht. Scheitert es: Warnung, 1.2 überspringen.
 
+**1.1a Tägliche Viral-Analyse (Wunsch vom 26.12.2026):** macht ein eigener täglicher Auftrag in der Arbeitssitzung (`FORMAT.md` „Tägliche Viral-Analyse“, `studio/viral.py`). Gibt es `gehirn/viral/DATUM.md` schon: lesen und nutzen, 1.1b überspringen.
+
 **1.1b Ohne `GOOGLE_API_KEY` – kurze 72-Stunden-Suche:** Gibt es `gehirn/viral/DATUM.md` noch nicht: 3–4 Websuchen
 (`WebSearch`, `mode` „standard“) nach neuen viralen Shorts zu Göttern, besonderen Fähigkeiten, „in this town/world“ und
 Klötzchen-Animation. `gehirn/viral/DATUM.md` schreiben, höchstens 15 Zeilen: was gerade gut läuft (nur Muster, keine

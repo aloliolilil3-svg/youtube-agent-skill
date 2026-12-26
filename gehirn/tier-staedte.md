@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 26.12.:** bis 396 (Ball) und 395 (Tier) geschickt; 397 Rentier rechnet. Nächstes Tier: 399 (Goldkäfer).
+**Stand 26.12.:** bis 400 (Ball) und 397 (Tier) geschickt; 399 Goldkäfer in Arbeit. Nächstes Tier: 401.
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
 
 ## Gemessen am Beispiel (135 s, 720×1280, 30 B/s; letzte 4 s nur Abspann)
@@ -286,3 +286,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Schule fällt mit dem Geweih ab. Im Nebel klickt es, aber der Planet steht still: Es sind Opas Knie. Neun riesige Rentiere schauen Opa an.
 - Teil 2: Die Herde hält Opa für den Chef und folgt ihm bis vors Klo. Opa ölt die Knie, alle verlaufen sich, dann folgen sie drei Tage lang einem lauten Klicken. Schluss: ein Junge, der bei den Hausaufgaben mit dem Kugelschreiber klickt. „If that is you, please stop.“
 - Eigener Look: flieder mit cremeweißer Mähne, gelbes Geweih mit Häusern, rosa-weißer Nasenwärmer, gelbe Schneestiefel (keine rote Nase); Herde in Mint, Pfirsich, Blau, Rosa.
+
+## Goldkäfer (399)
+- Der goldene Schildkrötenkäfer glänzt wie ein Spiegel und wird rötlich mit schwarzen Punkten, wenn er gestört wird ([MDC](https://mdc.mo.gov/discover-nature/field-guide/golden-tortoise-beetle), [Texas A&M](https://texasinsects.tamu.edu/tortoise-beetle)); die Larve trägt alte Häute und Kot wie einen Schirm über sich ([Wikipedia](https://en.wikipedia.org/wiki/Charidotella_sexpunctata)). Dass Elstern Glitzer lieben, ist nur der Witz der Geschichte, keine Tatsache.
+- Teil 1: Gold heißt ruhig, Rot heißt Angst. Opa macht dem Käfer jeden Morgen ein Kompliment. Die Elster will uns, der Käfer soll hässlich rot werden, aber sie sagt „you are beautiful“, er strahlt noch mehr, die Kralle kommt.
+- Teil 2: Das Babyfoto (Schirm aus Häufchen) macht ihn rot. Die Elster sucht seit neun Jahren nur ihre glänzende Brille; Opas zwei runde Schwimmbecken sind die Gläser. Schluss: Rot, Gold, Rot, Gold wie ein Polizeiauto, ein Riesenvogel hält an und zeigt den Führerschein: Sie hat ihre Brille wieder vergessen.
+- Eigener Look: goldener Panzer mit gläsernem Rand, violette Haartolle, weiße Handschuhe an den Füßen; Elster mit pinken Ohrringen und mintfarbener Handtasche.
