@@ -1,0 +1,2327 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "The UFO EATS Everything 🛸 Part 2",
+ "geschichte": "en/423-ufo-circle-2",
+ "zufall": 4232,
+ "figuren": {
+  "mia": {
+   "name": "Lou",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#ff6ab8",
+   "oberteil": "#2ad0c0",
+   "hose": "#ff9a2a",
+   "schuhe": "#ffffff",
+   "motiv": "sonne",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#b8ff3a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#4ab0ff",
+   "hose": "#ffd02a",
+   "extras": [
+    "brille",
+    "dickbart",
+    "partyhut"
+   ],
+   "extra_farbe": "#ff4a6a",
+   "schuhe": "#3a2a2a",
+   "motiv": "karo"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "malmeer",
+    "kreis": "halb"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugfo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "tut": "frisst",
+     "ufo": true,
+     "groesse": 1.25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT EATS EVERYTHING!",
+     "von": 0,
+     "bis": "S01~circle-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "sa",
+     "farbe": "#ff2a50",
+     "dicke": 0.07826237921249266
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       17.5
+      ],
+      "blick": [
+       0,
+       2.0,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~circle-0.05",
+   "ort": {
+    "name": "malstrasse",
+    "ufo": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~circle",
+     "dauer": 0.7,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOO!!!",
+     "von": "S01~circle+0.05",
+     "bis": 2.31,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~circle+0.05",
+     "dauer": 0.67,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halb",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "halb"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugfo",
+     "pos": [
+      -3.0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "tut": "frisst",
+     "ufo": true,
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 DAYS OF WORK",
+     "von": "S02-0.1",
+     "bis": "S02~gone-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "sa",
+     "farbe": "#ff2a50",
+     "dicke": 0.06640783086353597
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       17.5,
+       17.0
+      ],
+      "blick": [
+       0,
+       0,
+       0.6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S02~gone-0.05",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      8.4
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "weinen",
+     "von": "S02~gone",
+     "dauer": 1.4,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 SECONDS",
+     "von": "S02~seconds-0.3",
+     "bis": 5.05,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       17.4
+      ],
+      "blick": [
+       0,
+       1.6,
+       8
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kugel",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "puff",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "RAGE BALL",
+     "von": "S03~ball-0.2",
+     "bis": 7.99,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "BOSS FIGHT",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "er",
+     "von": "S03~became-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S03~ball-0.2",
+     "dauer": 0.94,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S03~ball-0.2",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       21.4
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beep",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugfo",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "beep",
+     "ufo": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEEP.",
+     "von": "S04~beep-0.1",
+     "bis": 10.08,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "sa",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       14.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drunter",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      7.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugfo",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "offen": 0,
+     "tut": "unten",
+     "schrift": "???"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S05~climbed-0.1",
+     "dauer": 1.4,
+     "ausdruck": "nachdenklich"
+    },
+    {
+     "wer": "opa",
+     "was": "erschrecken",
+     "von": "S05~sticker-0.1",
+     "dauer": 0.6,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A STICKER?",
+     "von": "S05~sticker-0.25",
+     "bis": 12.91,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "sa",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.4,
+       18.0
+      ],
+      "blick": [
+       0,
+       2.7,
+       7
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "malstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S06~not-0.15",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT A UFO?!",
+     "von": "S06~not-0.1",
+     "bis": 14.46,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.9,
+       7.7
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sauger",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugfo",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "unten"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ROBOT VACUUM",
+     "von": "S07~robot-0.1",
+     "bis": 16.21,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "IDENTIFIED",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "sa",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       12.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schiff",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sa",
+     "typ": "saugfo",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "schwebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OOPS.",
+     "von": "S08~fell-0.1",
+     "bis": 17.7,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sa",
+     "von": "S08~fell-0.2",
+     "dauer": 0.8,
+     "weit": 0.75,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "sa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       20.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sie",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "art": "sie",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH OH...",
+     "von": "S09~girl-0.1",
+     "bis": 18.73,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "si",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       13.4
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sauber",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "schaut",
+     "art": "sie",
+     "miene": "wach",
+     "links": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO CLEAN!",
+     "von": "S10~clean-0.1",
+     "bis": 20.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "si",
+     "von": "S10~looked-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "si",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "malfisch",
+     "pos": [
+      -2.1,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "schaut",
+     "art": "sie",
+     "miene": "wach",
+     "groesse": 0.58
+    },
+    {
+     "id": "sa",
+     "typ": "saugfo",
+     "pos": [
+      2.2,
+      0,
+      0.6
+     ],
+     "offen": 0,
+     "tut": "beep",
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO, VACUUM",
+     "von": "S11~vacuum-0.2",
+     "bis": 22.45,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "si",
+     "von": "S11~looked-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "si",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05331041174104736
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "sa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05422176684690384
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       17.6
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "herzen",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "weg"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schmachtet",
+     "art": "sie",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOVE?!",
+     "von": "S12~hearts-0.2",
+     "bis": 24.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "si",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8999999999999995,
+       12.6
+      ],
+      "blick": [
+       0,
+       4.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "traurig",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOOO...",
+     "von": "S13~sad-0.15",
+     "bis": "S13~drew-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       13.6
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strich",
+   "von": "S13~drew-0.05",
+   "ort": {
+    "name": "malstrasse"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "traurig",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0.62,
+      0,
+      1.8
+     ],
+     "offen": 0,
+     "art": "linie",
+     "groesse": 0.36
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "facepalm",
+     "von": "S13~one-0.1",
+     "dauer": 1.0,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE LINE.",
+     "von": "S13~one-0.1",
+     "bis": 29.44,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "malstrasse"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S14~plan-0.35",
+     "dauer": 0.9,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GENIUS PLAN",
+     "von": "S14~plan-0.2",
+     "bis": 31.3,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "UNLOCKED",
+     "balkenfarbe": "#ffb030"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eimer",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "malstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "frech",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0.8,
+      0,
+      1.9
+     ],
+     "offen": 0,
+     "art": "eimer",
+     "groesse": 0.42
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S15~bucket-0.15",
+     "dauer": 1.0,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BUCKET",
+     "von": "S15~bucket-0.1",
+     "bis": 33.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lampen",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "maleimer"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.0,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0.8,
+      0,
+      2.0
+     ],
+     "offen": 0,
+     "art": "knopf",
+     "groesse": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S16~lights-0.15",
+     "dauer": 0.9,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 LIGHTS",
+     "von": "S16~two-0.1",
+     "bis": 35.11,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.95,
+       11.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "maleimer"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S17~beep-0.2",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S17~beep-0.1",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEEP!!!",
+     "von": "S17~beep-0.1",
+     "bis": 36.86,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       11.4
+      ],
+      "blick": [
+       0,
+       1.4,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "malfisch",
+     "pos": [
+      -2.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock",
+     "eimer": true,
+     "groesse": 0.56
+    },
+    {
+     "id": "si",
+     "typ": "malfisch",
+     "pos": [
+      2.1,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "kommt",
+     "art": "sie",
+     "miene": "wach",
+     "groesse": 0.56
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACT NORMAL!",
+     "von": "S18~came-0.15",
+     "bis": 38.06,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "si",
+     "von": "S18-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.05238320341483519
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "si",
+     "farbe": "#38e0ff",
+     "dicke": 0.05238320341483519
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       18.0
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuss",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "malfisch",
+     "pos": [
+      -2.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "jubelt",
+     "miene": "verliebt",
+     "eimer": true,
+     "groesse": 0.56
+    },
+    {
+     "id": "si",
+     "typ": "malfisch",
+     "pos": [
+      1.9,
+      0,
+      0.6
+     ],
+     "offen": 0.02,
+     "tut": "kuesst",
+     "art": "sie",
+     "miene": "zu",
+     "groesse": 0.58
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MWAH!",
+     "von": "S19~kissed-0.15",
+     "bis": 39.33,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "si",
+     "von": "S19~kissed-0.15",
+     "dauer": 0.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05238320341483519
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "si",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05331041174104736
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       17.0
+      ],
+      "blick": [
+       0,
+       2.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eier",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "eier",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EGGS!",
+     "von": "S20~eggs-0.1",
+     "bis": "S20~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       15.0
+      ],
+      "blick": [
+       0,
+       0.8,
+       1
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tschuess",
+   "von": "S20~and-0.05",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "si",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 1,
+     "tut": "schaut",
+     "art": "sie",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OKAY BYE!",
+     "von": "S20~and-0.05",
+     "bis": 42.6,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "si",
+     "von": "S20~and-0.05",
+     "dauer": 0.97,
+     "nach": [
+      7.5,
+      1.6,
+      -6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20~and-0.05",
+     "dauer": 0.3,
+     "requisit": "si",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       18.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "malstrasse"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S21~real-0.2",
+     "dauer": 0.8,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S21~real-0.15",
+     "bis": 43.85,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wache",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "muede",
+     "groesse": 0.9
+    },
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0,
+      0,
+      3.6
+     ],
+     "offen": 0,
+     "art": "eier",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SUPER DAD",
+     "von": "S22~guards-0.1",
+     "bis": 46.52,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "LEVEL MAX",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06640783086353597
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       19.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knack",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "ei",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CRACK!",
+     "von": "S23~first-0.1",
+     "bis": 49.7,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23~first-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       14.0
+      ],
+      "blick": [
+       0,
+       2.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "papa",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY BABY!",
+     "von": "S24~cried-0.2",
+     "bis": 51.2,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       13.0
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "malstrasse"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "weinen",
+     "von": "S25-0.1",
+     "dauer": 0.85,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO CUTE!",
+     "von": "S25~cried-0.2",
+     "bis": 52.43,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baby",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.03,
+     "art": "ei"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S26~looked-0.1",
+     "bis": 54.06,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S26~baby-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.1,
+       14.0
+      ],
+      "blick": [
+       0,
+       3.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beep2",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "art": "babys",
+     "groesse": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEEP!!!",
+     "von": "S27~beep-0.1",
+     "bis": "S27.ende+0.45",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.0,
+       15.6
+      ],
+      "blick": [
+       0,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S27.ende+0.5",
+   "ort": {
+    "name": "malmeer",
+    "kreis": "linie",
+    "deko": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "malfisch",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "tut": "angst",
+     "miene": "schock",
+     "groesse": 0.95
+    },
+    {
+     "id": "kr",
+     "typ": "malkram",
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "offen": 0,
+     "art": "babys",
+     "groesse": 0.68
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO IS THE DAD?!",
+     "von": "S27.ende+0.7",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27.ende+0.5",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ffb030",
+     "dicke": 0.06822756041366275
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S27.ende+0.7",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S27.ende+0.7",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       19.4
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
