@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 161 · Requisit: 519 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 161 · Übergang: 5
+Stand: Ort: 163 · Requisit: 522 · Effekt: 74 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 160 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 163 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1113,6 +1113,64 @@ Art: **außen** · Standardlicht: `flamingotag` · Aliase: `flamingo_street` · 
 | `schaukelt` | true/false | `false` | Horizont schwankt |
 | `kopf` | true/false | `false` | Welt steht kopf |
 | `leer` | true/false | `false` | nur Seitenhäuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `fledermauswald`
+
+Offener Himmel über einer Wiese mit Tannen weit hinten; Mitte frei. nacht = Mond und Sterne.
+
+Art: **außen** · Standardlicht: `fledertag` · Aliase: `bat_forest` · Kamera bleibt im Raum: x -30…30, y 0.1…40, z -12…50
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `nacht` | true/false | `false` | Mond und Sterne |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | Himmel von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `flederstrasse`
+
+Straße auf dem Kopf der Fledermaus: gewölbter orangefarbener Fellboden mit Büscheln, heller Weg (Mitte frei), Häuser, links und rechts hinten zwei riesige Ohren. kopfueber = oben hängt die Wiese mit Bäumen, Kleinkram steigt in den Himmel; nacht = Mond und Sterne; bebt = Häuser hüpfen.
+
+Art: **außen** · Standardlicht: `fledertag` · Aliase: `bat_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `kopfueber` | true/false | `false` | Wiese hängt oben |
+| `nacht` | true/false | `false` | Mond und Sterne |
+| `bebt` | true/false | `false` | Häuser hüpfen |
 
 **Spots**
 
@@ -6189,6 +6247,19 @@ Abgenommener falscher Bart mit Gummiband (in der Hand oder am Boden). · Größe
 
 _keine Parameter_
 
+### `falter`
+
+Flauschige rosa-gelbe Falter-Mama (etwa 3 hoch, schwebt) mit fedrigen Fühlern und blauen Hausschuhen; kinderwagen = schiebt Kinderwagen mit Falter-Baby; pulli = futtert einen Pullover (oeffnen = Bissen); miene traurig\|froh\|wach\|muede\|schock\|zu; klickt = Schallringe. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `moth_mom`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `kinderwagen` | true/false | `false` | mit Kinderwagen |
+| `pulli` | true/false | `false` | frisst einen Pullover |
+| `klickt` | true/false | `false` | Schallringe |
+| `miene` | `traurig` \\| `froh` \\| `wach` \\| `muede` \\| `schock` \\| `zu` | `traurig` | Gesicht |
+
 ### `farbbrett`
 
 Farbbrett einer Hauptfigur (0.92 × 0.64 m, Mitte y 0, Blick +Z). oeffnen = klappt von muster auf nach um. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `color_board`
@@ -6354,6 +6425,16 @@ Felswand (10 × 9 m, Blick +Z) mit einem winzigen Loch bei [0, 2.4, 0.2]; danebe
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `flasche` | true/false | `true` | Flasche daneben |
 | `strom` | true/false | `false` | die Leute werden als Strom durch das Loch gesaugt |
+
+### `flederkram`
+
+Kleinkram für die Fledermaus-Stadt: suppe (Schüssel, die Suppe steigt als Klecks mit Nudeln nach oben; oeffnen = steigt weg), hose (gelbe Hose mit lila Flicken, trudelt nach oben), magnete (zwei Schuhe mit Hufeisenmagneten), bett (Bett mit Sicherheitsgurten, wackelt), klo (Holztür mit Herz und Schild mit Countdown; schrift), hoergeraet (riesiges Ohr mit türkisem Hörgerät, oeffnen = blinkt und Schall kommt an), schall (Schallringe von oben), besen (Besenstiel klopft durch eine Wolke am Himmel, y 4 bis 6), fenster (großer Fensterrahmen mit Läden, oeffnen = Läden auf), suppenhut (umgedrehte Schüssel mit Nudeln, sitzt auf einem Kopf), scheinwerfer (großer Strahler, oeffnen = Licht an). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bat_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `suppe` \\| `hose` \\| `magnete` \\| `bett` \\| `klo` \\| `hoergeraet` \\| `schall` \\| `besen` \\| `fenster` \\| `suppenhut` \\| `scheinwerfer` | `suppe` | was |
+| `schrift` | Text | `4` | Aufschrift |
 
 ### `flockenregen`
 
@@ -9970,6 +10051,22 @@ Riesiger Flamingo im Profil (Blick nach rechts, +X), steht auf einem Bein mit ge
 | `kippt` | true/false | `false` | schwankt stark |
 | `leer` | true/false | `false` | ohne Stadt |
 | `miene` | `froh` \\| `schock` \\| `zu` | `froh` | Gesicht |
+
+### `stadtfleder`
+
+Riesige orangefarbene Fledermaus (Blick nach vorn +Z) mit Häusern auf dem Kopf zwischen den Ohren und gelber Schlafmaske. Normal: fliegt aufrecht mit schlagenden Flügeln (y 1.5 bis 7.5). haengt = kopfüber an einem Ast (Ast y 6.3, Häuser unten); wandel = oeffnen dreht sie vom Hängen zum Fliegen. schlaf = Maske über den Augen; schreit = oeffnen reißt den Mund auf; kreis = fliegt im Kreis; seite = Drehung in Grad; miene; leer = ohne Häuser. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bat_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `seite` | Zahl (≥ -180, ≤ 180) | `0` | Drehung |
+| `haengt` | true/false | `false` | hängt kopfüber am Ast |
+| `wandel` | true/false | `false` | oeffnen: dreht sich herum |
+| `schlaf` | true/false | `false` | Schlafmaske über den Augen |
+| `schreit` | true/false | `false` | oeffnen: Mund auf |
+| `kreis` | true/false | `false` | fliegt im Kreis |
+| `leer` | true/false | `false` | ohne Häuser |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `traurig` \\| `muede` \\| `genervt` \\| `verliebt` | `wach` | Gesicht |
 
 ### `stadtfrosch`
 
@@ -15536,6 +15633,8 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `finsternis` | Alle Lampen der Stadt sind aus: fast schwarz, nur Leuchtkanten; Gesichter bleiben erkennbar. | – |
 | `flamingonacht` | Warme Sommernacht an der Lagune, violett-blauer Himmel, Figuren gut zu sehen. | – |
 | `flamingotag` | Heißer Sommertag an der Lagune, türkis-pfirsichfarbener Himmel, helle Gesichter. | – |
+| `fledernacht` | Mondnacht, Gesichter gut sichtbar. | – |
+| `fledertag` | Goldener Nachmittag, klare Gesichter. | – |
 | `flickdunkel` | Werkstatt, Licht aus: blaues Fensterlicht, noch gut lesbar. | – |
 | `flicklicht` | Gemütliche Werkstatt am Abend: warmes Lampenlicht, Gesichter hell. | – |
 | `froschtag` | Warmer Frühlingstag mit klaren Farben. | – |
