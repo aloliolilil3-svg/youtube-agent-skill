@@ -477,6 +477,17 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
 - **Teile:** höchstens 1 Minute je Teil; längere Geschichten in zwei Teilen.
 - Muster: 510 „The Inkman“ (Tintenmann, der nie jemanden unterbricht).
 
+## ★★★★★★ DER NEUE LOOK: DUNKEL, SCHARF, GEFÄHRLICH (Wunsch des Besitzers, 27.12.2026, 22 Uhr UTC – gilt für ALLE Block-Filme ab jetzt)
+
+Wörtlich: „Ich will coolere designs, coolere bilder … diese storys sehen aus wie kidsstorys, ich will storys die dich wirklich catchen“ · „die figur sieht aus als wäre sie in 360p, ich will es genauer, schärfer“ · „alle figuren ab jetzt so machen“ · „Ja genau das genau so!!“ · „Schau dass das monster auch schreit, so ein gruseliger schrei mit sehr sehr tiefer stimme wie aus den movies“
+
+1. **Keine Kinder-Storys mehr:** kein Socken-, Brötchen- oder Kuschel-Humor. Es geht um Leben und Tod, Ehre, Verrat, Mut. Kein Blut, keine Wunden.
+2. **Figuren nur noch mit `film3d/held.py`** (Klasse `Held`): gemalte Kleidung mit schwarzen Tuschelinien, Falten, Schnürung, Gurten, Schnallen, Nieten, Bandagen; Hunderte feine Haarsträhnen; Umhang und Mantel wehen; scharfe Anime-Gesichter aus `film3d/scharf.py` (`stil='scharf'`) mit Kratzern, Narben, Augenringen.
+3. **Monster nur noch mit `film3d/bestie.py`:** riesig, Muskeln, Zähne, Hörner, Ketten, Glut in Rissen, kleine leuchtende Augen. Immer von ganz unten gefilmt, Mensch klein davor.
+4. **Jedes Monster SCHREIT:** Geräusche `gebruell_lang`, `gebruell`, `gebruell_kurz`, `monster_knurren`, `monster_lachen`, `monster_jaulen` (tiefe Kino-Stimme). Im Bild geht dazu das Maul auf und die Kamera bebt. Diese Regel ersetzt das alte „keine Kreaturen-Geräusche“ für Block-Filme. Die Erzählstimme bleibt ohne Hall.
+5. **Welten mit `film3d/festung.py`:** Türme, Mauern, Riesenketten, Fackeln, Käfige, Asche; Himmel `sturm`, `blut` oder `tiefblau`.
+6. **Bild:** echtes 1080×1920, keine Bewegungsunschärfe, harte Sonne, tiefe schwarze Schatten, warmes gegen kaltes Licht.
+
 ## ★★★★★ „DER, DER NICHTS BEKAM“ – AUFBAU, DER BIS ZUM ENDE HÄLT (Wunsch des Besitzers, 27.12.2026, 20 Uhr UTC: „Ich will genau solche storys … analysiere warum es so spannend ist … und erstelle mir dann weitere videos so“)
 Gemessen: 102 s, 60 harte Schnitte (alle 1,7 s), etwa 300 Wörter (2,9 je Sekunde), Untertitel 1–3 Wörter. Nur der Aufbau wird genutzt, nie Welt, Figuren, Sätze oder die Auflösung des Beispiels.
 1. **Regel in Satz 1:** In dieser Welt bekommt jeder in einem bestimmten Alter etwas, und davon hängt ab, wie viel er wert ist. Bild 0 = das Größte davon.

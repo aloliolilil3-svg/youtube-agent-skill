@@ -166,10 +166,18 @@ def arm_malen(k, H, saat, v):
         for q in Q:
             for i in range(4): z = .92 - .30 * i; B.flaeche(q, [(-b, z), (-b, z - .24), (0, z - .33), (b, z - .24), (b, z)], mal(hx(k['c']), 1 - .05 * i), k.get('art2', 'metall'), .03, .12, 34); B.linie(q, [(-b, z - .20), (0, z - .28), (b, z - .20)], .024, mt); B.niete(q, 0, z - .08, .034, mt)
             B.flaeche(q, [(-.40, -.34), (-.34, -.92), (.34, -.92), (.40, -.34)], k['c'], k.get('art2', 'metall'), .032, .12, 34); B.linie(q, [(0, -.34), (0, -.92)], .022); B.linie(q, [(-.36, -.42), (.36, -.42)], .03, mt)
+    if a == 'nacht':  # Kaels wahre Haut: pechschwarz mit kaltem Licht in den Rissen
+        for q in Q: B.flaeche(q, [(-b, 1.02), (-b, -1.02), (b, -1.02), (b, 1.02)], '#0b0a12', 'leder', 0, .05)
+        for q in Q:
+            for i in range(9):
+                x, z = B.R.uniform(-.35, .35), B.R.uniform(-.95, .5); P = [(x, z)]
+                for j in range(5): x += B.R.uniform(-.16, .16); z += B.R.uniform(-.18, .06); P.append((x, z))
+                B.linie(q, P, .045, (20, 90, 120)); B.linie(q, P, .016, (190, 250, 255))
+        for q in Q: Z = [(-b, 1.02)] + [(-b + .94 * i / 7, .42 - (.16 if i % 2 else 0) - B.R.uniform(0, .07)) for i in range(8)] + [(b, 1.02)]; B.flaeche(q, Z, c, 'tuch', .028, .12)
     if a in ('binde', 'aermel') and k.get('handschuh'): B.ring(-1.03, .34, k['handschuh'], 'leder')
     # Finger-Andeutung an der Hand vorn
     for q in Q:
-        for x in (-.22, 0, .22): B.pinsel(q, [(x, -1.0), (x + .01, -.93), (x, -.86)], .022, mal(hx(H), .45))
+        for x in (-.22, 0, .22): B.pinsel(q, [(x, -1.0), (x + .01, -.93), (x, -.86)], .022, mal(hx('#0b0a12' if a == 'nacht' else H), .45))
     B.dreck(.35); B.kanten(.034, .38); return B
 def bein_malen(k, saat, v):
     B = Blatt(.96, .96, 2.0, saat); c = k.get('hose', '#3a3440'); st = k.get('stiefel', '#2e1e18'); Q = range(4); b = .48; mt = hx(k.get('metall', '#c8a860')); B.stoffart(c, 'tuch'); [B.falten(q, 7, .8) for q in Q]
