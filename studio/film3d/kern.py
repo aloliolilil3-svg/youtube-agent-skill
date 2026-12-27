@@ -185,7 +185,7 @@ def punkt(name, eltern=None, pos=(0, 0, 0)):
     return o
 def viele(name, g, st, pos, winkel, gr, kipp=None, eltern=None, farbsaat=None):
     """Sehr viele Kopien (Gras, Blätter) als ein Netz, schnell über numpy. g = (punkte, Dreiecke/Vierecke gleicher Art)"""
-    p, f = g; f = np.array(f); n = len(pos); pos = np.array(pos, float); c, s = np.cos(winkel), np.sin(winkel); gr = np.broadcast_to(np.array(gr, float).reshape(n, -1), (n, 3)); q = p[None] * gr[:, None, :]
+    p, f = g; f = np.array(f if len({len(q) for q in f}) == 1 else [(q[0], q[i], q[i + 1]) for q in f for i in range(1, len(q) - 1)]); n = len(pos); pos = np.array(pos, float); c, s = np.cos(winkel), np.sin(winkel); gr = np.broadcast_to(np.array(gr, float).reshape(n, -1), (n, 3)); q = p[None] * gr[:, None, :]
     if kipp is not None:
         a, b = np.cos(kipp), np.sin(kipp); y = q[..., 1] * a[:, None] - q[..., 2] * b[:, None]; z = q[..., 1] * b[:, None] + q[..., 2] * a[:, None]; q = np.stack([q[..., 0], y, z], -1)
     x = q[..., 0] * c[:, None] - q[..., 1] * s[:, None]; y = q[..., 0] * s[:, None] + q[..., 1] * c[:, None]; V = np.stack([x, y, q[..., 2]], -1) + pos[:, None]; V = V.reshape(-1, 3); Fa = (f[None] + (np.arange(n) * len(p))[:, None, None]).reshape(-1, f.shape[1])

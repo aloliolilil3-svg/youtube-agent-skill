@@ -1,5 +1,6 @@
 """Schauspiel-Hilfen: gehen, atmen, blinzeln, reden, ducken, sichtbar machen, weiche Übergänge."""
 from kern import *
+BODEN = [None]  # Gelände (mit hoehe(x, y)): die Kamera bleibt immer darüber
 def zeig(o, an=True):
     for q in ([o] + list(o.children_recursive)): q.hide_render = not an
 def nur(alle, *an):
@@ -27,6 +28,7 @@ def fahrt(t, d, a, b, fov=38, roll=0.0, blende=1.6, scharf=None, st=1.0, saat=0.
     """Kamera von a=(pos, blick) nach b in d Sekunden, mit ruhigem Handwackeln"""
     from film import wackel
     q = klemm(t / d); q = 1 - (1 - q) ** wucht if wucht else sanft(q) if weich else q; p = Vector(a[0]).lerp(Vector(b[0]), q); l = Vector(a[1]).lerp(Vector(b[1]), q); f = fov if not isinstance(fov, tuple) else lerp(fov[0], fov[1], q); w = wackel(t + saat * 7, st, saat)
+    if BODEN[0]: p.z = max(p.z, BODEN[0].hoehe(p.x, p.y) + 1.6)
     kamera(p + w, l + w * .5, fov=f, roll=roll + .004 * math.sin(t * 1.9 + saat) * st, blende=blende, scharf=None if scharf is None else (Vector(scharf) - p).length)
 def augen(F):
     """Blick durch die Augen der Figur: Kopf, Rumpf und Beine weg, nur die Arme bleiben"""
