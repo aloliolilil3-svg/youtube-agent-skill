@@ -1,0 +1,2626 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "My Grandpa Is the SUN Now! ☀️ Part 2",
+ "geschichte": "en/447-honey-sun-2",
+ "zufall": 4472,
+ "figuren": {
+  "mia": {
+   "name": "Zia",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#3a2ae0",
+   "oberteil": "#ff4aa0",
+   "hose": "#2ac8d0",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ffe04a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff7a3a",
+   "hose": "#3a3ad0",
+   "extras": [
+    "kappe",
+    "brille",
+    "dickbart"
+   ],
+   "extra_farbe": "#2a6aff",
+   "schuhe": "#ffffff",
+   "motiv": "streifen"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ff3a4a",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "bae": {
+   "name": "Baker",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#7a3a2a",
+   "oberteil": "#ffffff",
+   "hose": "#5a8ad8",
+   "extras": [
+    "kochmuetze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ff8ac8",
+   "motiv": "streifen"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "honighoehle"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      0,
+      7.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "bgm": {
+     "pos": [
+      1.8,
+      0,
+      7.2
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      -2.8
+     ],
+     "offen": 0,
+     "tut": "platzt",
+     "wer": "opa",
+     "miene": "schock",
+     "voll": 1.05,
+     "ziel": 1.25
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA SUN!!!",
+     "von": 0,
+     "bis": "S01~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "so",
+     "von": 0.1,
+     "dauer": 1.33,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6000000000000005,
+       25
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~and-0.05",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "platzt",
+     "wer": "opa",
+     "miene": "schock",
+     "voll": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE WILL POP!!!",
+     "von": "S01~about-0.1",
+     "bis": 2.6,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~and-0.05",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~about-0.1",
+     "dauer": 0.95,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.3,
+       16.0
+      ],
+      "blick": [
+       0,
+       10.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "kaut",
+     "wer": "opa",
+     "miene": "froh",
+     "voll": 0.45,
+     "ziel": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY 10 MINUTES!",
+     "von": "S02~every-0.1",
+     "bis": 4.63,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "so",
+     "von": "S02~feed",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       24
+      ],
+      "blick": [
+       0,
+       8.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "suppe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOUP!",
+     "von": "S03~soup+0.02",
+     "bis": 5.55,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S03~soup+0.02",
+     "dauer": 0.79,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S03~soup+0.02",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       17.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuchen",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pfannkuchen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAKE!",
+     "von": "S04~cake+0.02",
+     "bis": 6.36,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S04~cake+0.02",
+     "dauer": 0.67,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       18.0
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hochzeit",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "honighoehle"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.7,
+      0,
+      5.0
+     ],
+     "ausdruck": "heulen",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "torte"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "weinen",
+     "von": "S05~mayor's-0.1",
+     "dauer": 1.6,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY WEDDING!",
+     "von": "S05~wedding-0.2",
+     "bis": 8.33,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S05~wedding-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       18.6
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schule"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIGGER THAN SCHOOL",
+     "von": "S06~bigger-0.1",
+     "bis": 10.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       24.5
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebt",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "wer": "opa",
+     "miene": "froh",
+     "voll": 1.15
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST DAY EVER!",
+     "von": "S07~loves-0.15",
+     "bis": 11.84,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~loves-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07~loves-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.9,
+       17.5
+      ],
+      "blick": [
+       0,
+       9.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haengt",
+     "miene": "muede",
+     "voll": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S08~real-0.05",
+     "bis": "S08~so-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "CANNOT WALK!",
+     "von": "S08~cannot-0.1",
+     "bis": 15.07,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "TOO MUCH HONEY",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       25
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hunger",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "honiggang"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "am",
+     "typ": "honigameise",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "traurig",
+     "schlange": 5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HUNGRY!",
+     "von": "S09~hungry-0.2",
+     "bis": "S09~they-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "am",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S09~they-0.05",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ruelpst",
+     "miene": "froh",
+     "voll": 1.0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HONEY FOR ALL!",
+     "von": "S09~give-0.1",
+     "bis": 17.76,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09~they-0.05",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~give-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       24
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schrumpf",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haengt",
+     "miene": "wach",
+     "voll": 1.0,
+     "ziel": 0.32
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TINY AGAIN",
+     "von": "S10~shrink-0.1",
+     "bis": 19.26,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "so",
+     "von": "S10~shrink-0.15",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.9,
+       18.0
+      ],
+      "blick": [
+       0,
+       9.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "honighoehle"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.35,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 10
+    },
+    "bae": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.35,
+      0,
+      3.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "faust_heben",
+     "von": "S11~needed-0.1",
+     "dauer": 1.3,
+     "ausdruck": "idee"
+    },
+    {
+     "wer": "bae",
+     "was": "zappeln",
+     "von": "S11~hungry-0.1",
+     "dauer": 1.0,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I HAVE A PLAN!",
+     "von": "S11~needed-0.1",
+     "bis": 21.97,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schildmia",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S12-0.1",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOK UP!",
+     "von": "S12~sign-0.3",
+     "bis": 23.1,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schild",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "honighoehle"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "bae": {
+     "pos": [
+      -2.0,
+      0,
+      6.4
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 160
+    },
+    "bgm": {
+     "pos": [
+      2.0,
+      0,
+      6.4
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": -160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "schild"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bae",
+     "was": "springen",
+     "von": "S13~all",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bgm",
+     "was": "springen",
+     "von": "S13~you",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GRANDPA BUFFET",
+     "von": "S13~grandpa-0.3",
+     "bis": 25.0,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "OPEN 24 HOURS",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       20.6
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "kitzelt",
+     "wer": "opa",
+     "miene": "zu",
+     "voll": 1.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICKLE!",
+     "von": "S14~tickle-0.05",
+     "bis": "S14~soup-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~tickle-0.05",
+     "dauer": 0.57,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14~tickle-0.05",
+     "dauer": 0.57
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.100000000000001,
+       17.5
+      ],
+      "blick": [
+       0,
+       9.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t1b",
+   "von": "S14~soup-0.05",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "bae": {
+     "pos": [
+      -2.6,
+      0,
+      5.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "suppe",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bae",
+     "was": "jubeln",
+     "von": "S14~soup",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchtrand",
+     "von": "S14~soup-0.05",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.06453681120105022
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "kitzelt",
+     "wer": "opa",
+     "miene": "schock",
+     "voll": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICKLE!",
+     "von": "S15~tickle-0.05",
+     "bis": "S15~cake-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15~tickle-0.05",
+     "dauer": 0.58,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.3,
+       17.0
+      ],
+      "blick": [
+       0,
+       10.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "t2b",
+   "von": "S15~cake-0.05",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.6,
+      0,
+      5.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "torte",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "jubeln",
+     "von": "S15~cake",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       17.4
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "leuchtrand",
+     "von": "S15~cake-0.05",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.06453681120105022
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "kitzelt",
+     "wer": "opa",
+     "miene": "zu",
+     "voll": 0.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICKLE!",
+     "von": "S16~tickle-0.05",
+     "bis": "S16~hey-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S16~tickle-0.05",
+     "dauer": 0.49,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S16~tickle-0.05",
+     "dauer": 0.49
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.5,
+       16.5
+      ],
+      "blick": [
+       0,
+       10.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socke",
+   "von": "S16~hey-0.05",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.4,
+      0,
+      5.4
+     ],
+     "ausdruck": "ekel",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0.9,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "socke",
+     "groesse": 0.92
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S16~that",
+     "dauer": 1.2,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SOCK?!?!",
+     "von": "S16~my-0.15",
+     "bis": 30.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16~hey-0.05",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.06714164132637808
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S16~my-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       20.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haengt",
+     "wer": "opa",
+     "miene": "stolz",
+     "voll": 0.7,
+     "ziel": 0.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SMALL AGAIN!",
+     "von": "S17~small-0.1",
+     "bis": 32.13,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "so",
+     "von": "S17~he-0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.100000000000001,
+       18.0
+      ],
+      "blick": [
+       0,
+       9.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jubel",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "honighoehle"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.35,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "bae": {
+     "pos": [
+      1.35,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "springen",
+     "von": "S18~we+0.02",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S18~we+0.02",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bae",
+     "was": "springen",
+     "von": "S18~we+0.10",
+     "dauer": 0.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YEEES!!!",
+     "von": "S18~we+0.05",
+     "bis": 33.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~we+0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S18~we+0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S19~then-0.05",
+     "dauer": 1.4,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S19~looked-0.1",
+     "bis": 35.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chef",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "honighoehle"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haengt",
+     "wer": "chef",
+     "miene": "froh",
+     "boden": true,
+     "strahlen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROUND MAYOR!",
+     "von": "S20~round-0.1",
+     "bis": 37.26,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~round-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       22.0
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "baecker",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "honighoehle"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "wer": "baecker",
+     "miene": "wach",
+     "boden": true,
+     "strahlen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ROUND BAKER!",
+     "von": "S21~round-0.1",
+     "bis": 39.45,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S21~round-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S21~round-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       22.0
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuesse",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "honighoehle",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fuesse"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHERE ARE MY FEET?",
+     "von": "S22~could-0.1",
+     "bis": 41.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       19.6
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "honigdecke",
+    "viele": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "s1",
+     "typ": "honigsonne",
+     "pos": [
+      -3.7,
+      7.7,
+      1.0
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "wer": "kind",
+     "miene": "schock",
+     "groesse": 0.5
+    },
+    {
+     "id": "s2",
+     "typ": "honigsonne",
+     "pos": [
+      3.7,
+      7.7,
+      1.0
+     ],
+     "offen": 0,
+     "tut": "haengt",
+     "wer": "chef",
+     "miene": "wach",
+     "groesse": 0.5
+    },
+    {
+     "id": "s3",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      7.7,
+      -1.0
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "wer": "baecker",
+     "miene": "froh",
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE WHOLE TOWN!!!",
+     "von": "S23~whole-0.1",
+     "bis": 43.59,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "s1",
+     "farbe": "#ff2a50",
+     "dicke": 0.04949747468305833
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "s2",
+     "farbe": "#ff2a50",
+     "dicke": 0.04949747468305833
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "s3",
+     "farbe": "#ff2a50",
+     "dicke": 0.04949747468305833
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.6,
+       23
+      ],
+      "blick": [
+       0,
+       10.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gluehen",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "honigdecke",
+    "viele": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haengt",
+     "wer": "kind",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "I AM A SUN?!",
+     "von": "S24~and+0.02",
+     "bis": 44.93,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "NEW JOB UNLOCKED",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24~and+0.02",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6000000000000005,
+       23
+      ],
+      "blick": [
+       0,
+       8.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tief",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "minidorf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FAR BELOW...",
+     "von": "S25~far-0.05",
+     "bis": 47.65,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       17,
+       15.5
+      ],
+      "blick": [
+       0,
+       0.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zeigt",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "minidorf"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE SEES ME!",
+     "von": "S26~points-0.15",
+     "bis": 49.88,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       10.0
+      ],
+      "blick": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 48,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruelps",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "honigdecke",
+    "viele": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ruelpst",
+     "wer": "kind",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR SUN BURPED!",
+     "von": "S27~our-0.1",
+     "bis": "S27.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27-0.1",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S27~our-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S27~our-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       24
+      ],
+      "blick": [
+       0,
+       8.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S27.ende+0.7",
+   "ort": {
+    "name": "honigdecke"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "honigkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "minidorf"
+    },
+    {
+     "id": "so",
+     "typ": "honigsonne",
+     "pos": [
+      0,
+      1.0,
+      -9.0
+     ],
+     "offen": 0,
+     "tut": "ruelpst",
+     "wer": "kind",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BACK TO PART 1!",
+     "von": "S27.ende+1.0",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27.ende+0.7",
+     "dauer": 0.3,
+     "requisit": "so",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       23.5
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 308 · Requisit: 650 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 273 · Übergang: 5
+Stand: Ort: 311 · Requisit: 653 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 274 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3213,6 +3213,88 @@ Art: **außen** · Standardlicht: `hohltag` · Aliase: `burrow_meadow` · Kamera
 **Parameter**
 
 _keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `honigdecke`
+
+Oben unter der Höhlendecke: dicke Felsdecke ab y 15.4 (zum Hängen), Kristalle, hinten viele kleine Honig-Lampen, tief unten Nebel mit Lichtern. viele = noch mehr Lampen. Mitte frei.
+
+Art: **außen** · Standardlicht: `honigtag` · Aliase: `honey_ceiling` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `viele` | true/false | `false` | viele kleine Sonnen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `honiggang`
+
+Runder Ameisengang in Pink und Orange auf uns zu, Wurzeln, Lampenkette aus Honigtropfen, runde Türen. Mitte frei (8 breit).
+
+Art: **außen** · Standardlicht: `honigtag` · Aliase: `ant_tunnel` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `honighoehle`
+
+Unsere Stadt in einer lila Höhle: pinke und türkise Kristalle, Tropfsteine, kleine leuchtende Honig-Ameisen an der Decke. leer = ohne vordere Häuser, dunkel = Nacht (Lampen klein). Mitte frei bis y 20.
+
+Art: **außen** · Standardlicht: `honigtag` · Aliase: `honey_cave_town` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne vordere Häuser |
 
 **Spots**
 
@@ -11347,6 +11429,46 @@ Holzkiste mit Querlatten. · Größe ≈ 0.6 m · Halten: mit beiden Händen · 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `kante` | Zahl (≥ 0.2, ≤ 2) | `0.6` | Kantenlänge in m |
+
+### `honigameise`
+
+Arbeiter-Ameise von vorn (3.4 breit, 5.6 hoch, Augen y 4.2), Schürze, Löffel. tut: steht \| redet \| laeuft \| jubelt. schlange = Zahl der Ameisen in einer langen Reihe nach hinten (1 bis 12). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `honeypot_worker`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `laeuft` \\| `jubelt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `schlange` | ganze Zahl (≥ 1, ≤ 12) | `1` | Ameisen in der Reihe |
+
+### `honigkram`
+
+Kram zu den Honigtopf-Ameisen: pfannkuchen (Turm, Honig läuft) \| tropfen (Riesentropfen fällt und platscht) \| traube (Traube neben Ameise, gleich groß) \| fuettern (zwei Schwestern füttern, offen = Bauch wächst) \| kuehlschrank (offen = Tür auf, Honiggläser) \| fuehler (Hand kitzelt Fühler) \| torte (Hochzeitstorte, offen = weggegessen) \| suppe \| schule (Schule neben Bauchkugel) \| schild (großes Schild) \| leiter \| minidorf (winziges Dorf von oben, Kind zeigt) \| socke \| fuesse (Blick auf den eigenen Bauch). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `honeypot_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `pfannkuchen` \\| `tropfen` \\| `traube` \\| `fuettern` \\| `kuehlschrank` \\| `fuehler` \\| `torte` \\| `suppe` \\| `schule` \\| `schild` \\| `leiter` \\| `minidorf` \\| `socke` \\| `fuesse` | `pfannkuchen` | was |
+| `text` | Text | `ALL YOU CAN EAT` | großer Text |
+| `klein` | Text | `TODAY: GRANDPA` | kleiner Text |
+
+### `honigsonne`
+
+Riesige hängende Sonne: Honigtopf-Ameise (Füße an der Decke y 15.4, Gesicht y 11.4, goldene Bauchkugel Mitte y 6.2 mit Strahlen) oder ein kugelrunder Mensch. wer: ameise \| opa \| kind \| chef \| baecker. tut: haengt \| redet \| ruelpst (Ringe + Honigtropfen) \| schlaeft \| lacht \| kitzelt \| kaut \| schock \| platzt \| winkt. voll = Bauchgröße am Anfang, ziel = Bauchgröße bei offen 1. tropft, strahlen, loeffel. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `honeypot_sun`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `ameise` \\| `opa` \\| `kind` \\| `chef` \\| `baecker` | `ameise` | wer hängt |
+| `tut` | `haengt` \\| `redet` \\| `ruelpst` \\| `schlaeft` \\| `lacht` \\| `kitzelt` \\| `kaut` \\| `schock` \\| `platzt` \\| `winkt` | `haengt` | was die Sonne tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `voll` | Zahl (≥ 0.25, ≤ 1.35) | `1` | Bauch am Anfang |
+| `ziel` | Zahl (≥ 0.25, ≤ 1.35) | `0.35` | Bauch bei offen 1 |
+| `tropft` | true/false | `false` | Honig tropft |
+| `strahlen` | true/false | `true` | Sonnenstrahlen |
+| `maske` | true/false | `true` | Schlafmaske auf der Stirn |
+| `loeffel` | true/false | `false` | hält einen Löffel |
+| `boden` | true/false | `false` | steht kugelrund auf dem Boden statt zu hängen (nur Menschen) |
 
 ### `hornkram`
 
@@ -21219,6 +21341,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `hoatzintag` | Heller feuchter Dschungeltag. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
 | `hohltag` | Heller Tag, Gesichter klar. | – |
+| `honigtag` | Warmes Höhlenlicht, Gesichter klar. | – |
 | `hornabend` | Abend in den Hügeln, Gesichter klar. | – |
 | `hornglut` | Nacht am glühenden Schwanz, warm von vorn. | – |
 | `horntag` | Heller Tag in den Hügeln, Gesichter klar. | – |
