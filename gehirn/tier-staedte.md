@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 452 (Ball, Goldkugel gegen Wände) und 447 (Honigtopf-Ameisen, 2 Teile) fertig. Nächstes Tier: 449 (Schuhschnabel).
+**Stand 27.12.:** bis 454 (Ball, ein Stoß, 15 Kugeln) und 447 (Honigtopf-Ameisen, 2 Teile) fertig; 449 (Schuhschnabel) wird gerechnet. Nächstes Tier: 451 (Nasenaffe).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -445,3 +445,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Die Statue in unserer Stadt blinzelt. Grandpa macht seit Dienstag einen Starr-Wettkampf. Wer sich nicht verbeugt, bekommt Schnabel-Trommeln. Grandpa niest und blinzelt. Schluss: Sie versetzt das Rathaus und sagt „your turn“ – aber nicht zu uns.
 - Teil 2: Hinter uns steht ein zweiter Vogel, er hat nur nachgedacht: Wir leben auf einem Schachbrett. Grandpa ist der König (Sofa, Kühlschrank), das Kind läuft als kleinste Figur zur letzten Straße und wird Königin. Schluss: Eine Riesenhand hebt den VOGEL hoch – ein Riesen-Grandpa spielt, und er schummelt.
 - Eigener Look: weißer Vogel mit Goldkette gegen dunkel-lila Vogel mit Brille, riesige gelb-orange Holzschuh-Schnäbel. Nichts von Zazu, Iago, Kevin (Up), Harry-Potter-Zauberschach.
+
+## Seekuh als Aufzug-Insel (451)
+- Echt: Seekühe schweben mit viel Darmgas höher und sinken wieder, wenn sie es loslassen; die Hauptarbeit machen Lunge und schwere Knochen, darum nur „float better when gassy“ sagen ([Save the Manatee](https://savethemanatee.org/manatee-myths-debunked/), [Snopes](https://www.snopes.com/fact-check/manatee-farts/), [Science News Explores](https://www.snexplores.org/article/animal-farting-fish-manatee-gas)); Zähne fallen vorne aus und rücken von hinten nach, fressen bis zu acht Stunden am Tag ([Mental Floss](https://www.mentalfloss.com/animals/12-things-you-might-not-have-known-about-manatees)); Kolumbus sah 1493 „Meerjungfrauen“, wahrscheinlich Seekühe ([Snopes](https://www.snopes.com/fact-check/manatees-mermaids-columbus/)).
+- Teil 1: Unsere Insel pupst und sinkt. Kohl = Aufzug hoch, Pups = Aufzug runter. Schluss: Bohnensuppe, wir fliegen am Mond vorbei, und sie kann es nicht mehr halten.
+- Teil 2: „Pull my flipper“ – der Bäcker zieht. Zweimal um den Mond, ein Seemann hält sie für eine Meerjungfrau. Schluss: Sie hat gar kein Gas, sie hat die Suppe nie berührt. Es war auch nicht Grandpa, sondern ihr kugelrundes BABY, und es will mehr.
+- Eigener Look: himmelblau-lila Seekuh mit Blumenkette und Sonnenbrille auf der Stirn. Nichts von VeggieTales, Arielle, Findet Dorie.
