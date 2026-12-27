@@ -1,0 +1,2271 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Wake Up, You Are Not Lunch! 🦅 Part 2",
+ "geschichte": "en/469-scared-giant-2",
+ "zufall": 4692,
+ "figuren": {
+  "mia": {
+   "name": "Maya",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "dauerwelle",
+   "haarfarbe": "#ff7a1a",
+   "oberteil": "#2ae0c8",
+   "hose": "#8a3af0",
+   "schuhe": "#ffffff",
+   "motiv": "eis",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ff5ad0",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ffe04a",
+   "hose": "#ff5a3a",
+   "motiv": "dino",
+   "extras": [
+    "dickbart",
+    "brille",
+    "katzenohren"
+   ],
+   "extra_farbe": "#ff4ab0",
+   "schuhe": "#ffffff"
+  },
+  "oma": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#e8d8ff",
+   "oberteil": "#ff4a8a",
+   "hose": "#ff4a8a",
+   "unterteil": "rock",
+   "motiv": "blume",
+   "extras": [
+    "brille",
+    "schal"
+   ],
+   "extra_farbe": "#2ad0ff",
+   "schuhe": "#ffffff"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#7a3af0",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "fliege"
+   ],
+   "extra_farbe": "#5affe0",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      -8
+     ],
+     "tut": "isst",
+     "offen": 0,
+     "miene": "verliebt",
+     "latz": true
+    },
+    {
+     "id": "sm",
+     "typ": "schlafmannriese",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "art": "liegt",
+     "tut": "schlaeft",
+     "offen": 0,
+     "miene": "zu",
+     "groesse": 0.86
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS NOT LUNCH!!!",
+     "von": 0,
+     "bis": "S01~who-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "sm",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06491532946846994
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       29
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~who-0.07",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.8,
+      0,
+      9.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "opa": {
+     "pos": [
+      2.8,
+      0,
+      9.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sm",
+     "typ": "schlafmannriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "art": "kopf",
+     "tut": "schlaeft",
+     "offen": 0,
+     "miene": "zu"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~who",
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S01~is",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAKE UP!!!",
+     "von": "S01~sleeping-0.2",
+     "bis": 3.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~who-0.07",
+     "dauer": 0.3,
+     "requisit": "sm",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       29
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "urlaub",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      2.9,
+      0,
+      7.6
+     ],
+     "ausdruck": "froh",
+     "richtung": 190
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sm",
+     "typ": "schlafmannriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "art": "liegt",
+     "tut": "schlaeft",
+     "offen": 0,
+     "miene": "zu",
+     "groesse": 0.92
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S02-0.1",
+     "dauer": 1.2,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ON VACATION",
+     "von": "S02~vacation-0.25",
+     "bis": 5.96,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "sm",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06714164132637808
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       31
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socke",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "socke"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO STINKY",
+     "von": "S03~socks-0.2",
+     "bis": 7.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       24
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "putzen",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      -0.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "besen",
+     "groesse": 0.86
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NATURE CLEANERS",
+     "von": "S04~clean-0.2",
+     "bis": 10.04,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       24
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "latz",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "isst",
+     "offen": 0,
+     "miene": "froh",
+     "latz": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIB ON!",
+     "von": "S05~bib-0.25",
+     "bis": 12.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       25
+      ],
+      "blick": [
+       0,
+       6.300000000000001,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "ruecken"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "faust_heben",
+     "von": "S06~so+0.00",
+     "dauer": 1.1,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "bgm",
+     "was": "kopf_kratzen",
+     "von": "S06~so+0.00",
+     "dauer": 1.1,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAKE HIM UP",
+     "von": "S06~wake-0.1",
+     "bis": 13.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waage",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "ruecken"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "waage"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PROBLEM ONE",
+     "von": "S07~throws-0.15",
+     "bis": 16.55,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       28
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frisst",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.7,
+      0,
+      7.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "isst",
+     "offen": 0,
+     "miene": "verliebt",
+     "latz": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S08~eats-0.2",
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PROBLEM TWO",
+     "von": "S08~eats-0.15",
+     "bis": 18.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.3999999999999995,
+       28
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "feder",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.55,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0.35,
+      0.3,
+      3.2
+     ],
+     "offen": 0,
+     "art": "feder",
+     "groesse": 0.2
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S09~grandpa",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SECRET WEAPON",
+     "von": "S09~feather-0.2",
+     "bis": 21.11,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "TICKLE POWER: MAX",
+     "balkenfarbe": "#ffb030"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kitzel",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -3.0,
+      0,
+      7.4
+     ],
+     "ausdruck": "frech",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sm",
+     "typ": "schlafmannriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "art": "kopf",
+     "tut": "kitzelt",
+     "offen": 0,
+     "miene": "zu"
+    },
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      1.6,
+      1.6,
+      4.2
+     ],
+     "offen": 0,
+     "art": "feder",
+     "groesse": 0.5
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S10~tickled-0.1",
+     "dauer": 1.3,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICKLE TICKLE",
+     "von": "S10~nose-0.4",
+     "bis": 23.05,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "sm",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       27
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "luft",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sm",
+     "typ": "schlafmannriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "art": "kopf",
+     "tut": "luft",
+     "offen": 0.05,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAH...",
+     "von": "S11~breath-0.3",
+     "bis": 24.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sm",
+     "von": "S11~took",
+     "dauer": 1.18,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "sm",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       26
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohno",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 15
+    },
+    "bgm": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S12~oh+0.00",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S12~oh+0.00",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!",
+     "von": "S12~no-0.1",
+     "bis": 26.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S12~no-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hatschi",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sm",
+     "typ": "schlafmannriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "art": "kopf",
+     "tut": "niest",
+     "offen": 0,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO!!!",
+     "von": "S13~achoo-0.05",
+     "bis": 27.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "sm",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~achoo-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~achoo-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       26
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schreck",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "schreck",
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE HEARD IT!",
+     "von": "S14~scared-0.15",
+     "bis": 28.88,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~scared-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       29
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwall",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      3.0,
+      0,
+      8.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "tut": "spuckt",
+     "offen": 1,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S15~and+0.00",
+     "dauer": 1.6,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "NEW RECORD!",
+     "von": "S15~ten-0.1",
+     "bis": 31.19,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "10 FEET. AGAIN.",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15~ten-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S15~ten-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.8,
+       30
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.8,
+      0,
+      6.4
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "auto",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "facepalm",
+     "von": "S16~car-0.1",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY CAR!",
+     "von": "S16~car-0.15",
+     "bis": "S16~nine-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06640783086353597
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       22
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schirme",
+   "von": "S16~nine-0.07",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pfuetze"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO MANY",
+     "von": "S16~umbrellas-0.2",
+     "bis": "S16~an-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       25
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "von": "S16~an-0.07",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "eiswagen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AN ICE CREAM TRUCK?",
+     "von": "S16~ice",
+     "bis": 34.78,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16~an-0.07",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       25
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "offen",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      2.9,
+      0,
+      6.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": 200
+    },
+    "pip": {
+     "pos": [
+      -2.9,
+      0,
+      6.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "art": "eiswagen",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S17~it+0.00",
+     "dauer": 1.1,
+     "ausdruck": "lecker"
+    },
+    {
+     "wer": "pip",
+     "was": "winken",
+     "von": "S17~it+0.00",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE SCOOP, PLEASE",
+     "von": "S17~open-0.4",
+     "bis": 36.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06822756041366275
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       25
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      1.7,
+      3.6
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "geierkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schnabel"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S18~and+0.00",
+     "dauer": 1.8,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDMA?!",
+     "von": "S18~grandma-0.2",
+     "bis": 38.75,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       17.5
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sofa",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      1.58,
+      -4.6
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "winken",
+     "von": "S19~nine-0.1",
+     "dauer": 1.0,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 YEARS ON THIS SOFA",
+     "von": "S19~nine-0.2",
+     "bis": 41.0,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.9,
+       5.5
+      ],
+      "blick": [
+       0,
+       2.7,
+       -5
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "oma": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 30
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "verliebt",
+     "richtung": -30
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S20~she+0.00",
+     "dauer": 1.3,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY DARLING!",
+     "von": "S20~grandpa-0.1",
+     "bis": "S20~you-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hemd",
+   "von": "S20~you-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "oma": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "facepalm",
+     "von": "S20~wear-0.1",
+     "dauer": 1.2,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT SHIRT?!",
+     "von": "S20~shirt-0.35",
+     "bis": 44.73,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gluck",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "traenen_lachen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S21~grandpa+0.00",
+     "dauer": 1.0,
+     "ausdruck": "traenen_lachen"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ],
+   "effekte": []
+  },
+  {
+   "id": "ruf",
+   "von": "S21~he-0.07",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      2.4,
+      0,
+      7.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 200
+    },
+    "oma": {
+     "pos": [
+      -2.4,
+      0,
+      7.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 160
+    },
+    "mia": {
+     "pos": [
+      0,
+      0,
+      8.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "sitzt",
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S21~he",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "oma",
+     "was": "erschrecken",
+     "von": "S21~surprise",
+     "dauer": 0.7,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SURPRISE!!!",
+     "von": "S21~surprise-0.05",
+     "bis": 47.21,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21~he-0.07",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       28
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gruen",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "wuergt",
+     "offen": 0.05,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO...",
+     "von": "S22~no-0.1",
+     "bis": "S22.ende-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S22~oh",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       24
+      ],
+      "blick": [
+       0,
+       6.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S22.ende",
+   "ort": {
+    "name": "geierwelt",
+    "wo": "wiese"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      3.0,
+      0,
+      8.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 210
+    },
+    "oma": {
+     "pos": [
+      -3.0,
+      0,
+      8.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "geierriese",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "tut": "spuckt",
+     "offen": 1,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "oma",
+     "was": "facepalm",
+     "von": "S22.ende+0.3",
+     "dauer": 2.4,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S22.ende+0.3",
+     "dauer": 2.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!!!",
+     "von": "S22.ende+0.05",
+     "bis": "S22.ende+1.4",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SEE YOU IN 9 YEARS",
+     "von": "S22.ende+1.7",
+     "bis": "S22.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22.ende",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S22.ende+0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.8,
+       30
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

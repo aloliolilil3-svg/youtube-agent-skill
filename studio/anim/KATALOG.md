@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 336 · Requisit: 680 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 174 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 284 · Übergang: 5
+Stand: Ort: 337 · Requisit: 683 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 174 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 285 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2648,6 +2648,35 @@ Art: **innen** · Standardlicht: `frosttag` · Aliase: `freezer_shelf` · Kamera
 **Parameter**
 
 _keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `geierwelt`
+
+Welt der Geier-Stadt. wo: ruecken (auf dem Rücken: lila Federboden, Federhügel, Häuser, hinten Hals und Kopf des Geiers von hinten) \| luft (hoch oben, Wolken, weit unten Felder) \| wiese (grüne Wiese, Hügel, Bäume, Blumen) \| bauch (im Bauch: rosa Höhle mit Lampe und Sofa). leer: ohne Häuser.
+
+Art: **außen** · Standardlicht: `geiertag` · Aliase: `vulture_town_world` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `ruecken` \\| `luft` \\| `wiese` \\| `bauch` | `ruecken` | wo |
+| `leer` | true/false | `false` | ohne Häuser |
 
 **Spots**
 
@@ -11670,6 +11699,28 @@ Eckiges Geduldsspiel: Holzrahmen, Labyrinth aus Ringen, drei Kugeln unter Glas (
 | `kugel` | Zahl (≥ 0.5, ≤ 1.4) | `1.3` | Kugelgröße (1 = echt, größer = besser zu sehen) |
 | `liegend` | true/false | `false` | flach liegend (false = aufrecht, Vorderseite zur Kamera) |
 
+### `geierkram`
+
+Kram zur Flüster-Stadt: tafel (großes Schild auf zwei Pfosten, text mit \|) \| feuerwehr (Feuerwehr mit Kissen auf der Sirene, ganz kleines wee oo) \| hund (Hund in riesigen Hausschuhen, schleicht) \| massband (10 FEET, bunter Klumpen fliegt daneben) \| bein (Riesenbein mit Haus GRANDPA dran, weiße Kleckse fallen, Regenschirm) \| schnabel (Riesenschnabel weit offen von vorn, dunkel, man steht auf der Zunge, y 1.2) \| teller (gedeckter Tisch mit leerem Stuhl, Spinnweben, Schild GRANDMA) \| duft (grüne Duftwellen fliegen zur Nase) \| kreis (Karte von oben: Geier fliegt im Kreis über Zzz, 9 HOURS) \| socke (Riesen-Stinkesocke mit Fliegen) \| feder (Riesenfeder wedelt) \| besen (Besen und Eimer putzen, CLEAN TEAM) \| pfuetze (bunte Pfütze mit Auto und neun Regenschirmen) \| auto (Auto MAYOR, bunt bekleckert) \| eiswagen (ICE CREAM, OPEN, bunt bekleckert) \| waage (zwei Schilder LOUD und QUIET mit Bildern). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `whisper_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tafel` \\| `feuerwehr` \\| `hund` \\| `massband` \\| `bein` \\| `schnabel` \\| `teller` \\| `duft` \\| `kreis` \\| `socke` \\| `feder` \\| `besen` \\| `pfuetze` \\| `auto` \\| `eiswagen` \\| `waage` | `tafel` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `PLEASE\|WHISPER` | großer Text |
+
+### `geierriese`
+
+Riesen-Truthahngeier, schaut zur Kamera (Kopfmitte y 9, 12 hoch, 9 breit, Flügel offen 19 breit): pflaumenlila Federn, himbeerroter kahler Kopf, weißer Hakenschnabel, Wimpern, weißer Kragen, Perlenkette, weiße Beine. tut: sitzt \| zischt (Schnabel klein auf, wippt) \| riecht (schnuppert hoch) \| wuergt (Backen dick, Kopf wird grün, offen = wie dick) \| spuckt (bunter Bogen nach vorn, offen = wie viel) \| fliegt (Flügel offen, Beine weg) \| kreist (fliegt schräg) \| schreck (zuckt, Flügel auf) \| isst (Schnabel auf und zu). latz: Lätzchen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_turkey_vulture`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `zischt` \\| `riecht` \\| `wuergt` \\| `spuckt` \\| `fliegt` \\| `kreist` \\| `schreck` \\| `isst` | `sitzt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `latz` | true/false | `false` | trägt ein Lätzchen |
+
 ### `geraeuschwolke`
 
 Verlorene Geräusche fliegen als Klötzchen-Bilder heraus: Glocke, Trommel, Noten, Blitz, Wölkchen; oeffnen 0→1 = Ausbruch nach oben im Bogen. nur = alle oder eine Sorte. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sound_burst`
@@ -15232,6 +15283,17 @@ Riesiger blau-weißer Sonnenschirm, Bespannung zur Kamera (Radius 4, Mitte y 4.6
 | `tut` | `steht` \\| `redet` \\| `kommt` \\| `knie` \\| `fliegt` | `steht` | was er tut |
 | `auf` | true/false | `true` | ist schon offen |
 | `dunkel` | true/false | `false` | nur dunkler Umriss mit gelben Augen |
+
+### `schlafmannriese`
+
+Riesiger Mann im hellblau gestreiften Schlafanzug. art liegt (liegt quer im Gras, 18 breit, 7 hoch, Bauch hebt sich, Stinkesocken rechts, Zzz) \| kopf (großer Kopf von vorn auf dem Kissen, Mitte y 6, Schlafmütze, Schnurrbart). tut (nur kopf): schlaeft \| kitzelt (Nase zuckt) \| luft (offen 0 bis 1 holt tief Luft) \| niest (Mund weit auf, Tropfen fliegen) \| schreit. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_sleeping_man`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `liegt` \\| `kopf` | `liegt` | Ansicht |
+| `tut` | `schlaeft` \\| `kitzelt` \\| `luft` \\| `niest` \\| `schreit` | `schlaeft` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
 
 ### `schleimhai`
 
@@ -22351,6 +22413,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `garntag` | Helles türkisgrünes Wasser über gelbem Sand, klare Gesichter. | – |
 | `geckonacht` | Wohnzimmer in der Nacht: blaues Mondlicht, warme Fensterchen. | – |
 | `geckotag` | Wohnzimmer am Tag: warme Sonne durchs große Fenster. | – |
+| `geiertag` | Heller Sommertag, Gesichter klar. | – |
 | `goldene_stunde` | Warmes, tiefes Sonnenlicht, lange weiche Schatten, cremiger Himmel (Standard-Look). | `golden_hour`, `golden` |
 | `goldene_stunde_hell` | Warmes Sonnenlicht wie „goldene_stunde“, aber ohne schwarze Schatten: Straße, Gesichter und alles unter einem Bus oder Baum bleibt hell – gut für das erste Bild. | `bright_golden_hour` |
 | `goldfriede` | Nach dem Kampf: warmer, goldener Morgen, der Himmel wird hell, sanftes Gegenlicht. | – |
