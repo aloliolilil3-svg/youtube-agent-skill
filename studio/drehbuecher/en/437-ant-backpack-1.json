@@ -1,0 +1,2169 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Town Lives on an ASSASSIN 🐜 Part 1",
+ "geschichte": "en/437-ant-backpack-1",
+ "zufall": 4371,
+ "figuren": {
+  "mia": {
+   "name": "Jojo",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#1ac8b8",
+   "oberteil": "#ff5a2a",
+   "hose": "#8a5af0",
+   "schuhe": "#ffd84a",
+   "motiv": "note",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#3af0ff",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#ffd02a",
+   "hose": "#2a5ad0",
+   "extras": [
+    "brille",
+    "dickbart",
+    "waescheklammer"
+   ],
+   "extra_farbe": "#ff5aa8",
+   "schuhe": "#3a2a2a",
+   "motiv": "karo"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "#c08050",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#2ac88a",
+   "hose": "#3a2a6a",
+   "extras": [
+    "krawatte",
+    "bart"
+   ],
+   "extra_farbe": "#ffd84a",
+   "schuhe": "#2a2a2a"
+  },
+  "mis": {
+   "name": "Jojo",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#1ac8b8",
+   "oberteil": "#ff5a2a",
+   "hose": "#8a5af0",
+   "schuhe": "#ffd84a",
+   "motiv": "note",
+   "extras": [
+    "ameisensocke"
+   ],
+   "extra_farbe": "#ffd84a"
+  },
+  "ops": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#ffd02a",
+   "hose": "#2a5ad0",
+   "extras": [
+    "brille",
+    "dickbart",
+    "ameisensocke"
+   ],
+   "extra_farbe": "#ffd84a",
+   "schuhe": "#3a2a2a",
+   "motiv": "karo"
+  },
+  "les": {
+   "name": "Teacher",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "wellen",
+   "haarfarbe": "#8a3a2a",
+   "oberteil": "#ff8ac0",
+   "hose": "#3a4ab0",
+   "extras": [
+    "brille",
+    "ameisensocke"
+   ],
+   "schuhe": "#ffffff",
+   "motiv": "streifen",
+   "extra_farbe": "#ffd84a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.5,
+      0,
+      8.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.5,
+      0,
+      8.4
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "wanzriese",
+     "pos": [
+      0,
+      0,
+      -3.0
+     ],
+     "offen": 0,
+     "tut": "springt",
+     "miene": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AN ASSASSIN!!!",
+     "von": 0,
+     "bis": "S01~and-0.05",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       20.6
+      ],
+      "blick": [
+       0,
+       4.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~and",
+   "ort": {
+    "name": "wanzstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S01~and+0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S01~and+0.05",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE LIVE ON HIM!",
+     "von": "S01~and+0.1",
+     "bis": 3.57,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~and+0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruck",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "wanzriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "20 ANTS!",
+     "von": "S02~twenty-0.15",
+     "bis": 6.22,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "BACKPACK LV 99",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       25.5
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "wanzstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S03~them-0.1",
+     "dauer": 1.1,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?!",
+     "von": "S03~them-0.1",
+     "bis": 7.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ticken",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "wanzstrasse"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.15,
+      0,
+      3.2
+     ],
+     "ausdruck": "geheimnisvoll",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "be",
+     "typ": "bett",
+     "pos": [
+      0.75,
+      0,
+      2.2
+     ],
+     "groesse": 1.15,
+     "richtung": -20
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S04~something-0.1",
+     "dauer": 1.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICK TOCK TICK TOCK",
+     "von": "S04~something-0.1",
+     "bis": 10.62,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.0
+      ],
+      "blick": [
+       0,
+       1.3,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "wanzriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05~real-0.15",
+     "bis": "S05~disguise-0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       15.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tarn",
+   "von": "S05~disguise-0.4",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "wanzriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schleicht",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNEAKY!",
+     "von": "S05~disguise-0.1",
+     "bis": 13.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05~disguise-0.4",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.8,
+       22.6
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "spinne",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "wanztier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "spinne",
+     "tut": "lauert",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO HUNGRY...",
+     "von": "S06~hungry-0.05",
+     "bis": "S06~just-0.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ti",
+     "von": "S06~hungry",
+     "dauer": 1.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       19.6
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muell",
+   "von": "S06~just-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "wanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "muell"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST TRASH",
+     "von": "S06~trash-0.2",
+     "bis": 16.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zehn",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "wanztier",
+     "pos": [
+      -2.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "spinne",
+     "tut": "rennt",
+     "miene": "wach",
+     "groesse": 0.55
+    },
+    {
+     "id": "t2",
+     "typ": "wanztier",
+     "pos": [
+      2.5,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "spinne",
+     "tut": "rennt",
+     "miene": "wach",
+     "groesse": 0.55
+    },
+    {
+     "id": "t3",
+     "typ": "wanztier",
+     "pos": [
+      0,
+      4.4,
+      -3.5
+     ],
+     "offen": 0,
+     "art": "spinne",
+     "tut": "rennt",
+     "miene": "wach",
+     "groesse": 0.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "10x MORE ATTACKS",
+     "von": "S07~ten-0.2",
+     "bis": 19.47,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "WARNING",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff2a50",
+     "dicke": 0.05191338940966965
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "t2",
+     "farbe": "#ff2a50",
+     "dicke": 0.05191338940966965
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "t3",
+     "farbe": "#ff2a50",
+     "dicke": 0.05191338940966965
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~ten-0.2",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07~ten-0.2",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       20.4
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "wanzstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 10
+    },
+    "mia": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "faust_heben",
+     "von": "S08~one-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entschlossen"
+    },
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S08~one",
+     "dauer": 0.9,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE RULE!",
+     "von": "S08~one-0.1",
+     "bis": 21.52,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "wanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haufen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "DO NOT TOUCH!",
+     "von": "S09~never-0.05",
+     "bis": 22.97,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "RULE NO. 1",
+     "balkenfarbe": "#ff4fb4"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       17.6
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      6.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "wanzkram",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "offen": 0,
+     "art": "wasch"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S10~grandpa-0.1",
+     "dauer": 1.5,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAUNDRY DAY!",
+     "von": "S10~laundry-0.3",
+     "bis": 24.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       18.6
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasch",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "wanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "wasch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SPIN! SPIN! SPIN!",
+     "von": "S11~washed-0.1",
+     "bis": "S11~hung-0.3",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S11~washed-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       14.8
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leine",
+   "von": "S11~hung-0.2",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "wanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "leine"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO CLEAN!",
+     "von": "S11~hung",
+     "bis": 27.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11~hung-0.2",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       20.4
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hose",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "wanzriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "angst",
+     "miene": "schock",
+     "huckepack": "nix"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE UNDERWEAR",
+     "von": "S12~underwear-0.4",
+     "bis": 30.62,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.5,
+       18.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "uhoh",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "wanztier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "spinne",
+     "tut": "lauert",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH OH!!!",
+     "von": "S13~spider-0.1",
+     "bis": 33.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ti",
+     "von": "S13~spider",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~spider-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~spider-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       17.6
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruf",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "wanzstrasse",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S14~yelled-0.1",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERYBODY, BE AN ANT!",
+     "von": "S14~everybody-0.1",
+     "bis": 35.62,
+     "bild_y": 0.12,
+     "breite": 0.97,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~everybody-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "wanzstrasse",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mis": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "frech",
+     "richtung": 10
+    },
+    "ops": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mis",
+     "was": "jubeln",
+     "von": "S15~socks-0.1",
+     "dauer": 1.3,
+     "ausdruck": "frech"
+    },
+    {
+     "wer": "ops",
+     "was": "winken",
+     "von": "S15~socks",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOCKS ON!",
+     "von": "S15~socks-0.2",
+     "bis": "S15~climbed-0.25",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leute",
+   "von": "S15~climbed-0.15",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "wanzriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "schock",
+     "huckepack": "leute"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PERFECT.",
+     "von": "S15~climbed",
+     "bis": 39.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15~climbed-0.15",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       24.0
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lehrer",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "wanzstrasse",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "les": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "les",
+     "was": "zappeln",
+     "von": "S16~teacher-0.1",
+     "dauer": 1.4,
+     "ausdruck": "erschoepft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELP... HEAVY...",
+     "von": "S16~bottom-0.4",
+     "bis": 41.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "naeher",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "wanztier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "spinne",
+     "tut": "zaehlt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COUNTING...",
+     "von": "S17~counted-0.2",
+     "bis": 43.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       17.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahlen",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "wanzriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "angst",
+     "miene": "schock",
+     "huckepack": "leute"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "18",
+     "von": "S18~eighteen-0.05",
+     "bis": "S18~nineteen-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "19",
+     "von": "S18~nineteen",
+     "bis": "S18~twenty-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "20!!!",
+     "von": "S18~twenty",
+     "bis": 45.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       17.2
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gefunden",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "wanztier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "spinne",
+     "tut": "redet",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "FOUND YOU!!!",
+     "von": "S19~found-0.2",
+     "bis": 47.07,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "text2": "GAME OVER?",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S19~found-0.2",
+     "dauer": 0.93,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S19~found-0.2",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       14.6
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "wanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "leine"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT... WHAT?!",
+     "von": "S20~opened-0.1",
+     "bis": 49.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S20~opened-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       19.6
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pst",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "wanztier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "ameise",
+     "tut": "pst",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH!",
+     "von": "S21~whispered-0.1",
+     "bis": "S21~tell-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.9,
+       16.0
+      ],
+      "blick": [
+       0,
+       4.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S21~tell-0.1",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "wanztier",
+     "pos": [
+      -2.4,
+      0,
+      1.4
+     ],
+     "offen": 0,
+     "art": "ameise",
+     "tut": "angst",
+     "miene": "schock",
+     "groesse": 0.62
+    },
+    {
+     "id": "t2",
+     "typ": "wanztier",
+     "pos": [
+      2.3,
+      0,
+      -2.6
+     ],
+     "offen": 0,
+     "art": "spinne",
+     "tut": "steht",
+     "miene": "genervt",
+     "groesse": 0.72
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE!!!",
+     "von": "S21~her-0.05",
+     "bis": "S21.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21~tell-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff2a50",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21~tell-0.1",
+     "dauer": 0.3,
+     "requisit": "t2",
+     "farbe": "#ff2a50",
+     "dicke": 0.05939696961967
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       19.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S21.ende+0.7",
+   "ort": {
+    "name": "wanzwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      8.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "wanzkram",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0.02,
+     "art": "leine",
+     "alle": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S21.ende+1.0",
+     "dauer": 1.6,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S21.ende+1.2",
+     "bis": "S21.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S21.ende+0.9",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21.ende+0.7",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.7,
+       19.8
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

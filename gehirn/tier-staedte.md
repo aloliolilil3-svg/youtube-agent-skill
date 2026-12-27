@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 440 (Ball, Waage) und 431 (Koala-Krimi) geschickt und im Ordner. Nächstes Tier: 433 (Netz-Spinne, wird gerechnet), dann 435 (Höhlen-Eule, im Bau).
+**Stand 27.12.:** bis 442 (Ball, Rad) und 435 (Höhlen-Eule, 2 Teile) geschickt und im Ordner. Nächstes Tier: 437 (Raubwanze mit Ameisen-Rucksack, im Bau).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -403,3 +403,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Der Haufen vor der Tür ist ein Restaurant-Schild für Käfer. Sie faucht wie eine Schlange, der Fuchs rennt zu Mama. Dann faucht es im Loch, aber die Eule schläft.
 - Teil 2: Maus und Hase spielen Schlange, die echte Schlange hat Angst unter dem Bett. In Wahrheit wohnen alle auf einer Hüpfburg, und ihr Loch ist das Loch. Grandpa ist der Stöpsel.
 - Eigener Look: orange Eule mit Lockenwicklern, pinkem Punkte-Bademantel, türkisen Pantoffeln. Keine bekannte Figur (nicht Hedwig, Duolingo, Archimedes; Fuchs nicht Nick Wilde/Swiper).
+
+## Raubwanze mit Ameisen-Rucksack (437)
+- Echt (Acanthaspis petax, assassin bug): Die jungen Wanzen kleben sich leere Ameisen auf den Rücken, über 20 Stück. Springspinnen griffen im Versuch nackte Wanzen etwa zehnmal so oft an ([National Geographic](https://www.nationalgeographic.com/science/article/assassin-bugs-deceive-spiders-with-coat-of-many-corpses), [Smithsonian](https://www.smithsonianmag.com/science-nature/this-insect-uses-its-victims-carcasses-as-camouflage-83656246/)).
+- Teil 1: Stadt auf dem Ameisen-Rucksack. Grandpa wäscht die Ameisen, alle spielen Ameise mit schwarzen Socken. Die Spinne: Endlich gefunden. Eine Ameise öffnet ein Auge.
+- Teil 2: Die Ameisen verstecken sich nur vor der Arbeit, die Spinne ist die Chefin. Sie haben den Assassin für ihren Wecker angeheuert, der Wecker war zu süß. Letzter Auftrag: Montag. Heute ist wieder Sonntag.
+- Eigener Look: grüngelbe Wanze mit lila Streifen, Fliege, Sonnenbrille auf der Stirn, Herzchen-Unterhose; blaue Spinne mit rosa Blazer und Kaffee. Keine bekannte Figur (nicht Antz, A Bug's Life, Lucas the Spider).
