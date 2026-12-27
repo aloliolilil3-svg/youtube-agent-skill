@@ -17,6 +17,8 @@ class Viel(cs.Chatterbox):
         f = lambda t: next(v for k, v in w.items() if t in k)
         self.text_emb = f("text_emb.weight"); self.text_pos = f("text_pos_emb"); self.speech_emb = f("speech_emb.weight"); self.speech_pos = f("speech_pos_emb"); self.emo_w = (w[emo] if emo else f("emotion_adv")).reshape(-1)
         self.tok = Tokenizer.from_file(M + "/tokenizer.json"); self.voice = None
+def hoere(p):  # Ton selbst einlesen (16 kHz), unabhängig von der Version des Pakets „av“
+    import subprocess, numpy as np; r = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], stdout=subprocess.PIPE, stdin=subprocess.DEVNULL, check=True); return np.frombuffer(r.stdout, np.float32).copy()
 def sauber(t, sprache):  # wie im Original: klein, NFKD, Leerzeichen als [SPACE], Sprachkennung vorne
     t = cs.punc_norm(t).lower(); t = unicodedata.normalize("NFKD", t); return f"[{sprache}]" + t.replace(" ", "[SPACE]")
 norm = lambda s: [w for w in re.sub(r"[^a-z0-9äöüß ]", " ", s.lower().replace("’", "").replace("'", "")).split()]
@@ -35,7 +37,7 @@ def main():
         for r in range(a.get("runden", 4) if ohr else 1):
             vl = 3 if r % 2 == 0 else 0; q, ende = cb.t3(sauber(s, spr), a.get("ex", 0.6), a.get("cfg", 0.4), a.get("temp", 0.8) if r < 3 else 0.6, seed=a.get("seed", 1) * 1000 + 100 * r + k, vorlauf=vl)
             pf = os.path.join(o, f"v{r}-{k:03d}.wav"); cs.write_pcm16(pf, cb.s3gen(q)); g = ""; e = 0.0
-            if ohr: g = " ".join(t.text for t in ohr.transcribe(pf, language=spr)[0]).strip(); e = fehler(s, g, a.get("namen", []))
+            if ohr: g = " ".join(t.text for t in ohr.transcribe(hoere(pf), language=spr)[0]).strip(); e = fehler(s, g, a.get("namen", []))
             e += 0 if ende == "eos" else 0.5
             if best is None or e < best["fehler"]:
                 if best: os.remove(best["pf"])
