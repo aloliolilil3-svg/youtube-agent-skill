@@ -53,7 +53,9 @@ def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
             e = W[i + n]['start'] if i + n < len(W) else s['ende'] + .12; L.append((W[i]['start'], e, ' '.join(w['wort'] for w in W[i:i + n]).rstrip(',.'))); i += n
     f = lambda t: f'{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}'
     o = f'[Script Info]\nPlayResX: {br}\nPlayResY: {ho}\nWrapStyle: 2\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: U,Noto Sans ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,12,0,5,20,20,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
-    o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\pos({br // 2},{int(ho * hoehe)})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
+    tief = [tuple(float(x) for x in q.split('-')) for q in os.environ.get('TIEF', '').split(',') if q]  # TIEF="39.2-43.9": dort stehen die Untertitel weiter unten (Schrift im Bild)
+    hh = lambda t: .885 if any(x <= t < y for x, y in tief) else hoehe
+    o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\pos({br // 2},{int(ho * hh(a))})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
 FARBE = 'eq=contrast=1.10:saturation=1.26:gamma=1.02,colorbalance=rs=-.015:bs=.03:rh=.03:bh=-.035'
 def schneiden(bilder, zeiten, ton, ziel, dauer, farbe=FARBE):
     a = zeiten.replace('.json', '.ass'); untertitel(zeiten, a)

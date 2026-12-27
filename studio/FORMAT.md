@@ -463,6 +463,27 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
   19.12.2026 (high: Daten CC0, weitertrainiert aus `en_US-lessac`; medium: aus der CC0-Basis „rdh“); Lizenz der
   lessac-Daten (Blizzard 2013, nur Forschung) und Diskussion rhasspy/piper #271 nur als Suchauszug
 
+## ★★★★ BLOCK-STORYS ZUERST (Wunsch des Besitzers, 27.12.2026, 18:00 UTC: „msch jetzt mehr vorwärts mit den block storys statt dem anderen und zwar jenste art von storys in der Qualität … und solche wie in diesem video“)
+- **Reihenfolge:** erst Block-Geschichten aller Art in der neuen Grafik (`studio/film3d/`), dann Bälle, Legenden, Rest.
+- **Bauplan aus dem Beispiel (gemessen; nur der Aufbau, nie Figuren, Texte oder Bilder daraus):**
+  1. „In unserer Stadt …“ + EINE grausame, einfache Regel oder ein Spiel, dazu eine Uhr (bis Sonnenaufgang, bis Mitternacht).
+  2. Ein echtes, unheimliches Wesen zwischen Klötzchen-Kindern: groß, dünn, höflich oder still. Zwei, drei Sätze zeigen, was es ausmacht.
+  3. Der Hinweis auf die Lösung steckt offen in den ersten 15 Sekunden (scheinbar nebenbei).
+  4. Drei bis vier andere scheitern, jeder mit einer klügeren Idee als der davor.
+  5. Der Held hat eine Schwäche und etwas, das ihm viel bedeutet. Genau die Schwäche gewinnt am Ende.
+  6. Die Lücke steckt in der Regel selbst (kein Kampf, kein Zufall).
+  7. Spannungs-Schläge: Klopfen, Stille, ganz nahe Gesichter. Teil 1 endet auf der offensten Frage.
+- **Tempo:** etwa 2,8–3 Wörter je Sekunde, alle 1,5–2,5 Sekunden ein neues Bild, 1–2 Wörter Untertitel (weiß, dick, schwarzer Rand).
+- **Teile:** höchstens 1 Minute je Teil; längere Geschichten in zwei Teilen.
+- Muster: 510 „The Inkman“ (Tintenmann, der nie jemanden unterbricht).
+
+## ★★★★ DEUTSCHE STORYS MIT KIEZ-STIMME (Wunsch des Besitzers, 27.12.2026: „erzählerstimme wie ein kanacke … mit verschiedenen wörtern“, „nur deutsche storys die englischen bleiben genau gleiche stimme und alles“)
+- **Nur deutsche Filme.** Englische Filme behalten ohne Ausnahme die feste Oktopus-Stimme.
+- Sprache: lockeres Kiezdeutsch, das zur Figur gehört und Spaß macht. Wörter: Digga, Bruder/Brudi, lan, wallah (sparsam), yalla, Habibi, Babo, safe, „ich schwör“, „und Oma so: …“, „voll korrekt“, „isch“ höchstens einmal je Film.
+- Höchstens ein bis zwei solcher Wörter je Satz, viele Sätze ganz ohne. Nie über Herkunft lachen, keine Beleidigungen, kein Fluchen, keine Klischee-Rollen: Der Erzähler ist cool, schlau und witzig.
+- Technik: `studio/deutsch_sprechen.py` (freies Sprachmodell, spricht Satz für Satz, prüft sich selbst). Deutsche Fassungen nutzen die fertigen Bilder des englischen Films; jeder Satz beginnt dort, wo der englische Satz beginnt. Texte im Bild über `L(en, de)` in `studio/film3d/tinte.py`.
+- Titel, kleiner Text und Hashtags dann auch deutsch.
+
 ## ★★★ NEUE GRAFIK FÜR JEDEN BLOCK-FILM (Pflicht ab 27.12.2026, Wunsch des Besitzers: „Genau diese Grafik will ich … schaue auf Schatten, Beleuchtung, Qualität, alles. Und ab heute machst du die Blockvideos genauso, in dieser Qualität. Ohne abzuschweifen. Genauso 1:1.“)
 Gilt VOR dem Kampf-Look: neue Block-Filme entstehen in der Film-Maschine `studio/film3d/` (Blender, kostenlos, Paket `bpy`), nicht mehr in `studio/anim/`. Gemessen am Beispielvideo:
 - **Licht:** echte Lichtrechnung. Tag: eine warme Sonne, weiche Schattenkanten, blaues Himmelslicht im Schatten. Nacht: tiefblauer Himmel, warme Laternen und Fenster. Innen: kühles Blaugrau mit warmem Licht aus Türen. Immer Kontaktschatten unter Füßen und in Ecken.

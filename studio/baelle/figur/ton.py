@@ -99,6 +99,10 @@ def platsch(a, p, n):  # Kugel fällt ins Wasser: n = 0 (winzig, hell) … 10 (r
     k = n / 10; s = 0.14 + 1.9 * k ** 1.4; t = u(s); r = filt(rausch(s), 1100 - 950 * k, 7500 - 3500 * k) * np.exp(-t * (26 - 23.2 * k ** 0.6)) * np.clip(t / (0.003 + 0.05 * k), 0, 1)
     y, q = gleit(700 - 560 * k, 1500 - 1330 * k, 0.05 + 0.13 * k, 0.8); aus = [(r, 0.55 + 0.75 * k, 0.12), (y * np.sin(np.pi * q / q[-1]), 0.3 + 0.4 * k, 0.15)]
     return aus + ([(tief(130, 34, 0.9, 5), 1.3 * k, 0.1)] if n > 4 else [])
+def summ(a, p, n):  # gehaltener Ton einer Klangplatte: n = Hz + Dauer/100 (330.045 = 330 Hz, 4,5 s); tiefe Töne mit Obertönen, damit man sie am Handy hört
+    hz = int(n); s = round((n - hz) * 100, 3); t = u(s); h = min(1.0, 220 / hz); y = np.sin(2 * np.pi * hz * t) + sum(h * np.sin(2 * np.pi * hz * k * t + k) / k ** 0.8 for k in range(2, 8 if hz < 300 else 4))
+    y *= (1 + 0.12 * np.sin(2 * np.pi * 5 * t)) * np.clip(t / 0.05, 0, 1) * np.clip((s - t) / 0.12, 0, 1) * (0.62 + 0.38 * np.exp(-t * 1.3)); k = 0.30 * min(1.0, (500 / hz) ** 0.45)
+    return [(y * k, 0.62, 0.25), (filt(rausch(s), 2500, 9000) * np.exp(-t * 0.9) * np.clip((s - t) / 0.1, 0, 1), 0.05, 0.05)]
 def leiter(a, p, n): return [(glocke(note(int(3 + n * 0.62)), 1.1), 0.34, 0.45), (tief(420, 200, 0.05, 60), 0.6, 0.05)]
 k = 0
 for t, typ, a, p, n in d["ton"]:
