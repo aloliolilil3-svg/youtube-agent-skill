@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 456 (Ball, Neon-Trichter: 1, 10, 300 Kugeln) und 451 (Seekuh „Gas-Insel“, 2 Teile) fertig und im Ordner. Nächstes Tier: 453 (Nasenaffe).
+**Stand 27.12.:** bis 458 (Ball, 1 Aufprall = 1 Tag bis 2027) und 453 (Nasenaffe, 2 Teile) fertig und im Ordner. Nächstes Tier: 455 (Röhrenaale, die Wiese lebt).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
