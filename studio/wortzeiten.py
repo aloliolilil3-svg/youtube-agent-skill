@@ -170,7 +170,7 @@ def messen(stimme: Path, zeiten: dict, modell: str) -> tuple[list[list[float]], 
         t0 = max(0.0, float(satz["start"]) - PAD)
         t1 = float(satz["ende"]) + PAD
         stueck = audio[int(t0 * RATE):int(t1 * RATE)]
-        segs, _ = ohr.transcribe(stueck, language="en", beam_size=5, word_timestamps=True, temperature=0.0,
+        segs, _ = ohr.transcribe(stueck, language=os.environ.get("RRYUM_ASR_SPRACHE", "en"), beam_size=5, word_timestamps=True, temperature=0.0,
                                  condition_on_previous_text=False, vad_filter=False, initial_prompt=satz["text"])
         erkannt = [(w.word.strip(), t0 + float(w.start)) for s in segs for w in (s.words or [])]
         starts, k = woerter_im_satz(satz, erkannt, db)

@@ -17,3 +17,9 @@ Gelernt:
 - Kamera im Zimmer unter der Decke lassen (sonst schwarzes Bild).
 - Innen und nachts kräftig aufhellen; Gesichter müssen immer lesbar sein.
 - 5 Lichtproben sehen aus wie 8 und sparen ein Drittel Zeit.
+
+## Neu seit 27.12. abends
+- `tinte.py`: Bausteine für Tinte und Bücher (Tintenmann mit Blatt-Gesicht, Feder, Buch mit Maul, Häuserstraße, Flur). `L(en, de)` wählt Texte im Bild (Umgebung `SPR=de`).
+- `filme/inkwelt.py` + `inkman1.py`, `inkman2.py`: Film 510 in zwei Teilen.
+- `film.py`: Umgebung `TIEF="39.1-44.0"` setzt die Untertitel in diesen Zeiten tiefer, wenn Text im Bild steht.
+- Fertige Dateien nie anfassen, solange noch geschnitten wird: erst unter anderem Namen fertig schreiben, dann umbenennen.
