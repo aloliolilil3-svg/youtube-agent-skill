@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 320 · Requisit: 665 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 278 · Übergang: 5
+Stand: Ort: 322 · Requisit: 669 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 279 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -8362,6 +8362,62 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
 
+### `tanzsofa`
+
+Riesiges Wohnzimmer bei Nacht: Couchtisch vorne, blaues Fernsehlicht, Tapete mit Punkten, Lampe, Bild. Mitte frei.
+
+Art: **innen** · Standardlicht: `tanztag` · Aliase: `spider_tv_room` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `tanzstadt`
+
+Unsere Stadt auf dunklem Gummi-Boden mit neun großen weißen Feldern 1 bis 9, Häuser am Rand, hinten ein runder roter Hügel mit Rathaus. Mitte frei bis y 24. himmel: tag \| nacht \| schnee \| bunt (Testbild) \| mixer (Werbung) \| schwarz. Alle Himmel haben ganz feine Fernseh-Linien.
+
+Art: **außen** · Standardlicht: `tanztag` · Aliase: `remote_town` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `nacht` \\| `schnee` \\| `bunt` \\| `mixer` \\| `schwarz` | `tag` | Himmel |
+| `haeuser` | true/false | `true` | Häuser hüpfen |
+| `huegel` | true/false | `true` | roter Hügel mit Rathaus |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `tauchblase`
 
 In der Luftblase: runder heller Holzboden, ringsum die gewölbte Blasen-Haut mit Regenbogen-Streifen, draußen Wasser und Fische. stinkt = grüner Dunst. Mitte frei.
@@ -16442,6 +16498,53 @@ Rotes Fahrrad von vorn (Blick +Z) für die Flucht: Toby-Sitz bei (0,0.55,0.1), G
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `farbe` | Farbe | `#e0303a` | Rahmen |
 
+### `tanzdame`
+
+Die Jury: riesige pflaumenblaue Spinnen-Dame mit Perlenkette, Wimpern und Hut (Kopf auf y 5, 12 breit, 9 hoch). tut: sitzt (gelangweilt, tippt mit dem Fuß) \| lauscht (Ringe laufen in ihre Füße) \| naeher (offen 0 bis 1: kommt auf die Kamera zu) \| mund (offen 0 bis 1: Mund geht riesig auf) \| ruft \| tanzt \| leise (tanzt sanft mit). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `peacock_spider_judge`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `lauscht` \\| `naeher` \\| `mund` \\| `ruft` \\| `tanzt` \\| `leise` | `sitzt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `socken` | true/false | `false` | Socken |
+
+### `tanzkram`
+
+Kram zum Spinnen-Tanz: tisch (Frühstück hüpft vom Tisch) \| kartoffel (tanzende Riesen-Kartoffel mit Sonnenbrille) \| disco (Discokugel mit Strahlen, hängt auf y 13) \| karte (Tafel mit text) \| sockenberg \| socke (eine Riesensocke mit text) \| buch (offenes Buch: winzige Spinne neben Lineal, 4 MM) \| oma (Riesen-Oma im Sessel hinter der Fernbedienung, offen = beugt sich vor, redet) \| fernbedienung (Riesen-Fernbedienung mit unserer winzigen Stadt darauf) \| daumen (roter Knopf mit Rathaus, offen 0 bis 1: Riesendaumen kommt von oben) \| schild (Straßenschild mit text). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `potato_dance_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tisch` \\| `kartoffel` \\| `disco` \\| `karte` \\| `sockenberg` \\| `socke` \\| `buch` \\| `oma` \\| `fernbedienung` \\| `daumen` \\| `schild` | `tisch` | was |
+| `text` | Text | `NEXT!` | großer Text |
+| `klein` | Text | "" | kleiner Text |
+
+### `tanzmenge`
+
+Sehr viele Tänzer in Reihen bis zum Horizont (30 breit, hinten höher). tut: wartet \| stampft (alle springen durcheinander) \| tanzt (alle gleich) \| schleicht (Socken, ganz sanft). socken true/false. vorne = false lässt die erste Reihe weg. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `peacock_spider_crowd`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `wartet` \\| `stampft` \\| `tanzt` \\| `schleicht` | `wartet` | was sie tun |
+| `socken` | true/false | `false` | Socken |
+| `vorne` | true/false | `true` | erste Reihe |
+
+### `tanzspinne`
+
+Ein riesiger Pfauenspinnen-Tänzer, schaut zur Kamera (Kopf auf y 5, Fächer bis y 13, 12 breit). farbe bunt \| feuer \| eis \| wald \| gold \| nacht, band (Stirnband), socken. tut: steht \| tanzt \| winkt (nur die zwei erhobenen Beine) \| trommelt (Vorderbeine) \| stampft (Sprünge) \| kartoffel (graben, graben, schälen, schälen) \| leise (kartoffel ganz sanft) \| faecher (offen 0 bis 1 klappt auf) \| weint \| bittet \| schlecht (stolpert). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `peacock_spider_dancer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | `bunt` \\| `feuer` \\| `eis` \\| `wald` \\| `gold` \\| `nacht` | `bunt` | Fächer |
+| `band` | true/false | `true` | Stirnband |
+| `socken` | true/false | `false` | Socken |
+| `start` | Zahl (≥ 0, ≤ 60) | `0` | Film-Sekunde, in der der Kartoffel-Tanz mit dem Graben beginnt |
+| `tut` | `steht` \\| `tanzt` \\| `winkt` \\| `trommelt` \\| `stampft` \\| `kartoffel` \\| `leise` \\| `faecher` \\| `weint` \\| `bittet` \\| `schlecht` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
 ### `taschenuhr`
 
 Goldene, achteckige Taschenuhr mit Sprungdeckel (Herz außen), leuchtendem Zifferblatt, tickendem Sekundenzeiger, Drückerkrone und Kette – Deckel mit „oeffnen“, Zeiger/Herz/Krone mit dem Effekt „uhrwerk“. · Größe ≈ 0.17 m · Halten: mit einer Hand · Aliase: `zauberuhr`, `pocket_watch`, `goldene_uhr`
@@ -21889,6 +21992,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stygisch` | Unterwelt am Totenfluss: fast schwarz, türkisgrünes Licht von unten, violette Schatten. | – |
 | `sumpftag` | Heller Tag am Teich, klare Gesichter. | – |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
+| `tanztag` | Helles Bühnenlicht, Gesichter klar. | – |
 | `tauchhoch` | Leuchtender Himmel über den Wolken, Gesichter klar. | – |
 | `tauchtag` | Heller Tag am Fluss im Regenwald, Gesichter klar. | – |
 | `tauchtief` | Klares türkises Wasser im Flussbett, Gesichter klar. | – |
