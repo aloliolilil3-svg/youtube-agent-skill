@@ -409,3 +409,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Stadt auf dem Ameisen-Rucksack. Grandpa wäscht die Ameisen, alle spielen Ameise mit schwarzen Socken. Die Spinne: Endlich gefunden. Eine Ameise öffnet ein Auge.
 - Teil 2: Die Ameisen verstecken sich nur vor der Arbeit, die Spinne ist die Chefin. Sie haben den Assassin für ihren Wecker angeheuert, der Wecker war zu süß. Letzter Auftrag: Montag. Heute ist wieder Sonntag.
 - Eigener Look: grüngelbe Wanze mit lila Streifen, Fliege, Sonnenbrille auf der Stirn, Herzchen-Unterhose; blaue Spinne mit rosa Blazer und Kaffee. Keine bekannte Figur (nicht Antz, A Bug's Life, Lucas the Spider).
+
+## Kuckuck, das Riesenbaby (439)
+- Echt: Kuckucks-Eier können den Eiern der Wirtsvögel sehr ähnlich sehen ([Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC4094907)). Ein einziges Kuckucks-Küken ruft so schnell, dass es wie ein ganzes Nest voller Küken klingt ([Davies, Kilner, Noble](https://pmc.ncbi.nlm.nih.gov/articles/PMC1689031)). Gewicht und „10 Sekunden legen“ NICHT behauptet (nicht belegt).
+- Teil 1: Stadt auf dem Kopftuch der winzigen Vogel-Mama. Das Riesenbaby frisst Wurm, Pizza, Grandpa samt Sofa. Nachts telefoniert es mit tiefer Stimme: Boss, sie glauben alles. Es regnet Eier.
+- Teil 2: Die Mama wusste es immer: Sie führt die teuerste Tagesstätte im Wald, die Chefin fällt über die Rechnung in Ohnmacht. Schluss: Der kleine Bruder Timmy (3) hat Bart und will die Autoschlüssel. Timmy steht von Anfang an überall im Bild, ohne dass jemand etwas sagt.
+- Eigener Look: Baby türkis mit Latz und Windel; Mama orange mit gepunktetem Kopftuch; Chefin lila mit Pelzkragen und Sonnenbrille. Keine bekannte Figur (nicht Boss Baby, nicht Angry Birds, nicht Tweety).
