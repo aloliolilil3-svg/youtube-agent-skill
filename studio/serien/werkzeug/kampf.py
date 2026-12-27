@@ -20,7 +20,7 @@ def kampf(f,licht,tafeln={},ohne=(),rand=None,dicke=.07,schnell=True):
         for r in z.get('requisiten',[]):
             if (rand(r) if rand else r['typ'].startswith('stadt')) and r['id'] not in ohne: E.append({'typ':'leuchtrand','von':von,'dauer':.3,'requisit':r['id'],'farbe':c,'dicke':dicke*(r.get('groesse',1)**.5)})
         if z['id'] in tafeln and memes:
-            m=memes[-1]; t,u=tafeln[z['id']]; m.update(stil='system',text=t,text2=u,balkenfarbe=c,bild_y=.13,breite=max(.7,min(.9,m.get('breite',.7)+.1))); m.pop('farbe',None)
+            m=memes[-1]; t,u=tafeln[z['id']]; m.update(stil='system',text=t,text2=u,balkenfarbe=c,bild_y=.13,breite=max(.7,min(.9,m.get('breite',.7)+.1))); m['farbe']='#c4cadc'
         wack=kam.get('bewegung')=='wackeln' or (isinstance(kam.get('bewegung'),dict) and kam['bewegung'].get('typ')=='wackeln')
         if wack and memes and z['id'] not in ohne:
             a=memes[0]['von']; E.append(SW(a,(0,.3,1.5),9,c,.45))
