@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 452 (Ball, Goldkugel gegen Wände) und 445 (Fangschreckenkrebs, 2 Teile) fertig. Nächstes Tier: 447.
+**Stand 27.12.:** bis 452 (Ball, Goldkugel gegen Wände) und 447 (Honigtopf-Ameisen, 2 Teile) fertig. Nächstes Tier: 449 (Schuhschnabel).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -439,3 +439,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Unsere Sonnen sind Ameisen voller Honig. Grandpa kitzelt nachts eine für einen Snack. „Du siehst dünn aus!“ – eine lange Schlange Ameisen mit Löffeln füttert ihn. Schluss: Eine neue Sonne mit Schnurrbart hängt an der Decke: mehr Kuchen, bitte!
 - Teil 2: Grandpa ist die Sonne und platzt gleich. Schild: All you can eat, Grandpa. Danach ist er klein, aber die ganze Stadt ist kugelrund. Wir hängen an einer Decke und leuchten, tief unter uns ruft ein winziges Kind: Mom, our sun just burped! (= erster Satz von Teil 1, Endlos-Schleife)
 - Eigener Look: Ameisen in Petrol mit goldenen durchsichtigen Bäuchen, Schlafmasken und Schürzen. Nichts von Antz, A Bug's Life, Ant-Man, Winnie Puuh.
+
+## Schuhschnabel als Schachspieler (449)
+- Echt: steht stundenlang still wie eine Statue ([Discover Wildlife](https://www.discoverwildlife.com/animal-facts/birds/shoebill-facts), [San Diego Zoo](https://animals.sandiegozoo.org/animals/shoebill)); klappert laut mit dem Schnabel, auch zur Begrüßung ([Mental Floss](https://www.mentalfloss.com/animals/birds/shoebill-stork-facts)); trägt Wasser im Schnabel und kühlt damit Eier und Küken ([Audubon](https://www.audubon.org/magazine/shoebill-or-most-terrifying-bird-world)); verbeugt sich zur Begrüßung, oft verbeugt er sich zurück ([Shoebill Lab](https://shoebill.fans/en/bowing/)). Schachregeln echt: König ein Feld weit, Bauer wird auf der letzten Reihe zur Dame.
+- Teil 1: Die Statue in unserer Stadt blinzelt. Grandpa macht seit Dienstag einen Starr-Wettkampf. Wer sich nicht verbeugt, bekommt Schnabel-Trommeln. Grandpa niest und blinzelt. Schluss: Sie versetzt das Rathaus und sagt „your turn“ – aber nicht zu uns.
+- Teil 2: Hinter uns steht ein zweiter Vogel, er hat nur nachgedacht: Wir leben auf einem Schachbrett. Grandpa ist der König (Sofa, Kühlschrank), das Kind läuft als kleinste Figur zur letzten Straße und wird Königin. Schluss: Eine Riesenhand hebt den VOGEL hoch – ein Riesen-Grandpa spielt, und er schummelt.
+- Eigener Look: weißer Vogel mit Goldkette gegen dunkel-lila Vogel mit Brille, riesige gelb-orange Holzschuh-Schnäbel. Nichts von Zazu, Iago, Kevin (Up), Harry-Potter-Zauberschach.

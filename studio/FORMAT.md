@@ -639,3 +639,5 @@ Die Stimme und Erzählweise aus dem Oktopus-Video (294: Standard-Erzähler „H�
 2. `gehirn/viral/DATUM.md`, höchstens 25 Zeilen: je Bereich, was gerade am besten läuft (Regel des Videos, Einstieg, Titel-Form, Länge, Hashtags, Schluss) und warum. Nur Muster; keine fremden Titel, Sätze, Kanalnamen oder Figuren.
 3. Die zwei stärksten Muster werden am selben Tag eigene Videos: gleiche Bauart, gleiche Länge, passende Hashtags (nur Hashtags, die zu unserem Film passen; nie #roblox oder fremde Marken) – aber eigene Geschichte, eigene Figuren, eigene Bilder, eigener Ton. In der Datei steht, welcher Film daraus wurde.
 4. Fremde Videos werden nie geladen. Bild für Bild messen wir nur Videos, die der Besitzer selbst schickt (`studio/analyse/beispiel.py`).
+
+**Gelernt 27.12. (Bodenkante):** Bodenplatten in neuen Orten immer bis mindestens z = 57 bauen (`K(THREE, 90, 0.4, 100, 0, -0.2, 7)`). Fährt die Kamera genau über die Kante, entsteht für einige Bilder ein farbiger Balken quer im Bild.
