@@ -1,0 +1,2177 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Street Is Inside a NOSE! 👃 Part 1",
+ "geschichte": "en/471-nose-street-1",
+ "zufall": 4711,
+ "figuren": {
+  "mia": {
+   "name": "Sami",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#3a5aff",
+   "oberteil": "#ff4a2a",
+   "hose": "#ff5ad0",
+   "schuhe": "#ffffff",
+   "motiv": "pfote",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#5affc0",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ffd02a",
+   "hose": "#ffffff",
+   "motiv": "katze",
+   "extras": [
+    "dickbart",
+    "brille",
+    "riesenhut"
+   ],
+   "extra_farbe": "#8a3af0",
+   "schuhe": "#ff5a8a"
+  },
+  "opo": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ffd02a",
+   "hose": "#ffffff",
+   "motiv": "katze",
+   "extras": [
+    "dickbart",
+    "brille"
+   ],
+   "extra_farbe": "#8a3af0",
+   "schuhe": "#ff5a8a"
+  },
+  "opk": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff8ad0",
+   "hose": "#ff8ad0",
+   "unterteil": "kleid",
+   "motiv": "herz",
+   "extras": [
+    "brille",
+    "saigakostuem"
+   ],
+   "extra_farbe": "#e0205a",
+   "schuhe": "#ff5a8a"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#5a2a1a",
+   "oberteil": "#0aa0a8",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "krawatte"
+   ],
+   "extra_farbe": "#ffe04a",
+   "schuhe": "#2a2a2a"
+  },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.7,
+      0,
+      7.8
+     ],
+     "ausdruck": "panik",
+     "richtung": 150
+    },
+    "opa": {
+     "pos": [
+      2.7,
+      0,
+      7.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "lang",
+     "offen": 0.05,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "erschrecken",
+     "von": 0.1,
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE NOSE!!!",
+     "von": 0,
+     "bis": "S01~getting-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "sg",
+     "von": 0,
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       27
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~getting-0.07",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.4,
+      0,
+      7.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 20
+    },
+    "bgm": {
+     "pos": [
+      2.4,
+      0,
+      7.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0.05,
+     "art": "strasse"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~longer-0.2",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": "S01~longer-0.2",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT IS GROWING!",
+     "von": "S01~longer-0.1",
+     "bis": 2.25,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S01~getting",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~longer-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S01~longer-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       25
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S02~hold-0.05",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S02~hold-0.05",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": "S02~hold+0.00",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOLD ON!",
+     "von": "S02~hold+0.00",
+     "bis": 3.75,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~hold+0.00",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tafel",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -3.1,
+      0,
+      5.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0.6,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "groesse": 0.86
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S03~we+0.00",
+     "dauer": 1.2,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME SWEET NOSE",
+     "von": "S03~live-0.05",
+     "bis": "S03~of-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       22
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "saiga",
+   "von": "S03~of-0.07",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "steht",
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAIGA ANTELOPE",
+     "von": "S03~saiga-0.1",
+     "bis": 7.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03~of-0.07",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       29
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "schaut",
+     "offen": 0,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "100% REAL",
+     "von": "S04~real-0.25",
+     "bis": 8.63,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.800000000000001,
+       22
+      ],
+      "blick": [
+       0,
+       6.1000000000000005,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "staub",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "staub"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DUST CATCHER",
+     "von": "S05~catches-0.1",
+     "bis": 10.88,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       26
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winter",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "eis"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "winter"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "COLD IN...",
+     "von": "S06~winter-0.1",
+     "bis": "S06~warms-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WARM AIR OUT!",
+     "von": "S06~warms-0.05",
+     "bis": 13.83,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       24
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heizung",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -3.0,
+      0,
+      5.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0.6,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "heizung",
+     "groesse": 0.84
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S07~so-0.05",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "FREE HEATING",
+     "von": "S07~free-0.05",
+     "bis": 15.47,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "NOSE LEVEL: MAX",
+     "balkenfarbe": "#ff4fb4"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06415605972938176
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       22
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loch",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.5,
+      3.3,
+      2.2
+     ],
+     "ausdruck": "froh",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "loecher"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S08~grandpa+0.00",
+     "dauer": 1.4,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT HOLE",
+     "von": "S08~left-0.1",
+     "bis": 17.4,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       25
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.5,
+      3.3,
+      2.2
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "loecher"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S09~it-0.05",
+     "dauer": 1.0,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OCEAN VIEW? NO.",
+     "von": "S09~better-0.1",
+     "bis": 18.9,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -1.6,
+       6.4,
+       17
+      ],
+      "blick": [
+       -1.6,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nacht",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "steht",
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EVERY NIGHT",
+     "von": "S10~every-0.1",
+     "bis": "S10~roars-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       29
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruf",
+   "von": "S10~roars-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "ruft",
+     "offen": 0,
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOSE ROAR!!!",
+     "von": "S10~roars",
+     "bis": 23.16,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10~roars-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~roars",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S10~roars",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.3999999999999995,
+       27
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lang",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "strasse"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STREEETCH!",
+     "von": "S11~longer-0.35",
+     "bis": 25.8,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S11~gets",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       25
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "strasse",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "pip": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 15
+    },
+    "bgm": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S12~and+0.00",
+     "dauer": 1.1,
+     "ausdruck": "verwirrt"
+    },
+    {
+     "wer": "bgm",
+     "was": "erschrecken",
+     "von": "S12~and+0.05",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOST AGAIN",
+     "von": "S12~street-0.3",
+     "bis": 27.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.8,
+      0,
+      7.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0.05,
+     "art": "schule"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S13~far-0.3",
+     "dauer": 1.1,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, SCHOOL!",
+     "von": "S13~far-0.25",
+     "bis": 30.04,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S13~my",
+     "dauer": 1.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       24
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S14~i-0.05",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST NOSE EVER",
+     "von": "S14~love-0.05",
+     "bis": 31.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sofa",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "nase"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "heulen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0.05,
+     "art": "sofa",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "facepalm",
+     "von": "S15~does-0.1",
+     "dauer": 1.0,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SOFA!",
+     "von": "S15~sofa-0.15",
+     "bis": 33.3,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S15~sofa-0.2",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.06260990336999411
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       24
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sucht",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "ruft",
+     "offen": 0,
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOVE CALL?",
+     "von": "S16~girlfriend-0.35",
+     "bis": 35.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       28
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kostuem",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opk": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opk",
+     "was": "tanzen",
+     "von": "S17~dressed-0.1",
+     "dauer": 1.1,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO PRETTY!",
+     "von": "S17~grandpa-0.3",
+     "bis": 36.98,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prueft",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opk": {
+     "pos": [
+      2.6,
+      0,
+      7.6
+     ],
+     "ausdruck": "kuss",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "schaut",
+     "offen": 0,
+     "miene": "genervt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opk",
+     "was": "winken",
+     "von": "S18~our+0.00",
+     "dauer": 1.4,
+     "ausdruck": "kuss"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S18~him-0.15",
+     "bis": "S18~and-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weiter",
+   "von": "S18~and-0.07",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opk": {
+     "pos": [
+      2.6,
+      0,
+      7.6
+     ],
+     "ausdruck": "traurig",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "ruft",
+     "offen": 0,
+     "miene": "zu"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opk",
+     "was": "schulterzucken",
+     "von": "S18~kept-0.1",
+     "dauer": 1.1,
+     "ausdruck": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEXT!",
+     "von": "S18~calling-0.35",
+     "bis": 40.04,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18~and-0.07",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~calling-0.35",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stein",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "steppe"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "stein",
+     "groesse": 0.92
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "10,000 YEARS",
+     "von": "S19~ice-0.2",
+     "bis": 42.32,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "CALLS MADE: 3,650,000",
+     "balkenfarbe": "#4ad0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       25
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "eis"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "saigariese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "steht",
+     "offen": 0,
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO ANSWER",
+     "von": "S20~answered-0.25",
+     "bis": 44.23,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "horch",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "eis"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 15
+    },
+    "opo": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S21~somebody-0.1",
+     "dauer": 1.0,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "opo",
+     "was": "umschauen",
+     "von": "S21~somebody-0.1",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DID YOU HEAR THAT?",
+     "von": "S21~somebody-0.1",
+     "bis": 46.15,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "eis"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "eis"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IN THE ICE!!!",
+     "von": "S22~ice-0.15",
+     "bis": "S22.ende+0.9",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S22~inside-0.1",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S22.ende+1.0",
+   "ort": {
+    "name": "saigawelt",
+    "wo": "eis"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -3.0,
+      0,
+      8.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "opo": {
+     "pos": [
+      3.0,
+      0,
+      8.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "saigakram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 1,
+     "art": "eis"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S22.ende+1.1",
+     "dauer": 2.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opo",
+     "was": "zappeln",
+     "von": "S22.ende+1.1",
+     "dauer": 2.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO IS THAT?!",
+     "von": "S22.ende+1.1",
+     "bis": "S22.ende+2.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S22.ende+2.3",
+     "bis": "S22.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S22.ende+1.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S22.ende+1.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       29
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

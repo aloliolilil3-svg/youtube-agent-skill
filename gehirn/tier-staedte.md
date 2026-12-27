@@ -512,3 +512,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Grandpa kitzelt den Riesen mit einer Feder, Hatschi, sie erschrickt. Schluss: Grandma kommt heraus („you still wear that shirt?“), Grandpa ruft „surprise!“ – und alles von vorn.
 - Versteckter Hinweis: der leere Platz mit Teller für Grandma und Grandpas altes Hemd.
 - Eigener Look: pflaumenlila Federn, himbeerroter Kopf, weiße Schnabelspitze, Perlenkette, lange Wimpern, weiße „Socken“. Nichts von den Geiern aus dem Dschungelbuch oder Beaky Buzzard.
+
+## Saiga-Antilope: Unsere Straße ist in einer Nase (471)
+- Echt: Die Nase fängt im Sommer Staub und wärmt im Winter die Luft, Neugeborene laufen am zweiten Tag schneller als ein Mensch ([San Diego Zoo](https://animals.sandiegozoo.org/node/490)). Männchen röhren durch die Nase und ziehen sie dabei lang, etwa 20 Prozent ([Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC2375844)). Saigas lebten in der Eiszeit zusammen mit Mammuts ([Mammutsteppe](https://en.wikipedia.org/wiki/Mammoth_steppe)).
+- Teil 1: Die Stadt wohnt in der Nase, beim Röhren wird die Straße länger. Alle denken, er ruft eine Freundin. Schluss: Aus dem Eis antwortet jemand.
+- Teil 2: Es ist ein Mammut. Die zwei spielen seit 10.000 Jahren Verstecken („did I win?“). Schluss: Es fehlt noch einer – hinter dem winzigen Baum steht seit immer Dennis, ein Riesen-Dino.
+- Versteckter Hinweis: der kleine Baum steht schon in Teil 1 im Hintergrund, mit einem Schwanz dahinter.
+- Eigener Look: aprikosenfarbenes Fell, rosa-weiß geringelte Hörner, türkiser Strickschal, Fenster in den Nasenlöchern. Mammut eisblau mit pinkem Haarbüschel und gelber Bommelmütze; Dennis limettengrün mit Blatt auf dem Kopf und Lesebrille. Nichts aus Ice Age oder von bekannten Dinos.
