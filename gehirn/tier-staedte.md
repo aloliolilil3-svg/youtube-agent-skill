@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 454 (Ball, ein Stoß, 15 Kugeln) und 447 (Honigtopf-Ameisen, 2 Teile) fertig; 449 (Schuhschnabel) wird gerechnet. Nächstes Tier: 451 (Nasenaffe).
+**Stand 27.12.:** bis 456 (Ball, Neon-Trichter: 1, 10, 300 Kugeln) und 451 (Seekuh „Gas-Insel“, 2 Teile) fertig und im Ordner. Nächstes Tier: 453 (Nasenaffe).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -451,3 +451,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Unsere Insel pupst und sinkt. Kohl = Aufzug hoch, Pups = Aufzug runter. Schluss: Bohnensuppe, wir fliegen am Mond vorbei, und sie kann es nicht mehr halten.
 - Teil 2: „Pull my flipper“ – der Bäcker zieht. Zweimal um den Mond, ein Seemann hält sie für eine Meerjungfrau. Schluss: Sie hat gar kein Gas, sie hat die Suppe nie berührt. Es war auch nicht Grandpa, sondern ihr kugelrundes BABY, und es will mehr.
 - Eigener Look: himmelblau-lila Seekuh mit Blumenkette und Sonnenbrille auf der Stirn. Nichts von VeggieTales, Arielle, Findet Dorie.
+
+## Nasenaffe: die Stadt auf der Nase (453)
+- Echt: Nur die Männchen haben die riesige Nase, sie hängt über den Mund ([National Geographic](https://www.nationalgeographic.com/animals/mammals/facts/proboscis-monkey)); größere Nase = tieferer Ruf und mehr Weibchen in der Gruppe, darum nur „seem to love it“ sagen ([Kyoto University](https://www.kyoto-u.ac.jp/en/research-news/2018-02-22-1), [Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC5833997)); sie springen von hohen Ästen in den Fluss und schwimmen auch unter Wasser ([New England Primate Conservancy](https://neprimateconservancy.org/proboscis-monkey/)); einige wurden beim zweiten Kauen des Essens beobachtet, darum „some real ones“ ([Kyoto, Matsuda 2011](https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/139444/6/rsbl.2011.0197.pdf)). NICHT bestätigt: „der einzige Affe, der das macht“, „reifes Obst macht krank“.
+- Teil 1: Unsere Stadt steht auf seiner Nase. Grandpa bestellt einen ganzen Laster Pfeffer. Schluss: Er holt ganz tief Luft.
+- Teil 2: Wir werden von Nase zu Nase geniest. Es war nie der Pfeffer: Der ganze Dschungel ist gegen Grandpa allergisch. Schluss: Grandpa zieht auf eine neue Nase – auf DEINE. „Does your nose itch right now? That is Grandpa.“ (Der Zuschauer spürt es wirklich. Neuer Trick: Schluss, den man am eigenen Körper merkt.)
+- Eigener Look: orange-goldener Affe mit rosa Nase und türkisem Hawaii-Kragen. Nichts von Squidward, King Louie, Curious George, Donkey Kong, Abu, Rafiki.
