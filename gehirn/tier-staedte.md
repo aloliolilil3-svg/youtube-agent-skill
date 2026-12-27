@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 438 (Ball, Labyrinth) und 431 (Koala-Krimi, beide Teile) geschickt und im Ordner. Nächstes Tier: 433 (Netz-Spinne, im Bau).
+**Stand 27.12.:** bis 440 (Ball, Waage) und 431 (Koala-Krimi) geschickt und im Ordner. Nächstes Tier: 433 (Netz-Spinne, wird gerechnet), dann 435 (Höhlen-Eule, im Bau).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -397,3 +397,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Weiße Punkte sind ihr Ziel, Grandpa parkt darauf. Als Stock liegen zwei Häuser weit auseinander, nachts sind sie wieder Nachbarn. Dann sind Riesen-Punkte unter uns, und über uns strickt jemand.
 - Teil 2: Das Riesen-Netz ist ein Pulli mit acht Ärmeln, die Punkte sind eine Tischdecke. Die Sonne ist ein Wollknäuel, daraus wurde der Pulli gestrickt. Abends holt es die Katze.
 - Eigener Look: pflaumenfarbene Spinne mit acht Ringelsocken, roter Bommelmütze, gelben Augenringen; türkise Riesen-Katze mit pinkem Halsband. Keine bekannte Figur (nicht Lucas the Spider, nicht Charlotte, nicht Garfield).
+
+## Höhlen-Eule (435)
+- Echt (Kaninchenkauz, burrowing owl): wohnt in Erdlöchern, oft in alten Bauten anderer Tiere; ihr Fauchen klingt wie eine Klapperschlange ([Audubon](https://www.audubon.org/magazine/listen-burrowing-owls-hiss-rattlesnakes)). Legt Dung vor den Eingang und lockt damit Mistkäfer an ([Science News Explores](https://www.snexplores.org/article/owls-use-dung-lure-beetles)).
+- Teil 1: Der Haufen vor der Tür ist ein Restaurant-Schild für Käfer. Sie faucht wie eine Schlange, der Fuchs rennt zu Mama. Dann faucht es im Loch, aber die Eule schläft.
+- Teil 2: Maus und Hase spielen Schlange, die echte Schlange hat Angst unter dem Bett. In Wahrheit wohnen alle auf einer Hüpfburg, und ihr Loch ist das Loch. Grandpa ist der Stöpsel.
+- Eigener Look: orange Eule mit Lockenwicklern, pinkem Punkte-Bademantel, türkisen Pantoffeln. Keine bekannte Figur (nicht Hedwig, Duolingo, Archimedes; Fuchs nicht Nick Wilde/Swiper).
