@@ -502,3 +502,5 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-27 16:07 UTC: Film 494-until-it-snaps geschickt.
 - 2026-12-27 16:13 UTC: Film 506-two-left-hands geschickt.
 - 2026-12-27 16:38 UTC: Film 496-falls-forever geschickt.
+- 2026-12-27 16:56 UTC: Film 498-two-thousand geschickt.
+- 2026-12-27 17:02 UTC: Film 507-keeps-screaming geschickt.
