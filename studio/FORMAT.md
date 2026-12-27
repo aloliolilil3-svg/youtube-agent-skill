@@ -477,6 +477,21 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
 - **Teile:** höchstens 1 Minute je Teil; längere Geschichten in zwei Teilen.
 - Muster: 510 „The Inkman“ (Tintenmann, der nie jemanden unterbricht).
 
+## ★★★★★ „DER, DER NICHTS BEKAM“ – AUFBAU, DER BIS ZUM ENDE HÄLT (Wunsch des Besitzers, 27.12.2026, 20 Uhr UTC: „Ich will genau solche storys … analysiere warum es so spannend ist … und erstelle mir dann weitere videos so“)
+Gemessen: 102 s, 60 harte Schnitte (alle 1,7 s), etwa 300 Wörter (2,9 je Sekunde), Untertitel 1–3 Wörter. Nur der Aufbau wird genutzt, nie Welt, Figuren, Sätze oder die Auflösung des Beispiels.
+1. **Regel in Satz 1:** In dieser Welt bekommt jeder in einem bestimmten Alter etwas, und davon hängt ab, wie viel er wert ist. Bild 0 = das Größte davon.
+2. **Rangliste in 3 Stufen**, je ein Satz und ein Bild (klein, groß, Legende). Danach das **Versprechen**: einmal in tausend Jahren kommt eines, das keiner messen kann.
+3. **Der Held bekommt vor allen Leuten: nichts.** Ein einziges Wort als Urteil. Er muss putzen, alle lachen.
+4. **Die Lösung passiert im selben Augenblick und steht offen im Bild** (scheinbar etwas anderes).
+5. **Drei Hinweise in drei kurzen Sätzen** („When …, …“). Der Zuschauer versteht es vor dem Helden und bleibt, weil er recht behalten will.
+6. **Nur ein Mensch glaubt ihm** (kleine Schwester): das Herz.
+7. **Die Gefahr schlägt die Rangliste in derselben Reihenfolge**, jede Stufe kürzer. Weil man die Stufen kennt, versteht man sofort, wie stark sie ist.
+8. **Verrat:** Der Mächtige opfert den Helden. Trennung von dem Menschen, der ihm glaubt.
+9. **Unterschätzt:** Die Gefahr lacht ihn aus, er antwortet ganz klein.
+10. **Umschlag von Angst zu Mut, eine kleine Bewegung, und hinter ihm geschieht dasselbe riesengroß.** Im höchsten Moment aufhören oder den nächsten Teil öffnen.
+- Bei uns höchstens 1 Minute je Teil: Teil 1 endet beim Verrat, Teil 2 beginnt vor der Gefahr, bringt die Auflösung und danach noch eine ganz unerwartete Wendung.
+- Muster: 536 „Sea Monster“ (die Insel selbst). Nächste Ideen mit eigener Welt: 538 Kerzen und zweiter Mond (jeder hat eine Flamme, meine ist dunkel; seit meiner Geburt wird der Mond nie kleiner), 540 Schlüssel, die nirgends passen, 542 Schatten, die arbeiten.
+
 ## ★★★★ DEUTSCHE STORYS MIT KIEZ-STIMME (Wunsch des Besitzers, 27.12.2026: „erzählerstimme wie ein kanacke … mit verschiedenen wörtern“, „nur deutsche storys die englischen bleiben genau gleiche stimme und alles“)
 - **Nur deutsche Filme.** Englische Filme behalten ohne Ausnahme die feste Oktopus-Stimme.
 - Sprache: lockeres Kiezdeutsch, das zur Figur gehört und Spaß macht. Wörter: Digga, Bruder/Brudi, lan, wallah (sparsam), yalla, Habibi, Babo, safe, „ich schwör“, „und Oma so: …“, „voll korrekt“, „isch“ höchstens einmal je Film.
