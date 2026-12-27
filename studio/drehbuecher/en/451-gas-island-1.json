@@ -1,0 +1,2517 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Island Just FARTED! 💨 Part 1",
+ "geschichte": "en/451-gas-island-1",
+ "zufall": 4511,
+ "figuren": {
+  "mia": {
+   "name": "Dot",
+   "alter": "kind",
+   "haut": "#c08050",
+   "haare": "topfschnitt",
+   "haarfarbe": "#2ac8e0",
+   "oberteil": "#ffe04a",
+   "hose": "#e03a8a",
+   "schuhe": "#ffffff",
+   "motiv": "blume",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#7aff5a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#2ab87a",
+   "hose": "#ff6a4a",
+   "extras": [
+    "muetze",
+    "brille",
+    "dickbart"
+   ],
+   "extra_farbe": "#ff4aa0",
+   "schuhe": "#ffffff",
+   "motiv": "sonne"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ff3a4a",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "bae": {
+   "name": "Baker",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#7a3a2a",
+   "oberteil": "#ffffff",
+   "hose": "#5a8ad8",
+   "extras": [
+    "kochmuetze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ff8ac8",
+   "motiv": "streifen"
+  },
+  "opx": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#2ab87a",
+   "hose": "#ff6a4a",
+   "extras": [
+    "muetze",
+    "brille",
+    "dickbart"
+   ],
+   "extra_farbe": "#ff4aa0",
+   "schuhe": "#ffffff",
+   "motiv": "sonne",
+   "groesse": 1.5
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "meer"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.7,
+      1.7,
+      7.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      2.7,
+      1.7,
+      7.6
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.5,
+      -5.5
+     ],
+     "offen": 0,
+     "tut": "pupst",
+     "miene": "wach"
+    },
+    {
+     "id": "fl",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      1.7,
+      7.0
+     ],
+     "offen": 0,
+     "art": "floss"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "erstarren",
+     "von": 0,
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PFFFFFFT!!!",
+     "von": 0,
+     "bis": "S01~farted-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.799999999999999,
+       29
+      ],
+      "blick": [
+       0,
+       8.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~farted-0.05",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "offen": 0,
+     "tut": "pupst",
+     "miene": "zu",
+     "richtung": 125,
+     "groesse": 0.85
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EWWW!",
+     "von": "S01~farted",
+     "bis": 2.28,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~farted-0.05",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06453681120105022
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~farted",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       30
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sinkt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "meer"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "tut": "schock",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SINKING!!!",
+     "von": "S02~sinking-0.3",
+     "bis": 4.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S02~now-0.1",
+     "dauer": 1.1,
+     "nach": [
+      0,
+      -5.2,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~sinking-0.3",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S02~sinking-0.3",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       28
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opa",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S03~it-0.1",
+     "dauer": 1.2,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SURE, GRANDPA.",
+     "von": "S03~not-0.1",
+     "bis": 6.23,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.9,
+      0,
+      6.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 170
+    },
+    "opa": {
+     "pos": [
+      1.9,
+      0,
+      6.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 190
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      0.6,
+      -1.0
+     ],
+     "offen": 0.02,
+     "art": "auge"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S04~opened",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AN EYE?!",
+     "von": "S04~one-0.15",
+     "bis": 8.94,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S04~opened-0.15",
+     "dauer": 0.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       24.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "meer"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MANATEE",
+     "von": "S05~manatee-0.1",
+     "bis": "S05~giant-0.05",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "GAS LEVEL: HIGH",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       30
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuh",
+   "von": "S05~giant",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "miene": "froh",
+     "richtung": 35,
+     "groesse": 0.9
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOO?",
+     "von": "S05~cow-0.15",
+     "bis": 12.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05~giant",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.06640783086353597
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       30
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "tief"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "offen": 0,
+     "tut": "schwimmt",
+     "miene": "wach",
+     "richtung": 50,
+     "groesse": 0.85,
+     "voll": 1.0,
+     "ziel": 1.3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06~real-0.05",
+     "bis": "S06~when",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S06~float-0.2",
+     "dauer": 1.7,
+     "nach": [
+      0,
+      3.6,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S06~float-0.2",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06453681120105022
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       30
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "los",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "tief"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      3.6,
+      0
+     ],
+     "offen": 0,
+     "tut": "pupst",
+     "miene": "zu",
+     "richtung": 125,
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAH. BETTER.",
+     "von": "S07~let-0.05",
+     "bis": 16.96,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S07~sink-0.5",
+     "dauer": 1.1,
+     "nach": [
+      0,
+      0.2,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       30
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aufzug",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "himmel",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "fahrstuhl"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "TOWN ELEVATOR",
+     "von": "S08~town-0.05",
+     "bis": 19.04,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "POWERED BY CABBAGE",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S08~elevator-0.5",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       25.0
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kohl",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.5,
+      0,
+      5.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kohl"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S09~cabbage-0.1",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE CABBAGE",
+     "von": "S09~cabbage-0.2",
+     "bis": "S09~and",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S09~and+0.05",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      -3.0,
+      0
+     ],
+     "offen": 0,
+     "tut": "frisst",
+     "miene": "froh",
+     "voll": 1.0,
+     "ziel": 1.25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UP!",
+     "von": "S09~up-0.1",
+     "bis": 20.9,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S09~and+0.05",
+     "dauer": 0.83,
+     "nach": [
+      0,
+      0.8,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S09~and+0.05",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09~and+0.05",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       30
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runter",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      2.0,
+      0
+     ],
+     "offen": 0,
+     "tut": "pupst",
+     "miene": "zu",
+     "richtung": 125,
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE FART",
+     "von": "S10~fart-0.1",
+     "bis": "S10~down-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S10~we-0.1",
+     "dauer": 0.9,
+     "nach": [
+      0,
+      -6.0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~fart-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       30
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vogel",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "himmel",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5.8
+     ],
+     "ausdruck": "froh",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "vogelklasse"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONDAY",
+     "von": "S11~monday-0.05",
+     "bis": 24.74,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       20.5
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hai",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "tief",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5.8
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "haiklasse"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S12~sharks-0.2",
+     "dauer": 1.0,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TUESDAY...",
+     "von": "S12~tuesday-0.05",
+     "bis": 27.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S12~tuesday-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S12~tuesday-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       20.5
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kasse",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "meer",
+    "leer": false
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      3.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "kasse"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "jubeln",
+     "von": "S13~sells-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO GREEDY!",
+     "von": "S13~tickets-0.1",
+     "bis": 29.26,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       20.5
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "acht",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "meer"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "tut": "frisst",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 2",
+     "von": "S14~real-0.05",
+     "bis": "S14~eight-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "8 HOURS!",
+     "von": "S14~eight-0.05",
+     "bis": 32.36,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       23
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahn",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "tief"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      0.6,
+      0
+     ],
+     "offen": 0,
+     "art": "zaehne"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, TOOTH!",
+     "von": "S15~teeth-0.05",
+     "bis": "S15~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       24.0
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahn2",
+   "von": "S15~and",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "tief"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      -1.5,
+      0.6,
+      0
+     ],
+     "offen": 0,
+     "art": "zaehne",
+     "richtung": 25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEXT, PLEASE!",
+     "von": "S15~ones-0.05",
+     "bis": 36.68,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15~and",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wanne",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opx": {
+     "pos": [
+      0,
+      4.2,
+      -1.0
+     ],
+     "ausdruck": "verliebt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      -0.4,
+      -1.2
+     ],
+     "offen": 0,
+     "art": "wanne"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opx",
+     "was": "winken",
+     "von": "S16~ones-0.1",
+     "dauer": 1.4,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOOTH BATH!",
+     "von": "S16~bathtubs-0.35",
+     "bis": 38.95,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       19.0
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "perfekt",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "meer",
+    "leer": false
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 15
+    },
+    "bae": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S17~life+0.02",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ],
+   "effekte": []
+  },
+  {
+   "id": "suppe",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "seekuhplatz",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.7,
+      0,
+      5.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      0.9,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "art": "topf"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S18~cooked-0.1",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "OH NO. BEANS.",
+     "von": "S18~bean-0.15",
+     "bis": 42.62,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "DANGER LEVEL: 100",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       21.0
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "steigt",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "meer"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "tut": "schock",
+     "miene": "schock",
+     "voll": 1.0,
+     "ziel": 1.55
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UP!!!",
+     "von": "S19~we+0.05",
+     "bis": 43.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S19~we+0.00",
+     "dauer": 0.87,
+     "nach": [
+      0,
+      5.0,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S19~we-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S19~we+0.05",
+     "dauer": 0.82,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       32
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolken",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      -4.0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haelt",
+     "miene": "schock",
+     "voll": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOUDS!",
+     "von": "S20~clouds-0.1",
+     "bis": 45.09,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S20-0.1",
+     "dauer": 1.0,
+     "nach": [
+      0,
+      3.5,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~clouds-0.1",
+     "dauer": 0.96,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S20~clouds-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       32
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flug",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      1.0,
+      3.0,
+      0
+     ],
+     "offen": 0,
+     "art": "flugzeug",
+     "groesse": 0.95
+    },
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      -1.0,
+      -6.5,
+      -6
+     ],
+     "offen": 0,
+     "tut": "haelt",
+     "miene": "schock",
+     "voll": 1.4,
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO!",
+     "von": "S21~airplanes-0.1",
+     "bis": 46.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S21-0.1",
+     "dauer": 1.3,
+     "nach": [
+      -1.0,
+      -2.0,
+      -6
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06822756041366275
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       26.0
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mond",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "all"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "seekuhkram",
+     "pos": [
+      3.2,
+      5.6,
+      -8
+     ],
+     "offen": 0,
+     "art": "mond",
+     "groesse": 0.8
+    },
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      -1.2,
+      -5.0,
+      0
+     ],
+     "offen": 0,
+     "tut": "haelt",
+     "miene": "schock",
+     "voll": 1.4,
+     "groesse": 0.75
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE MOON?!",
+     "von": "S22~moon-0.1",
+     "bis": 47.8,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S22-0.1",
+     "dauer": 1.2,
+     "nach": [
+      -1.2,
+      0.5,
+      0
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.060621778264910706
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       30
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "all"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      1.0,
+      7.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.8,
+      1.0,
+      7.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      1.0,
+      -6.5
+     ],
+     "offen": 0,
+     "tut": "guckt",
+     "miene": "wach",
+     "voll": 1.4
+    },
+    {
+     "id": "fl",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      1.0,
+      7.0
+     ],
+     "offen": 0,
+     "art": "brocken"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S23~looked-0.1",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH...",
+     "von": "S23~back-0.1",
+     "bis": 49.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.0,
+       29
+      ],
+      "blick": [
+       0,
+       8.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "halten",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "all"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      0.3,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "traurig",
+     "voll": 1.4
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I CAN NOT HOLD IT!",
+     "von": "S24~cannot-0.1",
+     "bis": "S24.ende+0.4",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24~cannot-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       26
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S24.ende+0.5",
+   "ort": {
+    "name": "seekuhwelt",
+    "wo": "all"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      1.0,
+      7.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.8,
+      1.0,
+      7.2
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "seekuh",
+     "pos": [
+      0,
+      1.0,
+      -6.5
+     ],
+     "offen": 0.02,
+     "tut": "haelt",
+     "miene": "schock",
+     "voll": 1.3,
+     "ziel": 1.7
+    },
+    {
+     "id": "fl",
+     "typ": "seekuhkram",
+     "pos": [
+      0,
+      1.0,
+      7.0
+     ],
+     "offen": 0,
+     "art": "brocken"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S24.ende+0.7",
+     "dauer": 2.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S24.ende+0.7",
+     "dauer": 2.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S24.ende+0.9",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S24.ende+0.6",
+     "dauer": 2.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24.ende+0.5",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.2,
+       30
+      ],
+      "blick": [
+       0,
+       8.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
