@@ -42,6 +42,10 @@ def portalst(c1, c2):
     k = 'portal' + c1
     if k in STOFFE: return STOFFE[k]
     m = bpy.data.materials.new(k); m.use_nodes = True; K = Knoten(m); K.n.clear(); aus = K.neu('ShaderNodeOutputMaterial'); o = K.neu('ShaderNodeTexCoord').outputs['Object']; n = K.neu('ShaderNodeTexNoise', {'Vector': o, 'Scale': 2.2, 'Detail': 6.0, 'Distortion': 2.2}).outputs[0]; c = K.rampe(n, [(.30, rgb('#1a0e40')), (.46, rgb(c1)), (.60, rgb(c2)), (.72, rgb('#ffffff'))]); e = K.neu('ShaderNodeEmission', {'Color': c, 'Strength': 1.5}); K.l.new(e.outputs[0], aus.inputs[0]); STOFFE[k] = m; return m
+def weichlicht():
+    """Lichtkugel ohne harte Kante: innen gleißend, am Rand durchsichtig"""
+    if 'weichlicht' in STOFFE: return STOFFE['weichlicht']
+    m = bpy.data.materials.new('weichlicht'); m.use_nodes = True; K = Knoten(m); K.n.clear(); aus = K.neu('ShaderNodeOutputMaterial'); mi = K.neu('ShaderNodeMixShader'); f = K.rechne('SUBTRACT', 1.0, K.neu('ShaderNodeLayerWeight', {'Blend': .5}).outputs['Facing']); d = K.neu('ShaderNodeEmission', {'Color': K.rampe(f, [(0.0, rgb('#2a90ff')), (.45, rgb('#a8dcff')), (.8, rgb('#ffffff'))]), 'Strength': 3.0}); tr = K.neu('ShaderNodeBsdfTransparent'); K.l.new(K.neu('ShaderNodeMapRange', {0: f, 1: .02, 2: .62, 3: 0.0, 4: 1.0}).outputs[0], mi.inputs[0]); K.l.new(tr.outputs[0], mi.inputs[1]); K.l.new(d.outputs[0], mi.inputs[2]); K.l.new(mi.outputs[0], aus.inputs[0]); STOFFE['weichlicht'] = m; return m
 class Scherben:
     """leuchtende Dreiecke lösen sich und steigen auf"""
     def __init__(s, n=90, saat=2, c='#bfe8ff'):
@@ -65,7 +69,7 @@ def platz():
     for i, F in enumerate(V): lauf(F, 0, 0, 0, .4 + i * .7, 9, .9, ('schrei', 'angst', 'schock', 'angst')[i], saat=i); schar(F, [((((k * 4 + i) % 6) - 2.5) * 1.75 + (k % 2) * .7, -((k * 4 + i) // 6) * 2.4, PI) for k in range(6)], D['menge'], i + 3); weg(F)
     N = Netz('so'); N.add(kugel(9, 1.5, 9, 40), leuchte('himmelsonne', '#ffe2a0', 6)); o = N.fertig(gewicht=False); o.visible_shadow = False; D['sonneo'] = o; N = Netz('biss'); N.add(kugel(9.6, 1.5, 9.6, 40), stoff('bissst', '#04050a', rau=1)); b = N.fertig(gewicht=False); b.visible_shadow = False; D['biss'] = b
     N = Netz('krater'); [N.add(rohr([(0, 0, -.6), (.3, 0, .5), (.7, 0, 1.3)], [.9, .6, .1], 6), stoff('kraterst', '#3a3e46', '#16181e', rau=.95, skala=1.5, beule=.9, bskala=4), (4.4 * math.sin(a) * R.uniform(.9, 1.15), 4.0 * math.cos(a) * R.uniform(.9, 1.15), 0), (0, 0, PI / 2 - a)) for a in np.linspace(0, TAU, 19)[:-1]]; N.k(stoff('kraterb', '#14161c', '#08090c', rau=1, skala=1.5, beule=1, bskala=3), 8.4, 7.6, .16, 0, 0, .02, .08); D['krater'] = N.fertig(winkel=30)
-    N = Netz('welle'); N.add(kugel(1, 1, 1, 48), leuchte('weisslicht', '#e4f6ff', 3.2)); o = N.fertig(gewicht=False); o.visible_shadow = False; D['welle'] = o; D['wellel'] = birne((0, 0, -50), 0, '#bfe6ff', 3.0); D['schb'] = Scherben(80, 2); D['schb_'] = D['schb'].w
+    N = Netz('welle'); N.add(kugel(1, 1, 1, 48), weichlicht()); o = N.fertig(gewicht=False); o.visible_shadow = False; D['welle'] = o; D['wellel'] = birne((0, 0, -50), 0, '#bfe6ff', 3.0); D['schb'] = Scherben(80, 2); D['schb_'] = D['schb'].w
     D['dinge'] = [D[k] for k in ('riss', 'tri', 'leo', 'tim', 'fels_', 'glut', 'stern', 'tuerw', 'schl', 'schg', 'sf', 'portal', 'br_', 'br2_', 'menge', 'sonneo', 'biss', 'krater', 'welle', 'schb_')] + V; lichter(D); r0 = D['reset']
     def reset(): r0(); [zeig(m, True) for m in L.mk]; drehe(L.dr, .2); D['riss'].scale = (1, 1, 1); zeig(D['tri'], False)
     D['reset'] = reset; return D
@@ -94,13 +98,32 @@ def fernwelt():
     D['reset'] = reset; return D
 # ------------------------------------------------ Ort a: Weltall, die Erde wird zu Licht
 def weltall():
-    himmel('innen', .02); D = dict(sonne=sonne(5.0, '#fff0dc', (-9, -5, 3), .5), vorn=flaechenlicht((0, -300, 5), (0, -290, 5), 2.4, 1), asche=Asche(4, 0, 5), _ao=1); R = _r.Random(3); N = Netz('sterne'); sl = leuchte('sternl', '#dfeaff', 6); [N.add(kugel(g, g, g, 6), sl, (R.uniform(-120, 120), 200, R.uniform(-150, 150))) for g in [R.uniform(.10, .45) for _ in range(320)]]; N.fertig(gewicht=False); P = punkt('planet'); D['planet'] = P
+    himmel('innen', .02); D = dict(sonne=sonne(9.0, '#fff0dc', (-8, -9, 4), .5), vorn=flaechenlicht((0, -300, 5), (0, -290, 5), 2.4, 1), asche=Asche(4, 0, 5), _ao=1); R = _r.Random(3); N = Netz('sterne'); sl = leuchte('sternl', '#dfeaff', 6); [N.add(kugel(g, g, g, 6), sl, (R.uniform(-120, 120), 200, R.uniform(-150, 150))) for g in [R.uniform(.10, .45) for _ in range(320)]]; N.fertig(gewicht=False); P = punkt('planet'); D['planet'] = P
     m = stoff('planetst', '#1c4a8a', '#3a6a3a', rau=.7, skala=.22, menge=1.0, beule=.5, bskala=1.5); N = Netz('planet'); N.add(kugel(10, 10, 10, 80), m); N.fertig(P, winkel=80); N = Netz('wolken'); w = staubst(); [N.add(kugel(10.12, 10.12, 10.12, 60), w)]; o = N.fertig(P, gewicht=False, winkel=80); o.visible_shadow = False; N = Netz('staedte'); li = leuchte('stadtl', '#ffc060', 9)
     for _ in range(140): a, b = R.uniform(0, TAU), math.asin(R.uniform(-.8, .8)); g = R.uniform(.03, .09); N.add(kugel(g, g, g, 6), li, (10.02 * math.cos(b) * math.cos(a), 10.02 * math.cos(b) * math.sin(a), 10.02 * math.sin(b)))
-    N.fertig(P, gewicht=False); N = Netz('welle'); N.add(kugel(1, 1, 1, 60), leuchte('weisslicht', '#e4f6ff', 3.2)); o = N.fertig(gewicht=False); D['welle'] = o; D['wellel'] = birne((0, 0, -50), 0, '#bfe6ff', 2.0); D['schb'] = Scherben(160, 6); D['schb_'] = D['schb'].w; D['dinge'] = [P, D['welle'], D['schb_']]; return lichter(D)
+    N.fertig(P, gewicht=False); N = Netz('welle'); N.add(kugel(1, 1, 1, 60), weichlicht()); o = N.fertig(gewicht=False); D['welle'] = o; D['wellel'] = birne((0, 0, -50), 0, '#bfe6ff', 2.0); D['schb'] = Scherben(160, 6); D['schb_'] = D['schb'].w; D['dinge'] = [P, D['welle'], D['schb_']]; return lichter(D)
 # ------------------------------------------------ Ort l: im Licht (er löst sich auf)
 def lichtraum():
     himmel('innen', 0.0); w = bpy.context.scene.world; b = [n for n in w.node_tree.nodes if n.type == 'BACKGROUND'][0]; [w.node_tree.links.remove(l) for l in list(b.inputs[0].links)]; b.inputs[0].default_value = rgb('#9ad4ff'); b.inputs[1].default_value = .85; D = dict(sonne=sonne(3.0, '#ffffff', (-6, -8, 8), 2), vorn=flaechenlicht((0, -300, 5), (0, -290, 5), 3, 1, '#ffffff'), asche=Asche(60, 1.0, 5), _ao=1); D['leo'] = leo(); D['schb'] = Scherben(150, 4, '#3aa8ff'); D['schb_'] = D['schb'].w; D['tri'] = dreieck_gross(st=9); D['dinge'] = [D['leo'], D['schb_'], D['tri']]; return lichter(D)
+# ------------------------------------------------ Haltungen und gemeinsame Bilder beider Teile
+FAUST = {**NULL, 'brust': (.15, .25, 0), 'kopf': (-.1, 0, 0), 'kiefer': (.5, 0, 0), 'oberarmL': (.5, -.5, 0), 'unterarmL': (-1.6, 0, 0), 'oberarmR': (-1.55, .15, 0), 'unterarmR': (-.1, 0, 0), 'fingerR': (1.2, 0, 0), 'fingerL': (1.2, 0, 0), 'beinL': (-.45, -.1, 0), 'beinR': (.35, .1, 0), 'wadeL': (.4, 0, 0)}
+HOCH = {**NULL, 'brust': (-.25, 0, 0), 'kopf': (-.25, 0, 0), 'kiefer': (.6, 0, 0), 'oberarmL': (-2.7, -.25, 0), 'oberarmR': (-2.7, .25, 0), 'unterarmL': (-.35, 0, 0), 'unterarmR': (-.35, 0, 0), 'beinL': (-.2, -.15, 0), 'beinR': (.2, .15, 0)}
+FALL = {**NULL, 'huefte': (.5, 0, 0), 'kiefer': (.7, 0, 0), 'oberarmL': (-.8, -1.2, 0), 'oberarmR': (-.9, 1.2, 0), 'unterarmL': (-.6, 0, 0), 'unterarmR': (-.6, 0, 0), 'beinL': (-1.1, -.2, 0), 'beinR': (-.5, .2, 0), 'wadeL': (1.0, 0, 0), 'wadeR': (.8, 0, 0)}
+FLUG = {**NULL, 'huefte': (.9, 0, 0), 'hals': (-.4, 0, 0), 'kopf': (-.4, 0, 0), 'kiefer': (.7, 0, 0), 'oberarmL': (-1.0, -.5, 0), 'oberarmR': (-1.0, .5, 0), 'unterarmL': (-.5, 0, 0), 'unterarmR': (-.5, 0, 0), 'beinL': (.3, 0, 0), 'beinR': (.1, 0, 0), 'wadeL': (.5, 0, 0), 'wadeR': (.6, 0, 0)}
+def macro(D, t, T, q, d, a=(.5, 2.7, -.6), b=(.25, 2.1, -.3), fov=38, roll=0.0, press=0.0, c=(1, .86, .7)):
+    """Uhr ganz nah, der Finger dreht das Dreieck"""
+    L = D['leo']; steh(L, 0, -4, 0, T, 0, 'ernst', (0, .8), kopf=(.2, 0, 0), aL=(1.45, -.38), aR=(1.0, .15)); drehe(L.dr, q); ges(D, (-3, -8, 9), (0, -5, 3), 420, c); uhrblick(D, L, t, d, a, b, fov, roll)
+def klack(t, Z_, W, d=.13):
+    """rastet zu den Zeiten Z_ auf die Werte W ein"""
+    q = W[0]
+    for z, a, b in zip(Z_, W, W[1:]):
+        if t >= z: u = klemm((t - z) / d); q = lerp(a, b, 1 - (1 - u) ** 3 + .12 * math.sin(PI * u) * (1 - u))
+    return q
+def huegelszene(D, T, al='traurig', le='neutral', bl=(0, 0), ab=(0, 0), aR=(1.35, .42), kA=(.12, 0, 0), kL=(0, 0, 0)):
+    L, A = D['leo'], D['alter']; L.uhr.scale = (1,) * 3; steh(L, -1.75, -3.2, .75, T, 0, le, bl, kopf=kL, aL=(1.40, -.22), aR=(.1, .1)); steh(A, 1.75, -2.9, -.80, T, 3, al, ab, kopf=kA, aR=aR, aL=(.15, .1)); p = L.uhr.matrix_world @ Vector((0, -1.2, 0)); D['uhrl'].location = p; D['uhrl'].data.energy = 45
+JAGD_ = misch(SCHREI, {'oberarmL': (-1.1, -.7, 0), 'oberarmR': (-1.3, .6, 0), 'unterarmL': (-.6, 0, 0), 'unterarmR': (-.5, 0, 0), 'huefte': (.35, 0, 0), 'bauch': (.2, 0, 0)}, .85)
+STEMM_ = {**NULL, 'huefte': (.40, 0, 0), 'bauch': (.15, 0, 0), 'brust': (.12, 0, 0), 'kopf': (-.2, 0, 0), 'kiefer': (.7, 0, 0), 'oberarmL': (-1.6, -.15, 0), 'oberarmR': (-1.75, .15, 0), 'unterarmL': (-.25, 0, 0), 'unterarmR': (-.2, 0, 0), 'beinL': (-.6, 0, 0), 'beinR': (.35, 0, 0), 'wadeL': (.45, 0, 0), 'wadeR': (.2, 0, 0)}
+def laufz_(F, z): F.w.location.z += z
 ORTE.update(p=platz, h=huegelort, w=fernwelt, a=weltall, l=lichtraum)
 if __name__ == '__main__':  # schneller Blick auf die Orte: python uhrwelt.py p,h ZIEL
     from kern import leer, rechnen, bild, kamera

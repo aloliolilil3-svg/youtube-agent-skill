@@ -15,7 +15,7 @@ def uhr(eltern, name='uhr', pos=(0, -.47, -1.02), gr=1.0):
     N.add(prisma(six(.50), .22), b, (0, -.09, 0), glatt=False); N.add(prisma(six(.44), .06), si, (0, -.21, 0), glatt=False); N.add(prisma(six(.405), .06), d, (0, -.225, 0), glatt=False)
     MK = []
     for i in range(5): a = TAU * i / 5; q = (.325 * math.sin(a), -.262, .325 * math.cos(a)); N.add(kugel(.036, .015, .036, 10), si, q); M_ = Netz(name + 'm'); M_.add(kugel(.034, .024, .034, 10), leuchte('marke%d' % (i == 0), '#ffffff' if i == 0 else '#2a78d8', 7 if i == 0 else 2.2), q); MK.append(M_.fertig(W, gewicht=False))
-    N.k(si, .10, .12, .16, .50, -.09, 0, .03); N.fertig(W, winkel=30); T = punkt(name + 'd', W, (0, -.262, 0)); N = Netz(name + 'dr'); P = dreieck_pts(.235); N.add(prisma([(x * 1.18, z * 1.18) for x, z in P][::-1], .04), si, (0, 0, 0), glatt=False); N.add(prisma(P[::-1], .06), leuchte('uhrlicht', BLAU, 10), (0, -.012, 0), glatt=False); N.add(kugel(.022, .015, .022, 8), leuchte('uhrspitze', '#ffffff', 14), (0, -.045, .175)); N.fertig(T, winkel=20); T['uhr'] = 1; return W, T, MK
+    N.k(si, .10, .12, .16, .50, -.09, 0, .03); N.fertig(W, winkel=30); T = punkt(name + 'd', W, (0, -.262, 0)); N = Netz(name + 'dr'); P = [(0, .285), (.165, -.165), (-.165, -.165)]; N.add(prisma([(x * 1.2, z * 1.14) for x, z in P][::-1], .04), si, (0, 0, 0), glatt=False); N.add(prisma(P[::-1], .06), leuchte('uhrlicht', BLAU, 10), (0, -.012, 0), glatt=False); N.add(kugel(.022, .015, .022, 8), leuchte('uhrspitze', '#ffffff', 14), (0, -.045, .20)); N.fertig(T, winkel=20); T['uhr'] = 1; return W, T, MK
 def drehe(T, q): T.rotation_euler = (0, TAU * q, 0)
 # ------------------------------------------------ Seine Gestalten
 def felsling(name='felsling', gr=1.0, h=.08):
