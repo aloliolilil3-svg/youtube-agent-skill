@@ -4,7 +4,7 @@ import * as K from './kern.js';
 import { D } from './stossdaten.js';
 const { MX, TAU, klemm, lerp, rgba, mix, fuell, zieh, ell, schein } = K, PI = Math.PI, sm = (a, b, x) => { const u = klemm((x - a) / (b - a)); return u * u * (3 - 2 * u); }, zf = (i, k = 0) => { const x = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
 export const eigen = true;
-const W = 0.99, L = 1.98, SK = 740, X0 = MX - W * SK / 2, Y0 = 318, RB = 0.028575, HZ = 60, CM = 0.1, SM = 0.08;
+const W = 0.99, L = 1.98, SK = 740, X0 = MX - W * SK / 2, Y0 = 318, RB = 0.028575, HZ = 60, CM = 0.105, SM = 0.085;
 const FA = ['#ffffff', '#ffd21a', '#2a7bff', '#ff3b3b', '#9a4dff', '#ff8a1a', '#19c46a', '#ff4fb0', '#22d3ee', '#b6f01a', '#ff6f91', '#5a5cff', '#ffb347', '#14b8a6', '#e23bff', '#ff5a1f'];
 const FILZ = [['#0fa07a', '#0a6a5c'], ['#1d7fe0', '#0d4a9c'], ['#7a3fe0', '#43209a'], ['#d8327a', '#8a1850'], ['#e8902a', '#a04a10']], HG = [['#063a3a', '#0c6a5e'], ['#0a1f5c', '#1a56b0'], ['#220a5a', '#5a2ab8'], ['#4a0830', '#a02464'], ['#5a2406', '#c8681a']], RAND = ['#fff1d8', '#e8c89a'];
 // Ablauf: Versuch i (Tempo) – Rechenflut von … bis … – Versuch …

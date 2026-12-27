@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 311 · Requisit: 653 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 274 · Übergang: 5
+Stand: Ort: 314 · Requisit: 656 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 275 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6964,6 +6964,86 @@ Art: **außen** · Standardlicht: `savannentag` · Aliase: `giant_plain` · Kame
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Ebene von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schachstadt`
+
+Bunte Stadt auf großen hellen und dunkel-lila Platten (heimlich ein Schachbrett), Palmenbüsche, Hügel, Wolken. leer = ohne vordere Häuser. Mitte frei bis y 24.
+
+Art: **außen** · Standardlicht: `schachtag` · Aliase: `chess_town` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne vordere Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schachstube`
+
+Riesen-Wohnzimmer: der Boden ist das Schachbrett auf einem Tisch, hinten bunte Tapete, riesige Lampe, Fenster mit Mond, Teetasse. Mitte frei bis y 22.
+
+Art: **innen** · Standardlicht: `schachtag` · Aliase: `giant_chess_room` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `schachsumpf`
+
+Sumpf in Gold und Türkis: Wasser mit Ringen, Seerosen, Papyrus-Büschel links und rechts, große runde Abendsonne hinten. Mitte frei.
+
+Art: **außen** · Standardlicht: `schachtag` · Aliase: `papyrus_swamp` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -14218,6 +14298,42 @@ Kevin, kleiner grüner „Saurier“ mit winzigen Armen und Reißverschluss am B
 | `schale` | true/false | `false` | Eierschale auf dem Kopf |
 | `happen` | `nichts` \\| `briefkasten` \\| `haltestelle` | `nichts` | was er im Maul hat |
 
+### `schachkram`
+
+Kram zur Schachstadt: rathaus (Turm mit Zinnen) \| sprung (offen: Rathaus hüpft von links nach rechts) \| kalender (TUE, offen = Tage fallen ab bis SAT) \| tonne (Mülltonne grüßt zurück) \| nest (zwei Küken unter der Schnabel-Dusche) \| uhr (Zeiger rasen) \| brett (Stadt als Schachbrett von oben, offen = Kind läuft zur letzten Reihe) \| koenigsweg (Mini-Grandpa hüpft Sofa–Kühlschrank) \| fuss (Riesenfuß kommt herunter, offen) \| krone (fällt herab und leuchtet) \| figuren (Rathaus und Schachturm nebeneinander) \| sofa \| kuehlschrank \| schild. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shoebill_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `rathaus` \\| `sprung` \\| `kalender` \\| `tonne` \\| `nest` \\| `uhr` \\| `brett` \\| `koenigsweg` \\| `fuss` \\| `krone` \\| `figuren` \\| `sofa` \\| `kuehlschrank` \\| `schild` | `rathaus` | was |
+| `text` | Text | `NO BLINKING` | großer Text |
+| `klein` | Text | `DAY 5` | kleiner Text |
+| `laeufer` | true/false | `true` | Kind auf dem Brett |
+
+### `schachopa`
+
+Riesen-Grandpa mit Papierkrone, Brille, dickem Schnurrbart und lila Hemd (18 hoch, Augen y 13.3). tut: starrt (zittert, blinzelt nie) \| blinzelt \| niest \| redet \| grinst (Hand am Mund) \| zieht (hält den weißen Vogel in der Hand, offen = versetzt ihn). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_chess_grandpa`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `starrt` \\| `blinzelt` \\| `niest` \\| `redet` \\| `grinst` \\| `zieht` | `starrt` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `schachvogel`
+
+Riesiger Schuhschnabel (16 hoch, Augen y 13, Schnabel nach vorn): wer weiss (Perlenkette, oranger Schnabel) \| dunkel (lila, runde Brille, türkiser Schnabel). tut: starr \| blinzelt \| verbeugt \| klappert (Ringe) \| giesst (Wasser aus dem Schnabel) \| hebt (offen 0 = unten, 1 = oben) \| redet \| denkt (Denkblasen) \| schaut \| gehoben (offen = hochgezogen, mit hand) \| jubelt. sockel = steht als Statue, rathaus = Rathaus im Schnabel, hand = Riesenhand hält ihn. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shoebill_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `weiss` \\| `dunkel` | `weiss` | welcher Vogel |
+| `tut` | `starr` \\| `blinzelt` \\| `verbeugt` \\| `klappert` \\| `giesst` \\| `hebt` \\| `redet` \\| `denkt` \\| `schaut` \\| `gehoben` \\| `jubelt` | `starr` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `sockel` | true/false | `false` | Statuen-Sockel |
+| `rathaus` | true/false | `false` | Rathaus im Schnabel |
+| `hand` | true/false | `false` | Riesenhand von oben |
+
 ### `schattengrinsen`
 
 Schwarzer, zackiger Schatten flach auf dem Boden, in dem ein breiter roter Mund mit Zähnen aufgeht („oeffnen“ 0 = nur Schatten, 1 = Grinsen). Ursprung = Boden, Mund zeigt zur Kamera (+Z). · Größe ≈ 1.4 m · Halten: mit einer Hand · Aliase: `shadow_grin`
@@ -21453,6 +21569,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `savannenabend` | Abendrot: oranger Himmel, violette Schatten. | – |
 | `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
 | `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
+| `schachtag` | Warmes Abendlicht über der Schachstadt, Gesichter klar. | – |
 | `schlangenbauchlicht` | Im Bauch der Schlange: warmes Magenta mit goldenem Laternenlicht. | – |
 | `schleimnacht` | Nacht unter Wasser, dunkelblau, Gesichter gut sichtbar. | – |
 | `schleimtag` | Helles, blaues Wasser, klare Gesichter. | – |
