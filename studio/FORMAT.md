@@ -9,6 +9,17 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
+## ★★★★★★★ WIE EIN FILM: JEDE FIGUR HAT IHRE EIGENE STIMME (Wunsch 27.12., 23:55 Uhr UTC)
+
+Wörtlich: „Mach es wirklich jeder karakter und monster hat eine eigene stimme es soll wie in einem film sein nicht mehr als erzàhlstory“
+
+- Neue Blockfilme (ab 548 Alien-Uhr und 546 Vier Schläge) haben **keinen Erzähler** mehr. Die Figuren reden selbst, miteinander, in der Szene.
+- Jede Figur UND jedes Monster hat eine eigene, sofort erkennbare Stimme (Held jung, kleiner Bruder/Schwester hoch, Vater tief, Alte rau, Monster sehr tief und unheimlich). Dieselbe Figur klingt in allen Teilen gleich.
+- Wer spricht, ist im Bild, und der **Mund bewegt sich zum Wort**. Monster bewegen den Kiefer.
+- Was früher der Erzähler erklärte, zeigt jetzt das Bild oder sagt jemand in einem kurzen, natürlichen Satz. Keine Erklär-Reden.
+- Weiter gültig: Englisch, höchstens 1 Minute je Teil, erste Sekunde = Gefahr, Monster schreien tief, kein Hall auf den Stimmen der Menschen, keine Musik.
+- 544 (Leere Kette) war schon im Rechnen und bleibt mit Erzähler.
+
 ## 1. Die 10 wichtigsten Regeln
 
 1. Die verrückte Sache steckt im **ersten Satz und im ersten Bild**. Erstes Wort bei 0,0 s, kein Intro (Q1, Q3).

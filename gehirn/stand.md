@@ -2,6 +2,8 @@
 
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
+**★★★★★★★★ NEUSTE REGEL (27.12., 23:55 UTC): Blockfilme sind ab jetzt ECHTE FILME.** Kein Erzähler, jede Figur und jedes Monster spricht mit eigener Stimme, Mund bewegt sich. Erst 548 (Uhr), dann 546 (Glocke) umbauen; 544 bleibt mit Erzähler. Genaues: `studio/FORMAT.md` „WIE EIN FILM“.
+
 **★★★★★★★ WUNSCH (27.12., 23 Uhr UTC): Alien-Uhr-Story** – blaue Uhr mit Dreieck, Held wird zu verschiedenen eigenen Aliens (siehe `studio/FORMAT.md` „ALIEN-UHR“). Nummer 548. **Reihenfolge (Besitzer: „mache diese story erst nach diesem projekt“): erst 544 und 546 „Four Rings“ fertig, DANN 548.**
 
 **★★★★★★ NEUSTE REGEL (27.12., 22:00 UTC): dunkler, scharfer Look für ALLE Block-Filme, Monster schreien tief** – siehe `studio/FORMAT.md` „DER NEUE LOOK“. Figuren `held.py` + `scharf.py`, Monster `bestie.py`, Welt `festung.py`. Vom Besitzer bestätigt: „Ja genau das genau so!!“. In Arbeit: 544 „They Chained Me to NOTHING“ (2 Teile). Die Filme 502–542 im alten, kindlichen Look liegen auf Eis.
