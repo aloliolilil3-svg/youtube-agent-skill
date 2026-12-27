@@ -1,0 +1,2110 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "What Was in the Soup? 🍲 Part 2",
+ "geschichte": "en/463-shrinking-giant-2",
+ "zufall": 4632,
+ "figuren": {
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#4ad0ff",
+   "hose": "#ff6a8a",
+   "motiv": "fussball",
+   "extras": [
+    "dickbart",
+    "brille",
+    "schuerze",
+    "zauberhut"
+   ],
+   "extra_farbe": "#a85af8",
+   "schuhe": "#ffffff"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#5a3af0",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "fliege"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "mini": {
+   "name": "Mini",
+   "alter": "kind",
+   "haut": "#c08050",
+   "haare": "zoepfe",
+   "haarfarbe": "#5a2a8a",
+   "oberteil": "#b0ff3a",
+   "hose": "#ff4a8a",
+   "schuhe": "#ffffff",
+   "motiv": "stern"
+  },
+  "ezra": {
+   "name": "Ezra",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "windfrisur",
+   "haarfarbe": "#e8f4ff",
+   "oberteil": "#ff8a1a",
+   "hose": "#12c8c0",
+   "schuhe": "#ff4ae0",
+   "motiv": "dino",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer",
+    "kopfdorf"
+   ],
+   "extra_farbe": "#ff4ae0",
+   "aermel": "lang",
+   "groesse": 1.12
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag",
+    "winzig": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "bgm",
+     "was": "erschrecken",
+     "von": 0,
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE THE GIANTS?!",
+     "von": 0,
+     "bis": "S01~giants-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~giants-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schuhe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOMP!!!",
+     "von": "S01~giants",
+     "bis": "S01.ende+0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~giants-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~giants",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       28
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuss",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schuhe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT: WET",
+     "von": "S02~left",
+     "bis": "S02~and-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       -3.6,
+       5.199999999999999,
+       26
+      ],
+      "blick": [
+       -3.6,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "land",
+   "von": "S02~and-0.07",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag",
+    "winzig": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "umschauen",
+     "von": "S02~right",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEED A PASSPORT",
+     "von": "S02~another-0.1",
+     "bis": 6.6,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend",
+    "winzig": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 35
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": -35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S03~so+0.02",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SUSPICIOUS...",
+     "von": "S03~who-0.1",
+     "bis": 8.31,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wasser",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "glas"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WATER: OK",
+     "von": "S04~water-0.1",
+     "bis": 9.88,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       24
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brot",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "brot"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREAD: OK",
+     "von": "S05~bread-0.1",
+     "bis": 11.46,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       24
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "suppe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GRANDPA SOUP",
+     "von": "S06~soup-0.1",
+     "bis": 13.19,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "SUSPECT FOUND",
+     "balkenfarbe": "#ff2a50"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       25
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag",
+    "winzig": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      -1.5,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 40
+    },
+    "opa": {
+     "pos": [
+      0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      -0.35,
+      0,
+      2.2
+     ],
+     "offen": 0,
+     "art": "suppe",
+     "groesse": 0.17
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "zeigen",
+     "von": "S07~what-0.1",
+     "dauer": 1.2,
+     "ausdruck": "wuetend",
+     "ziel": "kr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EXPLAIN THIS.",
+     "von": "S07~what-0.1",
+     "bis": 15.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebe",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "herzsuppe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONLY LOVE",
+     "von": "S08~love-0.35",
+     "bis": 17.49,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       26
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nies",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "niessuppe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EWWW!!!",
+     "von": "S09~iguana-0.05",
+     "bis": 19.46,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~iguana-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09~iguana-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       26
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gratis",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.0,
+      0,
+      5.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      1.0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "salz",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zeigen",
+     "von": "S10~free-0.2",
+     "dauer": 1.3,
+     "ausdruck": "stolz",
+     "ziel": "kr"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "FREE SALT!",
+     "von": "S10~free-0.1",
+     "bis": 21.34,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "ITEM: IGUANA SNEEZE",
+     "balkenfarbe": "#ff4fb4"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       21
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wolke",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "salzwolken",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S11~now+0.02",
+     "dauer": 1.8,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO, SKY",
+     "von": "S11~above-0.1",
+     "bis": 24.01,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flug",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "salzwolken",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      -0.9,
+      2.8
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      1.6,
+      2.8
+     ],
+     "offen": 0,
+     "art": "flugzeug",
+     "groesse": 0.17
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "umschauen",
+     "von": "S12~landed+0.3",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WELCOME!",
+     "von": "S12~landed+0.1",
+     "bis": 26.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S12~an+0.00",
+     "dauer": 1.35,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.5,
+       9.6
+      ],
+      "blick": [
+       0,
+       1.9,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mond",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "salzwolken",
+    "himmel": "nacht"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0.75,
+      2.6
+     ],
+     "offen": 0,
+     "art": "mond",
+     "groesse": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "springen",
+     "von": "S13~hit-0.25",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK!!!",
+     "von": "S13~moon-0.35",
+     "bis": 28.33,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S13~moon-0.35",
+     "dauer": 0.93,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.03834057902536163
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.8,
+       12.4
+      ],
+      "blick": [
+       0,
+       2.3,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "salzwolken",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      -1.6,
+      0
+     ],
+     "offen": 0,
+     "art": "mondweh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY!!!",
+     "von": "S14~sorry-0.05",
+     "bis": 29.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       26
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "salzwolken",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      1.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "finger"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LISTEN!!!",
+     "von": "S15~yelled-0.1",
+     "bis": "S15~sneeze-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       24
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S15~sneeze-0.07",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend",
+    "winzig": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "salzechse",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "niest",
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNEEZE IT OUT!",
+     "von": "S15~sneeze",
+     "bis": 33.84,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15~sneeze-0.07",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15~sneeze",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       23
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kitzel",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag",
+    "winzig": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      -1.45,
+      0,
+      2.4
+     ],
+     "ausdruck": "kichern",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "kichern",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      2.4
+     ],
+     "ausdruck": "kichern",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      1.05,
+      3.5
+     ],
+     "offen": 0,
+     "art": "schwanz",
+     "groesse": 0.22
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "zappeln",
+     "von": "S16~tickled",
+     "dauer": 1.6,
+     "ausdruck": "kichern"
+    },
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": "S16~tickled+0.2",
+     "dauer": 1.5,
+     "ausdruck": "kichern"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TICKLE ATTACK",
+     "von": "S16~tickled-0.1",
+     "bis": 36.9,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend",
+    "winzig": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      -1.45,
+      0,
+      2.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      2.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0.6,
+      3.2
+     ],
+     "offen": 0,
+     "art": "stoss",
+     "groesse": 0.36
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "panikarme",
+     "von": "S17~sneezed-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S17~sneezed-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAACHOOO!!!",
+     "von": "S17~sneezed-0.1",
+     "bis": 39.98,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S17~sneezed-0.05",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S17~sneezed-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S17~sneezed-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnee",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "salzwolken",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "globus"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 COUNTRIES",
+     "von": "S18~nine-0.1",
+     "bis": 42.19,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       27
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag",
+    "winzig": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SMALLER...",
+     "von": "S19~smaller-0.1",
+     "bis": "S19~smaller+0.55",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "von": "S19~smaller+0.6",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend",
+    "winzig": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      -0.85,
+      0,
+      2.8
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0.85,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S19~smaller+0.65",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SMALLER...",
+     "von": "S19~smaller+0.65",
+     "bis": "S19~smaller+1.25",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       15
+      ],
+      "blick": [
+       0,
+       1.8,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "von": "S19~smaller+1.3",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      -1.4,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.4,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "jubeln",
+     "von": "S19~smaller+1.35",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NORMAL!!!",
+     "von": "S19~smaller+1.4",
+     "bis": 45.13,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       4.4,
+       24
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "salzechse",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "sitzt",
+     "offen": 0,
+     "miene": "froh",
+     "stadt": 3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "9 STREETS!",
+     "von": "S20~everything-0.1",
+     "bis": 47.84,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       28
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kratz",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "salzruecken",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "ezra": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ezra",
+     "was": "kopf_kratzen",
+     "von": "S21~tickling-0.1",
+     "dauer": 1.4,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HM?",
+     "von": "S21~tickling-0.1",
+     "bis": 49.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.6
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kopfstadt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A TOWN?!",
+     "von": "S22~tiny-0.1",
+     "bis": 51.69,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.4,
+       27
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mini",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "salzhaupt",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mini": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mini",
+     "was": "panikarme",
+     "von": "S23~yelled-0.1",
+     "dauer": 2.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "OUR GIANT SHRINKS!",
+     "von": "S23~giant-0.4",
+     "bis": "S23.ende+0.6",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "GAME OVER?",
+     "balkenfarbe": "#ffb030"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S23.ende+0.7",
+   "ort": {
+    "name": "salzstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "salzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kopfstadt",
+     "miene": "traurig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN...",
+     "von": "S23.ende+0.9",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.4,
+       27
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

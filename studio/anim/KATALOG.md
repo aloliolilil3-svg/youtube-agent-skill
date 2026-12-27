@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 327 · Requisit: 673 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 281 · Übergang: 5
+Stand: Ort: 331 · Requisit: 675 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 282 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -7117,6 +7117,123 @@ Art: **innen** · Standardlicht: `salatkueche` · Aliase: `giant_plate` · Kamer
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `leer` | true/false | `false` | Teller ohne Gemüse |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `salzhaupt`
+
+Die winzige Stadt auf dem Kopf des Kindes: Boden aus hellblauen Haaren mit dicken Strähnen, bunte Häuser, hinten der leuchtende Kopfhörer-Bügel. himmel: tag \| abend \| nacht.
+
+Art: **außen** · Standardlicht: `salztag` · Aliase: `tiny_town_on_head` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `salzruecken`
+
+Oben auf der Echse: türkiser Schuppenboden, hinten eine Reihe Korallen-Zacken und Häuser, Salzflecken, Meer am Horizont. eng: Häuser stehen dicht gedrängt. himmel: tag \| abend \| nacht.
+
+Art: **außen** · Standardlicht: `salztag` · Aliase: `on_shrinking_giant` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+| `eng` | true/false | `false` | Häuser dicht gedrängt |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `salzstrand`
+
+Lava-Insel: goldrosa Sand, hinten türkises Meer mit schwarzen Lava-Felsen und Vulkan, Häuser, Kakteen, Krabben. himmel: tag \| abend \| nacht. tief: unter Wasser. schnee: alles voll Salz. winzig: Häuser, Bäume und Vulkan ganz klein, Figuren sind Riesen. leer: ohne Häuser.
+
+Art: **außen** · Standardlicht: `salztag` · Aliase: `shrinking_giant_beach` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+| `tief` | true/false | `false` | unter Wasser |
+| `schnee` | true/false | `false` | Salzschnee |
+| `winzig` | true/false | `false` | Figuren sind Riesen |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `salzwolken`
+
+Über den Wolken: weißes Wolkenmeer bis y 1.0 (Beine der Figuren verschwinden darin), dunkelblauer Himmel mit Sternen. vorn: Wolken auch vor den Figuren (z 4).
+
+Art: **außen** · Standardlicht: `salztag` · Aliase: `above_the_clouds_giant` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
 
 **Spots**
 
@@ -14691,6 +14808,28 @@ Kram für die Salat-Stadt: gabel (Riesengabel, offen = saust von oben herab), cr
 | `art` | `gabel` \\| `crouton` \\| `regen` \\| `pfuetze` \\| `ei` \\| `babys` \\| `pudding` \\| `hund` \\| `pizza` \\| `schild` \\| `scheinwerfer` | `gabel` | was |
 | `schrift` | Text | `SALAD\|TOWN` | Text, Zeilen mit \| |
 
+### `salzechse`
+
+Riesen-Meerechse, schaut zur Kamera (Kopfmitte y 5.6, Rücken y 7.2, 12 breit): türkis, Korallen-Zacken, weiße Salzkruste, gelbe Schwimmbrille. tut: sitzt \| redet \| niest (Salz fliegt) \| zittert \| isst \| schwimmt (Brille auf, paddelt) \| weint. stadt 0 bis 3: 3 = viele kleine Häuser auf dem Rücken, 2 = sechs mittlere, 1 = drei viel zu große. Kleiner mit groesse. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shrinking_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `redet` \\| `niest` \\| `zittert` \\| `isst` \\| `schwimmt` | `sitzt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `stadt` | ganze Zahl (≥ 0, ≤ 3) | `0` | Häuser auf dem Rücken |
+
+### `salzkram`
+
+Kram zum schrumpfenden Riesen: hausimhaus (offen 0 bis 1: das kleine Haus wächst im großen) \| knochen (offen 0 bis 1 wird kürzer) \| opareihe (Grandpas in einer Reihe, text = Anzahl auf der Tafel, 9 oder mehr) \| schneemann (aus Salz) \| algen (Berg aus Algen mit Sofa, offen 0 bis 1 wird aufgesaugt) \| suppe (roter Topf, grüne Suppe) \| herzsuppe (Herzen steigen auf) \| niessuppe (kleine Echse niest in den Topf) \| einbein (kleine Echse, darauf steht die ganze Stadt auf einem Bein) \| schuhe (zwei Riesenschuhe, einer im Meer, einer im Land mit Schild) \| glas \| brot \| salz (Sack FREE SALT) \| flugzeug (offen 0 bis 1 landet bei y 0) \| mond (offen 0 bis 1: Beule) \| mondweh (mit Pflaster) \| finger (Riesenfinger mit kleiner Echse) \| schwanz (kitzelt) \| stoss (Salz-Explosion, offen 0 bis 1) \| globus (verschneite Kugel) \| kopfstadt (Riesenkopf des Kindes mit Mini-Stadt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shrinking_giant_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `hausimhaus` \\| `knochen` \\| `opareihe` \\| `schneemann` \\| `algen` \\| `suppe` \\| `herzsuppe` \\| `niessuppe` \\| `einbein` \\| `schuhe` \\| `glas` \\| `brot` \\| `salz` \\| `flugzeug` \\| `mond` \\| `mondweh` \\| `finger` \\| `schwanz` \\| `stoss` \\| `globus` \\| `kopfstadt` | `hausimhaus` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `90` | großer Text |
+
 ### `salzturm`
 
 Riesiger Salzstreuer (2.4 m hoch, Fuß y 0) mit Aufschrift SALT. oeffnen = kippt nach vorn (+X) und Salz rieselt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_salt`
@@ -22139,6 +22278,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `salatabend` | Dunkles Wasser, Gesichter klar. | – |
 | `salatkueche` | Warme Küche, Gesichter klar. | – |
 | `salattag` | Heller Tangwald, Gesichter klar. | – |
+| `salztag` | Heller Inseltag, Gesichter klar. | – |
 | `savannenabend` | Abendrot: oranger Himmel, violette Schatten. | – |
 | `savannennacht` | Mondnacht: blau, Fenster warm, Figuren gut zu sehen. | – |
 | `savannentag` | Strahlend sonnig: tiefblauer Himmel, heller Horizont, satte Farben. | – |
