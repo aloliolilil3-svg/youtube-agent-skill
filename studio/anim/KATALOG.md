@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 338 · Requisit: 687 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 175 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 286 · Übergang: 5
+Stand: Ort: 339 · Requisit: 690 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 176 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 287 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1047,6 +1047,36 @@ Art: **außen** · Standardlicht: `sagentag` · Aliase: `flower_mountain`, `affe
 | `ei` | Steinei auf dem Podest |
 | `fall` | von der Wiese hoch zum Wasserfall |
 | `totale` | Berg, Wasserfall und Wiese |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `bobwelt`
+
+Welt der Glühbirnen-Stadt. wo: bauch (warmer runder Raum im Bauch, Häuser, Lichterketten, großes Rundfenster zum Meer) \| meer (Meer bei Nacht: Mond oben, Lichtstrahlen, Korallen, Sandboden mit einem geschlossenen Augenlid) \| tag (helles türkises Meer) \| kopf (oben auf dem Kopf des Riesen, tiefblaues Wasser). dunkel: Mond ist aus, alles tief violett. leer: ohne Häuser und ohne Mond am Himmel.
+
+Art: **außen** · Standardlicht: `bobtag` · Aliase: `bulb_town_world` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `bauch` \\| `meer` \\| `tag` \\| `kopf` | `bauch` | wo |
+| `dunkel` | true/false | `false` | Mond aus |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10862,6 +10892,41 @@ Garten aus vielen eckigen Blumen, der mit dem Effekt „oeffnen“ in einer Well
 | `leuchten` | Zahl (≥ 0, ≤ 3) | `0` | Blüten glühen in ihrer Farbe (Sternblumen bei Nacht 0.5, kräftige Farben) |
 | `freihalten` | Liste |  | Kreise ohne Blumen [[x, z, radius], …] relativ zur Beetmitte (z. B. wo Figuren stehen) |
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Anfangszustand (0 = nichts zu sehen, 1 = alles blüht) |
+
+### `bobhai`
+
+Riesen-Hai von vorn, schaut zur Kamera (Kopfmitte y 7.6, 12 hoch, 11 breit): fliederfarben, weißer Bauch, gelbe Schlafmütze, sehr viele Zähne. offen 0 bis 1 = Maul auf. tut: schwimmt (Maul zu, wiegt sich) \| maul (Maul weit auf, alle Zähne) \| sucht (schaut links und rechts) \| redet \| schlaeft (Augen zu, Schnarchblase). teddy: trägt seinen Teddybären. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sleepy_giant_shark`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `schwimmt` \\| `maul` \\| `sucht` \\| `redet` \\| `schlaeft` | `schwimmt` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `teddy` | true/false | `false` | mit Teddybär |
+| `muetze` | true/false | `true` | gelbe Schlafmütze |
+
+### `bobkram`
+
+Kram zur Glühbirnen-Stadt: birnen (Reihe hüpfender Glühbirnen mit Gesicht) \| golf (Golfball und gleich großer Tintenfisch) \| hunger (drei Fische mit Lätzchen, Gabel und Messer) \| fleck (riesiger Mond, davor dunkler Tintenfisch-Schatten; offen = er leuchtet auf und verschwindet) \| regler (Lichtregler MOON und US, offen = US zieht gleich) \| teller (leerer Teller) \| prozent (20 Glühbirnen am Sofa, offen = 19 fliegen weg, eine mit Schnurrbart bleibt) \| sofa (Sofa im Sturm) \| sonne (Sonnenaufgang, offen) \| torte (Geburtstagstorte) \| disco (Discokugel mit bunten Strahlen) \| krabben (drei tanzende Krabben mit Sonnenbrille) \| augen (viele Augenpaare im Dunkeln) \| zaehne (riesiges Maul voller Zähne kommt von unten, offen) \| stecker (Steckdosenleiste, offen = Stecker fliegen raus) \| mond (Mond, offen = geht aus) \| bauch (Mond, offen = wird zum Bauchfenster mit Stadt) \| teddy \| sandaugen (zwei riesige Augen im Sand, offen = gehen auf) \| tafel (Schild, text mit \|). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `bulb_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `birnen` \\| `golf` \\| `hunger` \\| `fleck` \\| `regler` \\| `teller` \\| `prozent` \\| `sofa` \\| `sonne` \\| `torte` \\| `disco` \\| `krabben` \\| `augen` \\| `zaehne` \\| `stecker` \\| `mond` \\| `bauch` \\| `teddy` \\| `sandaugen` \\| `tafel` | `birnen` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `BULB\|TOWN` | großer Text |
+
+### `bobtintling`
+
+Riesen-Zwergtintenfisch, schaut zur Kamera (Kopfmitte y 9.3, 12.5 hoch, 9 breit): pfirsichfarben mit türkisen Punkten, lila Schlafmaske, rundes Bauchfenster (Mitte y 4.9) mit Häusern und kleinen Glühbirnen. offen 0 bis 1 = Helligkeit im Bauch (0 = Standard halb hell; dunkel: true macht ihn aus). tut: sitzt \| schwebt \| redet \| wirft (Glühbirnen fliegen aus dem Bauch zur Kamera, Fenster fast leer) \| schlaeft (halb im Sand, Maske über den Augen, ZZZ) \| leuchtet (Strahlenkranz) \| disco (bunter Strahlenkranz, tanzt) \| schreck. nacht: großer dunkelblauer Tintenfisch mit gelben Punkten und Partyhut. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_bobtail_squid`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `schwebt` \\| `redet` \\| `wirft` \\| `schlaeft` \\| `leuchtet` \\| `disco` \\| `schreck` | `sitzt` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `nacht` | true/false | `false` | der große blaue |
+| `dunkel` | true/false | `false` | Bauchlicht aus (offen macht es an) |
 
 ### `bodenschatten`
 
@@ -22262,6 +22327,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `langer_arm` | koerper | Der linke Arm ist zu lang geraten: ein krummes Stück Lehm mit dicker Hand am Ende, Farbe = „extra_farbe“. |
 | `langfinger` | koerper | Sehr lange, dünne Finger an beiden Händen (Gruselgestalten). |
 | `lehmflecken` | koerper | Fingerabdrücke und Risse aus dunklem Lehm auf Bauch und Rücken. |
+| `leuchtbirnenhut` | kopf | Leuchtende Glühbirne mit Schraubsockel als Hut, Farbe über extra_farbe. |
 | `lorbeerkranz` | kopf | Goldener Lorbeerkranz. |
 | `lumpenkapuze` | kopf | Geflickte Kapuze (Farbe: extra_farbe), unter der goldene Kronenzacken hervorschauen – so versteckt sich ein König schlecht. |
 | `mantel` | koerper | Langer, offener Mantel bis über die Knie mit hohem Stehkragen, Revers, Messingknöpfen und Taschen – schwingt beim Gehen (Farbe: extra_farbe, z. B. "braun"). |
@@ -22445,6 +22511,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `beutellicht` | Im Beutel: warmes Rosa mit Lampenschein, dunkle Ecken. | – |
 | `blattabend` | Partyabend im Baum: Orange und Violett. | – |
 | `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |
+| `bobtag` | Heller Tag, Gesichter klar. | – |
 | `capytag` | Heller Dschungeltag, Gesichter klar. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `dorntag` | Klarer Wüstentag, blauer Himmel, klare Gesichter. | – |

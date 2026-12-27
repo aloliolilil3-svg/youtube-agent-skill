@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 476 (Ball, trifft immer) und 469 (Truthahngeier, 2 Teile) fertig und im Ordner. Nächstes Tier: 471 (Saiga, wird gebaut).
+**Stand 27.12.:** bis 478 (Ball, Magnet-Kanone) und 471 (Saiga, 2 Teile) fertig und im Ordner. Nächstes Tier: 473 (Zwergtintenfisch, wird gebaut).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -519,3 +519,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Es ist ein Mammut. Die zwei spielen seit 10.000 Jahren Verstecken („did I win?“). Schluss: Es fehlt noch einer – hinter dem winzigen Baum steht seit immer Dennis, ein Riesen-Dino.
 - Versteckter Hinweis: der kleine Baum steht schon in Teil 1 im Hintergrund, mit einem Schwanz dahinter.
 - Eigener Look: aprikosenfarbenes Fell, rosa-weiß geringelte Hörner, türkiser Strickschal, Fenster in den Nasenlöchern. Mammut eisblau mit pinkem Haarbüschel und gelber Bommelmütze; Dennis limettengrün mit Blatt auf dem Kopf und Lesebrille. Nichts aus Ice Age oder von bekannten Dinos.
+
+## Zwergtintenfisch (Bobtail Squid): Wir sind die Glühbirnen im Bauch (473)
+- Echt: Im Bauch wohnen leuchtende Bakterien, das Licht passt sich dem Mondlicht an, von unten gibt es keinen Schatten ([NIGMS](https://www.nigms.nih.gov/node/145326)). Jeden Morgen wirft er 90 bis 95 Prozent davon hinaus ([Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC106330), [Carleton](https://serc.carleton.edu/microbelife/topics/marinesymbiosis/squid-vibrio/index.html)). So groß wie ein Golfball, schläft tagsüber im Sand.
+- Teil 1: Die Stadt sind die Glühbirnen, jeden Morgen fliegen alle raus, nur Opa hält sich am Sofa fest. Opas Discokugel macht den Riesen heller als den Mond, etwas mit 300 Zähnen schaut hoch.
+- Teil 2: Der Hai hat nur Angst im Dunkeln und will mit Teddy hier schlafen. Dann geht der Mond aus: Er war nie ein Mond, sondern der Bauch eines viel größeren Tintenfischs mit eigener Stadt. Schluss: „Vor wem versteckst du dich?“ – „Vor dem, auf dem ihr schlaft.“ Der Sand macht ein Auge auf.
+- Versteckter Hinweis: im Sand von Teil 1 liegt schon ein geschlossenes Augenlid.
+- Eigener Look: pfirsichfarbener Tintenfisch mit türkisen Glitzerpunkten, lila Schlafmaske und Bauchfenster; der große nachtblau mit Sternen; Hai fliederfarben mit gelber Schlafmütze und Teddy. Nichts von Findet Nemo, SpongeBob, Baby-Hai.
