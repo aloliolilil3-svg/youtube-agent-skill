@@ -1,0 +1,2503 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Somebody Turned Off the MOON! 🌑 Part 2",
+ "geschichte": "en/473-belly-bulbs-2",
+ "zufall": 4732,
+ "figuren": {
+  "mia": {
+   "name": "Juna",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#ff3a9a",
+   "oberteil": "#a8f03a",
+   "hose": "#3a5aff",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "leuchtbirnenhut"
+   ],
+   "extra_farbe": "#5affe0",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff4a3a",
+   "hose": "#3a4ad8",
+   "motiv": "sonne",
+   "extras": [
+    "dickbart",
+    "brille",
+    "leuchtbirnenhut"
+   ],
+   "extra_farbe": "#8a3af0",
+   "schuhe": "#ffffff"
+  },
+  "opz": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#5a4af0",
+   "hose": "#ffb02a",
+   "motiv": "stern",
+   "extras": [
+    "dickbart",
+    "brille",
+    "partyhut"
+   ],
+   "extra_farbe": "#ff4aa8",
+   "schuhe": "#ffffff"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#5a2a1a",
+   "oberteil": "#0aa0a8",
+   "hose": "#2a2a4a",
+   "extras": [
+    "leuchtbirnenhut",
+    "krawatte"
+   ],
+   "extra_farbe": "#ffe04a",
+   "schuhe": "#2a2a2a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.8,
+      0,
+      8.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "opa": {
+     "pos": [
+      2.8,
+      0,
+      8.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 1,
+     "art": "zaehne"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "300 TEETH!!!",
+     "von": 0,
+     "bis": "S01~are-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 0.97,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       27
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~are-0.07",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mm",
+     "typ": "bobhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "maul",
+     "offen": 1,
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS HERE!",
+     "von": "S01~are",
+     "bis": 1.95,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~are-0.07",
+     "dauer": 0.3,
+     "requisit": "mm",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       24
+      ],
+      "blick": [
+       0,
+       6.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S02~grandpa-0.05",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S02~grandpa-0.05",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DISCO OFF!!!",
+     "von": "S02~turn-0.05",
+     "bis": 4.2,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~turn-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stecker",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "stecker",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK!",
+     "von": "S03~plug-0.2",
+     "bis": 5.74,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S03~pulled",
+     "dauer": 0.7,
+     "weit": 0.36,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06822756041366275
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       22
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -3.0,
+      0,
+      5.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0.4,
+      0,
+      -1
+     ],
+     "offen": 0.36,
+     "art": "stecker",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S04~all",
+     "dauer": 1.1,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL OF THEM?!",
+     "von": "S04~all-0.1",
+     "bis": 7.08,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S04~all-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06640783086353597
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S04~all-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S04~all-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       22
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schatten",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fleck"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S05~shadow-0.4",
+     "bis": 8.91,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sieht",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mm",
+     "typ": "bobhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "schwimmt",
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO, SNACK!",
+     "von": "S06~see-0.1",
+     "bis": 10.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "mm",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       23
+      ],
+      "blick": [
+       0,
+       6.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sei",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "faust_heben",
+     "von": "S07~everybody-0.1",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S07~quick+0.00",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": "S07~quick+0.00",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BE THE MOON!!!",
+     "von": "S07~be-0.1",
+     "bis": 12.84,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~be-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glueht",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "bobtintling",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "leuchtet",
+     "offen": 1,
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MOON MODE",
+     "von": "S08~glowed-0.05",
+     "bis": 14.84,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "BRIGHTNESS: 100%",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S08~glowed-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S08~glowed-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       28
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "vorbei",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "bobtintling",
+     "pos": [
+      0,
+      1.4,
+      -3
+     ],
+     "tut": "leuchtet",
+     "offen": 1,
+     "miene": "wach",
+     "groesse": 0.62
+    },
+    {
+     "id": "mm",
+     "typ": "bobhai",
+     "pos": [
+      4.6,
+      0,
+      2
+     ],
+     "tut": "sucht",
+     "offen": 0,
+     "miene": "genervt",
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOTHING TO SEE HERE",
+     "von": "S09~shark-0.05",
+     "bis": 17.1,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "mm",
+     "von": "S09~and-0.05",
+     "dauer": 2.0,
+     "nach": [
+      -5.0,
+      0,
+      2
+     ],
+     "ausrichten": false,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#38e0ff",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "mm",
+     "farbe": "#38e0ff",
+     "dicke": 0.04949747468305833
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       27
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "profi",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.9,
+      0,
+      5.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0.6,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "text": "MOON|PRO",
+     "groesse": 0.86
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "arme_verschraenken",
+     "von": "S10~we-0.05",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EASY.",
+     "von": "S10~are",
+     "bis": 18.69,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       22
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mond",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "mond"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK?",
+     "von": "S11~went-0.05",
+     "bis": 20.7,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S11~moon",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       26
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S12~the-0.05",
+     "dauer": 1.0,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS NOT ME!",
+     "von": "S12~real-0.15",
+     "bis": 21.71,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "allein",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "bobtintling",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "leuchtet",
+     "offen": 1,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONLY LIGHT IN THE SEA",
+     "von": "S13~only-0.1",
+     "bis": 23.8,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       26
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dreht",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mm",
+     "typ": "bobhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "sucht",
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HE IS BACK!",
+     "von": "S14~turned-0.05",
+     "bis": 25.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "mm",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       24
+      ],
+      "blick": [
+       0,
+       6.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "maul",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -3.0,
+      0,
+      8.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "opa": {
+     "pos": [
+      3.0,
+      0,
+      8.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "mm",
+     "typ": "bobhai",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "maul",
+     "offen": 1,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S15~he-0.05",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S15~he-0.05",
+     "dauer": 1.1,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAH!",
+     "von": "S15~opened",
+     "bis": "S15~asked-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "mm",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15~opened",
+     "dauer": 0.72,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       28
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S15~asked-0.07",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "mm",
+     "typ": "bobhai",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "redet",
+     "offen": 0,
+     "miene": "traurig",
+     "teddy": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CAN I SLEEP HERE?",
+     "von": "S15~can-0.05",
+     "bis": 27.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15~asked-0.07",
+     "dauer": 0.3,
+     "requisit": "mm",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       24
+      ],
+      "blick": [
+       0,
+       6.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "baff",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "geruehrt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "schulterzucken",
+     "von": "S16~he+0.00",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S16~he+0.00",
+     "dauer": 1.0,
+     "ausdruck": "geruehrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCARED OF THE DARK",
+     "von": "S16~afraid-0.1",
+     "bis": 30.23,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teddy",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "teddy",
+     "groesse": 0.95
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MR. FLUFFY",
+     "von": "S17~teddy-0.2",
+     "bis": 32.08,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06822756041366275
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       21
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 15
+    },
+    "bgm": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S18~but+0.00",
+     "dauer": 1.3,
+     "ausdruck": "nachdenklich"
+    },
+    {
+     "wer": "bgm",
+     "was": "umschauen",
+     "von": "S18~but+0.00",
+     "dauer": 1.3,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO DID IT?!",
+     "von": "S18~who-0.05",
+     "bis": 34.17,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~who-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S18~who-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true,
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "sg",
+     "typ": "bobtintling",
+     "pos": [
+      0,
+      -1,
+      0
+     ],
+     "tut": "schwebt",
+     "offen": 1,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOING UP!",
+     "von": "S19~swam-0.1",
+     "bis": 37.3,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "bewegen",
+     "requisit": "sg",
+     "von": "S19~swam-0.1",
+     "dauer": 2.0,
+     "nach": [
+      0,
+      2.6,
+      0
+     ],
+     "ausrichten": false,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.8,
+       29
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nah",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "kopf"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.7,
+      0,
+      7.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "art": "bauch"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erstarren",
+     "von": "S20~it-0.05",
+     "dauer": 1.0,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIG MOON...",
+     "von": "S20~not-0.1",
+     "bis": 38.78,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bauch",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "kopf"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.7,
+      0,
+      7.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0.05,
+     "art": "bauch"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S21~it+0.10",
+     "dauer": 1.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BELLY?!",
+     "von": "S21~belly-0.3",
+     "bis": 40.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S21~it+0.00",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S21~belly-0.3",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mega",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "kopf"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "bobtintling",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "sitzt",
+     "offen": 1,
+     "miene": "wach",
+     "nacht": true
+    },
+    {
+     "id": "sg",
+     "typ": "bobtintling",
+     "pos": [
+      3.4,
+      0.2,
+      7
+     ],
+     "tut": "schwebt",
+     "offen": 1,
+     "miene": "schock",
+     "groesse": 0.2
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MEGA SQUID",
+     "von": "S22~bigger-0.1",
+     "bis": 43.51,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "LEVEL 9000",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "gr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "sg",
+     "farbe": "#38e0ff",
+     "dicke": 0.03130495168499706
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.800000000000001,
+       29
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "opz",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opz": {
+     "pos": [
+      -2.9,
+      0,
+      5.2
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0.5,
+      0,
+      -1
+     ],
+     "offen": 1,
+     "art": "stecker",
+     "groesse": 0.88
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opz",
+     "was": "winken",
+     "von": "S23~old-0.1",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT WAS HIM!",
+     "von": "S23~holding-0.1",
+     "bis": 45.64,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.06566582063752802
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       22
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opz": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opz",
+     "was": "jubeln",
+     "von": "S24~sorry-0.05",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SORRY!!!",
+     "von": "S24~sorry-0.05",
+     "bis": 48.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auch",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "kopf"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S25~yelled-0.1",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MINE TOO!!!",
+     "von": "S25~mine-0.1",
+     "bis": 50.64,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S25~mine-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25~mine-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warte",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "kopf"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.7,
+      0,
+      7.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 170
+    }
+   },
+   "requisiten": [
+    {
+     "id": "gr",
+     "typ": "bobtintling",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "sitzt",
+     "offen": 1,
+     "miene": "schock",
+     "nacht": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S26~but+0.00",
+     "dauer": 1.4,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOU ARE HIDING?",
+     "von": "S26~who-0.05",
+     "bis": 52.73,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26-0.1",
+     "dauer": 0.3,
+     "requisit": "gr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       28
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluester",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "bauch"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opz": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opz",
+     "was": "umschauen",
+     "von": "S27~he+0.00",
+     "dauer": 1.6,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH...",
+     "von": "S27~whispered-0.1",
+     "bis": "S27~from-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "von": "S27~from-0.07",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sandaugen",
+     "groesse": 0.78
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE SAND?!",
+     "von": "S27~sleep-0.1",
+     "bis": "S27.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S27~sleep-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       25
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S27.ende+0.6",
+   "ort": {
+    "name": "bobwelt",
+    "wo": "meer",
+    "dunkel": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.3,
+      0,
+      8.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "opa": {
+     "pos": [
+      1.3,
+      0,
+      8.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "bobkram",
+     "pos": [
+      0,
+      0.8,
+      -3
+     ],
+     "offen": 1,
+     "art": "sandaugen",
+     "groesse": 0.86
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erstarren",
+     "von": "S27.ende+0.7",
+     "dauer": 2.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S27.ende+0.9",
+     "dauer": 2.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD MORNING...",
+     "von": "S27.ende+0.7",
+     "bis": "S27.ende+1.7",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOBODY MOVE!",
+     "von": "S27.ende+1.95",
+     "bis": "S27.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       28
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
