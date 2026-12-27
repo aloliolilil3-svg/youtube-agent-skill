@@ -36,11 +36,11 @@ def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder
             if e.start: e.start(D)
             basis = 10000 * (i % 90); O = alle_beweglich()
             for f in sorted({g for x in F for g in (x - 1, x, x + 1)}):
-                e.tu(D, f / FPS - e.von, f / FPS)
+                bpy.app.driver_namespace.__setitem__('T', f / FPS); e.tu(D, f / FPS - e.von, f / FPS)
                 for o in O: o.keyframe_insert('location', frame=basis + f - a + 5); o.keyframe_insert('rotation_quaternion' if o.rotation_mode == 'QUATERNION' else 'rotation_euler', frame=basis + f - a + 5); o.keyframe_insert('scale', frame=basis + f - a + 5) if o.type == 'EMPTY' else None
             K = s.camera
             for f in F:
-                s.frame_set(basis + f - a + 5); e.tu(D, f / FPS - e.von, f / FPS); p = f'{ziel}/{f:05d}.png'; s.render.filepath = p + '.t.png'; bpy.ops.render.render(write_still=True); os.replace(p + '.t.png', p); fertig += 1
+                s.frame_set(basis + f - a + 5); bpy.app.driver_namespace.__setitem__('T', f / FPS); e.tu(D, f / FPS - e.von, f / FPS); p = f'{ziel}/{f:05d}.png'; s.render.filepath = p + '.t.png'; bpy.ops.render.render(write_still=True); os.replace(p + '.t.png', p); fertig += 1
                 if fertig % 10 == 0 or fertig < 4: print(f'BILD {fertig}/{n} {e.name} {f} {(time.time() - t0) / fertig:.1f}s/Bild', flush=True)
 def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
     """Zwei bis drei Wörter, weiß, fett, dicker schwarzer Rand"""

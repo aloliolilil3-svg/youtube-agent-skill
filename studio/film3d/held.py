@@ -55,7 +55,7 @@ class Blatt:
         A = np.asarray(s.im, np.float32) * (1 - f[..., None]); s.im = Image.fromarray(A.astype(np.uint8))
         for q in range(4): w, h = s.B[q] / 2, s.h / 2; s.linie(q, [(-w, -h), (w, -h), (w, h), (-w, h), (-w, -h)], b)
     def fertig(s, name, st, w=None, d=None, h=None, r=.055, pos=(0, 0, 0), eltern=None, rau=.62, metall=0.0, glanz=.35):
-        os.makedirs(OK, exist_ok=True); k = hashlib.md5(s.im.tobytes()).hexdigest()[:12]; p = f'{OK}/{k}.png'; os.path.exists(p) or s.im.save(p, compress_level=1); w, d, h = w or s.w, d or s.d, h or s.h; o = kastenuv(name, w, d, h, r, s); m = malstoff('k' + k, p, rau, metall, glanz); o.data.materials.append(m); o.location = pos; o.parent = eltern; return o
+        p = s.pfad; k = p[-20:-4]; w, d, h = w or s.w, d or s.d, h or s.h; o = kastenuv(name, w, d, h, r, s); m = malstoff('k' + k, p, rau, metall, glanz); o.data.materials.append(m); o.location = pos; o.parent = eltern; return o
 def ImageChops_mul(a, b): from PIL import ImageChops; return ImageChops.multiply(a, b)
 def strich(*a, **k): import scharf; return scharf.strich(*a, **k)
 def malstoff(name, pfad, rau=.62, metall=0.0, glanz=.35, licht=0.0):
@@ -116,7 +116,8 @@ def feinhaar(art, c, c2=None, saat=3, eltern=None, w=1.25, d=1.2, h=1.12):
         for i in range(60): a = R.random() * TAU; r = R.random() ** .55 * .95; zacke(a, r, R.uniform(.16, .28), (math.sin(a) * .3 + J(.2), -.55, .9 - .3 * r), 4, .042)
     if art == 'zurueck':
         for l in range(3):
-            for i in range(17): x = lerp(-W, W, i / 16); p0 = np.array([x * .98, -D - .03, .34 + .10 * l]); [faden([p0 + np.array([J(.04), 0, 0]), (x * 1.0, -D + .12 - .10 * l, o + .10 + .07 * l), (x * .92, .15, o + .16 + .06 * l), (x * .85, D + .12, .28 - .1 * l), (x * .72 + J(.08), D + .22 + .05 * l, -.40 - .15 * l + J(.1))], .055, R.random()) for _ in range(3)]
+            for i in range(24): x = lerp(-W, W, i / 23) * .97; k = 1 - .35 * (x / W) ** 2; [faden([huelle(math.atan2(x, D), .36 + .07 * l * k + J(.02), .02 + .03 * l), (x * 1.01, -D * .72 + J(.03), H + .13 + (.10 + .07 * l) * k), (x * 1.0, -.10, H + .16 + (.10 + .05 * l) * k + J(.02)), (x * .97, D * .7, H + .02 + .07 * l), (x * .94, D + .14 + .05 * l, .08), (x * .82 + J(.08), D + .16 + .06 * l, -.42 - .14 * l + J(.1))], .050, R.random()) for _ in range(2)]
+        for v, z in ((.22, .02), (.34, -.12), (-.30, .10)): bueschel(v * .5, v, z, .035, .17, .08, 4, .05, .05, (.05, -.2))
     if art in ('lang', 'pony_lang'):
         for v in (-1, 1): [bueschel(v * (.80 + .07 * q), v * (.93 + .05 * q), -.95 - .22 * q + J(.1), .06, .17, .05, 5) for q in range(3)]
     V = np.concatenate(P); me = bpy.data.meshes.new('feinhaar'); me.from_pydata(V.tolist(), [], F); me.materials.append(st); me.polygons.foreach_set('use_smooth', [True] * len(F)); a = me.attributes.new('laengs', 'FLOAT_VECTOR', 'POINT'); a.data.foreach_set('vector', np.concatenate(A).astype(np.float32).ravel()); me.update(); q = bpy.data.objects.new('feinhaar', me); bpy.context.scene.collection.objects.link(q); q.parent = eltern; q.location = (0, 0, .60); return q
@@ -178,22 +179,27 @@ def bein_malen(k, saat, v):
     else: [B.flaeche(q, [(-.38, .30), (0, .42), (.38, .30), (.32, -.12), (0, -.28), (-.32, -.12)][::-1], k['c'], k.get('art2', 'metall'), .034, .14, 40) or B.linie(q, [(-.30, .24), (0, .34), (.30, .24)], .03, mt) or B.flaeche(q, [(-.36, -.24), (.36, -.24), (.30, -.86), (-.30, -.86)][::-1], k['c'], k.get('art2', 'metall'), .034, .10, 40) for q in Q]
     if k.get('beingurt', 1): B.ring(.52, .12, k.get('gurt', '#4a2a1a')); B.schnalle(0, 0, .58, .10, .085, mt)
     B.dreck(.55); B.kanten(.034, .4); return B
+def _lager(fn, *a):
+    """gemalte Kästen merken: gleiches Rezept -> gleiches Bild von der Platte"""
+    q = open(__file__).read(); q = q[:q.index('class Held(Figur)')]; key = hashlib.md5((q + fn.__name__ + json.dumps(a, sort_keys=True, default=str)).encode()).hexdigest()[:16]; p = f'{OK}/r_{key}.png'; os.makedirs(OK, exist_ok=True); W = {'rumpf_malen': (1.98, .98, 1.98), 'arm_malen': (.94, .94, 2.04), 'bein_malen': (.96, .96, 2.0)}[fn.__name__]
+    if os.path.exists(p): B = Blatt(*W); B.pfad = p; return B
+    B = fn(*a); B.im.save(p + f'.{os.getpid()}.png', compress_level=1); os.replace(p + f'.{os.getpid()}.png', p); B.pfad = p; return B
 class Held(Figur):
     def __init__(s, name, haut='#e2ae86', haar=('wild', '#d8d4dc', None), ges=None, kleid=None, gr=1.0, saat=3):
         s.name = name; s.haut = haut; s.gr = gr; s.ges = dict(stil='scharf', haut=haut, braue=klar(haar[1], .55)); s.ges.update(ges or {}); k = dict(art='held', c='#23202a'); k.update(kleid or {}); s.kleid = k
         s.w = punkt(name); s.w.scale = (gr,) * 3; s.rumpf = punkt(name + '_ru', s.w, (0, 0, 2.0)); s.kopf = punkt(name + '_ko', s.rumpf, (0, 0, 2.0)); s.armL = punkt(name + '_aL', s.rumpf, (1.5, 0, 1.62)); s.armR = punkt(name + '_aR', s.rumpf, (-1.5, 0, 1.62)); s.beinL = punkt(name + '_bL', s.w, (.5, 0, 2.0)); s.beinR = punkt(name + '_bR', s.w, (-.5, 0, 2.0)); met = k['art'] in ('general', 'wache', 'legende')
-        rumpf_malen(k, haut, saat).fertig('rumpf', None, pos=(0, 0, 1.0), eltern=s.rumpf, rau=.40 if met else .72, glanz=.6 if met else .25)
-        for v, P, q in ((1, s.armL, 1), (-1, s.armR, 2)): arm_malen(k, haut, saat + q, v).fertig('arm', None, pos=(0, 0, -.62), eltern=P, r=.10, rau=.42 if k.get('arm') == 'platten' else .70, glanz=.25)
-        for v, P, q in ((1, s.beinL, 3), (-1, s.beinR, 4)): bein_malen(k, saat + q, v).fertig('bein', None, pos=(0, 0, -.98), eltern=P, rau=.66, glanz=.3); N = Netz('sohle'); t = stoff('sohle_dk', '#15100f', rau=.7); N.k(t, 1.02, 1.30, .16, 0, -.12, -1.92, .04); N.k(tuch(k.get('stiefel', '#2e1e18'), 'leder'), .98, .36, .36, 0, -.52, -1.68, .13, seg=4); N.fertig(P)
-        w, h = 1.25, 1.12; N = Netz('kopf'); m, s.tex = kopfstoff(name, haut, gesicht.bild(ORD, s.ges, 'ernst'), w, h); N.add(kasten(w, 1.2, h, .17, 6), m); s.kopfnetz = N.fertig(s.kopf, (0, 0, .60)); N = Netz('hals'); N.k(hautst(klar(haut, .72)), .70, .68, .3, 0, 0, .02, .08); [N.add(kugel(.07, .13, .17, 12), hautst(haut), (v * .64, .04, .54)) for v in (-1, 1)]; N.fertig(s.kopf); s.haar = feinhaar(haar[0], haar[1], haar[2] if len(haar) > 2 else None, saat, s.kopf) if haar[0] != 'glatze' else None
+        _lager(rumpf_malen, k, haut, saat).fertig('rumpf', None, pos=(0, 0, 1.0), eltern=s.rumpf, rau=.40 if met else .72, glanz=.6 if met else .25)
+        for v, P, q in ((1, s.armL, 1), (-1, s.armR, 2)): _lager(arm_malen, k, haut, saat + q, v).fertig('arm', None, pos=(0, 0, -.62), eltern=P, r=.10, rau=.42 if k.get('arm') == 'platten' else .70, glanz=.25)
+        for v, P, q in ((1, s.beinL, 3), (-1, s.beinR, 4)): _lager(bein_malen, k, saat + q, v).fertig('bein', None, pos=(0, 0, -.98), eltern=P, rau=.66, glanz=.3); N = Netz('sohle'); t = stoff('sohle_dk', '#15100f', rau=.7); N.k(t, 1.02, 1.30, .16, 0, -.12, -1.92, .04); N.k(tuch(k.get('stiefel', '#2e1e18'), 'leder'), .98, .36, .36, 0, -.52, -1.68, .13, seg=4); N.fertig(P)
+        w, h = 1.25, 1.12; N = Netz('kopf'); m, s.tex = kopfstoff(name, haut, gesicht.bild(ORD, s.ges, 'ernst'), w, h); kn = Knoten(m); pb = next(n for n in kn.n if n.type == 'BSDF_PRINCIPLED'); pb.inputs['Subsurface Weight'].default_value = 0; pb.inputs['Roughness'].default_value = .62; pb.inputs['Specular IOR Level'].default_value = .22; s.tex.interpolation = 'Cubic'; kn.l.new(kn.mix(kn.neu('ShaderNodeMapRange', {0: kn.neu('ShaderNodeRGBToBW', {0: s.tex.outputs[0]}).outputs[0], 1: .62, 2: .85, 3: 0.0, 4: 1.0}).outputs[0], (0, 0, 0, 1), s.tex.outputs[0]), pb.inputs['Emission Color']); pb.inputs['Emission Strength'].default_value = .38; N.add(kasten(w, 1.2, h, .17, 6), m); s.kopfnetz = N.fertig(s.kopf, (0, 0, .60)); N = Netz('hals'); N.k(hautst(klar(haut, .72)), .70, .68, .3, 0, 0, .02, .08); [N.add(kugel(.07, .13, .17, 12), hautst(haut), (v * .64, .04, .54)) for v in (-1, 1)]; N.fertig(s.kopf); s.haar = feinhaar(haar[0], haar[1], haar[2] if len(haar) > 2 else None, saat, s.kopf) if haar[0] != 'glatze' else None
         s.tuecher = []; [s._mehr(e) for e in k.get('extra', ())]; s.au = 'ernst'; s.blick = (0, 0); s.basis = {}
     def _mehr(s, e):
         a, c = (e if isinstance(e, tuple) else (e, None)); N = Netz(a); k = s.kleid; ei = eisenst('#4a4e58'); go = eisenst(k.get('metall', '#c8a860'), .30)
         if a == 'kragen':  # hoher aufgestellter Mantelkragen
-            t = tuch(c or k['c'], 'leder'); [N.add(rohr([(v * .16 + v * .50 * math.sin(q), -.56 * math.cos(q) + .04, 2.02 + .22 * math.sin(q * .5 + .3)) for q in np.linspace(.25, PI, 14)], [.10 + .16 * math.sin(PI * (i + 1) / 16) for i in range(14)], 8, True, .32, [(math.sin(q) * v, -math.cos(q), .25) for q in np.linspace(.25, PI, 14)]), t) for v in (-1, 1)]; N.fertig(s.rumpf, winkel=80)
+            t = tuch(c or klar(k['c'], 1.3), 'glatt'); [N.add(rohr([(v * .16 + v * .50 * math.sin(q), -.56 * math.cos(q) + .04, 2.02 + .22 * math.sin(q * .5 + .3)) for q in np.linspace(.25, PI, 14)], [.10 + .16 * math.sin(PI * (i + 1) / 16) for i in range(14)], 8, True, .32, [(math.sin(q) * v, -math.cos(q), .25) for q in np.linspace(.25, PI, 14)]), t) for v in (-1, 1)]; N.fertig(s.rumpf, winkel=80)
         if a == 'schal':  # dicker gewickelter Schal mit Falten
-            t = tuch(c or '#7a1a20', 'strick'); R = _r.Random(4)
-            for i in range(5): f = R.uniform(0, 6); N.add(rohr([((.70 + .03 * math.sin(2 * q + f)) * math.sin(q), -(.62 + .03 * math.cos(3 * q + f)) * math.cos(q), 1.96 + .085 * i + .05 * math.sin(2 * q + f)) for q in np.linspace(0, TAU, 34)[:-1]], .10, 10, False, 1.0), t)
+            t = stoff('schal' + (c or ''), c or '#7a1a20', klar(c or '#7a1a20', .55), rau=.9, skala=5, streck=(1, 1, 3), menge=.8, beule=.6, bskala=16, bstreck=(.4, .4, 2.2)); R = _r.Random(4)
+            for i in range(4): f = R.uniform(0, 6); N.add(rohr([((.84 - .035 * i + .03 * math.sin(2 * q + f)) * math.sin(q), -(.74 - .03 * i + .03 * math.cos(3 * q + f)) * math.cos(q), 1.84 + .085 * i + .035 * math.sin(2 * q + f)) for q in np.linspace(0, TAU, 40)], .125, 10, False, 1.0), t)
             N.fertig(s.rumpf, winkel=80); s.tuecher.append(Tuch(s.rumpf, [(.18, .56, 2.05), (.62, .52, 2.05)], 1.9, c or '#7a1a20', spitz=.8, wehen=1.0))
         if a == 'umhang': s.tuecher.append(Tuch(s.rumpf, [(-.98, .56, 2.02), (.98, .56, 2.02)], 3.7, c or '#191620', wehen=.6, breiter=1.35))
         if a == 'schoss':  # Mantelschöße links, rechts, hinten
@@ -207,7 +213,7 @@ class Held(Figur):
                 N.fertig(P, winkel=60)
         if a == 'fell':  # Pelzkragen aus vielen kurzen Strähnen
             R = _r.Random(8); t = haarstoff(c or '#8a8078'); V = []; F = []; A = []; n0 = 0
-            for i in range(520): q = R.uniform(.0, TAU); r = R.uniform(.62, .98); h = 2.0 + .20 * math.sin(PI * (r - .55) / .5); p = np.array([r * 1.12 * math.sin(q), -r * .72 * math.cos(q), h]); o = np.array([math.sin(q), -math.cos(q), R.uniform(-.9, .4)]); l = R.uniform(.20, .36); g = rohr([p, p + o * l * .5 + (0, 0, .06), p + o * l - (0, 0, .05)], [.045, .04, .004], 5); V.append(g[0]); F += [tuple(x + n0 for x in f) for f in g[1]]; n0 += len(g[0]); A.append(np.stack([np.repeat([0, .5, 1], 5), np.full(15, R.random()), np.zeros(15)], 1))
+            for i in range(1500): q = R.uniform(.0, TAU); r = R.uniform(.62, .98); h = 2.0 + .20 * math.sin(PI * (r - .55) / .5); p = np.array([r * 1.12 * math.sin(q), -r * .72 * math.cos(q), h]); o = np.array([math.sin(q), -math.cos(q), R.uniform(-.9, .4)]); l = R.uniform(.22, .42); g = rohr([p, p + o * l * .5 + (0, 0, .06), p + o * l - (0, 0, .05)], [.020, .018, .002], 5); V.append(g[0]); F += [tuple(x + n0 for x in f) for f in g[1]]; n0 += len(g[0]); A.append(np.stack([np.repeat([0, .5, 1], 5), np.full(15, R.random()), np.zeros(15)], 1))
             me = bpy.data.meshes.new('fell'); me.from_pydata(np.concatenate(V).tolist(), [], F); me.materials.append(t); w = me.attributes.new('laengs', 'FLOAT_VECTOR', 'POINT'); w.data.foreach_set('vector', np.concatenate(A).astype(np.float32).ravel()); o = bpy.data.objects.new('fell', me); bpy.context.scene.collection.objects.link(o); o.parent = s.rumpf
         if a == 'fessel':  # eiserner Ring am linken Handgelenk
             N.add(walze(.72, .30, 32, rk=.05), ei, (0, 0, -.98)); [N.add(kugel(.05, .05, .05, 8), ei, (.70 * math.cos(q), .70 * math.sin(q), -.98)) for q in np.linspace(0, TAU, 11)[:-1]]; N.add(rohr([(.13 * math.cos(q), -.80 - .13 * math.sin(q), -.98) for q in np.linspace(0, TAU, 16)[:-1]], .05, 8, False), ei); N.fertig(s.armL, winkel=60)

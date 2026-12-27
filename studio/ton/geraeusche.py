@@ -57,7 +57,7 @@ RATE = 48000                      # Abtastrate (Hz)
 SPITZE_DB = -3.0                  # jedes Geräusch ist an seiner lautesten Stelle genau so laut
 SPITZE = 10 ** (SPITZE_DB / 20)
 MIN_DAUER, MAX_DAUER = 0.08, 2.5  # Länge der Einzelgeräusche (Sekunden)
-LANGE = {"silbon": 3.7, "silbon_fern": 3.7, "silbon_nah": 3.7}  # dürfen länger sein: der langsame Pfiff von El Silbón
+LANGE = {"gebruell_lang": 4.5, "gebruell": 3.2, "monster_knurren": 2.9, "monster_lachen": 2.9, "silbon": 3.7, "silbon_fern": 3.7, "silbon_nah": 3.7}  # dürfen länger sein: der langsame Pfiff von El Silbón
 TEPPICH_MIN, TEPPICH_MAX = 0.1, 600.0  # erlaubte Länge der Teppiche (Sekunden)
 SCHLEIFE = 60.0                   # längere Teppiche: ein 60-s-Stück, nahtlos wiederholt
 STILLE_DB = -55.0                 # so weit unter der Spitze zählt das Ende als Stille (wird abgeschnitten)
@@ -129,6 +129,12 @@ NAMEN = {
     "knarren": "altes Holz knarrt langsam (Dach, Tür, Dielen)",
     "licht_aus": "Licht geht aus – Klack und absterbendes Summen",
     "tiefdroehn": "tiefes, anschwellendes Dröhnen – etwas Riesiges ist da",
+    "gebruell": "sehr tiefer Kino-Monsterschrei, 2,8 s (Wunsch des Besitzers, 27.12.)",
+    "gebruell_lang": "langer Monsterschrei mit Knurren davor und Ausatmen, 4,2 s",
+    "gebruell_kurz": "kurzer, wütender Monster-Aufschrei, 1,3 s",
+    "monster_knurren": "ganz tiefes, drohendes Knurren, 2,2 s",
+    "monster_lachen": "tiefes, langsames Monster-Lachen, 2,0 s",
+    "monster_jaulen": "Riese hat Angst: Schrei kippt nach oben und bricht ab, 1,6 s",
     "muenzregen": "viele Münzen prasseln – ein heller Schauer aus Klimpern",
     "muenze_dreht": "große Münze dreht sich – singendes Metall, die Umdrehungen werden immer langsamer",
     "kasse": "alte Ladenkasse – „Ka-ching!“ mit Klingel und klimpernder Schublade",
@@ -2420,6 +2426,75 @@ def _tiefdroehn(k):
     k.treff = 0.35
     return y
 
+
+
+def _kehle(k, d, hoehe, laut, offen, rau=1.0, kreisch=1.0, saat=0):
+    """Riesen-Kehle: unregelmäßige Stimmlippen-Schläge (30-100 Hz) in drei Kehlen übereinander, wandernde Mundform,
+    Reißen im Hals (Rauschen im Takt der Schläge), Verzerrung und ein Bauch aus Tiefbass. hoehe/laut/offen = Funktionen von u 0..1"""
+    rng = np.random.default_rng(9100 + saat + int(k.rng.integers(0, 1000)))
+    n = _n(d); t = np.arange(n) / RATE; u = t / d
+    f = np.asarray(hoehe(u), float) * k.ton * np.ones(n); L = np.clip(np.asarray(laut(u), float) * np.ones(n), 0, 1); O = np.clip(np.asarray(offen(u), float) * np.ones(n), 0, 1)
+    wack = lambda fr, st: 1 + st * np.interp(t, np.arange(0, d + 1.0 / fr, 1.0 / fr), rng.uniform(-1, 1, len(np.arange(0, d + 1.0 / fr, 1.0 / fr))))
+    kehle = np.zeros((n, 2)); takt = np.zeros(n)
+    for v, (r, g, pan) in enumerate(((1.0, 1.0, 0.0), (0.503, 0.9, -0.35), (1.327, 0.55, 0.4))):
+        q = np.cumsum(f * r * wack(23, 0.10 * rau) * wack(7, 0.05) / RATE) + rng.random(); ph = q % 1.0; nr = q.astype(int); st = rng.uniform(1 - 0.55 * rau, 1.0, nr.max() + 2)[nr]
+        puls = st * (np.exp(-ph / 0.10) - 0.55 * np.exp(-((ph - 0.42) / 0.16) ** 2)); takt += g * st * np.exp(-ph / 0.22); kehle += _pan(g * puls, pan)
+    rausch = rng.standard_normal((n, 2)) * (0.12 + takt / 2.4)[:, None]
+    roh = kehle - kehle.mean(0) + 0.55 * rau * rausch
+    def mund(formen): return sum(g * _filter(roh, ("bp", fz * k.ton ** 0.5, q), nachlauf=0.0)[:n] for fz, q, g in formen)
+    zu, auf = mund(((95, 2.2, 1.0), (235, 3.0, 0.8), (520, 3.5, 0.28), (1100, 3.0, 0.08))), mund(((120, 1.8, 0.75), (390, 2.6, 1.0), (760, 3.2, 0.85), (1450, 3.0, 0.42), (2500, 2.5, 0.20)))
+    y = zu * (1 - O)[:, None] + auf * O[:, None]; y = np.tanh(3.2 * y / (np.abs(y).max() + 1e-9) * (0.6 + 0.9 * L)[:, None])
+    fk = f * 5.03 * wack(31, 0.13) * wack(11, 0.09); kr = np.sin(2 * np.pi * np.cumsum(fk) / RATE + 2.6 * np.sin(2 * np.pi * np.cumsum(f * 0.5) / RATE)); kr = np.tanh(2.5 * kr * (0.35 + takt / 2.2)); kr = _filter(np.stack([kr, np.roll(kr, 190)], 1), ("bp", 900.0, 1.0), ("tp", 3600.0), nachlauf=0.0)[:n]
+    y += 0.75 * kreisch * (O ** 2)[:, None] * kr / (np.abs(kr).max() + 1e-9)
+    bass = np.sin(2 * np.pi * np.cumsum(f * 0.5 * wack(9, 0.03)) / RATE) * (0.7 + 0.3 * np.sin(2 * np.pi * 11 * t)); y += 0.45 * bass[:, None]
+    biss = _filter(y, ("bp", 620.0, 0.7), ("tp", 4200.0), nachlauf=0.0)[:n]; tief = _filter(y, ("tp", 170.0), nachlauf=0.0)[:n]; y = y - 0.45 * tief + (0.7 + 1.5 * O)[:, None] * biss
+    y = np.tanh(1.5 * y * L[:, None]) * (L > 0)[:, None]
+    # kurzes, dunkles Nachgrollen wie zwischen Bergen
+    z = np.zeros((n + _n(0.7), 2)); z[:n] += y
+    for dt, g in ((0.043, 0.20), (0.091, 0.17), (0.157, 0.13), (0.241, 0.10), (0.36, 0.06), (0.50, 0.035)): m = _n(dt); z[m:m + n] += g * _filter(y[:, ::-1], ("tp", 1300.0 - 1500 * dt), nachlauf=0.0)[:n]
+    return z
+
+
+def _hk(*p):
+    """Hüllkurve aus Stützpunkten (u, Wert), weich"""
+    x, y = zip(*p); return lambda u: np.interp(u, x, y)
+
+
+@_rezept("gebruell")
+def _gebruell(k):
+    k.treff = 0.10
+    return _kehle(k, 2.4 * k.zeit, _hk((0, 52), (.14, 84), (.45, 92), (.75, 66), (1, 38)), _hk((0, 0), (.05, .75), (.16, 1), (.62, 1), (.84, .5), (1, 0)), _hk((0, .1), (.16, .95), (.6, 1), (.85, .4), (1, .1)), saat=1)
+
+
+@_rezept("gebruell_lang")
+def _gebruell_lang(k):
+    k.treff = 1.0
+    return _kehle(k, 3.8 * k.zeit, _hk((0, 34), (.20, 40), (.30, 74), (.55, 88), (.72, 78), (1, 30)), _hk((0, 0), (.06, .42), (.20, .5), (.28, 1), (.70, 1), (.86, .42), (1, 0)), _hk((0, 0), (.20, .08), (.31, .95), (.68, 1), (.86, .3), (1, 0)), saat=2)
+
+
+@_rezept("gebruell_kurz")
+def _gebruell_kurz(k):
+    k.treff = 0.06
+    return _kehle(k, 1.1 * k.zeit, _hk((0, 60), (.15, 98), (.5, 88), (1, 44)), _hk((0, 0), (.06, 1), (.6, 1), (1, 0)), _hk((0, .3), (.12, 1), (.6, .9), (1, .2)), saat=3)
+
+
+@_rezept("monster_knurren")
+def _monster_knurren(k):
+    k.treff = 0.35
+    return _kehle(k, 2.0 * k.zeit, _hk((0, 30), (.4, 38), (.8, 33), (1, 27)), _hk((0, 0), (.18, .6), (.5, .75), (.8, .5), (1, 0)), _hk((0, 0), (.5, .14), (1, 0)), rau=1.15, kreisch=0.0, saat=4)
+
+
+@_rezept("monster_lachen")
+def _monster_lachen(k):
+    k.treff = 0.10
+    h = lambda u: np.clip(sum(g * np.exp(-((u - c) / w) ** 2) for c, g, w in ((.07, .9, .045), (.24, 1, .05), (.41, .95, .05), (.58, .85, .05), (.78, .7, .08))), 0, 1)
+    return _kehle(k, 2.1 * k.zeit, lambda u: 58 - 18 * u + 9 * h(u), h, lambda u: .15 + .7 * h(u), kreisch=0.25, saat=5)
+
+
+@_rezept("monster_jaulen")
+def _monster_jaulen(k):
+    k.treff = 0.12
+    return _kehle(k, 1.5 * k.zeit, _hk((0, 70), (.2, 104), (.5, 150), (.8, 118), (1, 80)), _hk((0, 0), (.08, .9), (.6, 1), (1, 0)), _hk((0, .3), (.2, .8), (.6, 1), (1, .4)), saat=6)
 
 
 def _muenzklang(rng, f, tau):
