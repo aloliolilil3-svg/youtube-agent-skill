@@ -415,3 +415,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Stadt auf dem Kopftuch der winzigen Vogel-Mama. Das Riesenbaby frisst Wurm, Pizza, Grandpa samt Sofa. Nachts telefoniert es mit tiefer Stimme: Boss, sie glauben alles. Es regnet Eier.
 - Teil 2: Die Mama wusste es immer: Sie führt die teuerste Tagesstätte im Wald, die Chefin fällt über die Rechnung in Ohnmacht. Schluss: Der kleine Bruder Timmy (3) hat Bart und will die Autoschlüssel. Timmy steht von Anfang an überall im Bild, ohne dass jemand etwas sagt.
 - Eigener Look: Baby türkis mit Latz und Windel; Mama orange mit gepunktetem Kopftuch; Chefin lila mit Pelzkragen und Sonnenbrille. Keine bekannte Figur (nicht Boss Baby, nicht Angry Birds, nicht Tweety).
+
+## Elefant mit Klingel-Fuß (441)
+- Echt: Elefanten spüren tiefe Rufe anderer Elefanten mit den Füßen durch den Boden ([Stanford](https://news.stanford.edu/pr/01/elephants37.html), [KQED](https://kqed.org/science/1926248/how-elephants-listen-with-their-feet)). Mit den großen Ohren kühlen sie sich ([Live Science](https://www.livescience.com/animals/elephants/why-do-elephants-have-big-ears)).
+- Teil 1: Stadt auf dem Elefanten-Kopf. Sein Fuß klingelt, alle müssen still sein (kein Tanzkurs für Grandpa). Mittags wedeln die Ohren: „Flugstunde“. Vierzig Anrufe, er geht nicht ran. Dann klopft jemand.
+- Teil 2: Grandpa tanzt eine Nachricht falsch („Kommt rein, wir haben Kuchen“). Die Anruferin ist eine Riesenmaus mit Headset: verlängerte Garantie für den Rüssel. Knoten im Rüssel, Warteschleife Nummer neun Millionen. Schluss: Das Kind ist inzwischen selbst der Grandpa, und die Garantie endete gestern.
+- Eigener Look: Elefant sonnengelb-pfirsich mit Pyjama-Socken und Schlafmütze-Stadt; Maus blaugrün mit Headset und Klemmbrett. Nicht Dumbo, Babar, Horton, Elmer; Maus nicht Mickey, Jerry, Remy.
