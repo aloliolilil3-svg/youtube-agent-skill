@@ -67,19 +67,22 @@ def wand4():
     fig(D, *LEUT, 'papa'); return fertig(D, *LEUT, 'papa', 'tuer')
 def kammer4(nacht=False):
     """Malos Zimmer: Bett und Tisch"""
-    himmel('nacht' if nacht else 'tag', .9 if nacht else .8); zimmer(13, 13, 9, '#8ab8d8', '#b07a42', False, -3.6); keller_(); D = {'l1': flaechenlicht((-2, -8, 8), (0, 2, 3), 6, 520 if nacht else 800, '#8aa0ff' if nacht else '#ffeed0'), 'l2': flaechenlicht((5, -4, 7), (0, 2, 3), 3, 260, '#ffb060' if nacht else '#d8d0ff')}; D['bettw'] = bett(1.6, 2.4, '#ea6a2c', '#fff4e0'); D['decke'] = decke(None, c='#ea6a2c', c2='#ffd23a'); D['decke'].parent = None; D['tischw'] = punkt('tisch4', None, (0, -1.4, 0)); N = Netz('tisch4'); h = holz('#c8803a', 'x'); N.k(h, 5.4, 2.4, .24, 0, 0, 2.3, .06); [N.k(holz('#a0602a'), .3, .3, 2.2, v * 2.4, u * .95, 1.1, .05) for v in (-1, 1) for u in (-1, 1)]; N.add(dreh([(0, 0), (.95, 0), (1.1, .10), (.9, .06), (0, .05)], 40), stoff('teller4', '#ffffff', rau=.15, lack=.7), (0, -.1, 2.42)); N.fertig(D['tischw'])
+    himmel('nacht' if nacht else 'tag', .9 if nacht else .8); zimmer(13, 13, 9, '#8ab8d8', '#b07a42', False, -3.6); keller_(); D = {'l1': flaechenlicht((-2, -8, 8), (0, 2, 3), 6, 520 if nacht else 800, '#8aa0ff' if nacht else '#ffeed0'), 'l2': flaechenlicht((5, -4, 7), (0, 2, 3), 3, 260, '#ffb060' if nacht else '#d8d0ff')}; D['bettw'] = bett(1.6, 2.4, '#ea6a2c', '#fff4e0'); D['decke'] = punkt('deckep'); decke(D['decke'], c='#ea6a2c', c2='#ffd23a', y=0, z=0); D['tischw'] = punkt('tisch4', None, (0, -1.4, 0)); N = Netz('tisch4'); h = holz('#c8803a', 'x'); N.k(h, 5.4, 2.4, .24, 0, 0, 2.3, .06); [N.k(holz('#a0602a'), .3, .3, 2.2, v * 2.4, u * .95, 1.1, .05) for v in (-1, 1) for u in (-1, 1)]; N.add(dreh([(0, 0), (.95, 0), (1.1, .10), (.9, .06), (0, .05)], 40), stoff('teller4', '#ffffff', rau=.15, lack=.7), (0, -.1, 2.42)); N.fertig(D['tischw'])
     D['laib'], D['butter'] = laib_(); D['messer'] = messer_(); fig(D, 'malo', 'papa'); return fertig(D, 'malo', 'papa', 'bettw', 'decke', 'tischw', 'laib', 'messer')
 def huegel4(art='mittag'):
     def f():
         """Kahler weißer Hügel über dem Dorf; unten kleine Häuser, hinten die Berge"""
-        D = {}; licht4(art); s = stoff('hugelk', '#f4e4c0', '#d8bc8a', rau=1, skala=.35, menge=.8, beule=.5, bskala=3); N = Netz('hugel4'); N.add(kugel(26, 24, 9, 80), s, (0, 4, -9.02)); N.k(stoff('kalkboden', '#efdcb4', '#dcc294', rau=1, skala=.4), 500, 420, .4, 0, 120, -9.2, 0); N.fertig(gewicht=False); berge(150, z0(-9)); R = _r.Random(4)
-        for i in range(22): x = R.uniform(-60, 60); y = R.uniform(44, 100); p = kubus(x, y, R.uniform(6, 9), 6, R.uniform(4, 8), R.uniform(-.2, .2), i % 4 == 0, c=('#2a6ad0', '#e07a3a')[i % 3 == 0]); p.location.z = -9
+        D = {}; licht4(art); s = stoff('hugelk', '#f4e4c0', '#d8bc8a', rau=1, skala=.35, menge=.8, beule=.5, bskala=3); N = Netz('hugel4'); N.add(kugel(40, 36, 9, 90), s, (0, 0, -9.02)); N.k(stoff('kalkboden', '#efdcb4', '#dcc294', rau=1, skala=.4), 500, 420, .4, 0, 120, -9.2, 0); N.fertig(gewicht=False); berge(150, z0(-9)); R = _r.Random(4)
+        for i in range(22): x = R.uniform(-60, 60); y = R.uniform(52, 110); p = kubus(x, y, R.uniform(6, 9), 6, R.uniform(4, 8), R.uniform(-.2, .2), i % 4 == 0, c=('#2a6ad0', '#e07a3a')[i % 3 == 0]); p.location.z = -9
         N = Netz('steine4'); [N.add(kugel(r, r * .8, r * .6, 14), stein('#e6d4b0'), (x, y, 0)) for x, y, r in ((-6.5, 2.5, 1.1), (7.0, 3.5, 1.4), (5.6, 1.4, .6), (-8.2, 4.4, .8))]; N.fertig(); n = alles(D, *LEUT, 'papa', 'mini', 'schef', 'smimi', 'slina'); return fertig(D, *n)
     return f
 def sch(F, x, y, dreh_=0.0, T=0.0, q=0.0, gr=None, blick=(0, 0), auge=1.0, mantel=None, z=0.0, **k):
     """Schatten hinstellen; q = zerlaufen (0..1)"""
     k.setdefault('aL', (.05 + .04 * math.sin(T * 2.2), .10)); k.setdefault('aR', (.05 - .04 * math.sin(T * 2.2), .10)); F.pose(x, y, z, dreh=dreh_, **k); schmelz(F, q, gr or F.gr); F.blick(blick[0], blick[1], auge if (T + F.gr) % 2.7 > .11 else .08)
     if hasattr(F, 'mantel'): F.mantel(mantel or 0.0)
+def duck(F, x, y, dreh_, T, q=1.0, blick=(-.5, -.6)):
+    """Papas Schatten geht in die Knie und reicht seine rechte Hand (picture-links) nach unten"""
+    z = math.sin(T * 24); hocke(F, x, y, dreh_, .66, kopf=(.20, 0, .10 + .03 * z), aR=(.36 * q, .44 * q), aL=(.5, .05)); schmelz(F, 0, F.gr); F.mantel(0); F.blick(*blick)
 def papae():
     F = Figur('papae', HM, ('kurz', '#c8862e'), dict(iris='#3a7ac0', braue='#8a5a20'), dict(art='jacke', c='#4a6a9a'), dict(c='#5a4a3a', art='stoff'), dict(c='#5a3420', art='leder', sohle='#2a1810', senkel='#c8a070'), gr=1.2, saat=88); p = punkt('hutecht', F.kopf, (0, .04, 1.02)); N = Netz('hutecht'); m = stoff('strohhut', '#e8c070', '#c8983e', rau=.9, skala=4, beule=.4, bskala=14); N.add(dreh([(0, .92), (.42, .90), (.66, .74), (.74, .16), (1.42, .02), (1.52, -.08), (1.42, -.06), (.70, .02), (0, .02)], 44), m); N.add(dreh([(.745, .16), (.78, .18), (.76, .38), (.72, .38)], 44), tuch('#c8402e')); N.fertig(p); return F
 MACH.update(papae=papae)
