@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 289 · Requisit: 634 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 267 · Übergang: 5
+Stand: Ort: 293 · Requisit: 637 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 268 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -2858,6 +2858,114 @@ _keine_
 Straße auf dem braunen Federrücken, heller Weg, bunte Häuser, hinten der Hinterkopf mit riesigem orangem Irokesen, Wald. Mitte frei.
 
 Art: **außen** · Standardlicht: `hoatzintag` · Aliase: `stinkbird_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hohlburg`
+
+Riesige Hüpfburg von innen: Boden aus dicken bunten Luftrollen, hinten Luft-Türme und Zinnen, Himmel mit Luftballons. schlapp = Türme hängen. Mitte frei.
+
+Art: **außen** · Standardlicht: `hohltag` · Aliase: `bouncy_castle_world` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schlapp` | true/false | `false` | Luft fast draußen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hohlgang`
+
+Unterirdischer Gang wie ein Hotelflur: gestreifte Erdbögen, roter Läufer, Lampen an Wurzeln, bunte Türen links und rechts, Ende dunkel. Mitte frei.
+
+Art: **innen** · Standardlicht: `hohltag` · Aliase: `burrow_hallway` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hohlstrasse`
+
+Straße auf dem Eulenkopf: oranger Federboden, bunte Häuser, hinten riesige Lockenwickler. leer = ohne Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `hohltag` · Aliase: `feather_head_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `hohlwiese`
+
+Bunte Wiese ohne Bäume: hinten ein großer Erdhügel mit dunklem Loch als Haustür (Laterne, Briefkasten), hohes Gras, Blumen, Pusteblumen fliegen. Mitte frei.
+
+Art: **außen** · Standardlicht: `hohltag` · Aliase: `burrow_meadow` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
 
 **Parameter**
 
@@ -10716,6 +10824,38 @@ Kram für das Stinkvogel-Küken: klammern (Verkaufsstand mit Riesen-Wäscheklamm
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `art` | `klammern` \\| `geld` \\| `gestank` \\| `ei` \\| `schatten` \\| `platsch` \\| `blaetter` | `klammern` | was |
 | `schrift` | Text | `NOSE CLIPS\|5 COINS` | Text, Zeilen mit \| |
+
+### `hohleule`
+
+Höhlen-Eule von vorn (9 breit, 13 hoch; Augen y 8.2), orange, pinker Bademantel mit Punkten, Lockenwickler, türkise Pantoffeln, Stadt auf dem Kopf. tut: steht \| redet \| schlaeft (Z steigen auf) \| zischt (gespaltene Zunge, grüne Wellen, offen = wird größer) \| legt (legt Haufen vor die Tür) \| isst \| winkt \| jubelt \| angst \| weint \| rennt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `burrow_owl_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `schlaeft` \\| `zischt` \\| `legt` \\| `isst` \\| `winkt` \\| `jubelt` \\| `angst` \\| `weint` \\| `rennt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `stadt` | true/false | `true` | Häuser auf dem Kopf |
+
+### `hohlkram`
+
+Höhlen-Kram: haufen (großer Haufen mit Leucht-Schild OPEN und Dampf) \| blumen (Blumenladen mit welken Blumen) \| kaefer (Käfer mit Partyhüten marschieren im Gänsemarsch) \| tuer (Tür im Erdrahmen mit zahl, offen = geht auf, dahinter Augen im Dunkeln) \| pizza (Pizzakarton fliegt von hinten heran) \| fuesse (zwei Riesen-Füße in Ringelsocken hüpfen) \| burg (Hüpfburg ganz, offen = fällt zusammen) \| luft (Loch, aus dem Luft zischt, offen = zu) \| taube (Riesen-Taube im Anzug schaut auf winzige Eule) \| decke (weiche Decke sinkt, offen = tief) \| schule (Schulhaus, offen = kippt um). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `burrow_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `haufen` \\| `blumen` \\| `kaefer` \\| `tuer` \\| `pizza` \\| `fuesse` \\| `burg` \\| `luft` \\| `taube` \\| `decke` \\| `schule` | `haufen` | was |
+| `zahl` | Zahl (≥ 1, ≤ 9) | `1` | Türnummer |
+
+### `hohltier`
+
+Tiere im Gang von vorn: fuchs (roter Fuchs mit Latz, Gabel und Messer, 7 breit, 10 hoch, Augen y 6.4) \| maus (blaue Maus im gelben Pyjama mit grüner Socken-Schlange) \| hase (mintgrüner Hase mit Stirnband und Socken-Schlange) \| schlange (echte Schlange mit Nachtmütze unter einem Bett, offen = schaut hervor). tut: steht \| redet \| zischt \| schleicht \| angst \| weint \| rennt \| jubelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `burrow_neighbor`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `fuchs` \\| `maus` \\| `hase` \\| `schlange` | `fuchs` | welches Tier |
+| `tut` | `steht` \\| `redet` \\| `zischt` \\| `schleicht` \\| `angst` \\| `weint` \\| `rennt` \\| `jubelt` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
 
 ### `holzkiste`
 
@@ -20520,6 +20660,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `hoatzinabend` | Warmer Abend im Dschungel, Gesichter gut hell. | – |
 | `hoatzintag` | Heller feuchter Dschungeltag. | – |
 | `hoehlenlicht` | Höhle hinter dem Wasserfall: warmes Laternenlicht, kühles Blau vom Wasser. | – |
+| `hohltag` | Heller Tag, Gesichter klar. | – |
 | `hornabend` | Abend in den Hügeln, Gesichter klar. | – |
 | `hornglut` | Nacht am glühenden Schwanz, warm von vorn. | – |
 | `horntag` | Heller Tag in den Hügeln, Gesichter klar. | – |
