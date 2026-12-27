@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 446 (Ball, Bälle bis ins Weltall), 437 (Raubwanze, 2 Teile) und 439 (Kuckuck-Riesenbaby, 2 Teile) geschickt und im Ordner; 441 (Elefant mit Klingel-Fuß) in der Render-Schlange. Nächstes Tier: 443.
+**Stand 27.12.:** bis 448 (Ball, ein Ball = 1.000 Bälle) und 441 (Elefant mit Klingel-Fuß, 2 Teile) geschickt und im Ordner. Nächstes Tier: 443 (Aye-Aye, klopft an den Baum).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
