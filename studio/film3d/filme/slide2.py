@@ -20,12 +20,12 @@ def s03(D, t, T):
     y = -33 + 5.2 * t; hang(D, y, T * 1.5, 1.3, 1.5); D['wurf'].pose((t * 1.6) % 1, (1.5, y - 3, D['G'].hoehe(1, y - 3)), (4, y - 6, D['G'].hoehe(4, y - 6) + 3), 3, .6, 2); h = D['G'].hoehe(4, y + 13); fahrt(t, 1.9, ((5.5, y + 14.5, h + 7.5), (1.5, y, D['G'].hoehe(1, y) + 1.5)), ((3.0, y + 13.0, h + 7.0), (1.5, y, D['G'].hoehe(1, y) + 1.6)), 50, -.05, 5, None, 2)
 @shot('party', 'S04', 'loewe', 'wurf', 'wurf2', 'tanz')
 def s04(D, t, T):
-    k = klemm(t / 1.15) ** 1.7; b = .35 * abs(math.sin((t - 1.15) * 9)) * math.exp(-(t - 1.15) * 4) if t > 1.15 else 0; D['loewe'].pose(0, -26 + 22 * k, D['z'] + 15 * (1 - k) + b, 0, T, 1 if t < 1.1 else 0, (0, 0, 0), .8 if t < 1.3 else .3); D['loewe'].w.rotation_euler[0] = -.62 * (1 - ein(k, .85, 1)); D['loewe'].blick(.3 * math.sin(T * 9), .1, 0)
-    for i, w in enumerate(('wurf', 'wurf2')): D[w].pose(t - 1.12, (0, -3, D['z']), (-9 + 18 * i, -8, D['z'] + .5), 5, .7, 3)
-    tanzen(D, T, 'steh', (0, -4), lambda x, y: abs(x) > 6.2 and y < 13); fahrt(t, 1.9, ((6.0, -24, D['z'] + 7.5), (0, -8, D['z'] + 4.5)), ((4.0, -21.5, D['z'] + 6.0), (0, -4, D['z'] + 1.8)), 54, .04, 5, None, 1.5 + 4 * ein(t, 1.1, 1.2) * (1 - ein(t, 1.3, 1.6)))
+    k = klemm((t + .35) / 1.15) ** 1.7; b = .35 * abs(math.sin((t - .8) * 9)) * math.exp(-(t - .8) * 4) if t > .8 else 0; D['loewe'].pose(0, -26 + 22 * k, D['z'] + 15 * (1 - k) + b, 0, T, 1 if t < .75 else 0, (0, 0, 0), .8 if t < 1.0 else .3); D['loewe'].w.rotation_euler[0] = -.62 * (1 - ein(k, .85, 1)); D['loewe'].blick(.3 * math.sin(T * 9), .1, 0)
+    for i, w in enumerate(('wurf', 'wurf2')): D[w].pose(t - .78, (0, -3, D['z']), (-9 + 18 * i, -8, D['z'] + .5), 5, .7, 3)
+    tanzen(D, T, 'steh', (0, -4), lambda x, y: (abs(x) > 5.4 or y > 5) and y < 13); fahrt(t, 1.9, ((6.0, -24, D['z'] + 7.5), (0, -8, D['z'] + 4.5)), ((4.0, -21.5, D['z'] + 6.0), (0, -4, D['z'] + 1.8)), 54, .04, 5, None, 1.5 + 4 * ein(t, .75, .85) * (1 - ein(t, 1.0, 1.3)))
 @shot('grube', 'S05', 'nilo', 'lia', 'a0')
 def s05(D, t, T):
-    if t < 1.0: r = 22 + 3.2 * t; lauf(D['nilo'], -1.5, -r, 0, T, 13, .8, 'froh', rumpf=.35); lauf(D['lia'], 1.6, -r - 1.2, 0, T + .2, 13, .8, 'froh', rumpf=.35); [setattr(D[k].w.location, 'z', D['G'].hoehe(0, -r - (1.2 if k == 'lia' else 0))) for k in ('nilo', 'lia')]; D['a0'].w.location.z = -200; z = D['G'].hoehe(0, -r); fahrt(t, 1.0, ((1.8, -r - 11, z + 11.5), (0, -r, z + 2.6)), ((.8, -r - 10, z + 11.2), (0, -r, z + 2.7)), 48, .04, 5, None, 1.4)
+    if t < 1.0: r = 22 + 3.2 * t; lauf(D['nilo'], -1.5, -r, 0, T, 13, .8, 'froh', rumpf=.35); lauf(D['lia'], 1.6, -r - 1.2, 0, T + .2, 13, .8, 'froh', rumpf=.35); [setattr(D[k].w.location, 'z', D['G'].hoehe(0, -r - (1.2 if k == 'lia' else 0))) for k in ('nilo', 'lia')]; D['a0'].w.location.z = -200; z = D['G'].hoehe(0, -r); fahrt(t, 1.0, ((2.6, -r + 11.5, z + 1.6), (0, -r, z + 3.0)), ((1.2, -r + 10.5, z + 1.6), (0, -r, z + 3.0)), 50, .04, 5, None, 1.4)
     else:
         q = t - 1.0; r = 27 - 9 * q; rutsch(D, D['nilo'], -PI / 2 - .055, r, 'froh', T, um=False); rutsch(D, D['lia'], -PI / 2 + .10, r + 2.6, 'froh', T + 1, um=False); D['a0'].pose(4.4, -r - 4.6, D['G'].hoehe(4.4, -r - 4.6), PI, T, 1, 0, (0, 0, 0), .4); z = D['G'].hoehe(0, -r); fahrt(q, 1.1, ((1.8, -r + 12.0, z + 3.2), (.8, -r, z + 2.6)), ((.4, -r + 11.0, z + 3.0), (.8, -r, z + 2.6)), 52, -.05, 5, None, 2.2)
 @shot('grube', 'S06', 'nilo', 'opa', 'lia', 'a0')
@@ -78,7 +78,7 @@ def s21(D, t, T): z = D['G'].hoehe(0, -32); fahrt(t, 2.6, ((-3.4, -48.5, z + 3.0
 @shot('omaloch', 'S22', 'oma', 'sessel')
 def s22(D, t, T): k = ein(t, 1.35, 1.6); omasitz(D, T, 'laecheln' if k < .5 else 'froh', (-.18 * (1 - k), 0, 0)); fahrt(t, 2.3, ((2.0, -26.0, D['z'] + 24), (0, 0, D['z'] + 2)), ((1.0, -14.5, D['z'] + 7.0), (0, 0, D['z'] + 3.5)), 50, .05 * (1 - k), 6, None, 1)
 @shot('omaloch', 'S23', 'oma', 'sessel')
-def s23(D, t, T): w = Z('S23~stairs') - Z('S23') - .1; k = ein(t, w, w + .3); e = ein(t, w + 1.25, w + 1.35); omasitz(D, T, 'zwinkert' if e > .5 else ('redet' if k > .5 and int(T * 7) % 2 else 'laecheln'), (0, .12 * k, .1 * k), 1.5 * k); fahrt(t, 3.4, ((1.6, -11.5, D['z'] + 5.0), (.2, 0, D['z'] + 4.4)), ((-1.6, -13.5, D['z'] + 5.0), (-2.0, 0, D['z'] + 4.3)), 46, .02, 3.5, (0, -1, D['z'] + 4.5), .6)
+def s23(D, t, T): w = Z('S23~stairs') - Z('S23') - .1; k = ein(t, w, w + .3); e = ein(t, w + 1.25, w + 1.35); omasitz(D, T, 'zwinkert' if e > .5 else ('redet' if k > .5 and int(T * 7) % 2 else 'laecheln'), (0, .12 * k, .1 * k), 1.5 * k); fahrt(t, 3.4, ((1.6, -11.5, D['z'] + 5.0), (.2, 0, D['z'] + 4.4)), ((-2.6, -16.5, D['z'] + 5.0), (-2.2, 0, D['z'] + 4.4)), 46, .02, 3.5, (0, -1, D['z'] + 4.5), .6)
 def gast(D, T):
     for i, (x, y, z, a) in enumerate(D['gast']): a.pose(x, y, z, .2 * math.sin(i), T + i, .7 + .3 * math.sin(T * 9 + i), .15 * abs(math.sin(T * 8 + i)))
     n = D['nilo']; hocke(n, 0, -.1, 0, 1.08, 'froh', aL=(2.7 + .2 * math.sin(T * 9), .35), aR=(2.7, .35)); n.w.location.z = .55; n.w.scale = (.42,) * 3
