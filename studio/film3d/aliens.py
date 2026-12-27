@@ -13,8 +13,9 @@ def uhr(eltern, name='uhr', pos=(0, -.47, -1.02), gr=1.0):
     if eltern is not None: N.k(d, 1.03, 1.03, .34, 0, .47, 0, .06); [N.k(b, 1.06, 1.06, .07, 0, .47, v * .15, .03) for v in (-1, 1)]
     six = lambda r: [(r * math.sin(TAU * (i + .5) / 6), r * math.cos(TAU * (i + .5) / 6)) for i in range(6)][::-1]
     N.add(prisma(six(.50), .22), b, (0, -.09, 0), glatt=False); N.add(prisma(six(.44), .06), si, (0, -.21, 0), glatt=False); N.add(prisma(six(.405), .06), d, (0, -.225, 0), glatt=False)
-    for i in range(5): a = TAU * i / 5; N.add(kugel(.034, .02, .034, 10), leuchte('marke%d' % (i == 0), '#ffffff' if i == 0 else '#2a78d8', 7 if i == 0 else 2.2), (.325 * math.sin(a), -.262, .325 * math.cos(a)))
-    N.k(si, .10, .12, .16, .50, -.09, 0, .03); N.fertig(W, winkel=30); T = punkt(name + 'd', W, (0, -.262, 0)); N = Netz(name + 'dr'); P = dreieck_pts(.235); N.add(prisma([(x * 1.18, z * 1.18) for x, z in P][::-1], .04), si, (0, 0, 0), glatt=False); N.add(prisma(P[::-1], .06), leuchte('uhrlicht', BLAU, 10), (0, -.012, 0), glatt=False); N.add(kugel(.022, .015, .022, 8), leuchte('uhrspitze', '#ffffff', 14), (0, -.045, .175)); N.fertig(T, winkel=20); return W, T
+    MK = []
+    for i in range(5): a = TAU * i / 5; q = (.325 * math.sin(a), -.262, .325 * math.cos(a)); N.add(kugel(.036, .015, .036, 10), si, q); M_ = Netz(name + 'm'); M_.add(kugel(.034, .024, .034, 10), leuchte('marke%d' % (i == 0), '#ffffff' if i == 0 else '#2a78d8', 7 if i == 0 else 2.2), q); MK.append(M_.fertig(W, gewicht=False))
+    N.k(si, .10, .12, .16, .50, -.09, 0, .03); N.fertig(W, winkel=30); T = punkt(name + 'd', W, (0, -.262, 0)); N = Netz(name + 'dr'); P = dreieck_pts(.235); N.add(prisma([(x * 1.18, z * 1.18) for x, z in P][::-1], .04), si, (0, 0, 0), glatt=False); N.add(prisma(P[::-1], .06), leuchte('uhrlicht', BLAU, 10), (0, -.012, 0), glatt=False); N.add(kugel(.022, .015, .022, 8), leuchte('uhrspitze', '#ffffff', 14), (0, -.045, .175)); N.fertig(T, winkel=20); T['uhr'] = 1; return W, T, MK
 def drehe(T, q): T.rotation_euler = (0, TAU * q, 0)
 # ------------------------------------------------ Seine Gestalten
 def felsling(name='felsling', gr=1.0, h=.08):
@@ -70,6 +71,6 @@ if __name__ == '__main__':
     for n in w:
         if n == 'uhr':
             from held import Held
-            J = Held('j', '#e0ac88', ('kurz', '#241a16', None), dict(iris='#3a7ac8'), dict(art='volk', c='#3a4658', c2='#c8c4bc', hose='#22262e', arm='aermel', ca='#c8c4bc'), saat=3); U, T = uhr(J.armL); drehe(T, .2); J.pose(0, 0, aL=(1.5, -.35)); J.gesichtsbild('ernst', (0, .6), 0); bpy.context.view_layer.update(); p = U.matrix_world.translation; kamera((p.x - .7, p.y - 2.6, p.z + 3.0), (p.x, p.y, p.z), 40)
+            J = Held('j', '#e0ac88', ('kurz', '#241a16', None), dict(iris='#3a7ac8'), dict(art='volk', c='#3a4658', c2='#c8c4bc', hose='#22262e', arm='aermel', ca='#c8c4bc'), saat=3); U, T, _ = uhr(J.armL); drehe(T, .2); J.pose(0, 0, aL=(1.5, -.35)); J.gesichtsbild('ernst', (0, .6), 0); bpy.context.view_layer.update(); p = U.matrix_world.translation; kamera((p.x - .7, p.y - 2.6, p.z + 3.0), (p.x, p.y, p.z), 40)
         else: s = F[n](); s.pose(0, 0, 0, .25, 0, X); kamera((0, -17, 3.2), (0, 0, 6.6), 62)
         bild(f'{sys.argv[2]}_{n}.png'); (n != 'uhr') and s.pose(0, 0, -90)
