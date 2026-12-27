@@ -1,0 +1,2129 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "10 Giant Babies, 1 Tiny Mom 🐣 Part 2",
+ "geschichte": "en/439-giant-baby-2",
+ "zufall": 4392,
+ "figuren": {
+  "mia": {
+   "name": "Cleo",
+   "alter": "kind",
+   "haut": "#c08050",
+   "haare": "zopf",
+   "haarfarbe": "#ff3a8a",
+   "oberteil": "#3ad06a",
+   "hose": "#ffd84a",
+   "schuhe": "#ff5a4a",
+   "motiv": "smiley",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ffe03a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "tim": {
+   "name": "Timmy",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#5a3418",
+   "oberteil": "#8ad8ff",
+   "hose": "#8ad8ff",
+   "extras": [
+    "babyhaube",
+    "schnuller",
+    "bart"
+   ],
+   "extra_farbe": "#ff9ac8",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "unterteil": "shorts",
+   "groesse": 1.28
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#2ab8d8",
+   "hose": "#c8502a",
+   "extras": [
+    "brille",
+    "fliege",
+    "muetze"
+   ],
+   "extra_farbe": "#ffd02a",
+   "schuhe": "#3a2a2a",
+   "motiv": "streifen"
+  },
+  "mum": {
+   "name": "Mom",
+   "alter": "erwachsen",
+   "haut": "#c08050",
+   "haare": "dutt",
+   "haarfarbe": "#2a1420",
+   "oberteil": "#ffb03a",
+   "hose": "#3a5ad0",
+   "extras": [
+    "schuerze"
+   ],
+   "extra_farbe": "#ff5aa8",
+   "schuhe": "#ffffff"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.5,
+      0,
+      8.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "tim": {
+     "pos": [
+      1.5,
+      0,
+      8.6
+     ],
+     "ausdruck": "neutral",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kuckbaby",
+     "pos": [
+      -2.8,
+      1.0,
+      -1.5
+     ],
+     "offen": 0,
+     "tut": "faellt",
+     "miene": "schock",
+     "groesse": 0.6
+    },
+    {
+     "id": "b2",
+     "typ": "kuckbaby",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "offen": 0,
+     "tut": "schreit",
+     "miene": "wach",
+     "groesse": 0.95,
+     "farbe": "#ff9a4a"
+    },
+    {
+     "id": "b3",
+     "typ": "kuckbaby",
+     "pos": [
+      2.8,
+      0.6,
+      -1.5
+     ],
+     "offen": 0,
+     "tut": "faellt",
+     "miene": "schock",
+     "groesse": 0.6,
+     "farbe": "#c86af0"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NINE MORE!!!",
+     "von": 0,
+     "bis": "S01~crashed-0.05",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.05422176684690384
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "b2",
+     "farbe": "#ff2a50",
+     "dicke": 0.06822756041366275
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "b3",
+     "farbe": "#ff2a50",
+     "dicke": 0.05422176684690384
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       20.6
+      ],
+      "blick": [
+       0,
+       4.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~crashed",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 6
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -6
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S01~crashed+0.05",
+     "dauer": 1.0,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S01~crashed+0.05",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!",
+     "von": "S01~into-0.05",
+     "bis": 2.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~into-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mommy",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "kucknest"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kuckbaby",
+     "pos": [
+      -2.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schreit",
+     "miene": "wach",
+     "groesse": 0.55
+    },
+    {
+     "id": "b2",
+     "typ": "kuckbaby",
+     "pos": [
+      2.6,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schreit",
+     "miene": "froh",
+     "groesse": 0.55,
+     "farbe": "#ff9a4a"
+    },
+    {
+     "id": "b3",
+     "typ": "kuckbaby",
+     "pos": [
+      0,
+      3.9,
+      -4.5
+     ],
+     "offen": 0,
+     "tut": "schreit",
+     "miene": "wach",
+     "groesse": 0.62,
+     "farbe": "#c86af0"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOMMYYY!!!",
+     "von": "S02~mommy-0.35",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.05191338940966965
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "b2",
+     "farbe": "#38e0ff",
+     "dicke": 0.05191338940966965
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "b3",
+     "farbe": "#38e0ff",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S02~mommy-0.35",
+     "dauer": 0.78,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S02~mommy-0.35",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       19.4
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "kucknest"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "mama",
+     "tut": "steht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S03~looked-0.1",
+     "bis": 8.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       17.4
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brille",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "kucknest"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "mama",
+     "tut": "redet",
+     "miene": "genervt",
+     "brille": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLASSES ON",
+     "von": "S04~glasses-0.3",
+     "bis": "S04~took-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.3,
+       12.6
+      ],
+      "blick": [
+       0,
+       5.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechner",
+   "von": "S04~took-0.1",
+   "ort": {
+    "name": "kucknest"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "mama",
+     "tut": "rechnet",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TIP TIP TIP",
+     "von": "S04~calculator-0.3",
+     "bis": 11.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04~took-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       17.0
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wusste",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "mama",
+     "tut": "redet",
+     "miene": "stolz",
+     "brille": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SHE KNEW!!!",
+     "von": "S05~always-0.1",
+     "bis": 13.27,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "PLOT TWIST",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       16.4
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nicht",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "kuckstrasse",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S06~not-0.1",
+     "dauer": 1.0,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT, WHAT?!",
+     "von": "S06~not-0.1",
+     "bis": 15.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kita",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "mama",
+     "tut": "jubelt",
+     "miene": "froh",
+     "brille": true
+    },
+    {
+     "id": "er",
+     "typ": "kuckbaby",
+     "pos": [
+      -3.0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "froh",
+     "groesse": 0.5
+    },
+    {
+     "id": "b2",
+     "typ": "kuckbaby",
+     "pos": [
+      3.0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "froh",
+     "groesse": 0.5,
+     "farbe": "#ff9a4a"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "FANCY DAYCARE",
+     "von": "S07~expensive-0.2",
+     "bis": 17.97,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "5 STARS",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ffb030",
+     "dicke": 0.04949747468305833
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "b2",
+     "farbe": "#ffb030",
+     "dicke": 0.04949747468305833
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       19.4
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wurm",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "preis",
+     "text": "$40"
+    },
+    {
+     "id": "k2",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      5.7,
+      -1
+     ],
+     "offen": 0,
+     "art": "wurm",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE WORM",
+     "von": "S08~worm-0.2",
+     "bis": 19.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "k2",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05511805511808268
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       16.2
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "preis",
+     "text": "$90"
+    },
+    {
+     "id": "k2",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      5.2,
+      -2
+     ],
+     "offen": 0,
+     "art": "pizza",
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE PIZZA",
+     "von": "S09~pizza-0.2",
+     "bis": 20.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "k2",
+     "farbe": "#ff4fb4",
+     "dicke": 0.05422176684690384
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       16.2
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gratis",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      6.6
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      2.4,
+      -1
+     ],
+     "offen": 0,
+     "art": "preis",
+     "text": "FREE"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S10~no-0.1",
+     "dauer": 1.2,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE GRANDPA",
+     "von": "S10~grandpa-0.2",
+     "bis": 22.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       17.4
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "chefin",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "chefin",
+     "tut": "steht",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE BOSS",
+     "von": "S11~boss-0.2",
+     "bis": "S11~read-0.3",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S11~boss-0.2",
+     "dauer": 0.88,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       18.4
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rechnung",
+   "von": "S11~read-0.2",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "rechnung"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEASE PAY",
+     "von": "S11~bill-0.2",
+     "bis": 24.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S11~read-0.1",
+     "dauer": 0.6,
+     "weit": 0.35,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       20.6
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lang",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.35,
+     "art": "rechnung"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT GOES ON...",
+     "von": "S12~longer-0.1",
+     "bis": 27.02,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S12~longer-0.1",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       20.6
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohnmacht",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "chefin",
+     "tut": "ohnmacht",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BONK!",
+     "von": "S13~fainted-0.05",
+     "bis": 27.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ti",
+     "von": "S13~fainted",
+     "dauer": 0.43,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~fainted-0.05",
+     "dauer": 0.48,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~fainted-0.05",
+     "dauer": 0.48
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       18.4
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "putzt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "art": "windeln"
+    },
+    {
+     "id": "ti",
+     "typ": "kuckvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "chefin",
+     "tut": "putzt",
+     "miene": "traurig",
+     "groesse": 0.72
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANT DIAPERS",
+     "von": "S14~giant-0.2",
+     "bis": 30.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05939696961967
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       19.0
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fliegen",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "kuckwald"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      7.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "kuckbaby",
+     "pos": [
+      -2.9,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "froh",
+     "groesse": 0.55
+    },
+    {
+     "id": "b2",
+     "typ": "kuckbaby",
+     "pos": [
+      2.9,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "tut": "fliegt",
+     "miene": "schock",
+     "groesse": 0.55,
+     "farbe": "#ff9a4a"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S15~teaches-0.1",
+     "dauer": 2.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FLAP LIKE THIS!",
+     "von": "S15~teaches-0.1",
+     "bis": 33.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.05191338940966965
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "b2",
+     "farbe": "#ff4fb4",
+     "dicke": 0.05191338940966965
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       19.4
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "normal",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 10
+    },
+    "tim": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S16~everything",
+     "dauer": 1.0,
+     "ausdruck": "erleichtert"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL GOOD!",
+     "von": "S16~everything-0.1",
+     "bis": 35.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blicktim",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 60
+    },
+    "tim": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "neutral",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S17~looked-0.1",
+     "dauer": 1.5,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMM...",
+     "von": "S17~looked-0.1",
+     "bis": 38.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drei",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "tim": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tim",
+     "was": "winken",
+     "von": "S18~timmy-0.05",
+     "dauer": 1.2,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "AGE: 3",
+     "von": "S18~three-0.35",
+     "bis": 39.62,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "PLAYER: TIMMY",
+     "balkenfarbe": "#4ad0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.0,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bart",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "tim": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "tim",
+     "was": "schulterzucken",
+     "von": "S19~beard-0.3",
+     "dauer": 1.0,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BEARD?!",
+     "von": "S19~beard-0.15",
+     "bis": 42.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.1,
+       6.4
+      ],
+      "blick": [
+       0,
+       1.75,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frage",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 30
+    },
+    "mum": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": -20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mum",
+     "was": "nicken",
+     "von": "S20~where",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOM???",
+     "von": "S20~mom-0.05",
+     "bis": 45.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "morgen",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "kucknest"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "tim": {
+     "pos": [
+      0,
+      0,
+      6.4
+     ],
+     "ausdruck": "neutral",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "art": "nest",
+     "zahl": 4,
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tim",
+     "was": "winken",
+     "von": "S21~there-0.2",
+     "dauer": 1.4,
+     "ausdruck": "neutral"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD MORNING",
+     "von": "S21~just-0.1",
+     "bis": 47.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06640783086353597
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.7,
+       15.4
+      ],
+      "blick": [
+       0,
+       2.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "tim": {
+     "pos": [
+      -0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "frech",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "kuckkram",
+     "pos": [
+      0.8,
+      0,
+      2.6
+     ],
+     "offen": 0,
+     "art": "schluessel",
+     "groesse": 0.3
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "tim",
+     "was": "winken",
+     "von": "S22~mommy-0.05",
+     "dauer": 1.6,
+     "ausdruck": "frech"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "CAR KEYS?!?!",
+     "von": "S22~need-0.1",
+     "bis": "S22.ende+0.6",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "LEVEL: ADULT",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S22~need-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S22.ende+0.7",
+   "ort": {
+    "name": "kuckstrasse"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "tim": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S22.ende+0.8",
+     "dauer": 1.8,
+     "ausdruck": "kinnlade"
+    },
+    {
+     "wer": "tim",
+     "was": "winken",
+     "von": "S22.ende+0.8",
+     "dauer": 2.2,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHECK YOUR BROTHER",
+     "von": "S22.ende+0.9",
+     "bis": "S22.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

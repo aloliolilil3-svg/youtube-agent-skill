@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 296 · Requisit: 640 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 171 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 269 · Übergang: 5
+Stand: Ort: 299 · Requisit: 643 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 270 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3994,6 +3994,86 @@ _keine_
 Im Bauch der Kröte: rosa Höhle mit dicken Falten, grünen Pfützen und ein paar Fliegen. Mitte frei.
 
 Art: **innen** · Standardlicht: `bauchlicht` · Aliase: `toad_belly` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…40
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kucknest`
+
+Im Riesennest: Boden und runde Wand aus dicken Zweigen, Federn, dahinter Himmel und Blätter. Mitte frei.
+
+Art: **außen** · Standardlicht: `kucktag` · Aliase: `inside_giant_nest` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kuckstrasse`
+
+Straße auf dem Kopftuch der Vogel-Mama: roter Stoff mit weißen Riesenpunkten und Falten, bunte Häuser, hinten Riesenblätter. leer = ohne Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `kucktag` · Aliase: `headscarf_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `kuckwald`
+
+Oben in der Baumkrone: dicker Ast als Boden, riesige bunte Blätter, Blüten, Äste im Hintergrund. Mitte frei.
+
+Art: **außen** · Standardlicht: `kucktag` · Aliase: `tree_top_nest_world` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
 
 **Parameter**
 
@@ -11428,6 +11508,41 @@ Geburtstagskuchen mit Zuckerguss und brennenden Kerzen. · Größe ≈ 0.5 m · 
 | `teig` | Farbe | `#f3d9a4` |  |
 | `kerzen` | ganze Zahl (≥ 0, ≤ 9) | `3` |  |
 | `stockwerke` | ganze Zahl (≥ 1, ≤ 3) | `2` |  |
+
+### `kuckbaby`
+
+Riesiges Kuckucks-Baby von vorn (10 breit, 11.5 hoch, Augen y 8), türkis und flauschig, Windel mit Sicherheitsnadel, gelber Latz, oranger Schnabel mit rotem Rachen. tut: steht \| schreit \| frisst \| telefoniert \| winkt \| fliegt \| faellt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_cuckoo_baby`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `schreit` \\| `frisst` \\| `telefoniert` \\| `winkt` \\| `fliegt` \\| `faellt` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `farbe` | Farbe | `#2ad0c8` | Federn |
+
+### `kuckkram`
+
+Kuckucks-Kram: nest (Nest mit zahl Eiern 1–5; das fünfte ist größer und wackelt) \| rechnung (lange Rechnung THE BILL, offen = rollt aus) \| eierregen (Eier fallen vom Himmel) \| windeln (Leine mit Riesen-Windeln) \| essen (Futter fliegt nach hinten in den Schnabel: Wurm, Pizza, Sofa) \| wurm \| pizza \| preis (Preisschild mit text) \| schluessel (Autoschlüssel) \| kaffee. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cuckoo_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `nest` \\| `rechnung` \\| `eierregen` \\| `windeln` \\| `essen` \\| `wurm` \\| `pizza` \\| `preis` \\| `schluessel` | `nest` | was |
+| `zahl` | ganze Zahl (≥ 0, ≤ 5) | `5` | Eier im Nest |
+| `text` | Text | `$40` | Text auf dem Preisschild |
+
+### `kuckvogel`
+
+mama (kleine orange Vogel-Mama, blaue Schürze, rotes Kopftuch mit Punkten und Stadt darauf; 8 breit, 9 hoch, Augen y 5.4) \| chefin (lila Kuckucks-Dame mit Pelzkragen, Perlen, Hut mit Feder, Sonnenbrille; 9 breit, 11 hoch, Augen y 7). tut: steht \| redet \| fuettert \| rechnet (Taschenrechner und Brille) \| jubelt \| muede \| schock \| weint \| putzt (Eimer) \| ohnmacht (offen 0→1 = fällt um). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `cuckoo_grownups`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `mama` \\| `chefin` | `mama` | wer |
+| `tut` | `steht` \\| `redet` \\| `fuettert` \\| `rechnet` \\| `jubelt` \\| `muede` \\| `schock` \\| `weint` \\| `putzt` \\| `ohnmacht` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `brille` | true/false | `false` | Mama trägt Brille |
+| `stadt` | true/false | `true` | Häuser auf dem Kopftuch |
 
 ### `kuehlschrank`
 
@@ -20458,6 +20573,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `anime_kupferspulen_leer` | koerper | Dieselben Kupferspulen ohne Glimmen – die Ladung ist leer (Tiefpunkt im Kampf); als zweite Besetzung derselben Figur benutzen. |
 | `anime_langschal` | koerper | Sehr langer Strickschal ohne Streifen mit Fransen – ein Ende hängt vorn, das lange Ende weht wie eine Fahne nach hinten (Farbe: extra_farbe). |
 | `athenahelm` | kopf | Hoher Helm mit Helmbusch, nach oben geschoben (Göttin Athena); Farbe: extra_farbe. |
+| `babyhaube` | kopf | Babymütze mit weißer Rüsche und Bommel (Farbe: extra_farbe). |
 | `badekappe` | kopf | Glatte Badekappe mit Streifen (Farbe: extra_farbe). |
 | `baerenfell` | koerper | Dickes Bärenfell über den Schultern mit Umhang nach hinten, Eisenplatte und Gürtel, dazu Eisenhandschuhe. Farbe: extra_farbe. |
 | `bart` | kopf | Rauschebart unter dem Mund (Haarfarbe) – Opa, Zwerg, Weihnachtsmann. |
@@ -20582,6 +20698,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `schleife_gelb` | kopf | Große gelbe Haarschleife seitlich oben (Rosa, Serie 113). |
 | `schmiedeschuerze` | koerper | Lederschürze mit Brandflecken und Werkzeuggürtel (Schmied). |
 | `schnauzbart` | gesicht | Buschiger Schnurrbart in Haarfarbe mit feiner dunkler Kontur – auch weiß/grau gut sichtbar (Opa, Uhrmacher). |
+| `schnuller` | kopf | Schnuller im Mund (rosa Ring, gelbe Platte). |
 | `schnurrbart` | gesicht | Schnurrbart (in Haarfarbe). |
 | `schuerze` | koerper | Schürze mit Latz, Bändern und Tasche (Farbe: extra_farbe – "weiss" für Köche). |
 | `schweinsgesicht` | kopf | Schweineschnauze und große Schlappohren (Pigsy); Farbe: extra_farbe = Hautfarbe. |
@@ -20809,6 +20926,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kragenmund` | Rosa Licht im Maul, Gesichter klar. | – |
 | `kragennacht` | Milde blaue Nacht, Gesichter klar. | – |
 | `kragentag` | Heller australischer Tag, Gesichter klar. | – |
+| `kucktag` | Heller Tag in der Baumkrone, Gesichter klar. | – |
 | `kuechenlicht` | Warme Küche am Morgen, klare Gesichter. | – |
 | `laterne_aus` | Laterne und Sonne sind aus: fast schwarz, nur ein kalter blauer Rand. | – |
 | `laterne_schwach` | Die Laterne ist fast aus: dunkles Violettblau, nur Umrisse und Gesichter bleiben lesbar. | – |
