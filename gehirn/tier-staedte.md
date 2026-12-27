@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 478 (Ball, Magnet-Kanone) und 471 (Saiga, 2 Teile) fertig und im Ordner. Nächstes Tier: 473 (Zwergtintenfisch, wird gebaut).
+**Stand 27.12.:** bis 480 (Ball, Ball-Rennen) und 473 (Zwergtintenfisch, 2 Teile) fertig und im Ordner. Nächstes Tier: 475 (Putzerfisch, wird gebaut).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -526,3 +526,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Der Hai hat nur Angst im Dunkeln und will mit Teddy hier schlafen. Dann geht der Mond aus: Er war nie ein Mond, sondern der Bauch eines viel größeren Tintenfischs mit eigener Stadt. Schluss: „Vor wem versteckst du dich?“ – „Vor dem, auf dem ihr schlaft.“ Der Sand macht ein Auge auf.
 - Versteckter Hinweis: im Sand von Teil 1 liegt schon ein geschlossenes Augenlid.
 - Eigener Look: pfirsichfarbener Tintenfisch mit türkisen Glitzerpunkten, lila Schlafmaske und Bauchfenster; der große nachtblau mit Sternen; Hai fliederfarben mit gelber Schlafmütze und Teddy. Nichts von Findet Nemo, SpongeBob, Baby-Hai.
+
+## Putzerfisch: Welcher Riese ist echt? (475)
+- Echt: Ein Putzerfisch bedient etwa 2.300 Fische am Tag ([Studie 1996](https://int-res.com/abstracts/meps/v130/p61-70)). Lieber als Parasiten frisst er den Schleim der Kunden, das ist Betrug: Kunden jagen ihn, und wenn jemand zuschaut, benimmt er sich ([Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC5566447)). Es gibt einen Fälscher mit gleichen Streifen und gleichem Tanz, der nur beißt ([Falscher Putzerfisch](https://en.wikipedia.org/wiki/False_cleanerfish), [Fishes of Australia](https://fishesofaustralia.net.au/Home/species/1052)). Putzerfische bestehen den Spiegeltest mit dem Farbpunkt ([Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC6366756)).
+- Teil 1: Eine Hai-Dame mit blonder Frisur will den Chef sprechen: Unser Riese hat sie gebissen. Opa passt aber seit neun Jahren auf. Im Salon sitzt ein zweiter Riese mit unseren Streifen und mit Reißzähnen.
+- Teil 2: Opa malt beiden einen Punkt auf die Stirn und holt einen Spiegel. Der Falsche sagt „Hallo, Hübscher“, der Echte wischt den Punkt weg. Dann schaut er weiter in den Spiegel: „Was ist das auf meinem Kopf?“ Der Schmutz sind WIR. Schluss: Jetzt wohnen wir auf dem Falschen, er beißt alle, aber er putzt nie.
+- Versteckter Hinweis: Der Falsche trägt ein Namensschild „100% REAL“, das hängt schon in Teil 1 an der Salonwand.
+- Eigener Look: hellblauer Putzerfisch mit schwarzem Streifen, durchsichtiger Duschhaube mit Stadt darunter, gelben Putzhandschuhen und mintfarbener Schürze; der Falsche mit lila Handschuhen, Fliege und Reißzähnen; Hai-Dame türkisgrau mit blondem Bob, Perlenkette und Handtasche. Nichts von Findet Nemo, Große Haie – Kleine Fische, SpongeBob.
