@@ -491,7 +491,9 @@ Wörtlich: „Ich will coolere designs, coolere bilder … diese storys sehen au
 ## ★★★★★★ ALIEN-UHR (Wunsch des Besitzers, 27.12.2026, etwa 23 Uhr UTC: „Baue auch so ausserirdische power sachen ein also einer kriegt ne uhr wo er sich in verschiedene aliens verwandeln kann die uhr ist blau mit nem dreieck und von dort aus lass dir ne coole story einfallen“)
 - Eine **blaue Uhr mit einem Dreieck**. Der Held verwandelt sich damit in **verschiedene Aliens**. Im neuen dunklen, scharfen Look, mit Schreien, Kämpfen und unerwarteter Wendung.
 - **Alles selbst erfunden:** eigene Aliens, eigene Namen, eigene Regeln der Uhr, eigener Held. Nichts, was an bekannte Serien erinnert (kein rundes grün-schwarzes Gerät, keine bekannten Alien-Formen, keine bekannten Namen; der Held heißt nicht Ben).
-- Auch in anderen Block-Storys dürfen außerirdische Kräfte vorkommen.
+- **So geht die Uhr (Besitzer, 27.12.):** Das Dreieck lässt sich **drehen**. Damit wählt er das Alien aus, je nach Gegner und wie mächtig der ist. Man sieht das Drehen jedes Mal groß im Bild.
+- **So endet sie (Besitzer, 27.12.):** Im letzten Gefecht wählt er das eine Alien, das **ihn selbst und die ganze Welt auslöscht**, damit er die anderen rettet. Dieses Alien früh andeuten (die Stelle auf der Uhr, auf die er nie drehen darf). Vorher zeigen, wohin die anderen gerettet werden, damit das Opfer Sinn ergibt. Traurig und groß, ohne Blut, danach noch eine unerwartete Wendung.
+- **Gilt NUR für diese eine Story (548).** Besitzer: „Nein das speicherst du nur zur alien uhr story mehr nicht“. Uhr, Dreieck, Aliens und dieses Ende nicht in andere Storys übernehmen.
 
 ## ★★★★★ „DER, DER NICHTS BEKAM“ – AUFBAU, DER BIS ZUM ENDE HÄLT (Wunsch des Besitzers, 27.12.2026, 20 Uhr UTC: „Ich will genau solche storys … analysiere warum es so spannend ist … und erstelle mir dann weitere videos so“)
 Gemessen: 102 s, 60 harte Schnitte (alle 1,7 s), etwa 300 Wörter (2,9 je Sekunde), Untertitel 1–3 Wörter. Nur der Aufbau wird genutzt, nie Welt, Figuren, Sätze oder die Auflösung des Beispiels.

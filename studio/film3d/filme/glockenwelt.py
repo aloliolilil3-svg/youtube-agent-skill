@@ -6,15 +6,15 @@ ORTE.clear()
 # ------------------------------------------------ Besetzung
 def junge(): return Held('junge', '#dda882', ('wild', '#4a2c18', '#6e4426'), dict(iris='#5aa04a', narben=[(16, 66, 28, 76, 'schmutz')]), dict(art='held', c='#5c421e', c2='#a89a80', hose='#2c3038', arm='aermel', ca='#a89a80', extra=['kragen', 'schoss']), saat=31)
 def mia(): return Held('mia', '#ecc6a8', ('bob', '#8a5426', None), dict(iris='#4a86c8', wimpern=1, gross=1.18), dict(art='rin', c='#66758a', c2='#c4c2bc', arm='aermel', ca='#c4c2bc', hose='#3a4048'), gr=.76, saat=33)
-def papa(name='papa', echt=True): return Held(name, '#d09a74', ('zurueck', '#33211a', None), dict(iris='#6a4a2a', brauen=1.3, stoppel=1, ringe=1 if echt else 0), dict(art='held', c='#22303e', c2='#8a8478', hose='#26242a', arm='binde' if echt else 'aermel', ca='#8a8478', extra=['schoss', ('schal', '#b8801e')]), gr=1.1, saat=35)
-def oma(): return Held('oma', '#e0b896', ('zurueck', '#d4d0ca', None), dict(iris='#7a8a9a', ringe=1), dict(art='rin', c='#43304a', c2='#a89a90', arm='aermel', ca='#43304a', hose='#2a2630', extra=[('schal', '#6a4a3a')]), gr=.92, saat=37)
+def papa(name='papa', echt=True): return Held(name, '#d09a74', ('zurueck', '#33211a', None), dict(iris='#6a4a2a', brauen=1.3, stoppel=1, ringe=1 if echt else 0), dict(art='held', c='#22303e', c2='#8a8478', hose='#26242a', arm='binde' if echt else 'aermel', ca='#8a8478', extra=['schoss', ('schal', '#b8801e', .30)]), gr=1.1, saat=35)
+def oma(): return Held('oma', '#e0b896', ('zurueck', '#d4d0ca', None), dict(iris='#7a8a9a', ringe=1), dict(art='rin', c='#43304a', c2='#a89a90', arm='aermel', ca='#43304a', hose='#2a2630', extra=[('schal', '#6a4a3a', .30)]), gr=.92, saat=37)
 # ------------------------------------------------ Bausteine
 def glocke(name, eltern, pos, gr=1.0):
     """schwere Bronzeglocke mit Joch; Drehpunkt oben -> .rotation_euler[0] schwingt"""
     G = punkt(name, eltern, pos); G.scale = (gr,) * 3; br = stoff('bronze2', '#8a5e24', '#1c2a22', rau=.34, metall=.9, skala=1.6, menge=.8, beule=.35, bskala=9); ei = eisenst('#34373f'); N = Netz(name + 'n'); N.add(dreh([(0, -.5), (.7, -.6), (1.1, -1.2), (1.3, -2.6), (1.55, -3.5), (2.05, -4.3), (2.15, -4.5), (1.95, -4.5), (1.35, -3.5), (1.0, -1.4), (0, -.9)], 44), br); [N.add(rohr([(r * math.cos(a), r * math.sin(a), z) for a in np.linspace(0, TAU, 40)], .05, 8), br) for r, z in ((1.24, -1.6), (1.40, -2.9), (1.80, -3.9))]; N.k(holz('#3a2616', 'x'), 3.6, .7, .7, 0, 0, 0, .08); [N.k(ei, .14, .8, .9, v * .8, 0, -.15, .03) for v in (-1, 1)]; N.fertig(G, winkel=60)
     K = punkt(name + 'kl', G, (0, 0, -.9)); N = Netz(name + 'k'); N.add(walze(.10, 3.2, 10), ei, (0, 0, -1.6)); N.add(kugel(.45, .45, .5, 16), ei, (0, 0, -3.3)); N.fertig(K); return G, K
 def mond(x=30, y=230, z=92, r=24):
-    N = Netz('mond'); N.add(kugel(r, 1.5, r, 48), leuchte('mond', '#e4f6d8', 1.7)); m = N.fertig(pos=(x, y, z)); m.visible_shadow = False; [N2 for N2 in ()]; return m
+    N = Netz('mond'); N.add(kugel(r, 1.5, r, 48), leuchte('mond', '#d8f0cc', .95)); m = N.fertig(pos=(x, y, z)); m.visible_shadow = False; [N2 for N2 in ()]; return m
 def nebel(P, st=.9):
     """flache weiche Nebelbänke"""
     m = staubst(); f = stoff_nebel()
@@ -47,7 +47,7 @@ def gasse(morgen=False):
     # Glockenturm
     tx, ty = -11.5, 44; turm(N, tx, ty, 3.9, 33, M, None, li, saat=9, zinnen=False); [N.k(M, 1.1, 1.1, 8, tx + 3.0 * math.cos(a), ty + 3.0 * math.sin(a), 37, .08, (0, 0, a)) for a in np.linspace(PI / 4, PI / 4 + TAU, 5)[:-1]]; N.add(dreh([(5.4, 40.6), (4.8, 41.4), (2.4, 46), (.5, 52), (.05, 56), (0, 56)], 24), da, (tx, ty, 0)); N.fertig(winkel=45); D['g1'], D['kl1'] = glocke('g1', None, (tx, ty, 40.4), .9); D['turmlicht'] = birne((tx, ty - 1.0, 35.5), 2600 if not morgen else 200, '#ffa840', .5); N = Netz('wandst'); wandloch(N, M, 2, 17, 54, 17); D['wandst'] = N.fertig()
     N = Netz('fk'); D['fackeln'] = [fackel(x, y, 5.4, N, 520 if not morgen else 40, True) for x, y in ((-6.7, -5.5), (6.7, 5.5), (-6.7, 16.5), (6.7, 27))]; N.fertig(gewicht=False); D['faesser'] = punkt('faesser'); [setattr(fass(x, y), 'parent', D['faesser']) for x, y in ((5.0, -2.6), (6.0, -.6), (-6.0, 7.4))]
-    D.update(junge=junge(), mia=mia(), papa=papa(), oma=oma()); D['moos'] = moosbestie(gr=2.0); D['laechler'] = laechler(gr=1.7); D['br'] = Brocken(70, 2); D['br_'] = D['br'].w; gl = stoff('glasst', '#05060a', rau=.05, lack=1.0); D['sch'] = Brocken(150, 8, gl); D['sch_'] = D['sch'].w; D['lampe'], D['lampenl'] = handlampe(); V = leute(D)
+    D.update(junge=junge(), mia=mia(), papa=papa(), oma=oma()); D['moos'] = moosbestie(gr=2.0); D['laechler'] = laechler(gr=1.7); D['papaf'] = papa('papaf', False); D['br'] = Brocken(70, 2); D['br_'] = D['br'].w; gl = stoff('glasst', '#05060a', rau=.05, lack=1.0); D['sch'] = Brocken(150, 8, gl); D['sch_'] = D['sch'].w; D['lampe'], D['lampenl'] = handlampe(); V = leute(D)
     D['menge'] = punkt('menge')
     for i, F in enumerate(V): F.pose(0, 0, aL=(.1, .12), aR=(.1, .12)); schar(F, [((((k * 4 + i) % 5) - 2) * 2.5 + (k % 2) * 1.0 - .4, 7.0 + (k * 4 + i) // 5 * 2.7, 0) for k in range(5)], D['menge'], i + 3); weg(F)
     # Buch und Decke, Wurfsteine
@@ -58,7 +58,7 @@ def gasse(morgen=False):
             a = lerp(-1.95, 1.95, i / 11); z = 8.3 - .82 * j; r = 3.15 + .13 * j + .08 * math.sin(i * 2.1 + j); N.k(fl[(i * 5 + j * 3 + i * j) % 6], .98 + .05 * j, .16, .84, r * math.sin(a) * 1.05, r * .62 * math.cos(a) + .45, z, .05, (-.16, 0, -a))
     N.fertig(P, winkel=60)
     def reset2(): D['g1'].rotation_euler = (0, 0, 0); D['wandst'].hide_render = False
-    D['reset2'] = reset2; D['basis'] = [D['wandst'], D['faesser']]; D['dinge'] = [D[k] for k in ('junge', 'mia', 'papa', 'oma', 'moos', 'laechler', 'menge', 'br_', 'sch_', 'lampe', 'buch', 'steineg', 'decke', 'faesser', 'wandst')] + V; return lichter(D)
+    D['reset2'] = reset2; D['basis'] = [D['wandst'], D['faesser']]; D['dinge'] = [D[k] for k in ('junge', 'mia', 'papa', 'papaf', 'oma', 'moos', 'laechler', 'menge', 'br_', 'sch_', 'lampe', 'buch', 'steineg', 'decke', 'faesser', 'wandst')] + V; return lichter(D)
 # ------------------------------------------------ altes Buch: rechte Seite herausgerissen
 def buch():
     from PIL import Image, ImageDraw, ImageFilter; os.makedirs('/tmp/film3d_kleider', exist_ok=True); R = _r.Random(3); pf = []
@@ -106,6 +106,13 @@ def schlaege(D, t, Z_, st=.5):
     a = sum(st * math.exp(-1.6 * (t - z)) * math.cos((t - z) * 6) * (-1) ** i for i, z in enumerate(Z_) if t >= z); D['g1'].rotation_euler = (a, 0, 0); D['kl1'].rotation_euler = (-1.1 * a, 0, 0); return a
 def stoss(t, Z_, ab=7.0): return sum(math.exp(-ab * (t - z)) for z in Z_ if t >= z)
 def laufz(F, z): F.w.location.z += z
+def setz_z(F, z): F.w.location.z = z
 KAUERN = {**NULL, 'huefte': (.95, 0, 0), 'bauch': (.25, 0, 0), 'brust': (.30, 0, 0), 'hals': (-.2, 0, 0), 'kopf': (-.55, 0, 0), 'oberarmL': (-1.5, -.1, 0), 'oberarmR': (-1.5, .1, 0), 'unterarmL': (-1.3, 0, 0), 'unterarmR': (-1.3, 0, 0), 'beinL': (-2.1, -.15, 0), 'beinR': (-2.1, .15, 0), 'wadeL': (2.0, 0, 0), 'wadeR': (2.0, 0, 0)}
 STEMM = {**NULL, 'huefte': (.28, 0, 0), 'bauch': (.15, 0, 0), 'brust': (.12, 0, 0), 'kopf': (-.1, 0, 0), 'oberarmL': (-1.55, .12, 0), 'oberarmR': (-1.55, -.12, 0), 'unterarmL': (-.35, 0, 0), 'unterarmR': (-.35, 0, 0), 'fingerL': (.9, 0, 0), 'fingerR': (.9, 0, 0), 'beinL': (-.55, 0, 0), 'beinR': (.25, 0, 0), 'wadeL': (.45, 0, 0), 'wadeR': (.2, 0, 0)}
+JAGD = misch(SCHREI, {'oberarmL': (-1.1, -.7, 0), 'oberarmR': (-1.3, .6, 0), 'unterarmL': (-.6, 0, 0), 'unterarmR': (-.5, 0, 0), 'fingerL': (.5, 0, 0), 'fingerR': (.5, 0, 0), 'kiefer': (.9, 0, 0), 'huefte': (.35, 0, 0), 'bauch': (.2, 0, 0)}, .85)
+def oben(D, t, T, Z_, au='ernst', st=.5):
+    """Papa am Seil: jeder Schlag zieht ihn nach unten"""
+    s = stoss(t, Z_, 4.5); schlaege(D, t, Z_, st); steh(D['papa'], .1, .9, -.15, T, 0, au, (0, .3), blinz=False, kopf=(-.10 + .2 * s, 0, 0), aL=(2.75 - .8 * s, -.18), aR=(2.45 - .8 * s, -.18), rumpf=(.05 + .25 * s, 0, 0)); a = hand_ort(D['papa'], 1); b = hand_ort(D['papa'], -1); k = D['kl1'].matrix_world @ Vector((0, 0, -3.6)); m = (a + b) / 2 + np.array([0, -.35, 0]); seil(D['seil'], m + np.array([0, 0, -3.0 + .8 * s]), k)
+def halte(D, T, A=None, st=1.0, dr=0.0): b = .02 * math.sin(T * 35) * st; D['moos'].pose(b, 9.0, 0, PI - dr, 0, misch(STEMM, A or {}, 1)); D['tuer'].location.y = 12.6 + abs(b) * 3
+def lampew(D, t, Z_): a = sum(.32 * math.exp(-1.5 * (t - z)) * math.sin((t - z) * 7) for z in Z_ if t >= z); D['haengl'].rotation_euler = (a * .5, a, 0)
 ORTE.update(s=gasse, t=stube, k=keller2, x=treppe, m=lambda: gasse(True))
