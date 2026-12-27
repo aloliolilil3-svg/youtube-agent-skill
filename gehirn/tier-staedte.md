@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 472 (Ball, Chaos) und 465 (Weberameise, 2 Teile) fertig und im Ordner. Nächstes Tier: 467 (Vampirtintenfisch, wird gerechnet).
+**Stand 27.12.:** bis 474 (Ball, Drehtisch) und 467 (Vampirtintenfisch, 2 Teile) fertig und im Ordner. Nächstes Tier: 469 (Truthahngeier, wird gebaut).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -505,3 +505,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Pizzakarton fährt, „eww, pineapple“, Krieg um Ananas. Schluss: Grandpa hat die Pizza vor neun Jahren bestellt und will sein Geld zurück.
 - Versteckter Hinweis: Grandpa trägt von Anfang an ein oranges Hemd mit Punkten (wie eine Salami-Pizza) und telefoniert.
 - Eigener Look: weinrot-lila Samtmantel, innen gold mit Stacheln, riesige hellblaue Augen, kleine Ohrflossen, Vampirzahn-Lücke, gelbe Fliege. Nichts von Dracula-Filmfiguren, Ursula, Squidward, Octonauts.
+
+## Truthahngeier (Turkey Vulture): Bitte flüstern (469)
+- Echt: Truthahngeier haben kein Stimmorgan und können nur zischen und grunzen ([Missouri Dept. of Conservation](https://mdc.mo.gov/blogs/discover-nature-notes/scavenger-life-turkey-vultures)). Bei Gefahr erbrechen sie, bis zu zehn Fuß weit ([Live Science](https://www.livescience.com/animals/birds/turkey-vulture-the-bird-that-vomits-acid-up-to-10-feet-and-poops-antiseptic-onto-its-legs)). Zum Kühlen machen sie sich auf die eigenen Beine ([Urohidrosis](https://en.wikipedia.org/wiki/Urohidrosis)). Sie riechen Aas über eine Meile weit und räumen auf, statt zu jagen ([Wikipedia](https://en.wikipedia.org/wiki/Turkey_vulture)).
+- Teil 1: Die Stadt auf dem Geier muss flüstern. Grandma ging vor neun Jahren in den Schnabel. Schluss: Das Mittagessen trägt einen Schlafanzug und schnarcht.
+- Teil 2: Grandpa kitzelt den Riesen mit einer Feder, Hatschi, sie erschrickt. Schluss: Grandma kommt heraus („you still wear that shirt?“), Grandpa ruft „surprise!“ – und alles von vorn.
+- Versteckter Hinweis: der leere Platz mit Teller für Grandma und Grandpas altes Hemd.
+- Eigener Look: pflaumenlila Federn, himbeerroter Kopf, weiße Schnabelspitze, Perlenkette, lange Wimpern, weiße „Socken“. Nichts von den Geiern aus dem Dschungelbuch oder Beaky Buzzard.
