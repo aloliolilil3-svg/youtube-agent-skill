@@ -1,0 +1,2189 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Grass Has FACES! 🌱 Part 1",
+ "geschichte": "en/455-grass-faces-1",
+ "zufall": 4551,
+ "figuren": {
+  "mia": {
+   "name": "Finja",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "hochzopf",
+   "haarfarbe": "#8affdc",
+   "oberteil": "#ff3a8a",
+   "hose": "#3a6af0",
+   "schuhe": "#ffffff",
+   "motiv": "regenbogen",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ffe04a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff7a3a",
+   "hose": "#3a6af0",
+   "extras": [
+    "dickbart",
+    "riesenhut"
+   ],
+   "extra_farbe": "#ffe04a",
+   "schuhe": "#ffffff"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#5a3af0",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "fliege"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "nac": {
+   "name": "Neighbor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "glatze",
+   "haarfarbe": "#7a3a2a",
+   "oberteil": "#ffd83a",
+   "hose": "#ff5a8a",
+   "extras": [
+    "dickbart",
+    "schwimmring"
+   ],
+   "extra_farbe": "#ff5a8a",
+   "schuhe": "#ff8ac8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.0,
+      0,
+      7.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "schock",
+     "miene": "schock",
+     "haus": false,
+     "vorne": false
+    },
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      1.6,
+      0,
+      5.6
+     ],
+     "offen": 0,
+     "art": "maeher",
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT THE LAWN!!!",
+     "von": 0,
+     "bis": "S01~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.3999999999999995,
+       22.5
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~and-0.05",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      3.0,
+      0,
+      6.6
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      -0.8,
+      0,
+      -5.0
+     ],
+     "offen": 0,
+     "tut": "neigt",
+     "miene": "schock",
+     "haus": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT LOOKED BACK!",
+     "von": "S01~looked-0.1",
+     "bis": 3.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S01~and",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~and-0.05",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       25
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wiegt",
+     "miene": "wach",
+     "haus": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL OF THEM!",
+     "von": "S02~grass-0.1",
+     "bis": 5.66,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       31
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wiegt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GARDEN EELS",
+     "von": "S03~garden-0.1",
+     "bis": 8.54,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "ONE HOUSE EACH",
+     "balkenfarbe": "#4ad0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       33
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "guckt",
+     "miene": "stolz",
+     "farbe": "gelb",
+     "deko": "brille"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NICE HAT!",
+     "von": "S04~house-0.1",
+     "bis": 10.53,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.8,
+       23
+      ],
+      "blick": [
+       0,
+       10.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wiegt",
+     "miene": "wach",
+     "farbe": "rosa",
+     "deko": "schleife"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S05~real-0.05",
+     "bis": 13.2,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       31.0
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wiegen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "wiegt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LEFT... RIGHT...",
+     "von": "S06~sway-0.1",
+     "bis": "S06~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       31
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gras",
+   "von": "S06~and-0.05",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "gras",
+     "miene": "zu",
+     "haus": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUST GRASS, RIGHT?",
+     "von": "S06~far-0.1",
+     "bis": 17.03,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       33
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "futter",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "tut": "guckt",
+     "miene": "froh",
+     "farbe": "lila"
+    },
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      0,
+      0,
+      1
+     ],
+     "offen": 0,
+     "art": "pizza"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 2",
+     "von": "S07~food-0.05",
+     "bis": 18.74,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       31
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.7,
+      0,
+      7.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.7,
+      0,
+      7.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "froh",
+     "farbe": "mint",
+     "deko": "bart"
+    },
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      0,
+      1,
+      0
+     ],
+     "offen": 0,
+     "art": "pizza"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S08~pizza-0.1",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FREE PIZZA!",
+     "von": "S08~pizza-0.1",
+     "bis": 21.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       26
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "duckt",
+     "miene": "schock",
+     "farbe": "gelb",
+     "deko": "brille"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SCARED?",
+     "von": "S09~scared-0.1",
+     "bis": "S09~drop-0.15",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE!",
+     "von": "S09~drop",
+     "bis": 24.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S09~drop-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       30
+      ],
+      "blick": [
+       0,
+       7.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadtweg",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "duckt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THERE GOES MY HOUSE!",
+     "von": "S10~town-0.1",
+     "bis": 26.11,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "ELEVATOR: DOWN",
+     "balkenfarbe": "#ff4fb4"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fe",
+     "von": "S10~our-0.1",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~town-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       32
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krabbe",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "krabbe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONDAY",
+     "von": "S11~monday-0.05",
+     "bis": 28.54,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S11~sneezed-0.15",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S11~monday-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S11~monday-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       24.0
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runter1",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "duckt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DOWN!",
+     "von": "S12~down-0.05",
+     "bis": 29.49,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fe",
+     "von": "S12~down-0.08",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S12~down-0.05",
+     "dauer": 0.89,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       31
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pfeife",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.7,
+      0,
+      5.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      1.0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "pfeife",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S13~found-0.1",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TUESDAY",
+     "von": "S13~tuesday-0.05",
+     "bis": 31.95,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06453681120105022
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runter2",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      7.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "duckt",
+     "miene": "schock",
+     "vorne": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S14~down-0.05",
+     "dauer": 0.9,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DOWN AGAIN!",
+     "von": "S14~down-0.05",
+     "bis": 32.89,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fe",
+     "von": "S14~down-0.08",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~down-0.05",
+     "dauer": 0.87,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14~down-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.3999999999999995,
+       26
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "suppe",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.9,
+      0,
+      4.4
+     ],
+     "ausdruck": "enttaeuscht",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      0,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "art": "decke"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "facepalm",
+     "von": "S15~still-0.1",
+     "dauer": 1.5,
+     "ausdruck": "enttaeuscht"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY SOUP!!!",
+     "von": "S15~soup-0.1",
+     "bis": 34.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       25.0
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paar",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "rohrpaar",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 3",
+     "von": "S16~real-0.05",
+     "bis": "S16~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.0,
+       30
+      ],
+      "blick": [
+       0,
+       8.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paar2",
+   "von": "S16~and-0.05",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "pa",
+     "typ": "rohrpaar",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "richtung": 20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT EVEN FOR LOVE!",
+     "von": "S16~nobody-0.1",
+     "bis": 38.52,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16~and-0.05",
+     "dauer": 0.3,
+     "requisit": "pa",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.8,
+       24
+      ],
+      "blick": [
+       0,
+       9.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bad",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "nac": {
+     "pos": [
+      0.2,
+      3.7,
+      -0.7
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    },
+    "mia": {
+     "pos": [
+      -2.9,
+      0,
+      4.6
+     ],
+     "ausdruck": "genervt",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      0,
+      0,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "bad"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "nac",
+     "was": "winken",
+     "von": "S17~neighbor-0.1",
+     "dauer": 1.5,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI, NEIGHBOR!",
+     "von": "S17~neighbor-0.1",
+     "bis": 41.16,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       19.0
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alleweg",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "duckt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL AT ONCE?!",
+     "von": "S18~all-0.1",
+     "bis": 44.14,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fe",
+     "von": "S18~dropped-0.15",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~all-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       32
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichts",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": false
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.6,
+      0,
+      7.2
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      1.6,
+      0,
+      7.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "rohrkram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "loecher"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S19~no+0.02",
+     "dauer": 1.6,
+     "ausdruck": "skeptisch"
+    },
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S19~nothing-0.3",
+     "dauer": 1.0,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "(nothing)",
+     "von": "S19~nothing-0.1",
+     "bis": 46.43,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3999999999999995,
+       23
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "runter",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "rohrloch"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      6.6
+     ],
+     "ausdruck": "angst",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "tut": "kommt",
+     "miene": "wach",
+     "farbe": "lila",
+     "deko": "schleife",
+     "haus": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "umschauen",
+     "von": "S20~climbed-0.1",
+     "dauer": 1.5,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HELLO?",
+     "von": "S20~climbed-0.1",
+     "bis": 48.15,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S20~down-0.1",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       23.0
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fluester",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "rohrloch"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.4,
+      0,
+      6.4
+     ],
+     "ausdruck": "angst",
+     "richtung": 30
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "schock",
+     "farbe": "lila",
+     "deko": "schleife",
+     "haus": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PSSST...",
+     "von": "S21~whispered-0.15",
+     "bis": 49.89,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       23.0
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jemand",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "rohrloch"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.4,
+      0,
+      6.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "tut": "guckt",
+     "miene": "schock",
+     "farbe": "lila",
+     "deko": "schleife",
+     "haus": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "erschrecken",
+     "von": "S22~watching-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WATCHING US?!",
+     "von": "S22~watching-0.1",
+     "bis": 51.59,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S22~watching-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S22~watching-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       22.0
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "du",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "rohrloch"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "rohraal",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0,
+     "tut": "neigt",
+     "miene": "schock",
+     "farbe": "lila",
+     "deko": "schleife",
+     "haus": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "YOU!!!",
+     "von": "S23~you-0.05",
+     "bis": "S23.ende+0.4",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "WATCHING: 1 HUMAN",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S23~pointed-0.2",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23~you-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.0,
+       26
+      ],
+      "blick": [
+       0,
+       8.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S23.ende+0.5",
+   "ort": {
+    "name": "rohrwelt",
+    "fern": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      0,
+      7.2
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 5
+    },
+    "opa": {
+     "pos": [
+      1.8,
+      0,
+      7.2
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "fe",
+     "typ": "rohrfeld",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "kommt",
+     "miene": "schock",
+     "vorne": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "faust_heben",
+     "von": "S23.ende+0.8",
+     "dauer": 2.0,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S23.ende+0.8",
+     "dauer": 2.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S23.ende+0.9",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "fe",
+     "von": "S23.ende+0.55",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       26
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
