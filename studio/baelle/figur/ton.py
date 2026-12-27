@@ -95,6 +95,10 @@ def tapp(a, p, n): return [(glas(note(9), 0.4), 0.5, 0.4), (tief(400, 260, 0.08,
 def zu(a, p, n): return [(tief(500, 180, 0.12, 24), 0.9, 0.2), (glas(note(10), 0.8), 0.5, 0.5)]
 def gummi(a, p, n): y, t = gleit(210, 420, 0.13, 0.7); return [(y * np.sin(np.pi * t / 0.13), 0.8, 0.1), (tief(150, 80, 0.16, 18), 0.8, 0.05)]
 def blase(a, p, n): h = note(5 + n * 7 % 11); y, t = gleit(h * 0.7, h * 1.25, 0.07, 0.6); return [(y * np.sin(np.pi * t / 0.07), 0.5, 0.35)]
+def platsch(a, p, n):  # Kugel fällt ins Wasser: n = 0 (winzig, hell) … 10 (riesig, tief, langes Rauschen)
+    k = n / 10; s = 0.14 + 1.9 * k ** 1.4; t = u(s); r = filt(rausch(s), 1100 - 950 * k, 7500 - 3500 * k) * np.exp(-t * (26 - 23.2 * k ** 0.6)) * np.clip(t / (0.003 + 0.05 * k), 0, 1)
+    y, q = gleit(700 - 560 * k, 1500 - 1330 * k, 0.05 + 0.13 * k, 0.8); aus = [(r, 0.55 + 0.75 * k, 0.12), (y * np.sin(np.pi * q / q[-1]), 0.3 + 0.4 * k, 0.15)]
+    return aus + ([(tief(130, 34, 0.9, 5), 1.3 * k, 0.1)] if n > 4 else [])
 def leiter(a, p, n): return [(glocke(note(int(3 + n * 0.62)), 1.1), 0.34, 0.45), (tief(420, 200, 0.05, 60), 0.6, 0.05)]
 k = 0
 for t, typ, a, p, n in d["ton"]:
