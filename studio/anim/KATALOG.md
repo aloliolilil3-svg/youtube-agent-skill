@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 318 · Requisit: 661 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 277 · Übergang: 5
+Stand: Ort: 320 · Requisit: 665 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 278 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6849,6 +6849,60 @@ Art: **außen** · Standardlicht: `geckotag` · Aliase: `giant_living_room` · K
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `rohrloch`
+
+Unten in der Sandröhre: runde Wand aus Sandschichten mit eingeklemmten Häusern, oben das helle Loch. Mitte frei.
+
+Art: **innen** · Standardlicht: `rohrtag` · Aliase: `eel_burrow` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `rohrwelt`
+
+Heller Sandboden unter Wasser mit bunten Korallen am Rand, Blasen, Fischen und Lichtstrahlen. Mitte frei bis y 24. fern = true zeigt hinten eine Wiese aus vielen kleinen Aalen mit Häusern.
+
+Art: **außen** · Standardlicht: `rohrtag` · Aliase: `eel_meadow` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `fern` | true/false | `true` | ferne Aale |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -14242,6 +14296,31 @@ Klötzchen-Roboter mit leuchtenden Augen (≈ 1.2 m; kleiner über „groesse“
 |---|---|---|---|
 | `farbe` | Farbe | `#9aa7b4` |  |
 
+### `rohraal`
+
+Ein riesiger Röhrenaal im Sand, schaut zur Kamera (Kopf auf y 10, 4 breit, mit Haus 14.5 hoch). farbe mint \| gelb \| rosa \| lila, deko schleife \| brille \| bart \| keine, haus true/false. tut: wiegt \| guckt \| redet \| lacht \| schock (zittert) \| duckt (offen 0 bis 1 = weg) \| kommt (offen 0 bis 1 = da) \| neigt (Kopf kommt nah zur Kamera, offen) \| hinten (Augen schauen am Zuschauer vorbei). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `garden_eel_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | `mint` \\| `gelb` \\| `rosa` \\| `lila` | `mint` | Farbe |
+| `deko` | `keine` \\| `schleife` \\| `brille` \\| `bart` | `keine` | Schmuck |
+| `haus` | true/false | `true` | Haus auf dem Kopf |
+| `tut` | `wiegt` \\| `guckt` \\| `redet` \\| `lacht` \\| `schock` \\| `duckt` \\| `kommt` \\| `neigt` \\| `hinten` | `wiegt` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `rohrfeld`
+
+Die ganze Stadt: 21 Aale mit Häusern in vier Reihen (24 breit, 16 tief, vorne kleiner), alle wiegen sich im gleichen Takt. tut: wiegt \| gras (schmal, ohne Haus, wie eine Wiese, Augen zu) \| duckt (offen: alle fallen der Reihe nach) \| kommt (offen: alle kommen hoch) \| hinten (alle schauen am Zuschauer vorbei) \| schock \| jubelt. haus true/false. vorne = false lässt die erste Reihe weg. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `garden_eel_field`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `wiegt` \\| `gras` \\| `duckt` \\| `kommt` \\| `hinten` \\| `schock` \\| `jubelt` | `wiegt` | was sie tun |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `haus` | true/false | `true` | Häuser |
+| `vorne` | true/false | `true` | erste Reihe |
+
 ### `rohrfisch`
 
 Klempner-Fisch: langer dünner mintgrüner Fisch, steht aufrecht (3.4 hoch), Stirnlampe, Werkzeuggürtel, Pömpel, rosa Hausschuhe. zwei = der neue Klempner in Rosa. tut: steht \| redet \| winkt \| sucht \| zittert. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `plumber_fish`
@@ -14252,6 +14331,26 @@ Klempner-Fisch: langer dünner mintgrüner Fisch, steht aufrecht (3.4 hoch), Sti
 | `tut` | `steht` \\| `redet` \\| `winkt` \\| `sucht` \\| `zittert` | `steht` | was er tut |
 | `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Gesicht |
 | `zwei` | true/false | `false` | der neue Klempner (rosa) |
+
+### `rohrkram`
+
+Kram zur Aal-Wiese: maeher (Rasenmäher, tuckert) \| krabbe (offen 0 bis 1 = niest) \| pfeife (Riesen-Trillerpfeife mit Ringen) \| pizza (Pizzas schwimmen mit der Strömung vorbei) \| decke (Zimmer, Suppe klebt an der Decke) \| bad (Badezimmer mit Wanne, Sitzhöhe y 1.6) \| loecher (leere Löcher mit Blasen) \| handy (Riesen-Handy im Sand, der Zuschauer ist drauf; zeigt nett \| grinst \| winkt \| opa \| fremd; offen schiebt die Gestalt hinter ihm hoch) \| becken (Aquarium mit Schild, offen = Aale verstecken sich) \| tablets (drei Bildschirme mit winkenden Gesichtern) \| feiertag (Kalenderblatt, text und klein) \| brot (Riesen-Sandwich) \| paar (nichts). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `eel_meadow_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `maeher` \\| `krabbe` \\| `pfeife` \\| `pizza` \\| `decke` \\| `bad` \\| `loecher` \\| `handy` \\| `becken` \\| `tablets` \\| `feiertag` \\| `brot` \\| `paar` | `maeher` | was |
+| `zeigt` | `nett` \\| `grinst` \\| `winkt` \\| `opa` \\| `fremd` | `nett` | was auf dem Handy passiert |
+| `text` | Text | `CLOSED` | großer Text |
+| `klein` | Text | `LIVE` | kleiner Text |
+
+### `rohrpaar`
+
+Zwei verliebte Röhrenaale umschlingen sich, Schwänze bleiben im Sand, Herzen steigen auf (9 breit, 14 hoch), Häuser auf den Köpfen stoßen zusammen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `garden_eel_couple`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 
 ### `roter_brief`
 
@@ -21739,6 +21838,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `riesendaemmerung` | Lila Dämmerung mit hellem Vordergrund: der Himmel wie „daemmerung“, aber Riesen, Bäume und Kinder bleiben klar zu sehen. | `giant_dusk` |
 | `riesenfeuer` | Halle der Riesen: warmes Feuerlicht, dunkelblaue Höhe. | – |
 | `riesennacht` | Helle Mondnacht für dunkle Riesen: tiefblauer Sternenhimmel, kräftiges Mondlicht von der Seite – Fels, Moos und Gesichter bleiben auch auf dem Handy gut zu sehen. | `giant_night` |
+| `rohrtag` | Helles Meereslicht, Gesichter klar. | – |
 | `rotalarm` | Mitternacht-Alarm: fast schwarzer Himmel, blutroter Horizont, rotes Streiflicht (alle Zahlen werden rot). | – |
 | `sagentag` | Märchenhafter Sagen-Tag: tiefblauer Himmel, warmer Horizont, klare Sonne, satte Farben. | – |
 | `salatabend` | Dunkles Wasser, Gesichter klar. | – |
