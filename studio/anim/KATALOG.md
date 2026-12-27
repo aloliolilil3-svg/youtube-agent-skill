@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 314 · Requisit: 656 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 275 · Übergang: 5
+Stand: Ort: 316 · Requisit: 658 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 276 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -7566,6 +7566,63 @@ Art: **außen** · Standardlicht: `geckotag` · Aliase: `tail_street` · Kamera 
 
 _keine_
 
+### `seekuhplatz`
+
+Dorfplatz auf dem Rücken der Seekuh: hellblaue runde Haut als Boden mit Algen-Rasen und Palmen, hinten Häuser. wo = meer \| himmel \| tief \| all (Hintergrund). leer = ohne vordere Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `seekuhtag` · Aliase: `manatee_back_town` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `meer` \\| `himmel` \\| `tief` \\| `all` | `meer` | Hintergrund |
+| `leer` | true/false | `false` | ohne vordere Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `seekuhwelt`
+
+Offene Bühne für die Seekuh: wo = meer (türkises Wasser mit Wellen auf y 1.4, Palmeninseln) \| himmel (Wolken) \| tief (Unterwasser, Korallen, Fische, Blasen) \| all (Sterne, Erde, Planet). Mitte frei bis y 24.
+
+Art: **außen** · Standardlicht: `seekuhtag` · Aliase: `manatee_world` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `meer` \\| `himmel` \\| `tief` \\| `all` | `meer` | Hintergrund |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `seepferdstrasse`
 
 Straße am Rücken des Seepferdchens unter Wasser: geriffelter Boden in Tierfarbe mit hellen geraden Rillen, heller Weg in der Mitte (frei), Häuser links/rechts, dahinter Wasser, Fische und Seegras-Spitzen. farbe orange\|rosa\|gelb\|gruen\|violett\|blau; leer = keine Häuser (allein auf dem eigenen Tier).
@@ -14679,6 +14736,33 @@ Kleinkram für die Seepferdchen-Stadt: vorhang (Fenster mit Vorhängen, nr = Far
 | `nr` | Zahl (≥ 0, ≤ 5) | `0` | Farbe |
 | `schrift` | Text | `1000` | Aufschrift |
 
+### `seekuh`
+
+Riesige Seekuh von vorn (11 breit, 9 hoch, 14 lang, Augen y 5.7), wer sie (himmelblau, Stadt auf dem Rücken, Blumenkette, Sonnenbrille) \| baby (rosa, ohne Stadt). tut: schwimmt \| pupst (grüne Wolken hinten) \| redet \| haelt (zittert) \| frisst (Kohl) \| lacht \| jubelt \| guckt \| schlaeft \| schock \| verliebt (Herzen). voll = Bauchgröße, ziel = bei offen 1. schild = Zieh-Ring an der Flosse. richtung 60 = Seitenansicht. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `manatee_island`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `sie` \\| `baby` | `sie` | wer |
+| `tut` | `schwimmt` \\| `pupst` \\| `redet` \\| `haelt` \\| `frisst` \\| `lacht` \\| `jubelt` \\| `guckt` \\| `schlaeft` \\| `schock` \\| `verliebt` | `schwimmt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `voll` | Zahl (≥ 0.8, ≤ 1.7) | `1` | Bauch am Anfang |
+| `ziel` | Zahl (≥ 0.8, ≤ 1.7) | `1.4` | Bauch bei offen 1 |
+| `stadt` | true/false | `true` | Stadt auf dem Rücken |
+| `futter` | `kohl` \\| `blumen` | `kohl` | was sie frisst |
+| `schild` | true/false | `false` | Zieh-Ring an der Flosse |
+
+### `seekuhkram`
+
+Kram zur Seekuh-Insel: auge (riesiges Auge in der Haut, offen = geht auf) \| fahrstuhl (Anzeige BIRDS/SEA/FISH mit Insel, offen 0 = unten, 1 = oben) \| kohl (Riesenkohl am Kran) \| vogelklasse \| haiklasse (Schulbänke) \| kasse (Ticketbude) \| zaehne (Zähne rücken auf einem Band nach) \| wanne (Zahn als Badewanne mit Schaum) \| topf (Riesentopf Bohnensuppe, offen = leer) \| flugzeug \| mond (mit Kratern und Fahne) \| rakete (Astronaut staunt) \| schiff (Segelboot) \| blumen \| roentgen (Bildschirm mit Bauch, 0 % GAS) \| flosse (Bäcker-Hand zieht am Ring, offen) \| floss (Holzfloß 8 breit, Oberkante y 0, für Leute im Wasser) \| brocken (Mondbrocken, Oberkante y 0, für Leute im All). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `manatee_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `auge` \\| `fahrstuhl` \\| `kohl` \\| `vogelklasse` \\| `haiklasse` \\| `kasse` \\| `zaehne` \\| `wanne` \\| `topf` \\| `flugzeug` \\| `mond` \\| `rakete` \\| `schiff` \\| `blumen` \\| `roentgen` \\| `flosse` \\| `floss` \\| `brocken` | `auge` | was |
+| `text` | Text | `TICKETS` | großer Text |
+| `klein` | Text | `UP 5 · DOWN 1` | kleiner Text |
+
 ### `seelenbuch`
 
 Riesiges aufgeschlagenes Buch der Toten (1.7 m breit, Ursprung = Unterkante, zum Betrachter geneigt). Rechte Seite: großer Name („name“) mit Unterzeile („zeile“); „viele“ = beide Seiten voller Namen. Effekt „oeffnen“ zieht den roten Strich durch den Namen (0–1). · Größe ≈ 1.7 m · Halten: mit beiden Händen · Aliase: `book_of_the_dead`, `buch_der_toten`
@@ -21583,6 +21667,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `schuetznacht` | Mondnacht am Mangrovensee, Gesichter gut sichtbar. | – |
 | `schuetztag` | Sonniger Mangroven-Mittag, klare Gesichter. | – |
 | `seeabend` | Violettes Abendwasser, Gesichter hell. | – |
+| `seekuhtag` | Helles Insel-Licht, Gesichter klar. | – |
 | `seelicht` | Klares türkises Wasser am Vormittag, Farben leuchten. | – |
 | `silberflug` | Wie „silbertag“, aber hoch in der Luft mit dunklerem Himmel und Sternen – eine helle Himmelsfigur hebt sich gut ab. | `silver_flight` |
 | `silberstadt` | Wie „silbertag“, aber fast ohne Farben – für das Luftbild der angehaltenen Stadt. | `silberne_stadt`, `silver_city` |
