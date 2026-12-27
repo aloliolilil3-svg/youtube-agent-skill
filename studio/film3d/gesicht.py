@@ -22,6 +22,7 @@ AUSDRUCK = {
  'wut': dict(auf=.78, br=-.45, wi=-.75, mu='zaehne', mw=1.1), 'ernst': dict(auf=.82, br=-.25, wi=-.3, mu='strich', mw=1.0), 'redet': dict(auf=1.0, br=.1, wi=.12, mu='auf', mw=1.0), 'redet2': dict(auf=1.0, br=.15, wi=.12, mu='halb', mw=1.0), 'schief': dict(auf=.85, br=.1, wi=-.1, mu='schief', mw=1.1),
  'zu': dict(auf=0, br=.05, wi=.15, mu='strich', mw=1.0), 'genuss': dict(auf=0, br=.25, wi=.15, mu='bogen', mw=1.2), 'gruselig': dict(auf=1.32, br=.45, wi=-.05, mu='grinsen', mw=2.0), 'weint': dict(auf=.6, br=.25, wi=.85, mu='runter', mw=1.25, traene=1),
  'staunt': dict(auf=1.25, br=.55, wi=.1, mu='oklein', mw=1.0), 'traurig_redet': dict(auf=.8, br=.15, wi=.65, mu='halb', mw=.9), 'wut_redet': dict(auf=.85, br=-.4, wi=-.7, mu='auf', mw=1.1), 'froh_redet': dict(auf=.95, br=.2, wi=.05, mu='auf', mw=1.2, un=.15)}
+AUSDRUCK['zwinkert'] = dict(AUSDRUCK['laecheln'], zw=1)
 def male(ziel, sp, au='neutral', blick=(0, 0), zu=0.0):
     """sp: iris, braue, haut, wimpern (bool), alt (bool), gross (Augengröße), blush, sommer, bart"""
     A = AUSDRUCK[au]; g = G * SS; im = Image.new('RGBA', (g, g), (0, 0, 0, 0)); u = g / 100; gr = sp.get('gross', 1.0); auf = A['auf'] * (1 - zu); braun = sp.get('braue', '#3a2416'); dk = '#1c1210'
@@ -35,6 +36,7 @@ def male(ziel, sp, au='neutral', blick=(0, 0), zu=0.0):
     if sp.get('sommer'):
         for i in range(12): v = -1 if i % 2 else 1; x = 50 * u + v * (17 + (i * 37 % 13)) * u; y = (58 + (i * 23 % 9)) * u; d.ellipse((x - .55 * u, y - .55 * u, x + .55 * u, y + .55 * u), fill=dunk + (120,))
     for v in (-1, 1):
+        auf = 0 if A.get('zw') and v == 1 else A['auf'] * (1 - zu)
         cx = 50 * u + v * 20.5 * u; cy = 47 * u; bw = 10.2 * u * gr ** .6; h = 8.6 * u * gr; op = h * auf; X = lambda t: cx + v * t * bw
         if auf > .08:
             oben = bez([(X(-1), cy + .16 * h), (X(-.62), cy - 1.42 * op), (X(.55), cy - 1.5 * op), (X(1.08), cy - .1 * h)]); unten = bez([(X(1.08), cy - .1 * h), (X(.62), cy + 1.12 * op * (1 - A.get('un', 0) * 2)), (X(-.55), cy + 1.2 * op * (1 - A.get('un', 0) * 2)), (X(-1), cy + .16 * h)])

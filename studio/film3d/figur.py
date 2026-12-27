@@ -5,7 +5,7 @@ import gesicht, random as _r
 ORD = '/tmp/film3d_gesichter'
 def klar(h, f): h = h.lstrip('#'); return '#' + ''.join(f'{max(0, min(255, int(int(h[i:i + 2], 16) * f))):02x}' for i in (0, 2, 4))
 def tuch(c, art='stoff'):
-    if art == 'strick': return stoff('strick' + c, c, klar(c, .8), rau=.92, skala=2, menge=.35, beule=.9, bart='strick', bskala=62, flaum=.4)
+    if art == 'strick': return stoff('strick' + c, c, klar(c, .8), rau=.92, skala=2, menge=.35, beule=.55, bart='strick', bskala=88, flaum=.4)
     if art == 'jeans': return stoff('jeans' + c, c, klar(c, 1.35), rau=.85, skala=5, menge=.5, beule=.35, bart='gewebe', bskala=230, flaum=.2)
     if art == 'leder': return stoff('leder' + c, c, klar(c, .6), rau=.42, skala=4, menge=.7, beule=.18, bart='voronoi', bskala=42, lack=.15)
     if art == 'glatt': return stoff('glatt' + c, c, klar(c, .88), rau=.5, skala=3, menge=.4, beule=.08, bskala=6)
@@ -91,7 +91,7 @@ class Figur:
             for v in (-1, 1): N.k(T, .56, .06, .54, v * .55, vo - .02, 1.16, .025); N.k(Tk, .60, .07, .17, v * .55, vo - .04, 1.40, .025); N.add(kugel(.04, .025, .04, 10), kn, (v * .55, vo - .085, 1.39)); N.add(prisma([(0, 0), (.52, .10), (.62, .34), (.10, .34)] if v > 0 else [(0, 0), (-.10, .34), (-.62, .34), (-.52, .10)], .10), T, (v * .02, vo - .03, 1.70), (-.12, 0, 0), glatt=False)
             N.k(T, 1.15, 1.0, .20, 0, 0, 1.98, .07); N.k(Tk, 2.01, 1.01, .12, 0, 0, .08, .04)
         if A == 'hoodie':
-            N.k(Tk, 2.02, 1.02, .22, 0, 0, .11, .07); N.add(prisma([(-.62, .30), (.62, .30), (.62, .52), (.42, .92), (-.42, .92), (-.62, .52)], .07), T, (0, vo - .03, 0), glatt=False); N.add(rohr([(.0 + .62 * math.sin(a), -.52 * math.cos(a) + .02, 1.98 - .16 * math.cos(a)) for a in np.linspace(-PI, PI, 26)], .15, 12, False), T); N.add(kugel(.62, .34, .46, 20), T, (0, .56, 1.72)); wsch = stoff('schnur', '#fbfaf6', rau=.7); [(N.add(rohr([(v * .16, vo - .09, 1.86), (v * .17, vo - .06, 1.6), (v * .19, vo - .05, 1.28)], .026, 8), wsch), N.k(wsch, .06, .06, .12, v * .19, vo - .05, 1.24, .02)) for v in (-1, 1)]
+            N.k(Tk, 2.02, 1.02, .22, 0, 0, .11, .07); N.add(prisma([(-.62, .30), (.62, .30), (.62, .52), (.42, .92), (-.42, .92), (-.62, .52)], .07), T, (0, vo - .03, 0), glatt=False); N.add(rohr([(.60 * math.sin(a), -.50 * math.cos(a) + .02, 1.99 - .07 * math.cos(a)) for a in np.linspace(-PI, PI, 41)[:-1]], .125, 14, False), T); N.add(kugel(.62, .34, .46, 20), T, (0, .56, 1.72)); wsch = stoff('schnur', '#fbfaf6', rau=.7); [(N.add(rohr([(v * .16, vo - .09, 1.86), (v * .17, vo - .06, 1.6), (v * .19, vo - .05, 1.28)], .026, 8), wsch), N.k(wsch, .06, .06, .12, v * .19, vo - .05, 1.24, .02)) for v in (-1, 1)]
         if A == 'pulli': N.k(Tk, 2.02, 1.02, .2, 0, 0, .1, .07); N.k(Tk, 1.12, .95, .2, 0, 0, 2.02, .09)
         if A == 'shirt': N.add(rohr([(.56 * math.sin(a), -.47 * math.cos(a), 1.99) for a in np.linspace(-PI, PI, 26)], .06, 10, False), Tk)
         if A in ('kleid', 'latz', 'schuerze'):

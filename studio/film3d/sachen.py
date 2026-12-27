@@ -9,9 +9,9 @@ AB = '/tmp/film3d_bilder'; os.makedirs(AB, exist_ok=True)
 HAND = HIER + '/../legenden/schrift/caveat.ttf'
 def papierbild(name, zeilen=(), farbe='#f7eed6', tinte='#2b2a3a', gr=150, siegel=False, linien=False, br=900, ho=1200, stark=1.0, font=None, leuchten=False):
     """Papier mit Handschrift; stark = Deckkraft der Schrift; leuchten = warmes Licht scheint hindurch"""
-    p = f'{AB}/{name}.png'; r = np.random.default_rng(4); a = np.ones((ho, br, 3)) * np.array([int(farbe[i:i + 2], 16) for i in (1, 3, 5)]); n = np.array(Image.fromarray((r.random((ho // 6, br // 6)) * 255).astype('uint8')).resize((br, ho), 3), float) / 255; a *= (.95 + .07 * n)[..., None]
+    p = f'{AB}/{name}.png'; r = np.random.default_rng(4); a = np.ones((ho, br, 3)) * np.array([int(farbe[i:i + 2], 16) for i in (1, 3, 5)]); n = np.array(Image.fromarray((r.random((ho // 70, br // 70)) * 255).astype('uint8')).resize((br, ho), 3), float) / 255; a *= (.95 + .07 * n)[..., None]
     for y in (ho // 3, 2 * ho // 3): a[y - 3:y + 1] *= .90; a[y + 1:y + 4] *= 1.03
-    if leuchten: Y, X = np.mgrid[0:ho, 0:br]; d = np.exp(-(((X - br / 2) / (br * .42)) ** 2 + ((Y - ho * .5) / (ho * .40)) ** 2)); a = a * (.42 + .75 * d)[..., None] * np.array([1.0, .86, .60])
+    if leuchten: Y, X = np.mgrid[0:ho, 0:br]; d = np.exp(-(((X - br / 2) / (br * .42)) ** 2 + ((Y - ho * .5) / (ho * .40)) ** 2)); a = a * (.44 + .56 * d)[..., None] * np.array([1.0, .74, .36])
     im = Image.fromarray(a.clip(0, 255).astype('uint8')).convert('RGBA'); d = ImageDraw.Draw(im)
     if linien: [d.line((70, y, br - 70, y), fill=(120, 150, 200, 140), width=4) for y in range(190, ho - 60, 86)]
     if zeilen:
@@ -25,7 +25,7 @@ def papierbild(name, zeilen=(), farbe='#f7eed6', tinte='#2b2a3a', gr=150, siegel
     im.convert('RGB').save(p); return p
 class Brief:
     """Blatt Papier, leicht gewölbt; Vorderseite (-Y) zeigt das Bild, Rückseite leer"""
-    def __init__(s, name, pfad, b=1.15, h=1.5, eltern=None, licht=0.0):
+    def __init__(s, name, pfad, b=1.15, h=1.5, eltern=None, licht=0.0, rueck='#efe5c8'):
         n = 12; P = []; F = []; U = []
         for i in range(n + 1):
             for j in range(2): x = -b / 2 + b * i / n; P.append((x, .10 * (1 - (2 * i / n - 1) ** 2) * b, -h / 2 + h * j)); U.append((i / n, j))
@@ -33,7 +33,7 @@ class Brief:
         for p in me.polygons:
             p.use_smooth = True
             for l in p.loop_indices: u.data[l].uv = U[me.loops[l].vertex_index]
-        m = bildstoff('m_' + name, pfad, .85, licht); K = Knoten(m); P0 = next(q for q in K.n if q.type == 'BSDF_PRINCIPLED'); aus = next(q for q in K.n if q.type == 'OUTPUT_MATERIAL'); s.tex = K.n['bild']; s.emi = P0; T = K.neu('ShaderNodeBsdfTranslucent', {0: s.tex.outputs[0]}); M = K.neu('ShaderNodeMixShader', {0: .35, 1: P0.outputs[0], 2: T.outputs[0]}); K.l.new(M.outputs[0], aus.inputs[0]); me.materials.append(m)
+        m = bildstoff('m_' + name, pfad, .85, licht); K = Knoten(m); P0 = next(q for q in K.n if q.type == 'BSDF_PRINCIPLED'); aus = next(q for q in K.n if q.type == 'OUTPUT_MATERIAL'); s.tex = K.n['bild']; s.emi = P0; T = K.neu('ShaderNodeBsdfTranslucent', {0: s.tex.outputs[0]}); M = K.neu('ShaderNodeMixShader', {0: .35, 1: P0.outputs[0], 2: T.outputs[0]}); K.l.new(M.outputs[0], aus.inputs[0]); ny = K.neu('ShaderNodeSeparateXYZ', {0: K.neu('ShaderNodeTexCoord').outputs['Normal']}).outputs[1]; hinten = K.mix(K.rechne('GREATER_THAN', ny, 0.0), s.tex.outputs[0], rgb(rueck)); [K.l.new(hinten, i) for i in [P0.inputs['Base Color'], T.inputs[0]] + ([P0.inputs['Emission Color']] if licht else [])]; me.materials.append(m)
         o = bpy.data.objects.new(name, me); bpy.context.scene.collection.objects.link(o); q = o.modifiers.new('d', 'SOLIDIFY'); q.thickness = .012; s.o = o
         if eltern is not None: o.parent = eltern
     def bild(s, p):
