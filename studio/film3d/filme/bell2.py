@@ -7,7 +7,7 @@ RINGEN = {**NULL, 'huefte': (.30, 0, 0), 'bauch': (.15, 0, 0), 'brust': (.15, 0,
 def paar(D, t, T, y=-3.6): steh(D['papaf'], 1.5, y, -.05, T, 2, 'kalt', (-.5, .3), blinz=False, kopf=(.10, 0, -.25), aR=(1.1, .35), aL=(.05, .1))
 # ------------------------------------------------ Das ist nicht mein Papa
 @shot('k', 0.0, 'junge', 'papaf')
-def s01(D, t, T): q = klemm(t / .8); lampew(D, t, [-.2]); welt(D, .5); steh(D['junge'], -.5, -5.4, .05, T, 0, 'schock', (.8, -.5), blinz=False, kopf=(-.05, 0, .25)); steh(D['papaf'], .5, -3.0 - .5 * q, 0, T, 2, 'kalt', (-.3, .5), blinz=False, kopf=(.26, .10, -.1), aR=(1.15, .2), aL=(1.15, -.2), rumpf=(.12, 0, 0)); setz_z(D['papaf'], 2.15); ges(D, (4.5, -10, 2.6), (.2, -4, 5), 620); fk(t, .8, ((-.8, -12.2, 3.6), (.1, -4, 5.7)), ((-.5, -10.4, 3.8), (.1, -4, 6.1)), 46, .08, None, None, 1, 0, .05)
+def s01(D, t, T): q = klemm(t / .8); lampew(D, t, [-.2]); welt(D, .5); steh(D['junge'], -.5, -5.4, .05, T, 0, 'schock', (.8, -.5), blinz=False, kopf=(-.05, 0, .25)); steh(D['papaf'], .5, -3.0 - .5 * q, 0, T, 2, 'kalt', (-.3, .5), blinz=False, kopf=(.10, .10, -.1), aR=(1.15, .2), aL=(1.15, -.2), rumpf=(.12, 0, 0)); setz_z(D['papaf'], 2.15); ges(D, (4.5, -10, 2.6), (.2, -4, 5), 620); fk(t, .8, ((-.8, -12.2, 3.6), (.1, -4, 5.7)), ((-.5, -10.4, 3.8), (.1, -4, 6.1)), 46, .08, None, None, 1, 0, .05)
 @shot('t', 'S01~bell', 'papa')
 def s01b(D, t, T): oben(D, t, T, [.03], 'wut_redet'); ges(D, (5, -5, 5), (0, 0, 7), 900); fk(t, .7, ((2.4, -4.4, 2.2), (0, .2, 7.6)), ((2.1, -3.9, 2.2), (0, .2, 7.9)), 70, -.06, None, None, 1, 2, .14)
 @shot('k', 'S01~but', 'junge', 'papaf', 'mia')
