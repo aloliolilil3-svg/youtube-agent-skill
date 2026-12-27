@@ -47,7 +47,7 @@ def gasse(morgen=False):
     # Glockenturm
     tx, ty = -11.5, 44; turm(N, tx, ty, 3.9, 33, M, None, li, saat=9, zinnen=False); [N.k(M, 1.1, 1.1, 8, tx + 3.0 * math.cos(a), ty + 3.0 * math.sin(a), 37, .08, (0, 0, a)) for a in np.linspace(PI / 4, PI / 4 + TAU, 5)[:-1]]; N.add(dreh([(5.4, 40.6), (4.8, 41.4), (2.4, 46), (.5, 52), (.05, 56), (0, 56)], 24), da, (tx, ty, 0)); N.fertig(winkel=45); D['g1'], D['kl1'] = glocke('g1', None, (tx, ty, 40.4), .9); D['turmlicht'] = birne((tx, ty - 1.0, 35.5), 2600 if not morgen else 200, '#ffa840', .5); N = Netz('wandst'); wandloch(N, M, 2, 17, 54, 17); D['wandst'] = N.fertig()
     N = Netz('fk'); D['fackeln'] = [fackel(x, y, 5.4, N, 520 if not morgen else 40, True) for x, y in ((-6.7, -5.5), (6.7, 5.5), (-6.7, 16.5), (6.7, 27))]; N.fertig(gewicht=False); D['faesser'] = punkt('faesser'); [setattr(fass(x, y), 'parent', D['faesser']) for x, y in ((5.0, -2.6), (6.0, -.6), (-6.0, 7.4))]
-    D.update(junge=junge(), mia=mia(), papa=papa(), oma=oma()); D['moos'] = moosbestie(gr=2.0); D['laechler'] = laechler(gr=1.7); D['papaf'] = papa('papaf', False); D['br'] = Brocken(70, 2); D['br_'] = D['br'].w; gl = stoff('glasst', '#05060a', rau=.05, lack=1.0); D['sch'] = Brocken(150, 8, gl); D['sch_'] = D['sch'].w; D['lampe'], D['lampenl'] = handlampe(); V = leute(D)
+    D.update(junge=junge(), mia=mia(), papa=handbinden(papa()), oma=oma()); D['moos'] = moosbestie(gr=2.0); D['laechler'] = laechler(gr=1.7); D['papaf'] = papa('papaf', False); D['br'] = Brocken(70, 2); D['br_'] = D['br'].w; gl = stoff('glasst', '#05060a', rau=.05, lack=1.0); D['sch'] = Brocken(150, 8, gl); D['sch_'] = D['sch'].w; D['lampe'], D['lampenl'] = handlampe(); V = leute(D)
     D['menge'] = punkt('menge')
     for i, F in enumerate(V): F.pose(0, 0, aL=(.1, .12), aR=(.1, .12)); schar(F, [((((k * 4 + i) % 5) - 2) * 2.5 + (k % 2) * 1.0 - .4, 7.0 + (k * 4 + i) // 5 * 2.7, 0) for k in range(5)], D['menge'], i + 3); weg(F)
     # Buch und Decke, Wurfsteine
@@ -63,7 +63,7 @@ def gasse(morgen=False):
 def buch():
     from PIL import Image, ImageDraw, ImageFilter; os.makedirs('/tmp/film3d_kleider', exist_ok=True); R = _r.Random(3); pf = []
     for s in range(2):
-        im = Image.new('RGBA', (1000, 1360), (214, 190, 142, 255)); d = ImageDraw.Draw(im, 'RGBA'); [d.ellipse((x - r, y - r, x + r, y + r), fill=(120, 84, 40, 10)) for x, y, r in ((R.randint(0, 1000), R.randint(0, 1360), R.randint(20, 190)) for _ in range(120))]; tk = (44, 26, 16, 255)
+        im = Image.new('RGB', (1000, 1360), (214, 190, 142)); d = ImageDraw.Draw(im, 'RGBA'); [d.ellipse((x - r, y - r, x + r, y + r), fill=(120, 84, 40, 10)) for x, y, r in ((R.randint(0, 1000), R.randint(0, 1360), R.randint(20, 190)) for _ in range(120))]; tk = (44, 26, 16, 255)
         def gl(x, y, g=1.0): d.polygon([(x - 34 * g, y + 34 * g), (x - 22 * g, y - 22 * g), (x - 9 * g, y - 40 * g), (x + 9 * g, y - 40 * g), (x + 22 * g, y - 22 * g), (x + 34 * g, y + 34 * g)], fill=tk); d.ellipse((x - 9 * g, y + 30 * g, x + 9 * g, y + 50 * g), fill=tk); d.arc((x - 10 * g, y - 58 * g, x + 10 * g, y - 36 * g), 0, 360, fill=tk, width=int(6 * g))
         if s == 0:
             for n, y in ((1, 230), (2, 640), (3, 1050)):
@@ -73,10 +73,10 @@ def buch():
                 if n == 3: [d.polygon([(620 + 75 * i, y - 130), (655 + 75 * i, y - 130), (600 + 75 * i, y + 130)], fill=(120, 20, 16, 255)) for i in range(4)]
                 d.line((90, y + 200, 910, y + 196), fill=(44, 26, 16, 120), width=4)
         else:
-            [gl(180 + 200 * i, 210, 1.5) for i in range(4)]; m = Image.new('L', im.size, 255); q = ImageDraw.Draw(m); P = [(0, 1360), (0, 380)] + [(x, 380 + R.randint(-60, 60) - int(.08 * x)) for x in range(40, 1000, 38)] + [(1000, 330), (1000, 1360)]; q.polygon(P, fill=0); im.putalpha(m); d = ImageDraw.Draw(im); [d.line((a, b), fill=(250, 238, 206, 255), width=16) for a, b in zip(P[1:-1], P[2:-1])]
+            [gl(180 + 200 * i, 210, 1.5) for i in range(4)]; m = Image.new('L', im.size, 255); q = ImageDraw.Draw(m); P = [(0, 1360), (0, 380)] + [(x, 380 + R.randint(-60, 60) - int(.08 * x)) for x in range(40, 1000, 38)] + [(1000, 330), (1000, 1360)]; q.polygon(P, fill=0); im = im.convert('RGBA'); im.putalpha(m); d = ImageDraw.Draw(im); [d.line((a, b), fill=(250, 238, 206, 255), width=16) for a, b in zip(P[1:-1], P[2:-1])]
         p = f'/tmp/film3d_kleider/buch{s}.png'; im.save(p); pf.append(p)
     B = punkt('buch'); N = Netz('buchd'); le = stoff('buchleder', '#3a1c12', '#160a06', rau=.6, skala=2, beule=.6, bskala=12); pa = stoff('papierstapel', '#c8b080', '#8a7048', rau=.95, skala=8, streck=(.2, .2, 6)); [N.k(le, 2.1, 2.9, .12, v * 1.05, 0, -.02, .04, (0, v * -.10, 0)) or N.k(pa, 1.9, 2.7, .22, v * .98, 0, .14, .03, (0, v * -.10, 0)) for v in (-1, 1)]; N.fertig(B)
-    for s, v in ((0, -1), (1, 1)): t = tafelbild('seite%d' % s, 1.86, 2.62, bildstoff('seite%d' % s, pf[s], .9, 0.0, s == 1), B, (v * .98, 0, .275 + (.012 if s else 0)), (0, v * -.10, 0))
+    for s, v in ((0, -1), (1, 1)): t = tafelbild('seite%d' % s, 1.86, 2.62, bildstoff('seite%d' % s, pf[s], .9, 0.0, s == 1), B, (v * .98, 0, .275 + (.012 if s else 0)), (-PI / 2, v * -.10, 0))
     return B
 # ------------------------------------------------ Ort t: oben in der Glockenstube
 def stube():
@@ -87,7 +87,7 @@ def stube():
         a = R.uniform(0, TAU); r = R.uniform(16, 90); x, y = r * math.cos(a), r * math.sin(a); b, t, h = R.uniform(5, 9), R.uniform(6, 10), R.uniform(6, 10); d = R.uniform(0, PI); z = -40.5; N.k(w, b, t, h, x, y, z + h / 2, .05, (0, 0, d)); N.add(prisma([(-b / 2 - .5, 0), (b / 2 + .5, 0), (0, b * .8)], t + .8), p, (x, y, z + h), (0, 0, d), glatt=False)
         for j in range(3): q = R.choice((0, 1)); u = np.array([math.cos(d + PI / 2 * q), math.sin(d + PI / 2 * q)]) * ((b if not q else t) / 2 + .04); N.k(li, .16, .8, 1.1, x + u[0] + R.uniform(-.6, .6) * -math.sin(d + PI / 2 * q), y + u[1] + R.uniform(-.6, .6) * math.cos(d + PI / 2 * q), z + R.uniform(2, h - 1), .02, (0, 0, d + PI / 2 * q))
     N.fertig(gewicht=False); nebel([(0, 60, -34, 60, 30, 6), (-50, 20, -35, 40, 30, 5), (50, -10, -35, 40, 30, 5), (0, -60, -34, 60, 30, 6)])
-    D['g1'], D['kl1'] = glocke('g1', None, (0, 0, 11.6), 1.0); D['seil'] = seilbau(); D['seil2'] = seilbau('seil2'); D['turmlicht'] = birne((-3.6, 3.4, 4.4), 700, '#ffa840', .4); N = Netz('hl'); fackel(-4.3, 4.3, 3.4, N, 10, True); N.fertig(gewicht=False); D.update(junge=junge(), papa=papa()); D['laechler'] = laechler(gr=1.35); D['basis'] = [D['seil']]
+    D['g1'], D['kl1'] = glocke('g1', None, (0, 0, 11.6), 1.0); D['seil'] = seilbau(); D['seil2'] = seilbau('seil2'); D['turmlicht'] = birne((-3.6, 3.4, 4.4), 700, '#ffa840', .4); N = Netz('hl'); fackel(-4.3, 4.3, 3.4, N, 10, True); N.fertig(gewicht=False); D.update(junge=junge(), papa=handbinden(papa())); D['laechler'] = laechler(gr=1.35); D['basis'] = [D['seil']]
     D['dinge'] = [D[k] for k in ('junge', 'papa', 'laechler', 'seil')]; return lichter(D)
 # ------------------------------------------------ Ort k: der Keller
 def keller2():
@@ -115,4 +115,9 @@ def oben(D, t, T, Z_, au='ernst', st=.5):
     s = stoss(t, Z_, 4.5); schlaege(D, t, Z_, st); steh(D['papa'], .1, .9, -.15, T, 0, au, (0, .3), blinz=False, kopf=(-.10 + .2 * s, 0, 0), aL=(2.75 - .8 * s, -.18), aR=(2.45 - .8 * s, -.18), rumpf=(.05 + .25 * s, 0, 0)); a = hand_ort(D['papa'], 1); b = hand_ort(D['papa'], -1); k = D['kl1'].matrix_world @ Vector((0, 0, -3.6)); m = (a + b) / 2 + np.array([0, -.35, 0]); seil(D['seil'], m + np.array([0, 0, -3.0 + .8 * s]), k)
 def halte(D, T, A=None, st=1.0, dr=0.0): b = .02 * math.sin(T * 35) * st; D['moos'].pose(b, 9.0, 0, PI - dr, 0, misch(STEMM, A or {}, 1)); D['tuer'].location.y = 12.6 + abs(b) * 3
 def lampew(D, t, Z_): a = sum(.32 * math.exp(-1.5 * (t - z)) * math.sin((t - z) * 7) for z in Z_ if t >= z); D['haengl'].rotation_euler = (a * .5, a, 0)
+def handbinden(F):
+    """Papas verbrannte Hände: dick verbunden, mit dunklen Brandflecken"""
+    w = stoff('verband', '#cfc2a0', '#7a3a22', rau=.95, skala=2.2, menge=.55, beule=.5, bskala=18)
+    for A in (F.armL, F.armR): N = Netz('verb'); [N.k(w, 1.0 + .03 * (i % 2), 1.0 + .03 * (i % 2), .17, 0, 0, -1.06 - .135 * i, .05, (.05 * (-1) ** i, .07 * (-1) ** i, 0)) for i in range(5)]; N.fertig(A)
+    return F
 ORTE.update(s=gasse, t=stube, k=keller2, x=treppe, m=lambda: gasse(True))
