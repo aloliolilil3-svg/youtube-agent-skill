@@ -1,0 +1,67 @@
+"""He Counted for 100 YEARS. Then I Counted, Teil 2 (530)."""
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
+from filme.foundwelt import *
+los(sys.argv[1]); shot, E, Z = S_.shot, S_.E, S_.Z
+rd = lambda T, a, b: a if int(T * 7) % 2 else b
+ALT = ('a', 'b', 'c', 'd', 'tom')
+def hut_(D, an=1): zeig(D['hut'], an); D['hut'].scale = (1,) * 3
+def bild_(D, *an): [zeig(o, k in an) for k, o in D['z'].bilder.items()]
+def anf(D, hut=1, z=1): hut_(D, hut); bild_(D, *(ALT if z else ()))
+AUG = dict(aL=(2.05, -.62), aR=(2.05, -.62))
+@shot('platz', 0.0, 'zw', 'held')
+def s01(D, t, T): anf(D); z = D['z']; q = ein(t, .0, .9); z.pose(.5, 3.4, 0, 0, .70 + .12 * q, (-.02, .05 * math.sin(T * 5), .10), T, 1.0); z.arm(1, (lerp(2.2, .8, q), lerp(-1.6, -3.2, q), lerp(7.2, 5.9, q)), (1, .2, .8)); steh(D['held'], -.2, -3.0, .05 + .06 * math.sin(T * 13), T, 1, 'schock', (0, .85), kopf=(-.25, .05 * math.sin(T * 14), 0), aL=(1.2, .6), aR=(1.2, .6)); fahrt(t, 2.0, ((1.6, -15.0, 2.8), (0, 0, 4.9)), ((.2, -12.0, 3.2), (.1, 0, 5.1)), 52, .05, 4, None, 1.3, wucht=2)
+@shot('platz', 'S02', 'zw', 'held')
+def s02(D, t, T):
+    anf(D); w = Z('S02~took') - Z('S02'); q = ein(t, w, w + .30); z = D['z']; lauf(D['held'], .4 * math.sin(t * 2), -2.4 - 3.0 * klemm(t / 1.8), .05, T, 14, .95, 'schock', kopf=(-.05, .3 * math.sin(t * 4), 0)); z.pose(.6, lerp(9.0, 1.2, q), 1.6 * math.sin(PI * q), 0, .25 + .35 * q, (.1, 0, .1), T, 1.0, geh=.6); fahrt(t, 2.0, ((-.8, -17.0, 2.6), (0, 0, 4.4)), ((.2, -18.0, 3.0), (.2, 0, 4.8)), 50, -.04, 4, None, 1.8)
+@shot('platz', 'S03', 'held', 'tafel')
+def s03(D, t, T): anf(D, 1, 0); D['tafel'].location = (1.0, 1.0, 0); q = ein(t, 0, .45); steh(D['held'], lerp(-5, -2.1, q), -1.4, lerp(1.4, 2.2, ein(t, .4, .7)), T, 1, 'staunt', kopf=(-.05, .1, 0), aL=(.9, .3), aR=(.5, .3)); fahrt(t, 2.2, ((-.6, -14.0, 4.0), (-.2, 0, 3.0)), ((.6, -9.6, 3.8), (.6, 0, 2.8)), 48, .03, 4, None, .9)
+@shot('platz', 'S04', 'tafel')
+def s04(D, t, T): D['tafel'].location = (0, 0, 0); fahrt(t, 2.6, ((-.6, -7.6, 2.4), (0, 0, 2.3)), ((.2, -6.6, 1.9), (0, 0, 1.9)), 46, -.03, 3, None, .7)
+@shot('platz', 'S05', 'held', 'hinweis')
+def s05(D, t, T): anf(D, 1, 0); D['hinweis'].location = (.6, 1.4, 0); w = Z('S05~plays') - Z('S05'); steh(D['held'], -1.6, -2.0, lerp(2.5, .15, ein(t, w - .25, w + .1)), T, 1, 'staunt' if t < w + .25 else 'schief', kopf=(-.05, 0, .08 * (t > w)), aL=(.2, .1), aR=(.2, .1)); fahrt(t, 1.4, ((.8, -11.2, 3.8), (0, 0, 3.4)), ((-.6, -8.2, 3.9), (-.6, 0, 3.5)), 48, .04, 3, None, .9)
+@shot('platz', 'S06', 'zw', 'held')
+def s06(D, t, T): anf(D); z = D['z']; z.pose(.8, 3.0, 0, .1 * math.sin(T), .15, (.10, .3 * math.sin(t * 1.8), .05), T, 1.0); steh(D['held'], -1.8, -3.4, 2.7, T, 1, 'schief', kopf=(-.15, 0, 0)); fahrt(t, 2.6, ((-2.8, -14.2, 2.8), (.1, 0, 4.9)), ((-.8, -12.6, 3.0), (.3, 0, 5.3)), 52, .04, 4, None, .9)
+@shot('platz', 'S07', 'held')
+def s07(D, t, T): hut_(D, 1); q = ein(t, .15, .5); steh(D['held'], 0, -1.2, .05, T, 1, 'schief' if t < .4 else 'zu' if t < Z('S07~counted') - Z('S07') else 'froh_redet', kopf=(.10 * q, 0, .05), blinz=False, aL=(2.05 * q, -.62 * q), aR=(2.05 * q, -.62 * q)); fahrt(t, 1.9, ((1.2, -10.0, 3.8), (0, 0, 3.9)), ((.0, -7.6, 4.0), (0, 0, 4.0)), 46, -.03, 3, None, .8)
+@shot('platz', 'S08', 'held', 'n1', 'n2', 'n3')
+def s08(D, t, T):
+    hut_(D, 1); steh(D['held'], 0, -.6, .02, T, 1, rd(T, 'redet', 'zu'), kopf=(.08, 0, .05 * math.sin(T * 6)), blinz=False, **AUG)
+    for i, (k, x, z, w) in enumerate((('n1', -1.7, 5.6, 'one'), ('n2', 0, 7.0, 'two'), ('n3', 1.7, 5.6, 'three'))): u = t - (Z('S08~' + w) - Z('S08')); setz(D[k], (x, -1.4, z + .08 * math.sin(T * 6 + i)), 1.0 * plopp(u, 0, .25) if u > 0 else 0, (0, .10 * (i - 1), 0))
+    fahrt(t, 1.9, ((-.6, -12.2, 4.2), (0, 0, 4.4)), ((.2, -10.6, 4.2), (0, 0, 4.6)), 48, .03, 3.4, None, .9)
+@shot('platz', 'S09', 'zw')
+def s09(D, t, T): anf(D); q = ein(t, .0, .18); D['z'].pose(0, 2.0, .35 * math.sin(PI * klemm(t / .3)), .25 * (1 - q), .12 - .20 * q, (-.08 * q, .5 * (1 - q), .05), T * .2, 1.0); fahrt(t, .9, ((.8, -10.0, 6.6), (0, 0, 7.6)), ((.2, -7.4, 7.6), (0, 0, 8.1)), 50, .06, 3, None, 1.0, wucht=3)
+@shot('platz', 'S10', 'zw', 'held')
+def s10(D, t, T): anf(D); w = Z('S10~ran') - Z('S10') - .2; b = math.sin(T * 16) * (t < w); q = klemm((t - w) / 1.2); D['z'].pose(lerp(.3, 9.5, q * q), 3.0, .55 * abs(math.sin(t * 11)) * (t > w), lerp(0, 1.35, ein(t, w, w + .25)), .10 + .05 * b + .15 * (t > w), (.12 + .10 * b, 0, .12 * b), T * 2.6, 1.0, geh=1.6 * (t > w), kipp=.05 * b); hocke(D['held'], -2.5, -3.0, 0, 0, 'zu', kopf=(.1, 0, 0), **AUG); fahrt(t, 1.9, ((-1.2, -16.4, 3.4), (0, 0, 5.0)), ((.0, -15.2, 3.6), (.8, 0, 5.0)), 52, -.04, 4, None, 1.3)
+@shot('platz', 'S11', 'zw', 'held')
+def s11(D, t, T): anf(D); w = Z('S11~terrible') - Z('S11'); D['z'].pose(7.0, 5.6, .10 * abs(math.sin(T * 9)), -.30, .10, (.1, 0, .10 * math.sin(T * 8)), T * 2, 1.0, kipp=.06 * math.sin(T * 8)); steh(D['held'], .3, -2.6, lerp(.1, .55, ein(t, w - .1, w + .2)), T, 1, 'schief', kopf=(0, 0, .08), aL=(.8, .9), aR=(.2, .1)); fahrt(t, 2.2, ((-.6, -13.6, 3.6), (2.0, 0, 4.4)), ((1.2, -15.6, 3.8), (3.4, 0, 5.0)), 52, .03, 4, None, .8)
+@shot('platz', 'S12', 'held', 'tonne', 'zw')
+def s12(D, t, T): anf(D); D['z'].pose(6.6, 6.4, 0, -.35, .1, (.1, 0, .08 * math.sin(T * 8)), T * 2, 1.0); q = ein(t, .1, .35); setz(D['tonne'], (-.9, -1.4, 0)); setz(D['tdeckel'], (-.6 * q, 0, 2.7 + 1.0 * q), 1, (0, -.7 * q, 0)); steh(D['held'], 1.1, -1.7, -1.2, T, 1, 'schief', (-.2, -.5), kopf=(.30 * q, 0, .05), aL=(.4, .3), aR=(1.9 * q, .2)); fahrt(t, 1.1, ((1.4, -11.8, 4.2), (.2, 0, 3.6)), ((.6, -10.6, 4.4), (.3, 0, 3.7)), 48, -.03, 4, None, .8)
+@shot('platz', 'S13', 'held', 'zw')
+def s13(D, t, T): anf(D); D['z'].pose(-9.4, 8.2, .1 * abs(math.sin(T * 9)), .3, .05, (.1, 0, .1 * math.sin(T * 8)), T * 2, 1.0); steh(D['held'], -2.4, 2.0, 2.3, T, 1, 'schief', kopf=(.25, .15 * math.sin(t * 5), 0), aL=(1.9, .1), aR=(.4, .3)); fahrt(t, 1.2, ((-1.6, -10.0, 4.8), (-4.0, 4, 3.9)), ((-2.6, -9.4, 4.8), (-4.4, 4, 4.4)), 52, .04, 4, None, .8)
+@shot('platz', 'S14', 'zw', 'held')
+def s14(D, t, T):
+    anf(D); w = Z('S14~touched') - Z('S14'); f = Z('S14~found') - Z('S14') - .05; z = D['z']; z.pose(1.4, 1.9, 0, -.10, .78, (.10, -.05, .06 * math.sin(T * 5) * (t < w)), T, 1.0); p = z.welt((-1.6, -3.0, 1.0)); z.arm(-1, (-.55, -2.0, 4.3), (-1, .2, .6)); steh(D['held'], -2.0, -2.4, 1.35, T, 1, 'laecheln' if t < f else 'froh_redet', kopf=(-.22, 0, 0), aL=(lerp(.2, 2.05, ein(t, w - .3, w)), -.1), aR=(.15, .1)); fahrt(t, 2.6, ((-2.0, -14.0, 3.8), (-.1, 0, 4.6)), ((-1.0, -10.2, 4.0), (-.4, 0, 4.6)), 50, .03, 4, None, .8)
+@shot('platz', 'S15', 'zw')
+def s15(D, t, T): anf(D); w = Z('S15~off') - Z('S15') - .1; q = ein(t, w, w + .8); D['z'].pose(0, 2.0, 0, 0, .30, (.05, 0, .04), T, 1 - q); fahrt(t, 2.1, ((.9, -8.8, 6.6), (0, 0, 7.6)), ((.0, -6.0, 6.8), (0, 0, 7.6)), 48, -.03, 3, None, .7)
+@shot('platz', 'S16', 'zw', 'bub', 'haufen')
+def s16(D, t, T):
+    q = ein(t, .10, .55); z = D['z']; z.pose(0, 2.0, 0, 0, .1, (.1, 0, 0), T, .3, 0, platt=max(.03, 1 - .97 * q)); zeig(z.w, q < .98); setz(D['haufen'], (0, 1.2, 0), klemm((q - .5) * 2)); h = lerp(3.4, .95, ein(t, .15, .60)); steh(D['bub'], 0, .4, .05, T, 1, 'angst' if t < 1.0 else 'traurig', (0, .5), kopf=(-.08, .1 * math.sin(T * 2), .05), aL=(.9, -.45), aR=(.9, -.45), z=h if q > .2 else 3.4); zeig(D['bub'].w, q > .35); fahrt(t, 1.9, ((1.0, -14.6, 5.2), (0, 0, 5.2)), ((.1, -8.4, 4.0), (0, 0, 3.9)), 48, .03, 3.4, None, .8)
+@shot('fest', 'S17', 'bub', 'k1', 'k2', 'tonne')
+def s17(D, t, T): q = klemm(t / 2.4); setz(D['tonne'], (-1.6, -1.2, 0)); setz(D['tdeckel'], (0, 0, 2.7)); hocke(D['bub'], .2, -1.6, -.5, .95, 'froh' if t < 1.2 else 'traurig', kopf=(0, -.5 if t < 1.2 else .5, 0), aL=(.9, -.2), aR=(.9, -.2)); [lauf(D[k], x + 4.0 * q, 6 + 1.5 * i + 3 * q, 2.4, T, 9, .6, 'froh', saat=i) for i, (k, x) in enumerate((('k1', 1.6), ('k2', 3.2)))]; fahrt(t, 2.8, ((-1.4, -13.0, 3.6), (.6, 0, 3.1)), ((-.2, -10.8, 3.2), (.5, 0, 2.9)), 48, -.02, 4, None, .7)
+@shot('platz', 'S18', 'zw')
+def s18(D, t, T): bild_(D, 'a', 'b', 'c', 'd'); n = 5 + int(15 * klemm(t / 1.3)); D['z'].pose(0, 2.4, 0, .06, .10, (.12, 0, .05), T, 1.0, n); fahrt(t, 1.7, ((-.6, -12.0, 4.6), (0, 0, 5.0)), ((.4, -16.4, 5.4), (0, 0, 5.6)), 52, .04, 4, None, .8)
+def rennen(D, t, T, wer, von):
+    for i, (k, x) in enumerate(wer): u = klemm((t - von - .13 * i) / 1.1); lauf(D[k], x * (.25 + .9 * u), lerp(2.0, -4.8, u), .10 * x, T + i * .3, 12, .9, 'froh_redet' if (int(T * 6) + i) % 2 else 'froh', arme=(2.4 + .2 * math.sin(T * 9 + i), 2.4), saat=i); D[k].w.scale = (max(.02, D[k].gr * klemm(u * 5)),) * 3
+@shot('platz', 'S19', 'haufen', 'bub', 'k1', 'k2', 'k3')
+def s19(D, t, T): setz(D['haufen'], (0, 2.4, 0), 1.0 + .06 * math.sin(T * 20)); steh(D['bub'], 2.9, 1.0, -.7, T, 1, 'staunt', kopf=(-.05, -.2, 0), aL=(1.3, .4), aR=(1.3, .4)); rennen(D, t, T, (('k1', -2.2), ('k2', 1.5), ('k3', -.3)), .1); fahrt(t, 2.0, ((.6, -15.0, 4.6), (0, 0, 3.2)), ((.0, -13.8, 4.2), (0, 0, 3.4)), 50, -.03, 4, None, 1.2)
+@shot('platz', 'S20', 'held', 'tom')
+def s20(D, t, T): hut_(D, 0); q = ein(t, .0, .35); steh(D['tom'], 1.05 + 2.4 * (1 - q), -1.3, -.85, T, 2, 'froh', kopf=(0, 0, -.15), aL=(1.4, -.35), aR=(1.45, -.75)); steh(D['held'], -.75, -1.3, .85, T, 1, 'genuss' if t > .35 else 'froh', kopf=(0, 0, .15), aL=(1.4, -.75), aR=(1.4, -.35)); fahrt(t, 1.2, ((-1.4, -10.6, 3.6), (0, 0, 3.2)), ((-.3, -8.8, 3.6), (0, 0, 3.3)), 46, .04, 3, None, .9)
+@shot('platz', 'S21', 'bub', 'held', 'tom', 'k1', 'k2', 'k3', 'hundw')
+def s21(D, t, T): hut_(D, 0); j = lambda i: dict(aL=(2.5 + .25 * math.sin(T * 9 + i), .4), aR=(2.5 + .25 * math.cos(T * 8 + i), .4), hoch=.3 * abs(math.sin(T * 7 + i * 1.3))); steh(D['bub'], 0, -1.0, .02, T, 0, 'zu' if t < .7 else 'froh', kopf=(.05, 0, .05), blinz=False, **(AUG if t < .7 else j(0))); [steh(D[k], x, y, -.18 * x, T, i, 'froh', kopf=(0, 0, .05), **j(i + 1)) for i, (k, x, y) in enumerate((('held', -1.9, -.2), ('tom', 1.9, -.2), ('k1', -3.2, 1.6), ('k2', 0, 2.2), ('k3', 3.2, 1.6)))]; D['hund'].pose(1.3, -3.0, 0, -.2, T, 0, (-.1, 0, 0), sitz=1, wedel=4); fahrt(t, 1.9, ((-1.8, -17.2, 5.0), (0, 0, 3.5)), ((.2, -14.4, 4.2), (0, 0, 3.5)), 50, -.02, 4, None, .8)
+@shot('platz', 'S22', 'held', 'bub')
+def s22(D, t, T): hut_(D, 0); steh(D['held'], -.95, -1.2, .5, T, 1, 'laecheln', (.3, 0), kopf=(.05, .25, .08), aL=(1.1, -.2), aR=(.1, .1)); steh(D['bub'], 1.0, -1.2, -.45, T, 2, 'laecheln', (-.3, .1), kopf=(-.05, -.25, -.08), aL=(.1, .1), aR=(1.1, -.2)); fahrt(t, 1.7, ((1.0, -10.4, 3.6), (0, 0, 3.0)), ((.1, -8.6, 3.6), (0, 0, 3.1)), 46, .02, 3, None, .7)
+@shot('unterm', 'S23', 'held')
+def s23(D, t, T): hut_(D, 0); sitz(D['held'], -.9, .9, .15, 'schief' if t < 1.0 else 'zwinkert', T, 1, hip=.42, kopf=(.05, .1, .08), aL=(.9, -.1), aR=(2.2 if t > .9 else .8, -.45 if t > .9 else .1)); fahrt(t, 1.8, ((1.8, -11.4, 3.6), (0, 0, 2.7)), ((.4, -8.8, 2.5), (-.1, 0, 2.3)), 48, .03, 4, None, .8)
+@shot('unterm', 'S24', 'held')
+def s24(D, t, T): hut_(D, 0); sitz(D['held'], -.9, .9, .10, rd(T, 'genuss', 'froh') if t < 1.2 else 'zwinkert', T, 1, hip=.42, kopf=(0, 0, .12 * math.sin(T * 3)), aL=(1.9 + .15 * math.sin(T * 12), -.65), aR=(.5, .1)); fahrt(t, 2.0, ((.3, -8.4, 2.4), (-.5, 0, 2.4)), ((-.6, -5.6, 2.6), (-.8, 0, 2.5)), 46, -.03, 3, None, .7)
+start(1.4)
