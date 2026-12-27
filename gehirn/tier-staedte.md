@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 450 (Ball, sechs Gläser) und 443 (Aye-Aye, 2 Teile) geschickt und im Ordner. Nächstes Tier: 445 (Fangschreckenkrebs, der Schlag lässt das Meer kochen).
+**Stand 27.12.:** bis 452 (Ball, Goldkugel gegen Wände) und 445 (Fangschreckenkrebs, 2 Teile) fertig. Nächstes Tier: 447.
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
