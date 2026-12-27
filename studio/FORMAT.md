@@ -479,7 +479,7 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
 
 ## ★★★★★★ DER NEUE LOOK: DUNKEL, SCHARF, GEFÄHRLICH (Wunsch des Besitzers, 27.12.2026, 22 Uhr UTC – gilt für ALLE Block-Filme ab jetzt)
 
-Wörtlich: „Ich will coolere designs, coolere bilder … diese storys sehen aus wie kidsstorys, ich will storys die dich wirklich catchen“ · „die figur sieht aus als wäre sie in 360p, ich will es genauer, schärfer“ · „alle figuren ab jetzt so machen“ · „Ja genau das genau so!!“ · „Schau dass das monster auch schreit, so ein gruseliger schrei mit sehr sehr tiefer stimme wie aus den movies“
+Wörtlich: „Ich will coolere designs, coolere bilder … diese storys sehen aus wie kidsstorys, ich will storys die dich wirklich catchen“ · „die figur sieht aus als wäre sie in 360p, ich will es genauer, schärfer“ · „alle figuren ab jetzt so machen“ · „Ja genau das genau so!!“ · „Genau solche dunklen storys die dich catchen mit dieser art von Atmosphäre“ · „Schau dass das monster auch schreit, so ein gruseliger schrei mit sehr sehr tiefer stimme wie aus den movies“
 
 1. **Keine Kinder-Storys mehr:** kein Socken-, Brötchen- oder Kuschel-Humor. Es geht um Leben und Tod, Ehre, Verrat, Mut. Kein Blut, keine Wunden.
 2. **Figuren nur noch mit `film3d/held.py`** (Klasse `Held`): gemalte Kleidung mit schwarzen Tuschelinien, Falten, Schnürung, Gurten, Schnallen, Nieten, Bandagen; Hunderte feine Haarsträhnen; Umhang und Mantel wehen; scharfe Anime-Gesichter aus `film3d/scharf.py` (`stil='scharf'`) mit Kratzern, Narben, Augenringen.
