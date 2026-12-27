@@ -40,7 +40,7 @@ ALLE = (('baecker', -3.6, 4.2), ('mia', -1.9, 2.9), ('lehrerin', 2.0, 3.4), ('op
 @shot('platz', 0.0, 'held', 'brief', 'oma', 'baecker')
 def s01a(D, t, T):
     k = .5 + .5 * math.sin(T * 26); steh(D['held'], 0, 0, .0, T, 0, 'schock', blinz=False, kopf=(-.05, .05 * math.sin(T * 9), 0), rumpf=(-.06, 0, 0), **halt(.12 + .03 * k)); D['brief'].w.location = (0, -1.95, 2.35 + .03 * k); D['brief'].w.rotation_euler = (-.14, .03 * math.sin(T * 11), 0); steh(D['baecker'], 3.6, 4.6, -.5, T, 2, 'schock'); steh(D['oma'], -3.6, 4.8, .5, T, 3, 'neutral')
-    fahrt(t, 1.1, ((-.5, -6.6, 2.4), (0, 0, 3.25)), ((.15, -5.6, 2.9), (0, 0, 3.4)), 50, .05, 1.6, (0, -.6, 4), 1.5)
+    fahrt(t, 1.15, ((-1.3, -10.0, 1.7), (0, 0, 3.1)), ((.12, -5.5, 2.95), (0, 0, 3.4)), 50, .05, 1.8, (0, -.6, 4), 1.2, wucht=5)
 @shot('platz', 'S01~is', 'held', 'brief', 'oma', 'baecker', 'mia', 'opa', 'lehrerin')
 def s01b(D, t, T):
     steh(D['held'], 0, 0, PI, T, 0, 'schock', **halt(.05)); augen(D['held']); zeig(D['brief'].w, True); D['brief'].w.location = (0, -1.75, 2.95); D['brief'].w.rotation_euler = (-.12, 0, PI)
@@ -77,7 +77,7 @@ def flur():
     tp = punkt('tuer', None, (-tb / 2 + .02, 5.05, 0)); N = Netz('t'); h = holz('#a83a28', 'z', .45); hh = holz('#8a2c1e', 'z', .45); N.k(h, tb - .06, .2, th - .05, tb / 2, 0, th / 2, .03); [N.k(hh, 1.05, .28, 1.9, tb / 2 + v * .66, 0, z, .06) for v in (-1, 1) for z in (1.35, 3.75)]; [N.add(kugel(.13, .13, .13, 16), gold(), (tb - .32, v * .22, 2.5)) for v in (-1, 1)]; N.fertig(tp)
     KP = punkt('kal', None, (3.4, 4.88, 4.7)); tafelbild('kalender', 1.9, 2.3, bildstoff('kal', papierbild('kalender', ('TUESDAY',), '#ffffff', '#c8202a', 205, font=HIER + '/schrift/NotoSans-ExtraBold.ttf', br=900, ho=1090)), KP); flaechenlicht((-1, -6, 7.5), (0, 3, 2), 6, 1050, '#ffe8cc'); flaechenlicht((-5.5, 1, 6.5), (0, 3, 2), 3, 170, '#ffd9a8'); topf(-5.4, 4.0, .7, bl=None)
     N = Netz('teppich'); N.k(tuch('#a83a4a', 'strick'), 3.6, 3.0, .08, 0, 2.6, .04, .03); N.k(tuch('#f0d090', 'strick'), 3.2, 2.6, .09, 0, 2.6, .045, .03); N.k(tuch('#a83a4a', 'strick'), 2.7, 2.1, .1, 0, 2.6, .05, .03); N.fertig()
-    D = dict(baecker=baecker(), ziege=Ziege(0, 8), tuer=tp); D['brief'] = zettel(D['baecker'].w, papierbild('tuesday', ('DO NOT', 'open the door', 'on TUESDAY!'), gr=165)); D['fetzen'] = zettel(D['ziege'].kopf, papierbild('fetzen', ('DO N', 'open'), gr=230), (0, -1.15, .35), (.5, .3, .3), 1.2, .9); D['dinge'] = [D['baecker'], D['ziege'], D['brief'], D['fetzen']]; return D
+    D = dict(baecker=baecker(), ziege=Ziege(0, 8), tuer=tp); D['brief'] = zettel(D['baecker'].w, papierbild('tuesday', ('DO NOT', 'open the door', 'on TUESDAY!'), gr=165)); D['fetzen'] = zettel(D['ziege'].kopf, papierbild('fetzen', ('DO N', 'open'), gr=230), (0, -1.15, .35), (.5, .3, .3), 1.05, .72); D['dinge'] = [D['baecker'], D['ziege'], D['brief'], D['fetzen']]; return D
 @shot('flur', 'S05', 'baecker', 'brief')
 def s05a(D, t, T):
     D['tuer'].rotation_euler = (0, 0, 0); steh(D['baecker'], .2, 0, .25, T, 1, 'ernst', (0, -.6), kopf=(.14, 0, -.05), **halt(.0)); D['brief'].w.location = (0, -1.8, 2.5); D['brief'].w.rotation_euler = (.1, 0, PI); fahrt(t, 1.4, ((-1.7, -6.0, 3.9), (.2, 0, 3.7)), ((-1.2, -5.3, 4.0), (.2, 0, 3.9)), 44, .03, 1.5, (.2, -.6, 4.8))
@@ -89,7 +89,7 @@ def s06(D, t, T):
     o = ein(t, .28, .62); D['tuer'].rotation_euler = (0, 0, 1.75 * o); steh(D['baecker'], 2.5, 2.4, PI - .5, T, 1, 'staunt', kopf=(0, .2, 0), aR=(1.25 - .3 * o, .0), aL=(.05, .1)); D['ziege'].pose(0, 7.2 - .9 * ein(t, .55, .9), 0, (0, .0, .2 * ein(t, .75, .9)), .3 * math.sin(T * 14) * ein(t, .5, .6) * (1 - ein(t, .85, .95))); fahrt(t, 1.2, ((-1.2, -6.0, 3.4), (.2, 5, 2.7)), ((-.6, -3.6, 3.2), (.1, 5, 2.6)), 48, .03, 2.5, (0, 5.5, 2.5), 1.3)
 @shot('flur', 'S07', 'baecker', 'ziege', 'fetzen')
 def s07(D, t, T):
-    D['tuer'].rotation_euler = (0, 0, 1.75); k = math.sin(T * 13); D['ziege'].pose(-.95, 1.7, .22, (.05 * k, .12, .04 * k)); D['fetzen'].w.rotation_euler = (.5 + .12 * k, .3 + .2 * k, .3); D['fetzen'].w.location = (0, -1.15, .33 + .03 * k); steh(D['baecker'], 1.55, 2.3, -.12, T, 1, 'muede', (-.6, -.5), kopf=(.05, -.28, 0)); fahrt(t, 1.5, ((-.3, -6.4, 3.0), (.25, 1.5, 3.05)), ((-.2, -5.0, 3.1), (.1, 1.5, 3.1)), 48, -.02, 2.0, (-.5, .6, 3))
+    D['tuer'].rotation_euler = (0, 0, 1.75); k = math.sin(T * 13); D['ziege'].pose(-.95, 1.7, .22, (.05 * k, .12, .04 * k)); D['fetzen'].w.rotation_euler = (.5 + .12 * k, .3 + .2 * k, .3); D['fetzen'].w.location = (0, -1.12, .12 + .03 * k); steh(D['baecker'], 1.55, 2.3, -.12, T, 1, 'muede', (-.6, -.5), kopf=(.05, -.28, 0)); fahrt(t, 1.5, ((-.3, -6.4, 3.0), (.25, 1.5, 3.05)), ((-.2, -5.0, 3.1), (.1, 1.5, 3.1)), 48, -.02, 2.0, (-.5, .6, 3))
 # ------------------------------------------------ wieder Platz: leerer Brief
 @shot('platz', 'S08', 'held', 'brief', 'oma')
 def s08(D, t, T):
@@ -113,7 +113,7 @@ def s12(D, t, T):
     steh(D['held'], 0, -2.4, .0, T, 0, 'schief' if an else 'traurig', ((.7 if (t % .7) < .35 else -.7), 0) if an else (0, -.3), kopf=(0, .18 * math.sin(t * 7) * an, 0)); fahrt(t, 2.2, ((.4, -10.8, 5.6), (0, 0, 3.0)), ((0, -9.4, 5.3), (0, 0, 3.05)), 50, .02, 3.2, (0, -1, 3))
 @shot('platz', 'S13', 'held', 'baecker', 'torte')
 def s13a(D, t, T):
-    v = ein(t, .0, .35); steh(D['baecker'], 1.45, .8, -.95, T, 1, 'froh', (-.3, -.3), kopf=(.1, -.1, 0), rumpf=(.12 * v, 0, 0), **halt(-.25)); D['torte'].location = (0, -1.9, 2.05 + .02 * math.sin(T * 6)); steh(D['held'], -1.75, -.6, .85, T, 0, 'staunt', (.5, -.4), kopf=(.05, .2, 0), aL=(.9, 0), aR=(.9, 0)); fahrt(t, 1.4, ((-.3, -7.4, 3.6), (-.1, 0, 2.95)), ((-.2, -6.2, 3.5), (-.1, 0, 3.0)), 48, -.03, 1.8, (0, -.6, 3))
+    v = ein(t, .0, .35); steh(D['baecker'], 1.45, .8, -.95, T, 1, 'froh', (-.3, -.3), kopf=(.1, -.1, 0), rumpf=(.12 * v, 0, 0), **halt(-.25)); D['torte'].location = (0, -1.9, 2.05 + .02 * math.sin(T * 6)); steh(D['held'], -1.75, -.6, .85, T, 0, 'staunt', (.5, -.4), kopf=(.05, .2, 0), aL=(.9, 0), aR=(.9, 0)); fahrt(t, 1.4, ((-.5, -8.2, 3.7), (-.3, 0, 2.95)), ((-.4, -7.0, 3.6), (-.3, 0, 3.0)), 48, -.03, 1.8, (0, -.6, 3))
 @shot('platz', 'S13~every', 'held', 'tisch', start=lambda D: [zeig(k, True) for k in D['kuchen']])
 def s13b(D, t, T):
     PO = [(-1.15, -2.2, 2.07, .72), (1.15, -2.2, 2.07, .72), (0, -2.75, 2.07, .72), (-.62, -2.45, 2.92, .62), (.62, -2.45, 2.92, .62), (0, -2.35, 3.65, .55), (0, -2.35, 4.32, .45)]
@@ -129,17 +129,17 @@ def s14(D, t, T):
 def nachtzimmer():
     himmel('nacht', .9); zimmer(13, 13, 8.5, '#4a6f98', '#8a5630', True, -2.6); bett(1.6, 2.6); sonne(1.6, '#6f98ff', (-5, 11, 9), 3); flaechenlicht((-2.6, 7.4, 5.2), (0, 0, 1.5), 3, 1100, '#5f8cff', 3.4); flaechenlicht((-2, -8, 7), (0, 2, 2), 7, 1500, '#7a98ff'); schreibtisch(-3.4, 5.2, 3.6, 1.9); buecher(-4.4, 5.3, 2.56, 4); tischlampe(-2.75, 5.1, 2.55, True, 260); N = Netz('nt'); N.k(holz('#8a5228', 'x'), 1.7, 1.7, 2.0, 4.7, 5.0, 1.0, .08); N.fertig(); tischlampe(4.7, 5.0, 2.0, True, 420); buecher(-5.6, 3.0, 0, 5, 4)
     N = Netz('teppich'); N.add(walze(2.4, .08, 48, rk=.03), tuch('#c8663a', 'strick'), (-2.6, .3, .05)); N.add(walze(1.8, .09, 48, rk=.03), tuch('#f0d8a0', 'strick'), (-2.6, .3, .055)); N.fertig(); st = leuchte('stern', '#fff6d8', 7); R = _r.Random(3); viele('sterne', kasten(.17, .17, .17, .05, 2), st, np.array([(R.uniform(-16, 8), 40, R.uniform(3, 26)) for _ in range(70)]), np.zeros(70), np.array([R.uniform(.5, 1.5) for _ in range(70)])); N = Netz('mond'); N.add(kugel(1.7, 1.7, 1.7, 32), leuchte('mond', '#fff2cc', 3)); N.fertig(None, (-5.2, 38, 10.5))
-    D = dict(held=held(), ben=bruder(), decke=decke(None, 3.9, 4.4, '#2a5aa8', '#e8b83a', hoch=.32, y=1.5)); D['decke'].location.x = 1.6
+    D = dict(held=held(), ben=bruder(), decke=decke(None, 3.9, 4.4, '#2a5aa8', '#e8b83a', hoch=.30, y=1.05)); D['decke'].location.x = 1.6
     V = [papierbild(f'geheim{i}', ('Nice. You found it.', '', "DON'T TELL", 'ANYBODY!', '', 'Free cake', 'until we are 90!'), '#f6e6b8', '#fffef6', 124, stark=i / 8, leuchten=True) for i in range(9)]; D['V'] = V; D['brief'] = zettel(None, V[0], (0, 0, 0), licht=.9, rueck='#c98a3a'); K = punkt('kissen'); N = Netz('kissen'); N.add(kugel(1.1, .6, .32, 26), tuch('#fbf8f0')); N.fertig(K); D['kissen'] = K; D['dinge'] = [D['held'], D['ben'], D['brief'], D['decke'], K]; return D
 def liegt(F, T, au, blick=(0, 0), kopf=(0, 0, 0), x=1.6, aL=(0, .05), aR=(0, .05), saat=0):
     """liegt auf dem Rücken im Bett, Kopf bei +Y"""
     F.pose(x, 1.15, z=2.13, kipp=(-PI / 2 + .10, 0), kopf=(kopf[0] + .28, kopf[1], kopf[2]), aL=aL, aR=aR); F.gesichtsbild(au, blick, zu(T, saat))
 @shot('nacht', 'S15', 'held', 'ben', 'decke', 'kissen')
 def s15(D, t, T):
-    liegt(D['held'], T, 'froh', (-.5, -.3), (.35, -.25, 0)); v = ein(t, .1, .5); hocke(D['ben'], -2.5, .6, .18, 1.17, 'muede' if t > .7 else 'laecheln', kopf=(.05, .1, .10), aL=(.9, -.1), aR=(.9, -.1)); D['kissen'].location = (-2.4, -1.35, 2.0); D['kissen'].rotation_euler = (.9, .1, .1); fahrt(t, 1.9, ((-.6, -9.4, 5.0), (-.3, 1.8, 2.2)), ((-.5, -8.2, 4.7), (-.3, 1.8, 2.3)), 50, .02, 2.6, (-.6, .5, 2.6))
+    liegt(D['held'], T, 'froh', (-.5, -.3), (.35, -.25, 0)); v = ein(t, .1, .5); hocke(D['ben'], -2.0, -.3, .10, 1.17, 'muede' if t > .7 else 'laecheln', kopf=(.05, .1, .10), aL=(.9, -.1), aR=(.9, -.1)); D['kissen'].location = (-1.9, -2.25, 1.75); D['kissen'].rotation_euler = (.9, .1, .1); D['glanz'].data.energy = 170; D['glanz'].location = (3.6, 3.2, 5.0); fahrt(t, 1.9, ((-.3, -9.0, 6.9), (.1, 2.2, 2.1)), ((-.2, -7.6, 6.6), (.1, 2.2, 2.3)), 52, .02, 3.0, (-.2, 1.5, 2.6))
 @shot('nacht', 'S16', 'held', 'decke')
 def s16(D, t, T):
-    liegt(D['held'], T, 'muede' if t < .5 else 'staunt', (.5 * math.sin(t * 3), .1), (0, .12 * math.sin(t * 2.2), 0)); fahrt(t, 1.9, ((2.3, 2.7, 8.6), (1.65, 4.75, 2.6)), ((1.9, 3.3, 6.9), (1.62, 4.85, 2.6)), 42, .12, 2.0, (1.6, 4.9, 2.9), .7)
+    D['glanz'].data.energy = 60; D['glanz'].location = (4.0, 4.2, 4.2); liegt(D['held'], T, 'muede' if t < .5 else 'staunt', (.5 * math.sin(t * 3), .1), (0, .12 * math.sin(t * 2.2), 0)); fahrt(t, 1.9, ((2.3, 2.7, 7.9), (1.65, 4.75, 2.6)), ((1.9, 3.3, 6.9), (1.62, 4.85, 2.6)), 42, .12, 2.0, (1.6, 4.9, 2.9), .7)
 @shot('nacht', 'S17', 'held', 'brief', 'decke')
 def s17(D, t, T):
     k = ein(t, .15, .75); D['brief'].bild(D['V'][0]); hocke(D['held'], 2.3, 4.0, PI / 2 + .12, 1.15, 'schief' if t < .9 else 'staunt', (0, .3), kopf=(-.12 * k, 0, 0)) if False else hocke(D['held'], 2.3, 4.0, PI / 2 - .15, 1.15, 'staunt' if t > .9 else 'schief', kopf=(-.12 * k, -.1, 0), aL=(.9 + .75 * k, -.1), aR=(.9 + .75 * k, -.1), z=2.05); D['brief'].w.location = (4.0, 3.85, 2.6 + 1.3 * k); D['brief'].w.rotation_euler = (0, 0, -PI / 2 + .75); D['brief'].w.scale = (.74,) * 3; D['glanz'].data.energy = 90; D['glanz'].location = (3.9, 3.3, 4.2); fahrt(t, 1.6, ((2.2, -3.2, 4.8), (3.1, 4.2, 3.5)), ((2.5, -2.0, 4.7), (3.2, 4.2, 3.7)), 44, .02, 1.8, (3, 3.8, 3.7))
@@ -173,10 +173,10 @@ def s23(D, t, T): x = 5.5 - 5.2 * t; lauf(D['held'], x * .55 + .5, -1.5 + .4 * t
 def s24(D, t, T): essen(D['oma'], D, T, tempo=4.4); fahrt(t, 1.6, ((.9, -7.0, 4.6), (0, .8, 3.35)), ((.4, -5.8, 4.5), (0, .9, 3.5)), 44, -.02, 1.8, (0, 1.2, 3.6))
 @shot('garten', 'S25', 'oma', 'tisch', 'stuhl', 'stueck', 'tuerme', 'held')
 def s25a(D, t, T):
-    essen(D['oma'], D, T, tempo=4.4); steh(D['held'], -1.5, -3.0, PI - .35, T, 0, 'schock', kopf=(-.42 * ein(t, .35, .8), .0, 0)); fahrt(t, 1.5, ((.3, -8.6, 3.6), (0, .8, 3.2)), ((.9, -14.5, 1.6), (.1, 2, 7.0)), (46, 62), .0, 5, (0, 0, 3.5), .8)
+    essen(D['oma'], D, T, tempo=4.4); steh(D['held'], -1.5, -3.0, PI - .35, T, 0, 'schock', kopf=(-.42 * ein(t, .35, .8), .0, 0)); fahrt(t, 1.5, ((1.9, -8.8, 4.3), (.1, .8, 3.2)), ((.9, -14.5, 1.6), (.1, 2, 7.0)), (46, 62), .0, 5, (0, 0, 3.5), .8)
 @shot('garten', 'S25~now', 'oma', 'tisch', 'stuhl', 'tuerme', 'brief')
 def s25b(D, t, T):
-    k = ein(t, .05, .4); O = D['oma']; hocke(O, 0, 1.85, 0, 1.12, 'zwinkert' if .95 < t < 1.55 else 'laecheln', kopf=(.02, 0, .10 * ein(t, .8, 1.0)), aL=(1.45, -.1), aR=(1.45, -.1), z=1.05); D['brief'].w.location = (0, -1.65, 2.2 + .55 * k); D['brief'].w.rotation_euler = (-.12, 0, .03); fahrt(t, 1.9, ((.3, -6.2, 4.4), (0, 1, 3.45)), ((0, -4.2, 4.2), (0, 1.2, 3.6)), 42, .02, 1.8, (0, 1.0, 3.7), .8)
+    k = ein(t, .05, .4); O = D['oma']; hocke(O, 0, 1.85, 0, 1.12, 'zwinkert' if .95 < t < 1.55 else 'laecheln', kopf=(.02, 0, .10 * ein(t, .8, 1.0)), aL=(1.45, -.1), aR=(1.45, -.1), z=1.05); D['brief'].w.location = (0, -1.7, 2.3 + .85 * k); D['brief'].w.rotation_euler = (-.12, 0, .03); fahrt(t, 1.9, ((.3, -6.2, 4.4), (0, 1, 3.45)), ((0, -4.2, 4.2), (0, 1.2, 3.6)), 42, .02, 1.8, (0, 1.0, 3.7), .8)
 def nachtort():
     D = nachtzimmer(); D['glanz'] = birne((3, .3, 2.6), 0, '#ffd890', .5); return D
 ORTE = dict(platz=platz, flur=flur, nacht=nachtort, garten=garten); ENDE = Z.ende + 1.3

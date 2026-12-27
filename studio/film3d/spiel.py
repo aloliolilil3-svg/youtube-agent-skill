@@ -23,10 +23,10 @@ def lauf(F, x, y, dreh, T, tempo=9.0, st=.75, au='neutral', kopf=(0, 0, 0), arme
 def hocke(F, x, y, dreh, tief, au='neutral', kopf=(0, 0, 0), aL=(0, .1), aR=(0, .1), blick=(0, 0), rumpf=0.0, z=0.0):
     """tief 0..1: Beine nach vorn, Körper runter"""
     b = 1.35 * tief; F.pose(x, y, z=z, dreh=dreh, hoch=-(2 - 2 * math.cos(b)) - .0, bL=b, bR=b, rumpf=(rumpf, 0, 0), kopf=kopf, aL=aL, aR=aR); F.gesichtsbild(au, blick)
-def fahrt(t, d, a, b, fov=38, roll=0.0, blende=1.6, scharf=None, st=1.0, saat=0.0, weich=True):
+def fahrt(t, d, a, b, fov=38, roll=0.0, blende=1.6, scharf=None, st=1.0, saat=0.0, weich=True, wucht=0):
     """Kamera von a=(pos, blick) nach b in d Sekunden, mit ruhigem Handwackeln"""
     from film import wackel
-    q = klemm(t / d); q = sanft(q) if weich else q; p = Vector(a[0]).lerp(Vector(b[0]), q); l = Vector(a[1]).lerp(Vector(b[1]), q); f = fov if not isinstance(fov, tuple) else lerp(fov[0], fov[1], q); w = wackel(t + saat * 7, st, saat)
+    q = klemm(t / d); q = 1 - (1 - q) ** wucht if wucht else sanft(q) if weich else q; p = Vector(a[0]).lerp(Vector(b[0]), q); l = Vector(a[1]).lerp(Vector(b[1]), q); f = fov if not isinstance(fov, tuple) else lerp(fov[0], fov[1], q); w = wackel(t + saat * 7, st, saat)
     kamera(p + w, l + w * .5, fov=f, roll=roll + .004 * math.sin(t * 1.9 + saat) * st, blende=blende, scharf=None if scharf is None else (Vector(scharf) - p).length)
 def augen(F):
     """Blick durch die Augen der Figur: Kopf, Rumpf und Beine weg, nur die Arme bleiben"""
