@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 442 (Ball, Rad) und 435 (Höhlen-Eule, 2 Teile) geschickt und im Ordner. Nächstes Tier: 437 (Raubwanze mit Ameisen-Rucksack, im Bau).
+**Stand 27.12.:** bis 444 (Ball, Versteckt), 435 (Höhlen-Eule, 2 Teile) und 437 Teil 1 (Raubwanze) geschickt und im Ordner; 437 Teil 2 wird gerechnet. Nächstes Tier: 439 (Kuckuck-Riesenbaby, Teil 1 in der Schlange).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
