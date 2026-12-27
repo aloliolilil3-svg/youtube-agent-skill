@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 302 · Requisit: 646 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 271 · Übergang: 5
+Stand: Ort: 305 · Requisit: 648 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 272 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -448,6 +448,88 @@ Art: **innen** · Standardlicht: `axolicht` · Aliase: `axolotl_living_room` · 
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Zimmer von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `ayenase`
+
+Wohnzimmer in der Nase: pinke runde Höhle mit Bögen, flauschige Härchen hängen von der Decke, Stehlampe, Bild an der Wand, Teppich. Alles atmet. Mitte frei.
+
+Art: **innen** · Standardlicht: `ayetag` · Aliase: `nose_living_room` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `ayestadt`
+
+Stadt im hohlen Baumstamm: Boden mit Jahresringen, hohe Holzwand mit leuchtenden Fenstern, Regalbretter mit Häuschen, bunte Lichterketten. leer = ohne vordere Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `ayetag` · Aliase: `hollow_tree_town` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne vordere Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `ayewald`
+
+Nachtwald in Blaugrün: großer gelber Mond, runde Baumkronen, links unser dicker Baum mit leuchtenden Fenstern, Farne, Glühwürmchen. schief = der Mond wackelt und trägt ein Pflaster. Mitte frei.
+
+Art: **außen** · Standardlicht: `ayetag` · Aliase: `aye_moon_forest` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schief` | true/false | `false` | Mond wackelt mit Pflaster |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -9590,6 +9672,30 @@ Kleinkram für die Axolotl-Stadt: bein (das alte Bein steht aufrecht als eigene 
 | `art` | `bein` \\| `beinflug` \\| `zehen` \\| `haustor` \\| `zahnbuerste` \\| `pfannkuchen` \\| `suppe` \\| `karten` \\| `sessel` \\| `kalender` | `bein` | was |
 | `schrift` | Text | `DAY 40` | Aufschrift |
 | `socke` | true/false | `true` | Socke |
+
+### `ayekram`
+
+Aye-Aye-Kram: finger (Riesenfinger kommt von rechts oben, Spitze im Nullpunkt; offen = drin; opa = Opa hängt dran) \| loch (Loch in der Holzwand wächst mit offen, dahinter ihr Auge) \| steuern (Papierberge TAXES) \| wurm (dicker Wurm) \| feder (Riesenfeder) \| buch (Witzbuch) \| flug (Opa, Sofa und Pakete fliegen heraus) \| tafel (Schild mit text und klein). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `aye_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `finger` \\| `loch` \\| `steuern` \\| `wurm` \\| `feder` \\| `buch` \\| `flug` \\| `tafel` | `finger` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `opa` | true/false | `false` | Opa hängt am Finger |
+| `text` | Text | `NO SNORING` | großer Text |
+| `klein` | Text | `TOWN RULE` | kleiner Text |
+
+### `ayeriese`
+
+Riesiges türkises Aye-Aye von vorn (12 breit, 13 hoch, Augen y 9): pinke Riesenohren, goldene Augen, Nagezähne, dünner langer Mittelfinger, gepunktete Fliege. tut: steht \| redet \| klopft \| lauscht \| nase (Finger in der Nase) \| zeigt \| daumen (Extra-Daumen) \| jubelt \| weint \| lacht \| niest \| schock. opa = keiner \| haengt (Opa steckt im Nasenloch) \| guckt (Opa schaut heraus). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `aye_aye_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `klopft` \\| `lauscht` \\| `nase` \\| `zeigt` \\| `daumen` \\| `jubelt` \\| `weint` \\| `lacht` \\| `niest` \\| `schock` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `opa` | `keiner` \\| `haengt` \\| `guckt` | `keiner` | Opa in der Nase |
 
 ### `backzutat`
 
@@ -20939,6 +21045,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `astabend` | Warmer Abend für die Party, Gesichter klar. | – |
 | `asttag` | Heller Waldtag, klare Gesichter. | – |
 | `axolicht` | Heller See: türkises Wasser, weiches Sonnenlicht von oben, freundlich. | – |
+| `ayetag` | Warmes Lampenlicht im Baum, Gesichter klar. | – |
 | `backerinnerung` | Erinnerung in der Wolken-Backstube: warmes Bernstein, wenig Farbe, Gesichter klar. | – |
 | `backhimmel` | Über den Wolken: violettblauer Sternenhimmel, warmes Ofenlicht, weiche Schatten. | – |
 | `baerabend` | Abend im Zoo, rosa Himmel, Gesichter gut sichtbar. | – |

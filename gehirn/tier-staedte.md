@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 446 (Ball, Bälle bis ins Weltall), 437 (Raubwanze, 2 Teile) und 439 (Kuckuck-Riesenbaby, 2 Teile) geschickt und im Ordner; 441 (Elefant mit Klingel-Fuß) in der Render-Schlange. Nächstes Tier: 443.
+**Stand 27.12.:** bis 448 (Ball, ein Ball = 1.000 Bälle) und 441 (Elefant mit Klingel-Fuß, 2 Teile) geschickt und im Ordner. Nächstes Tier: 443 (Aye-Aye, klopft an den Baum).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -421,3 +421,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Stadt auf dem Elefanten-Kopf. Sein Fuß klingelt, alle müssen still sein (kein Tanzkurs für Grandpa). Mittags wedeln die Ohren: „Flugstunde“. Vierzig Anrufe, er geht nicht ran. Dann klopft jemand.
 - Teil 2: Grandpa tanzt eine Nachricht falsch („Kommt rein, wir haben Kuchen“). Die Anruferin ist eine Riesenmaus mit Headset: verlängerte Garantie für den Rüssel. Knoten im Rüssel, Warteschleife Nummer neun Millionen. Schluss: Das Kind ist inzwischen selbst der Grandpa, und die Garantie endete gestern.
 - Eigener Look: Elefant sonnengelb-pfirsich mit Pyjama-Socken und Schlafmütze-Stadt; Maus blaugrün mit Headset und Klemmbrett. Nicht Dumbo, Babar, Horton, Elmer; Maus nicht Mickey, Jerry, Remy.
+
+## Aye-Aye, das an unseren Baum klopft (443)
+- Echt: Das Aye-Aye klopft etwa achtmal pro Sekunde auf Holz und hört mit großen Ohren nach Larven, nagt ein Loch und angelt sie mit dem dünnen Mittelfinger heraus ([Duke Lemur Center](https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye)). Es bohrt mit diesem Finger in der Nase, Aufnahmen zeigen: er reicht wohl bis in den Rachen ([Natural History Museum](https://nhm.ac.uk/press-office/press-releases/aye-aye-s-highly-specialised-finger-is-snot-just-for-finding-gru.html)). Es hat einen kleinen Extra-Daumen ([NC State](https://news.ncsu.edu/2019/10/aye-aye-extra-finger)).
+- Teil 1: Stadt im Baumstamm. Regel: immer langweilig klingen (Steuern machen). Grandpa schnarcht wie ein fetter Wurm, der Finger holt ihn – und dann bohrt sie in der Nase, Grandpa hängt noch dran.
+- Teil 2: Grandpa wohnt in der Nase (warm, keine Miete). Feder, Niesen, auch der verirrte Postbote fliegt heraus. Schluss: Sie wollte nur einen Klopf-Klopf-Witz erzählen („Aye aye, captain“). Sie kennt viertausend davon, also schnarchen alle: Bitte friss uns.
+- Eigener Look: Aye-Aye türkis mit pinken Riesenohren, goldenen Augen und gepunkteter Fliege (Witz-Hinweis). Nicht wie Maurice aus Madagascar.
