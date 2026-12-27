@@ -3,10 +3,10 @@ import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + 
 from filme.foundwelt import *
 from schatten import *
 import random as _r
-HM, HAARM = '#c68a5c', ('locken', '#dc9a44')
+HM, HAARM = '#c68a5c', ('locken', '#ffc266')
 def malo(): F = Figur('malo', HM, HAARM, dict(iris='#3a7ac0', blush=.6, sommer=True, gross=1.16, braue='#a8702a'), dict(art='latz', c='#fbf4e4', c2='#ea6a2c'), dict(c='#ea6a2c'), dict(c='#3aa0e0', sohle='#ffffff'), gr=.85, saat=81); ohne_schatten(F.w); return F
 def rosa(): return Figur('rosa', '#7a4a30', ('dutt', '#f4f0ea'), dict(iris='#4a2f1a', alt=True, wimpern=True, blush=.3, braue='#e6e0d8'), dict(art='kleid', c='#f0b828', c2='#fff4e0'), dict(c='#ffffff'), dict(c='#c8402e', sohle='#7a2018'), extra=[('brille', '#d83a3a'), 'kette'], gr=.96, saat=82)
-def chef(): return Figur('chef', '#f0c4a0', ('glatze', '#2a1c18'), dict(iris='#3a4a5a', braue='#2a1c18', blush=.7), dict(art='jacke', c='#94233f'), dict(c='#f4ead4', art='stoff'), dict(c='#2a1a18', art='leder', sohle='#0f0808', senkel='#8a7a5a'), extra=['kette', ('schnauzer', '#2a1c18')], gr=1.1, saat=83)
+def chef(): return Figur('chef', '#f0c4a0', ('glatze', '#2a1c18'), dict(iris='#3a4a5a', braue='#2a1c18', blush=.7), dict(art='jacke', c='#94233f'), dict(c='#f4ead4', art='stoff'), dict(c='#2a1a18', art='leder', sohle='#0f0808', senkel='#8a7a5a'), extra=[('schnauzer', '#2a1c18')], gr=1.1, saat=83)
 def lina(): return Figur('lina', '#e8b48a', ('lang', '#241a1a'), dict(iris='#3a6a3a', wimpern=True, blush=.5), dict(art='shirt', c='#2fa06a'), dict(c='#5a4a8a'), dict(c='#f4f0e8', sohle='#2fa06a'), gr=1.0, saat=84)
 def fritz(): return Figur('fritz', '#f2cba8', ('kurz', '#b0501e'), dict(iris='#3a7ab0', braue='#a0481a', blush=.6), dict(art='hemd', c='#3a78d0'), dict(c='#6a5a48', art='stoff'), dict(c='#5a3420', art='leder', sohle='#2a1810', senkel='#c8a070'), gr=1.04, saat=85)
 def mimi(): return Figur('mimi', '#8a5a3e', ('zoepfe', '#1c1210'), dict(iris='#4a2a14', wimpern=True, blush=.4, gross=1.14), dict(art='hoodie', c='#ff7aa0'), dict(c='#3a5a9a'), dict(c='#ffffff', sohle='#ff7aa0'), gr=.84, saat=86)
@@ -18,7 +18,7 @@ def papa(): return Schatten('papa', ('kurz', '#000000'), dict(art='jacke', c='#4
 def mini(): return Schatten('mini', HAARM, dict(art='latz', c='#4a2f8c', c2='#3a2478'), gr=.40, saat=81, pfuetze=0)
 MACH.update(malo=malo, rosa=rosa, chef=chef, lina=lina, fritz=fritz, mimi=mimi, smimi=smimi, slina=slina, sfritz=sfritz, schef=schef, papa=papa, mini=mini)
 LEUT = ('malo', 'rosa', 'chef', 'lina', 'fritz', 'mimi'); SCH = ('smimi', 'slina', 'sfritz', 'schef', 'papa')
-def kalk(): return stoff('kalk', '#fbf6ea', '#ece2d0', rau=.95, skala=.6, menge=.8, beule=.45, bskala=6, schmutz=.05)
+def kalk(): return stoff('kalk', '#ece6da', '#d8cdb8', rau=.95, skala=.6, menge=.8, beule=.45, bskala=6, schmutz=.05)
 def blau(c='#2a6ad0'): return stoff('blauh' + c, c, klar(c, .8), rau=.45, lack=.25, skala=1.5, menge=.5)
 def kubus(x, y, w=7, d=6, h=5.6, dreh_=0.0, kuppel=False, tuerx=0.0, tuer=True, eltern=None, c='#2a6ad0', fen=(-2.2, 2.2), rosa_=True):
     """Weißes Würfelhaus: runde Kanten, blaue Tür und Läden, Rand oben, manchmal blaue Kuppel"""
@@ -37,9 +37,9 @@ def berge(y=150, c='#8a7ad0', c2='#6a5ab8'):
     for i, (x, r, h) in enumerate(((-86, 46, 40), (-40, 36, 30), (4, 40, 47), (48, 34, 33), (92, 48, 44))): N.add(dreh([(r, 0), (r * .74, h * .22), (r * .45, h * .55), (r * .18, h * .86), (0, h)], 26), stoff('berg%d' % (i % 2), (c, c2)[i % 2], klar(c, .86), rau=1, skala=.05, menge=.8, licht=.12), (x, y + 14 * (i % 2), -3)); N.add(dreh([(r * .27, h * .765), (r * .12, h * .92), (0, h * 1.01)], 26), stoff('bergs', '#fbf6ff', '#e6dcff', rau=1, licht=.15), (x, y + 14 * (i % 2), -2.8))
     N.fertig(gewicht=False)
 def licht4(art):
-    if art == 'mittag': himmel('tag', 1.35); sonne(6.2, '#fff6d8', (-1.5, -5, 12), .6); flaechenlicht((0, -14, 9), (0, 0, 4), 8, 900, '#fff4d8')
+    if art == 'mittag': himmel('tag', 1.15); sonne(4.6, '#fff2cc', (-1.5, -5, 12), .6); flaechenlicht((0, -14, 9), (0, 0, 4), 8, 900, '#fff4d8')
     elif art == 'abend': himmel('abend', 1.0); sonne(4.0, '#ffb878', (-9, -7, 5.0), 1.0); flaechenlicht((7, -13, 8), (0, 2, 3), 7, 900, '#ffd0c0')
-    else: himmel('tag', 1.0); sonne(4.8, '#ffe2ae', (-9, -8, 6.5), .8); flaechenlicht((7, -13, 8), (0, 2, 3), 7, 700, '#e8e4ff')
+    else: himmel('tag', 1.0); sonne(4.0, '#ffe2ae', (-9, -8, 6.5), .8); flaechenlicht((7, -13, 8), (0, 2, 3), 7, 700, '#e8e4ff')
 def socken_(n=16):
     p = punkt('socken'); R = _r.Random(3); C = ('#e8502e', '#3ab0a0', '#f2b81e', '#8a5ac8', '#5aa0e0', '#e87aa0')
     for i in range(n): a = R.uniform(0, TAU); r = .75 * math.sqrt(R.random()); N = Netz('socke'); s = tuch(C[i % 6], 'strick'); N.add(rohr([(0, 0, .62), (0, 0, .1), (.06, 0, -.04), (.42, 0, -.08)], [.17, .16, .19, .15], 12), s); N.add(rohr([(.17 * math.cos(q), .17 * math.sin(q), .6) for q in np.linspace(0, TAU, 14)], .05, 6, False), tuch('#fbf4e4', 'strick')); o = N.fertig(p); o.location = (r * math.cos(a), r * .8 * math.sin(a), .16 + .85 * (1 - r) * R.random() + .1); o.rotation_euler = (R.uniform(-1.2, 1.2), R.uniform(-1.2, 1.2), R.uniform(0, TAU))
@@ -58,16 +58,16 @@ def dorf(art='tag', *volk):
         D = {}; licht4(art); N = Netz('grund'); N.k(stoff('kalkboden', '#efdcb4', '#dcc294', rau=1, skala=.4), 260, 240, .4, 0, 60, -.24, 0); N.fertig(); platten(-15, 15, -15, 16, 2.0, '#f2e2c2', z=.0); berge()
         for x, y, w, h, d_, k, c, tx in ((-12.6, 5.5, 7.4, 6.2, .55, False, '#2a6ad0', 1.2), (-7.4, 13.5, 7.2, 8.6, .16, True, '#2a6ad0', 0), (6.8, 14.0, 7.6, 7.6, -.14, False, '#e07a3a', -1.0), (12.8, 5.6, 7.4, 6.0, -.55, True, '#2a6ad0', -1.2), (-17, 21, 9, 11.5, .1, False, '#2a9aa0', 0), (16.5, 21, 9, 11.0, -.1, True, '#2a6ad0', 0)): kubus(x, y, w, 6, h, d_, k, tx, c=c)
         [zitbaum(x, y, h, i) for i, (x, y, h) in enumerate(((-8.6, 5.4, 5.6), (9.0, 6.0, 6.0), (-.2, 17.5, 6.4)))]; [topf(x, y, .5, '#c8623a', bl='#ff5aa0', saat=i) for i, (x, y) in enumerate(((-10.0, 2.2), (10.2, 2.4), (-4.2, 12.2), (3.4, 12.6)))]
-        n = alles(D, *(volk or LEUT + SCH + ('mini',))); return fertig(D, *n)
+        n = alles(D, *(volk or LEUT + SCH + ('mini', 'papae'))); return fertig(D, *n)
     return f
 def wand4():
     """Nahe weiße Hauswand mit echter Tür, die aufgeht"""
     D = {}; licht4('tag'); N = Netz('grund'); N.k(stoff('kalkboden', '#efdcb4', '#dcc294', rau=1, skala=.4), 90, 80, .4, 0, 0, -.24, 0); N.fertig(); platten(-13, 13, -15, 1, 2.0, '#f2e2c2', z=.0); k = kalk(); N = Netz('wand4'); [N.k(k, 9, .7, 9.4, v * 5.75, .55, 4.7, .12) for v in (-1, 1)]; N.k(k, 2.6, .7, 4.9, 0, .55, 6.95, .1); N.k(stoff('innend', '#ffe2b0', rau=1, licht=.30), 12, .3, 9, 0, 6.0, 4.5, 0); N.k(holz('#a8703a', 'x'), 12, 6, .2, 0, 3.6, -.02, 0); N.fertig(); T_ = D['tuer'] = punkt('tuer4', None, (-1.22, .55, 0)); N = Netz('tuer4'); b = blau(); N.k(b, 2.42, .16, 4.46, 1.22, 0, 2.24, .04); [N.k(blau('#1f54b0'), .06, .20, 4.3, 1.22 + q, 0, 2.24, .01) for q in (-.7, 0, .7)]; N.add(kugel(.15, .15, .15, 16), gold(), (2.12, -.20, 2.1)); N.fertig(T_)
     F_ = Netz('fen4'); [F_.k(blau(), .7, .16, 2.3, x + v * 1.25, .16, 4.6, .03) for x in (-5.2, 5.2) for v in (-1, 1)]; [F_.k(stoff('fensterdunkel', '#34507a', '#22365a', rau=.12, lack=.8), 1.7, .12, 2.2, x, .18, 4.6, .03) for x in (-5.2, 5.2)]; F_.fertig(); topf(3.2, -.5, .6, '#c8623a', bl='#ff5aa0', saat=2); topf(-3.4, -.5, .6, '#c8623a', bl='#ffb02e', saat=3)
     fig(D, *LEUT, 'papa'); return fertig(D, *LEUT, 'papa', 'tuer')
-def kammer4():
+def kammer4(nacht=False):
     """Malos Zimmer: Bett und Tisch"""
-    himmel('tag', .8); zimmer(13, 13, 9, '#8ab8d8', '#b07a42', False, -3.6); keller_(); D = {'l1': flaechenlicht((-2, -8, 8), (0, 2, 3), 6, 800, '#ffeed0'), 'l2': flaechenlicht((5, -4, 7), (0, 2, 3), 3, 260, '#d8d0ff')}; D['bettw'] = bett(1.6, 2.4, '#ea6a2c', '#fff4e0'); D['decke'] = decke(None, c='#ea6a2c', c2='#ffd23a'); D['decke'].parent = None; D['tischw'] = punkt('tisch4', None, (0, -1.4, 0)); N = Netz('tisch4'); h = holz('#c8803a', 'x'); N.k(h, 5.4, 2.4, .24, 0, 0, 2.3, .06); [N.k(holz('#a0602a'), .3, .3, 2.2, v * 2.4, u * .95, 1.1, .05) for v in (-1, 1) for u in (-1, 1)]; N.add(dreh([(0, 0), (.95, 0), (1.1, .10), (.9, .06), (0, .05)], 40), stoff('teller4', '#ffffff', rau=.15, lack=.7), (0, -.1, 2.42)); N.fertig(D['tischw'])
+    himmel('nacht' if nacht else 'tag', .9 if nacht else .8); zimmer(13, 13, 9, '#8ab8d8', '#b07a42', False, -3.6); keller_(); D = {'l1': flaechenlicht((-2, -8, 8), (0, 2, 3), 6, 520 if nacht else 800, '#8aa0ff' if nacht else '#ffeed0'), 'l2': flaechenlicht((5, -4, 7), (0, 2, 3), 3, 260, '#ffb060' if nacht else '#d8d0ff')}; D['bettw'] = bett(1.6, 2.4, '#ea6a2c', '#fff4e0'); D['decke'] = decke(None, c='#ea6a2c', c2='#ffd23a'); D['decke'].parent = None; D['tischw'] = punkt('tisch4', None, (0, -1.4, 0)); N = Netz('tisch4'); h = holz('#c8803a', 'x'); N.k(h, 5.4, 2.4, .24, 0, 0, 2.3, .06); [N.k(holz('#a0602a'), .3, .3, 2.2, v * 2.4, u * .95, 1.1, .05) for v in (-1, 1) for u in (-1, 1)]; N.add(dreh([(0, 0), (.95, 0), (1.1, .10), (.9, .06), (0, .05)], 40), stoff('teller4', '#ffffff', rau=.15, lack=.7), (0, -.1, 2.42)); N.fertig(D['tischw'])
     D['laib'], D['butter'] = laib_(); D['messer'] = messer_(); fig(D, 'malo', 'papa'); return fertig(D, 'malo', 'papa', 'bettw', 'decke', 'tischw', 'laib', 'messer')
 def huegel4(art='mittag'):
     def f():
@@ -76,6 +76,13 @@ def huegel4(art='mittag'):
         for i in range(22): x = R.uniform(-60, 60); y = R.uniform(44, 100); p = kubus(x, y, R.uniform(6, 9), 6, R.uniform(4, 8), R.uniform(-.2, .2), i % 4 == 0, c=('#2a6ad0', '#e07a3a')[i % 3 == 0]); p.location.z = -9
         N = Netz('steine4'); [N.add(kugel(r, r * .8, r * .6, 14), stein('#e6d4b0'), (x, y, 0)) for x, y, r in ((-6.5, 2.5, 1.1), (7.0, 3.5, 1.4), (5.6, 1.4, .6), (-8.2, 4.4, .8))]; N.fertig(); n = alles(D, *LEUT, 'papa', 'mini', 'schef', 'smimi', 'slina'); return fertig(D, *n)
     return f
+def sch(F, x, y, dreh_=0.0, T=0.0, q=0.0, gr=None, blick=(0, 0), auge=1.0, mantel=None, z=0.0, **k):
+    """Schatten hinstellen; q = zerlaufen (0..1)"""
+    k.setdefault('aL', (.05 + .04 * math.sin(T * 2.2), .10)); k.setdefault('aR', (.05 - .04 * math.sin(T * 2.2), .10)); F.pose(x, y, z, dreh=dreh_, **k); schmelz(F, q, gr or F.gr); F.blick(blick[0], blick[1], auge if (T + F.gr) % 2.7 > .11 else .08)
+    if hasattr(F, 'mantel'): F.mantel(mantel or 0.0)
+def papae():
+    F = Figur('papae', HM, ('kurz', '#c8862e'), dict(iris='#3a7ac0', braue='#8a5a20'), dict(art='jacke', c='#4a6a9a'), dict(c='#5a4a3a', art='stoff'), dict(c='#5a3420', art='leder', sohle='#2a1810', senkel='#c8a070'), gr=1.2, saat=88); p = punkt('hutecht', F.kopf, (0, .04, 1.02)); N = Netz('hutecht'); m = stoff('strohhut', '#e8c070', '#c8983e', rau=.9, skala=4, beule=.4, bskala=14); N.add(dreh([(0, .92), (.42, .90), (.66, .74), (.74, .16), (1.42, .02), (1.52, -.08), (1.42, -.06), (.70, .02), (0, .02)], 44), m); N.add(dreh([(.745, .16), (.78, .18), (.76, .38), (.72, .38)], 44), tuch('#c8402e')); N.fertig(p); return F
+MACH.update(papae=papae)
 def z0(z): return '#8a7ad0'
 def auf_schulter(D, wink=0.0, T=0.0):
     """Malos eigener kleiner Schatten sitzt Papa auf der Schulter"""
