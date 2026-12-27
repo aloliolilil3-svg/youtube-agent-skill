@@ -13,7 +13,7 @@ const RENNEN = [
   [R2, [{ x: 300, r: 38, k: VOLL, art: 'pink', b: 'lila', unter: 'TINY' }, { x: 780, r: 100, k: VOLL, art: 'orange', b: 'gruen', unter: 'HUGE' }]],
   [R3, [{ x: 300, r: 92, k: VOLL, art: 'pink', b: 'tuerkis', unter: 'SOLID' }, { x: 780, r: 92, k: HOHL, art: 'hohl', b: 'rot', unter: 'HOLLOW' }]],
   [R5, [{ x: 162, r: 74, k: VOLL, art: 'holz', b: 'gruen', unter: 'WOOD' }, { x: 414, r: 74, k: VOLL, art: 'stahl', b: 'rot', unter: 'STEEL' }, { x: 666, r: 74, k: HOHL, art: 'hohl', b: 'lila', unter: 'HOLLOW' }, { x: 918, r: 74, k: NASS, art: 'wasser', b: 'gelb', unter: 'WATER' }]],
-  [R6, [{ x: 300, r: 92, k: NASS, art: 'wasser', b: 'gelb', unter: 'WATER BALL' }, { x: 780, r: 92, k: EIS, art: 'eis', b: 'blau', unter: 'ICE CUBE' }]]];
+  [R6, [{ x: 300, r: 92, k: NASS, art: 'wasser', b: 'gelb', unter: 'WATER' }, { x: 780, r: 92, k: EIS, art: 'eis', b: 'blau', unter: 'ICE CUBE' }]]];
 // 16 verschiedene Kugeln nebeneinander
 const VIELE = (() => { const r = [14, 40, 22, 58, 18, 32, 75, 26, 12, 50, 20, 66, 16, 36, 24, 46], su = r.reduce((a, q) => a + 2 * q, 0), f = (1040 - 15 * 5) / su; let x = 20; return r.map((q, i) => { const R = q * f, b = { x: x + R, r: R, h: i / 16 * 330 }; x += 2 * R + 5; return b; }); })();
 export const stand = { dauer, ziele: [VOLL, HOHL, NASS, EIS].map((k) => +ziel(k).toFixed(3)), abstand: [HOHL, NASS, EIS].map((k) => Math.round(weg(k, TS) - L)), breite: [VIELE[0].x - VIELE[0].r, VIELE[15].x + VIELE[15].r], rad: [Math.min(...VIELE.map((q) => q.r)), Math.max(...VIELE.map((q) => q.r))] };
