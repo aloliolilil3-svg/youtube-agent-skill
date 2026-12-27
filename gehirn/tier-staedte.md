@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 474 (Ball, Drehtisch) und 467 (Vampirtintenfisch, 2 Teile) fertig und im Ordner. Nächstes Tier: 469 (Truthahngeier, wird gebaut).
+**Stand 27.12.:** bis 476 (Ball, trifft immer) und 469 (Truthahngeier, 2 Teile) fertig und im Ordner. Nächstes Tier: 471 (Saiga, wird gebaut).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -512,3 +512,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Grandpa kitzelt den Riesen mit einer Feder, Hatschi, sie erschrickt. Schluss: Grandma kommt heraus („you still wear that shirt?“), Grandpa ruft „surprise!“ – und alles von vorn.
 - Versteckter Hinweis: der leere Platz mit Teller für Grandma und Grandpas altes Hemd.
 - Eigener Look: pflaumenlila Federn, himbeerroter Kopf, weiße Schnabelspitze, Perlenkette, lange Wimpern, weiße „Socken“. Nichts von den Geiern aus dem Dschungelbuch oder Beaky Buzzard.
+
+## Saiga-Antilope: Unsere Straße ist in einer Nase (471)
+- Echt: Die Nase fängt im Sommer Staub und wärmt im Winter die Luft, Neugeborene laufen am zweiten Tag schneller als ein Mensch ([San Diego Zoo](https://animals.sandiegozoo.org/node/490)). Männchen röhren durch die Nase und ziehen sie dabei lang, etwa 20 Prozent ([Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC2375844)). Saigas lebten in der Eiszeit zusammen mit Mammuts ([Mammutsteppe](https://en.wikipedia.org/wiki/Mammoth_steppe)).
+- Teil 1: Die Stadt wohnt in der Nase, beim Röhren wird die Straße länger. Alle denken, er ruft eine Freundin. Schluss: Aus dem Eis antwortet jemand.
+- Teil 2: Es ist ein Mammut. Die zwei spielen seit 10.000 Jahren Verstecken („did I win?“). Schluss: Es fehlt noch einer – hinter dem winzigen Baum steht seit immer Dennis, ein Riesen-Dino.
+- Versteckter Hinweis: der kleine Baum steht schon in Teil 1 im Hintergrund, mit einem Schwanz dahinter.
+- Eigener Look: aprikosenfarbenes Fell, rosa-weiß geringelte Hörner, türkiser Strickschal, Fenster in den Nasenlöchern. Mammut eisblau mit pinkem Haarbüschel und gelber Bommelmütze; Dennis limettengrün mit Blatt auf dem Kopf und Lesebrille. Nichts aus Ice Age oder von bekannten Dinos.

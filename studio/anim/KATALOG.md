@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 337 · Requisit: 683 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 174 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 285 · Übergang: 5
+Stand: Ort: 338 · Requisit: 687 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 175 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 286 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -7209,6 +7209,35 @@ Art: **außen** · Standardlicht: `rohrtag` · Aliase: `eel_meadow` · Kamera bl
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `fern` | true/false | `true` | ferne Aale |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `saigawelt`
+
+Welt der Nasen-Straße. wo: nase (in der Nase: rosa Tunnel, Straße, Häuser, hinten das runde Nasenloch mit Himmel) \| steppe (gelbgrüne Steppe, Hügel, bunte Tulpen, weit hinten ein winziger Baum mit einem Dino-Schwanz dahinter) \| eis (Schneefeld, Eiszacken, Polarlicht). leer: ohne Häuser und ohne den kleinen Baum.
+
+Art: **außen** · Standardlicht: `saigatag` · Aliase: `nose_street_world` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `nase` \\| `steppe` \\| `eis` | `nase` | wo |
+| `leer` | true/false | `false` | ohne Häuser und Baum |
 
 **Spots**
 
@@ -15030,6 +15059,48 @@ Lustiges Sagen-Telefon ans Ohr: „art“ muschel (Drachenkönig) \| knochen (K�
 |---|---|---|---|
 | `art` | `muschel` \\| `knochen` \\| `gold` | `muschel` | Form |
 
+### `saigadennis`
+
+Riesen-Dino Dennis (limettengrün, gelber Bauch, runde Rückenzacken, Lesebrille, großes Blatt auf dem Kopf), schaut zur Kamera, Kopfmitte y 9.2, 12 hoch. tut: versteckt (Arme eng, hält ganz still, nur Augen wandern) \| psst (kleiner Arm mit Finger vor dem Mund) \| schimpft (Mund geht auf und zu, Arm scheucht weg). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_dino_dennis`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `versteckt` \\| `psst` \\| `schimpft` | `versteckt` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `saigakram`
+
+Kram zur Nasen-Straße: heizung (großer Heizkörper mit Schild FREE HEAT, warme Wellen) \| staub (Nasenhaare fangen Staubflusen mit Augen) \| winter (Schneeflocken fliegen rein, werden warme Tropfen) \| loecher (Riesennase von vorn, zwei Löcher mit Schildern LEFT und RIGHT, man sitzt im linken bei x -2.6 y 3.4 z 2.4) \| strasse (Häuserreihe rückt mit offen auseinander, Pfeil +20 %) \| schule (Schule rutscht mit offen weit weg) \| sofa (Sofa des Mayors wird mit offen lang wie Kaugummi) \| stein (Steinwand voller Striche, text) \| eis (Eisberg, darin dunkler Schatten, offen = Auge leuchtet auf) \| riss (Eis mit Sprung und Stoßzahn, offen = wie weit) \| auge (riesiges Auge im Eis, offen = geht auf) \| hut (lila Hut fliegt im Wind) \| truhe (Eistruhe mit Mammut-Eis am Stiel) \| bild (Höhlenbild Hide and Seek mit drei Spielern) \| baum (winziger Baum) \| tafel (Schild auf Pfosten, text mit \|). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `nose_street_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `heizung` \\| `staub` \\| `winter` \\| `loecher` \\| `strasse` \\| `schule` \\| `sofa` \\| `stein` \\| `eis` \\| `riss` \\| `auge` \\| `hut` \\| `truhe` \\| `bild` \\| `baum` \\| `tafel` | `heizung` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `NOSE\|STREET` | großer Text |
+
+### `saigamammut`
+
+Riesen-Mammut, schaut zur Kamera (Kopfmitte y 8.6, 14 hoch, 10 breit): eisblaues Zottelfell, pinkes Haarbüschel, gelbe Bommelmütze, lange helle Stoßzähne, Rüssel. eis: steckt im Eisblock, offen 0 bis 1 = Eis bricht auf und fliegt weg. tut: steht \| fragt (Rüssel hoch, winkt) \| zaehlt (hält sich mit den Ohren die Augen zu, wippt) \| sucht (schaut links und rechts) \| freut. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_blue_mammoth`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `fragt` \\| `zaehlt` \\| `sucht` \\| `freut` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `eis` | true/false | `false` | im Eisblock |
+
+### `saigariese`
+
+Riesen-Saiga-Antilope, schaut zur Kamera (Kopfmitte y 9.4, 15 hoch, 7 breit): aprikosenfarbenes Fell, rosa-weiß geringelte Hörner, türkis-weißer Schal, riesige weiche Nase mit je einem kleinen Haus in beiden Nasenlöchern. tut: steht \| lang (offen 0 bis 1 zieht die Nase wie eine Ziehharmonika lang) \| ruft (Nase lang, weiße Schallringe) \| rennt (Beine wirbeln, Staub) \| pustet (warmer orangener Wind nach vorn) \| schaut (beugt sich vor) \| schreck \| freut (hüpft). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_saiga`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `lang` \\| `ruft` \\| `rennt` \\| `pustet` \\| `schaut` \\| `schreck` \\| `freut` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
 ### `salathai`
 
 Großer blauer Hai von vorn mit Lätzchen (etwa 7 breit, 6 hoch). tut: guckt (kommt näher) \| gruebelt (Kopf schief) \| geht (gelangweilt). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `confused_shark`
@@ -22221,6 +22292,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `robe` | koerper | Lange Robe mit weiten Ärmeln und Goldkante in „extra_farbe“ (Meister, Beamte, Könige). |
 | `rucksack` | koerper | Rucksack auf dem Rücken (Farbe: extra_farbe). |
 | `rueckenschwert` | koerper | Leuchtendes Schwert schräg auf dem Rücken, Griff über der Schulter (Leuchtfarbe: extra_farbe). |
+| `saigakostuem` | kopf | Verkleidung als Saiga-Freundin: lange Papp-Nase, zwei geringelte Hörner, große rosa Schleife. |
 | `sakko` | koerper | Kurzes, offenes Sakko mit Revers, zwei Goldknöpfen, weißem Einstecktuch und langen Ärmeln (Farbe: extra_farbe, z. B. dunkelblau) – darunter sieht man das Oberteil als Hemd. |
 | `sammlermantel` | koerper | Bodenlanger Sternenmantel mit Brieftasche voller roter Briefe und Erd-Säumen (der Sammler). Farbe: extra_farbe. |
 | `schal` | koerper | Dicker Schal um den Hals mit zwei Enden vorne (Farbe: extra_farbe). |
@@ -22542,6 +22614,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `rohrtag` | Helles Meereslicht, Gesichter klar. | – |
 | `rotalarm` | Mitternacht-Alarm: fast schwarzer Himmel, blutroter Horizont, rotes Streiflicht (alle Zahlen werden rot). | – |
 | `sagentag` | Märchenhafter Sagen-Tag: tiefblauer Himmel, warmer Horizont, klare Sonne, satte Farben. | – |
+| `saigatag` | Heller Tag, Gesichter klar. | – |
 | `salatabend` | Dunkles Wasser, Gesichter klar. | – |
 | `salatkueche` | Warme Küche, Gesichter klar. | – |
 | `salattag` | Heller Tangwald, Gesichter klar. | – |
