@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 456 (Ball, Neon-Trichter: 1, 10, 300 Kugeln) und 451 (Seekuh „Gas-Insel“, 2 Teile) fertig und im Ordner. Nächstes Tier: 453 (Nasenaffe).
+**Stand 27.12.:** bis 458 (Ball, 1 Aufprall = 1 Tag bis 2027) und 453 (Nasenaffe, 2 Teile) fertig und im Ordner. Nächstes Tier: 455 (Röhrenaale, die Wiese lebt).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -457,3 +457,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Unsere Stadt steht auf seiner Nase. Grandpa bestellt einen ganzen Laster Pfeffer. Schluss: Er holt ganz tief Luft.
 - Teil 2: Wir werden von Nase zu Nase geniest. Es war nie der Pfeffer: Der ganze Dschungel ist gegen Grandpa allergisch. Schluss: Grandpa zieht auf eine neue Nase – auf DEINE. „Does your nose itch right now? That is Grandpa.“ (Der Zuschauer spürt es wirklich. Neuer Trick: Schluss, den man am eigenen Körper merkt.)
 - Eigener Look: orange-goldener Affe mit rosa Nase und türkisem Hawaii-Kragen. Nichts von Squidward, King Louie, Curious George, Donkey Kong, Abu, Rafiki.
+
+## Röhrenaale: die Wiese lebt (455, Idee aus der Viral-Analyse 27.12.)
+- Echt: Sie leben in großen Gruppen, jeder in seiner eigenen Röhre im Sand, wiegen sich zusammen und sehen wie Gras aus; sie schauen gegen die Strömung und fressen, was vorbeischwimmt ([California Academy of Sciences](https://calacademy.org/explore-science/spotted-garden-eel), [A-Z Animals](https://a-z-animals.com/animals/garden-eel/)); bei Gefahr rutschen sie rückwärts in den Sand; Paare umschlingen sich stundenlang, die Schwänze bleiben im Loch ([Georgia Aquarium](https://www.georgiaaquarium.org/animal/spotted-garden-eel/)).
+- Echt: 2020 war das Sumida-Aquarium in Tokio ab 1. März zu, die Aale versteckten sich sogar vor den Pflegern. Vom 3. bis 5. Mai durften Menschen per Video anrufen, winken und leise ihr Gesicht zeigen ([UPI](https://www.upi.com/Odd_News/2020/05/01/Japanese-aquarium-asking-public-to-video-chat-with-skittish-eels/5281588359844/), [CBC](https://www.cbc.ca/radio/thecurrent/the-current-for-may-22-2020-1.5580159/this-aquarium-set-up-video-calls-at-tanks-so-its-eels-could-get-used-to-people-again-1.5580169)). Ob es half, ist nicht belegt.
+- Teil 1: Auf jedem Kopf steht ein Haus. Erschrecken sie, fällt die ganze Stadt in den Sand. Schluss: Jemand schaut uns zu – DU.
+- Teil 2: Der Zuschauer ist der Video-Anruf und muss lächeln und winken. Schluss: Alle schauen hinter dich. „Oh, that is only Grandpa.“ – aber Grandpa ist hier unten bei uns. „So who is that?“
+- Eigener Look: mintgrün-gelbe Aale mit pinken Punkten und Schleife/Brille/Mütze. Nichts von Flotsam/Jetsam, Findet Nemo, SpongeBob.
