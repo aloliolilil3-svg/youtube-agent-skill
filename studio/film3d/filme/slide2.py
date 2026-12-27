@@ -76,11 +76,11 @@ def s20(D, t, T): gast(D, T); y = -92 + 9 * t; D['loewe'].pose(5, y, 15.5, PI, T
 @shot('flug', 'S21', 'bude')
 def s21(D, t, T): z = D['G'].hoehe(0, -32); fahrt(t, 2.6, ((-3.4, -48.5, z + 3.0), (0, -32, z + 7.2)), ((1.2, -44.5, z + 6.4), (0, -32, z + 7.9)), 48, -.04, 5, None, 1, wucht=2)
 @shot('omaloch', 'S22', 'oma', 'sessel')
-def s22(D, t, T): k = ein(t, 1.35, 1.6); omasitz(D, T, 'laecheln' if k < .5 else 'froh', (-.18 * (1 - k), 0, 0)); fahrt(t, 2.3, ((2.0, -26.0, D['z'] + 24), (0, 0, D['z'] + 2)), ((1.0, -14.5, D['z'] + 7.0), (0, 0, D['z'] + 3.5)), 50, .05 * (1 - k), 6, None, 1)
+def s22(D, t, T): k = ein(t, 1.35, 1.6); omasitz(D, T, 'laecheln' if k < .5 else 'froh', (-.18 * (1 - k), 0, 0)); fahrt(t, 2.3, ((2.0, -26.0, D['z'] + 24), (0, 0, D['z'] + 2)), ((1.0, -14.5, D['z'] + 6.2), (0, 0, D['z'] + 2.7)), 50, .05 * (1 - k), 6, None, 1)
 @shot('omaloch', 'S23', 'oma', 'sessel')
-def s23(D, t, T): w = Z('S23~stairs') - Z('S23') - .1; k = ein(t, w, w + .3); e = ein(t, w + 1.25, w + 1.35); omasitz(D, T, 'zwinkert' if e > .5 else ('redet' if k > .5 and int(T * 7) % 2 else 'laecheln'), (0, .12 * k, .1 * k), 1.5 * k); fahrt(t, 3.4, ((1.6, -11.5, D['z'] + 5.0), (.2, 0, D['z'] + 4.4)), ((-2.6, -16.5, D['z'] + 5.0), (-2.2, 0, D['z'] + 4.4)), 46, .02, 3.5, (0, -1, D['z'] + 4.5), .6)
+def s23(D, t, T): w = Z('S23~stairs') - Z('S23') - .1; k = ein(t, w, w + .3); e = ein(t, w + 1.25, w + 1.35); omasitz(D, T, 'zwinkert' if e > .5 else ('redet' if k > .5 and int(T * 7) % 2 else 'laecheln'), (0, .12 * k, .1 * k), 1.5 * k); fahrt(t, 3.4, ((1.6, -11.0, D['z'] + 4.3), (.2, 0, D['z'] + 3.4)), ((-2.6, -16.0, D['z'] + 4.4), (-2.2, 0, D['z'] + 3.7)), 46, .02, 3.5, (0, -1, D['z'] + 3.4), .6)
 def gast(D, T):
     for i, (x, y, z, a) in enumerate(D['gast']): a.pose(x, y, z, .2 * math.sin(i), T + i, .7 + .3 * math.sin(T * 9 + i), .15 * abs(math.sin(T * 8 + i)))
     n = D['nilo']; hocke(n, 0, -.1, 0, 1.08, 'froh', aL=(2.7 + .2 * math.sin(T * 9), .35), aR=(2.7, .35)); n.w.location.z = .55; n.w.scale = (.42,) * 3
-def omasitz(D, T, au, kopf=(0, 0, 0), arm=0.0): hocke(D['oma'], 0, -.55, 0, 1.12, au, kopf=(kopf[0], kopf[1], kopf[2] + .03 * math.sin(T * 3)), aL=(.75, .1), aR=(.75 + .75 * arm / 1.5, .1 + .7 * arm / 1.5)); D['oma'].w.location.z = D['z'] + .95; D['opa'].w.location.z = -200
+def omasitz(D, T, au, kopf=(0, 0, 0), arm=0.0): hocke(D['oma'], 0, -.55, 0, 1.12, au, kopf=(kopf[0], kopf[1], kopf[2] + .03 * math.sin(T * 3)), aL=(.75, .1), aR=(.75 + .75 * arm / 1.5, .1 + .7 * arm / 1.5)); D['oma'].w.location.z = D['z'] - .30; D['opa'].w.location.z = -200
 start(1.2)

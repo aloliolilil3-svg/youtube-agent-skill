@@ -1,0 +1,10 @@
+DAUER_NACH = 1.2
+TON = [(0.0, 'schrecken', 1.0), (.0, 'magie', .9), (.02, 'schockwelle', .6), ('S01~most', 'wusch', .8), (1.33, 'fehler', .8), (1.58, 'fehler', .8), ('S01.ende', 'licht_aus', .7),
+ ('S02', 'plumps', .7), ('S02~sandwich', 'boing', .7), ('S03', 'wusch', .6), ('S03~everybody', 'pling', .6), ('S03~one', 'pling', .8), (('S04', .4), 'klopfen', .8), (('S04', .42), 'bumm', .9), (('S04', .45), 'magie', .9),
+ (('S05', .4), 'scheppern', 1.0), ('S05~again', 'licht_aus', .6), ('S06', 'hui', .5), (('S06', .6), 'klopfen', .8), (('S06', .75), 'magie', .9), (('S06', .8), 'plopp', 1.0), ('S07', 'glitzer', .8), (('S07', .7), 'klopfen', .8), (('S07', .85), 'magie', .9), (('S07', .9), 'puff', 1.0),
+ ('S08', 'wusch', .5), ('S08~undo', 'tiefdroehn', .9), ('S08~me', 'schrecken', .6), ('S09', 'wusch_lang', .9), (('S09', .2), 'plopp', .8), (('S09', .5), 'trippeln', .8), (('S10', .4), 'platsch', .8), (('S10', .75), 'klopfen', .8), (('S10', .85), 'magie', .9), (('S10', 1.2), 'tada', .7),
+ ('S11', 'wusch', .6), ('S11~dog', 'trippeln', 1.0), ('S11~away', 'hui', .7)] + [(('S12', .05 + .37 * i), 'klopfen', .8) for i in range(4)] + [('S12~dead', 'fehler', .8), ('S13', 'trippeln', .9), ('S13~town', 'trippeln', .7),
+ (('S14', .3), 'wusch', .9), ('S14~waste', 'schnauben', .6), ('S15', 'herz', .7), (('S15', .6), 'schimmer', .8), ('S15~have', 'aufladen', .5), ('S16', 'uhrschlag', .5), (('S17', .02), 'tuer', 1.0), (('S17', .2), 'wusch', .7), ('S17~dog', 'tada', .7), ('S17~back', 'trippeln', .8), ('S18', 'glitzer', .7),
+ ('S19', 'wusch', .5), ('S19~shoes', 'tropfen', .9), ('S19~mud', 'platsch', .8), (('S20', .25), 'knarren', .9), ('S20~button', 'schimmer', .7), (('S21', .35), 'wusch', .7), ('S21~nineteen', 'gong', .7), ('S22', 'wind', .7), ('S22~no', 'tiefdroehn', .5), ('S23', 'absatz', .6), (('S23', .55), 'herz', .8), ('S23~night', 'trippeln', .4),
+ ('S24', 'schweben', .5), ('S24~know', 'herz', .8), ('S25', 'pling', .7), ('S25~button', 'plopp', .8), ('S26', 'klopfen', 1.0), (('S26', .06), 'magie', 1.0), ('S27', 'plopp', 1.0), ('S27~sandwich', 'tada', .8), (('S27', 1.3), 'boing', .8)]
+TEPPICH = [('S22', ('S24', 0), 'grillen_teppich', .4)]

@@ -109,3 +109,53 @@ def buecher(x, y, z, n=5, saat=1, liegend=True):
     R = _r.Random(saat); N = Netz('buecher'); C = ['#a82a2a', '#2a5a8a', '#2a7a4a', '#c8862a', '#6a3a8a']; q = 0
     for i in range(n): c = R.choice(C); d = R.uniform(.16, .28); (N.k(tuch(c, 'glatt'), 1.2, .85, d, R.uniform(-.06, .06), 0, q + d / 2, .02, (0, 0, R.uniform(-.2, .2))), N.k(stoff('seiten', '#f4ead0', rau=.9), 1.14, .87, d - .05, R.uniform(-.01, .01), -.01, q + d / 2, .005, (0, 0, 0))) if liegend else (N.k(tuch(c, 'glatt'), d, .85, R.uniform(1.0, 1.35), q + d / 2, 0, .6, .02)); q += d + .004
     N.fertig(None, (x, y, z))
+
+def sessel(x, y, dreh_=0.0, c='#8a2f6a'):
+    """Ohrensessel, Sitzhöhe 1.45, Blick -Y; Figur hinein: hocke(..., 1.12), dann w.location.z = -.30"""
+    s = punkt('sessel', None, (x, y, 0)); s.rotation_euler = (0, 0, dreh_); N = Netz('sessel'); c = stoff('samt' + c, c, klar(c, .76), rau=.8, skala=2, menge=.6, flaum=.6); N.k(c, 4.4, 3.2, 1.4, 0, 0, .75, .3); N.k(c, 4.4, 1.0, 5.2, 0, 1.5, 2.8, .4); [N.k(c, .95, 3.2, 2.5, v * 1.9, 0, 1.35, .35) for v in (-1, 1)]; [N.add(kugel(.13, .13, .08, 12), gold(), (x_, .98, h)) for x_ in (-1.1, 0, 1.1) for h in (3.0, 4.2)]; N.fertig(s); return s
+class Knopf:
+    """Rückgängig-Knopf: gelbe Dose mit rotem Leucht-Knopf nach vorn (-Y). an(True) = leuchtet, an(False) = grau und tot; druck 0..1; rueck = Text auf der Rückseite"""
+    def __init__(s, eltern=None, gr=1.0, c='#f2b01e', text='UNDO', rueck=None):
+        s.w = punkt('knopf', eltern); s.w.scale = (gr,) * 3; N = Netz('dose'); g = stoff('dose' + c, c, klar(c, .9), rau=.35, lack=.5, skala=2, menge=.4); m = metall('#2a2c34'); N.k(g, 1.15, .42, 1.35, 0, 0, 0, .12, seg=5); N.add(walze(.47, .16, 40, rk=.04), m, (0, -.24, .17), (PI / 2, 0, 0)); N.fertig(s.w); schrift(text, .30, stoff('dosenschrift', '#2a1a10', rau=.5), (0, -.225, -.47), eltern=s.w, dicke=.012)
+        if rueck: [schrift(z, h, stoff('dosenschrift', '#2a1a10', rau=.5), (0, .225, y), (PI / 2, 0, PI), eltern=s.w, dicke=.012) for z, h, y in rueck]
+        s.k = punkt('kuppel', s.w, (0, -.30, .17)); s.d = []
+        for st in (stoff('knopfrot', '#e8141e', '#ff3a2a', rau=.12, lack=1, licht=.9), stoff('knopftot', '#5a5a60', '#47474c', rau=.5, skala=3, menge=.6)): N = Netz('kuppel'); N.add(kugel(.37, .24, .37, 34), st); s.d.append(N.fertig(s.k))
+        s.an(True)
+    def an(s, ja, druck=0.0): s.d[0].hide_render = not ja; s.d[1].hide_render = bool(ja); s.k.location = (0, -.30 + .14 * druck, .17)
+class Ringe:
+    """Zauber-Ringe beim Rückgängig-Machen, Blick -Y; t ab Druck"""
+    def __init__(s, c=('#5ad8ff', '#ffffff', '#8a7aff')): s.w = punkt('ringe'); s.R = [Netz('ring').add(rohr([(math.cos(a), 0, math.sin(a)) for a in np.linspace(0, TAU, 73)], .035, 8, False), leuchte('zring' + q, q, 6)).fertig(s.w) for q in c]; [o.__setitem__('beweglich', 1) for o in s.R]
+    def pose(s, t, pos, gr=4.0, dreh=0.0):
+        s.w.location = pos; s.w.rotation_euler = (0, 0, dreh)
+        for i, o in enumerate(s.R): q = (t - .09 * i) / .6; o.scale = (gr * (1 - (1 - klemm(q)) ** 3) + .01,) * 3 if 0 < q < 1 else (.001,) * 3; o.location = (0, -.1 * i, 0 if 0 < q < 1 else -300)
+def brot(eltern=None, gr=1.0):
+    """Dreieckiges Sandwich, Spitze oben, flach zur Kamera"""
+    W = punkt('brot', eltern); W.scale = (gr,) * 3; N = Netz('brot'); b = stoff('toast', '#e8b468', '#d49a4a', rau=.9, skala=3, menge=.6, beule=.35, bskala=26); k = stoff('kruste', '#b06a28', rau=.85, beule=.3, bskala=20); U = [(-.85, -.55), (.85, -.55), (0, .75)]
+    for y in (-.30, .30): N.add(prisma([(x * 1.04, z * 1.04 + .0) for x, z in U], .17), k, (0, y, 0), glatt=False); N.add(prisma([(x * .93, z * .93) for x, z in U], .20), b, (0, y, 0), glatt=False)
+    N.add(prisma([(x * 1.10, z * 1.10 - .03) for x, z in U], .08), stoff('kaese', '#ffc52a', rau=.4, haut=.1), (0, -.10, 0), glatt=False); N.add(prisma([(x * 1.02, z * 1.02) for x, z in U], .10), stoff('schinken', '#f08a8a', rau=.5, haut=.15), (0, .02, 0), glatt=False); L = [(-.98, -.62)] + [(x, -.62 - .10 * (i % 2)) for i, x in enumerate(np.linspace(-.8, .8, 12))] + [(.98, -.62), (.52, .10), (.60, .22), (.32, .42), (.36, .56), (0, .92), (-.36, .56), (-.32, .42), (-.60, .22), (-.52, .10)]; N.add(prisma(L, .07), stoff('salat', '#6ac83a', '#3f9a2a', rau=.5, skala=3, menge=.6, durch=.2), (0, .14, 0), glatt=False); N.fertig(W, winkel=30); return W
+class Hund:
+    """Kleiner Block-Hund, Schulterhöhe etwa 1,6, Blick -Y"""
+    def __init__(s, c='#f6ecd8', c2='#a8622c', band='#e02a3a', gr=1.0):
+        f = stoff('fell' + c, c, klar(c, .86), rau=.95, skala=2.2, menge=.6, beule=.6, bskala=26, flaum=.5); f2 = stoff('fell' + c2, c2, klar(c2, .7), rau=.95, skala=2.2, menge=.6, beule=.6, bskala=26, flaum=.5); sw = stoff('augschwarz', '#0a0708', rau=.06, lack=1); w = stoff('augweiss', '#fbf8f0', rau=.12, lack=.8); s.w = punkt('hund'); s.w.scale = (gr,) * 3; s.leib = punkt('hleib', s.w, (0, .75, 1.0)); N = Netz('hleib'); N.k(f, 1.15, 1.95, 1.05, 0, 0, .15, .26, seg=5); N.k(f2, 1.19, .8, .7, 0, .25, .38, .22, seg=5); N.fertig(s.leib); s.beine = []
+        for v in (-1, 1):
+            for y in (-.65, .65): b = punkt('hbein', s.w, (v * .36, .75 + y, .85)); N = Netz('hbein'); N.k(f, .40, .42, .9, 0, 0, -.38, .13, seg=4); N.k(f2, .44, .52, .26, 0, -.05, -.72, .1, seg=4); N.fertig(b); s.beine.append(b)
+        s.schwanz = punkt('hschw', s.leib, (0, .95, .45)); N = Netz('hschw'); N.add(rohr([(0, 0, 0), (0, .3, .25), (0, .42, .65), (0, .30, .95)], [.17, .16, .13, .06], 12), f2); N.fertig(s.schwanz); s.kopf = punkt('hkopf', s.w, (0, -.15, 1.75)); N = Netz('hkopf'); N.k(f, 1.35, 1.15, 1.2, 0, -.15, .45, .3, seg=6); N.k(f2, .62, .4, .72, .36, -.56, .72, .18, seg=4); N.k(f, .78, .62, .52, 0, -.88, .16, .2, seg=5); N.add(kugel(.2, .15, .15, 20), sw, (0, -1.22, .34)); N.add(rohr([(-.24, -1.16, .06), (-.10, -1.20, -.02), (0, -1.21, .05), (.10, -1.20, -.02), (.24, -1.16, .06)], .025, 8), sw)
+        for v in (-1, 1): N.add(kugel(.23, .13, .27, 22), w, (v * .34, -.71, .68)); N.add(kugel(.155, .09, .19, 20), sw, (v * .32, -.80, .67)); N.add(kugel(.05, .03, .05, 10), leuchte('augglanz', '#ffffff', 1.4), (v * .32 - .05, -.885, .75))
+        N.fertig(s.kopf); s.ohren = []
+        for v in (-1, 1): o = punkt('hohr', s.kopf, (v * .62, -.05, .92)); N = Netz('hohr'); N.k(f2, .22, .52, .95, v * .10, 0, -.38, .1, seg=4); N.fertig(o); s.ohren.append(o)
+        s.zunge = punkt('zunge', s.kopf, (0, -1.10, .0)); N = Netz('zunge'); N.k(stoff('zunge', '#f07a8a', rau=.4, haut=.2), .28, .10, .42, 0, 0, -.18, .05, seg=4); N.fertig(s.zunge); N = Netz('band'); N.add(rohr([(.56 * math.cos(a), .50 * math.sin(a), 0) for a in np.linspace(0, TAU, 33)], .11, 10, False), tuch(band)); N.add(walze(.19, .06, 24), gold(), (0, -.62, -.22), (PI / 2, 0, 0)); N.fertig(s.w, (0, -.02, 1.56))
+    def pose(s, x, y, z=0, dreh=0.0, T=0.0, lauf=0.0, kopf=(0, 0, 0), sitz=0.0, wedel=1.0, hoch=0.0, zunge=True, kipp=0.0, pfote=0.0):
+        q = T * 17; s.w.location = (x, y, z + hoch + .28 * abs(math.sin(q * .5)) * lauf); s.w.rotation_euler = (kipp + .12 * math.sin(q) * lauf, 0, dreh); s.leib.rotation_euler = (.62 * sitz, 0, 0); s.leib.location = (0, .75 - .1 * sitz, 1.0 - .22 * sitz); s.schwanz.rotation_euler = (0, 0, .75 * math.sin(T * 15) * wedel); s.kopf.rotation_euler = (kopf[0], kopf[2], kopf[1]); s.zunge.rotation_euler = (.12 * math.sin(T * 12), 0, 0); s.zunge.scale = (1 if zunge else .01,) * 3
+        for i, b in enumerate(s.beine): h = i % 2; b.rotation_euler = (.95 * math.sin(q + (0 if h else PI) + (.4 if i > 1 else 0)) * lauf - (1.35 * sitz if h else 0) - (pfote if i == 2 else 0), 0, 0); b.location = (b.location.x, .75 + (.65 if h else -.65), .85 - (.50 * sitz if h else 0))
+        for i, o in enumerate(s.ohren): o.rotation_euler = (0, (-1 if i == 0 else 1) * (-.12 - .5 * abs(math.sin(q * .5)) * lauf), 0)
+def stiefel(eltern=None, matsch=True):
+    W = punkt('stiefel', eltern); N = Netz('stiefel'); l = stoff('stiefel', '#5a3420', '#3a2010', rau=.5, skala=2, menge=.6); m = stoff('matsch', '#4a3018', '#2f1d0c', rau=.35, skala=2, menge=.8, beule=.8, bskala=7, lack=.3); R = _r.Random(2)
+    for v in (-1, 1):
+        x, d = v * .62, -v * .15; N.k(l, .82, .82, 1.35, x, .25, .85, .16, (0, 0, d), seg=5); N.k(l, .84, 1.45, .62, x, -.10, .33, .22, (0, 0, d), seg=5); N.k(stoff('sohle_s', '#22140c', rau=.9), .92, 1.55, .16, x, -.10, .08, .05, (0, 0, d)); N.add(rohr([(x + .42 * math.cos(a), .25 + .42 * math.sin(a), 1.5) for a in np.linspace(0, TAU, 25)], .08, 8, False), stoff('stiefelrand', '#c8a060', rau=.8))
+        if matsch: [N.add(kugel(q := R.uniform(.10, .30), q, q * .55, 12), m, (x + R.uniform(-.42, .42), -.1 + R.uniform(-.75, .7), R.uniform(.05, .62))) for _ in range(34)]
+    if matsch: N.add(kugel(1.5, 1.2, .07, 30), m, (0, -.1, .02))
+    N.fertig(W); return W
+def strahler(pos, ziel, watt=2500, farbe='#ffe2a8', winkel=48, eltern=None):
+    l = bpy.data.lights.new('sp', 'SPOT'); l.energy = watt; l.color = rgb(farbe)[:3]; l.spot_size = math.radians(winkel); l.spot_blend = .35; l.shadow_soft_size = .12; o = bpy.data.objects.new('sp', l); bpy.context.scene.collection.objects.link(o); o.location = pos; o.rotation_euler = (Vector(ziel) - Vector(pos)).to_track_quat('-Z', 'Y').to_euler()
+    if eltern is not None: o.parent = eltern
+    return o
