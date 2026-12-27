@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 293 · Requisit: 637 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 170 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 268 · Übergang: 5
+Stand: Ort: 296 · Requisit: 640 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 171 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 269 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -8412,6 +8412,86 @@ Art: **außen** · Standardlicht: `waltag` · Aliase: `whale_street` · Kamera b
 
 _keine_
 
+### `wanzbuero`
+
+Ameisen-Büro im Hügel: Reihen winziger Schreibtische mit Papierstapeln, große Uhr, Schild WORK, Neonröhren. Mitte frei.
+
+Art: **innen** · Standardlicht: `wanztag` · Aliase: `ant_office` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `wanzstrasse`
+
+Straße auf dem Ameisen-Rucksack: Boden aus runden roten Ameisen-Rücken, heller Weg, bunte Häuser, hinten riesige schlafende Ameisen-Köpfe. leer = ohne Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `wanztag` · Aliase: `ant_back_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `wanzwald`
+
+Riesiger Waldboden aus Insekten-Sicht: Moos, riesige bunte Pilze, dicke Grashalme, Tautropfen, Glühpunkte. Mitte frei.
+
+Art: **außen** · Standardlicht: `wanztag` · Aliase: `giant_forest_floor` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `wasserfallhoehle`
 
 Geheime Höhle hinter dem Wasserfall: großer Raum mit Steinthron, langer Festtafel voller Früchte, Laternen, Hängebrücke aus Fels; hinten leuchtet der Wasservorhang (Requisit „wasserfall“ auf Spot „vorhang“). „fest“ = Party mit Wimpeln.
@@ -15831,6 +15911,40 @@ Ein fremder Ellbogen ragt aus einem Loch in der Wand (Loch bei x 0, Arm nach −
 | `aermel` | Farbe | `#46a83a` | Ärmelfarbe |
 | `haut` | Farbe | `#e8b48a` | Hautfarbe |
 
+### `wanzkram`
+
+Wanzen-Kram: leine (Wäscheleine mit fünf Ameisen, offen = Ameise in der Mitte öffnet die Augen; alle = alle fünf) \| wecker (Riesen-Wecker mit Gesicht, offen = klingelt) \| wasch (Waschmaschine mit Ameisen in der Trommel) \| akte (Auftrags-Mappe TARGET, offen = geht auf; ziel wecker\|montag) \| kalender (Abreiß-Kalender SUNDAY, Blätter fliegen) \| haufen (nur der Ameisen-Haufen) \| renner (Ameisen rennen mit Häusern auf dem Kopf) \| knopf (großer roter Knopf, offen = gedrückt) \| muell (Müllhaufen). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ant_backpack_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `leine` \\| `wecker` \\| `wasch` \\| `akte` \\| `kalender` \\| `haufen` \\| `renner` \\| `knopf` \\| `muell` | `leine` | was |
+| `alle` | true/false | `false` | alle Ameisen wach |
+| `ziel` | `wecker` \\| `montag` | `wecker` | Bild in der Akte |
+
+### `wanzriese`
+
+Raubwanze von vorn (10 breit, mit Rucksack 13 hoch; Augen y 4.6), grüngelb mit lila Streifen, Fliege, Sonnenbrille auf der Stirn, rote Turnschuhe. huckepack: ameisen (20 schlafende Ameisen mit Stadt) \| leute (Leute mit schwarzen Socken) \| nix (steht in Herzchen-Unterhose). tut: steht \| redet \| schleicht \| springt \| winkt \| jubelt \| angst \| weint \| rennt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `assassin_bug_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `schleicht` \\| `springt` \\| `winkt` \\| `jubelt` \\| `angst` \\| `weint` \\| `rennt` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `huckepack` | `ameisen` \\| `leute` \\| `nix` | `ameisen` | was auf dem Rücken ist |
+| `stadt` | true/false | `true` | Häuser obendrauf |
+
+### `wanztier`
+
+spinne (blaue flauschige Springspinne als Chefin: rosa Blazer, goldene Brille, Kaffeetasse, Klemmbrett; 9 breit, 10 hoch, Augen y 6.2) \| ameise (rote Ameise im Schlafanzug mit Zipfelmütze; 6 breit, 9 hoch, Augen y 5.8). tut: steht \| redet \| lauert (offen = kommt näher) \| zaehlt \| pst (Finger vor dem Mund) \| angst \| weint \| rennt \| jubelt. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `ant_boss_animals`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `spinne` \\| `ameise` | `spinne` | welches Tier |
+| `tut` | `steht` \\| `redet` \\| `lauert` \\| `zaehlt` \\| `pst` \\| `angst` \\| `weint` \\| `rennt` \\| `jubelt` | `steht` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
 ### `wartegeister`
 
 Schlange kleiner, freundlicher Geister mit Wartenummer in der Hand, die leise auf und ab schweben (Reihe entlang Z, Blick −Z). · Größe ≈ 1.2 m · Halten: mit beiden Händen · Aliase: `ghost_queue`
@@ -20338,6 +20452,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | Accessoire | Ort | Beschreibung |
 |---|---|---|
 | `alterungs_gesicht` | gesicht | Bekommt jeder Mensch automatisch (nicht eintragen): zeichnet beim Altern Falten, buschige graue/weiße Brauen und den Schnurrbart. |
+| `ameisensocke` | kopf | Schwarze Socke über dem Kopf mit zwei Ameisen-Fühlern (Spitzen: extra_farbe). |
 | `amtshut_kette` | kopf | Hoher Zylinder mit goldenem Band (Bürgermeister, Serie 113). |
 | `anime_kupferspulen` | koerper | Dicke Spulen aus glänzendem Kupferdraht um beide Unterarme (mit magenta Glimmen) und schwarze fingerlose Handschuhe – Jaro Funkenfaust. |
 | `anime_kupferspulen_leer` | koerper | Dieselben Kupferspulen ohne Glimmen – die Ladung ist leer (Tiefpunkt im Kampf); als zweite Besetzung derselben Figur benutzen. |
@@ -20833,6 +20948,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `waltag` | Klarer Morgen auf dem Meer, zart gelber Horizont, helle Gesichter. | – |
 | `waltief` | Dunkles Violettblau tief unten, warmes Kerzenlicht, Figuren gut zu sehen. | – |
 | `walwasser` | Unter Wasser, leuchtendes Blaugrün, Gesichter hell. | – |
+| `wanztag` | Heller Waldtag, Gesichter klar. | – |
 | `watscheldunkel` | Dunkler lila Bauch, Gesichter gut sichtbar. | – |
 | `watscheltag` | Heller klarer Unterwassertag. | – |
 | `wattabend` | Rosa Abend am Strand, warm und hell genug für Gesichter. | – |
