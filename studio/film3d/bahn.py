@@ -39,7 +39,7 @@ def schneewolke(n=260, hoch=16.0, x=(-13, 13), y=(-3.6, 4.2), saat=1):
     R = np.random.default_rng(saat); pos = np.stack([R.uniform(*x, n), R.uniform(*y, n), R.uniform(0, hoch, n)], 1); g = kugel(1, 1, 1, 6); st = stoff('flocke', '#ffffff', rau=1, licht=.55); L = []
     for i in range(2): p = punkt('schnee%d' % i); viele('flocken', g, st, pos, np.zeros(n), R.uniform(.028, .062, n), eltern=p); L.append(p)
     def zieh(T, tempo=1.7):
-        u = (T * tempo) % hoch
+        u = T * tempo + 1.0
         for i, p in enumerate(L): p.location = (.35 * math.sin(T * .7), .2 * math.sin(T * .5), hoch * i - u)
     return L, zieh
 class Rakete:
@@ -82,7 +82,7 @@ def listenwagen(x0, eltern, saat=1):
     [rolle(N, x0 + R.uniform(-2.9, 2.9) * (1 - j / 5), 5.6 + R.uniform(0, 2.6), 2.4 + .95 * j, R.uniform(.55, .85), R.uniform(2, 2.8), (0, PI / 2 + R.uniform(-.25, .25), R.uniform(-.5, .5))) for j in range(4) for _ in range(5 - j)]
     p = stoff('papierr', '#f7eed6'); t = stoff('tinteb', '#2b3a6a', rau=.9)
     for k in (-2.2, 1.6):
-        W = [(x0 + k + .25 * math.sin(q * 3), 4.50 - .18 * abs(math.sin(q * 4.5)), 3.4 - 2.9 * q) for q in np.linspace(0, 1, 14)]; P = [(x + v * .62, y, z) for x, y, z in W for v in (-1, 1)]; N.add((np.array(P), [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(13)] + [(2 * i + 2, 2 * i + 3, 2 * i + 1, 2 * i) for i in range(13)]), p); [N.k(t, R.uniform(.5, .95), .02, .035, W[i][0], W[i][1] - .03, W[i][2], .005) for i in range(1, 13, 1)]
+        W = [(x0 + k + .25 * math.sin(q * 3), 4.50 - .18 * abs(math.sin(q * 4.5)), 3.4 - 2.9 * q) for q in np.linspace(0, 1, 14)]; P = [(x + v * .62, y, z) for x, y, z in W for v in (-1, 1)]; N.add((np.array(P), [(2 * i + 2, 2 * i + 3, 2 * i + 1, 2 * i) for i in range(13)]), p); [N.k(t, R.uniform(.5, .95), .02, .035, W[i][0], W[i][1] - .03, W[i][2], .005) for i in range(1, 13, 1)]
     N.k(schneest(), .01, .01, .01, x0, 6, 0, 0); return N.fertig(eltern)
 def uhr(x, y, z, r=1.7, eltern=None):
     """große Bahnhofsuhr mit Zeigern -> (punkt, stunde, minute)"""
