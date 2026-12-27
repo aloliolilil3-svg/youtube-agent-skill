@@ -1,0 +1,2618 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Do NOT Sneeze Right Now! 🤧 Part 2",
+ "geschichte": "en/453-pepper-nose-2",
+ "zufall": 4532,
+ "figuren": {
+  "mia": {
+   "name": "Roxy",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "irokese",
+   "haarfarbe": "#ff4ab8",
+   "oberteil": "#2ad0e8",
+   "hose": "#a8e02a",
+   "schuhe": "#ffffff",
+   "motiv": "stern",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#c07aff",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ffd83a",
+   "hose": "#2a8ae0",
+   "extras": [
+    "schuerze",
+    "brille",
+    "dickbart",
+    "stirnband"
+   ],
+   "extra_farbe": "#b04af0",
+   "schuhe": "#ffffff",
+   "motiv": "kreis"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ff3a4a",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "bae": {
+   "name": "Baker",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#7a3a2a",
+   "oberteil": "#ffffff",
+   "hose": "#5a8ad8",
+   "extras": [
+    "kochmuetze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ff8ac8",
+   "motiv": "streifen"
+  },
+  "doc": {
+   "name": "Doctor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "dutt",
+   "haarfarbe": "#8a3ae0",
+   "oberteil": "#5af0d0",
+   "hose": "#ffffff",
+   "extras": [
+    "laborkittel",
+    "brille"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ff5aa8",
+   "motiv": "herz"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.4,
+      5.2,
+      6.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      2.4,
+      4.2,
+      6.4
+     ],
+     "ausdruck": "panik",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0.6,
+      -2.0
+     ],
+     "offen": 0,
+     "art": "flug"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOOOO!!!",
+     "von": 0,
+     "bis": "S01~sneezed-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 0.7,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       23.0
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~sneezed-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "zinkenaffe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "niest",
+     "miene": "zu",
+     "pfeffer": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, HOUSES!",
+     "von": "S01~into-0.05",
+     "bis": 2.54,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S01~sneezed-0.08",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~sneezed-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~into-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.4,
+       33
+      ],
+      "blick": [
+       0,
+       8.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sorry",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      4.6,
+      5.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      -0.4,
+      -5.0
+     ],
+     "offen": 0,
+     "art": "flug"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S02~sorry-0.2",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY BAD!",
+     "von": "S02~sorry-0.1",
+     "bis": 5.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       16.5
+      ],
+      "blick": [
+       0,
+       5.9,
+       3
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "elefant",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "zinkentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "wer": "elefant",
+     "tut": "juckt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ELEPHANT!",
+     "von": "S03~elephant-0.15",
+     "bis": 7.45,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       31
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ele2",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "zinkentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "wer": "elefant",
+     "tut": "niest",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO!",
+     "von": "S04~he+0.04",
+     "bis": 8.51,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ti",
+     "von": "S04~he-0.08",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S04~he+0.04",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S04~he+0.04",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       31
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwein",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "zinkentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "wer": "schwein",
+     "tut": "juckt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PIG!",
+     "von": "S05~pig-0.15",
+     "bis": 10.35,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       30
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwein2",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "zinkentier",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "wer": "schwein",
+     "tut": "niest",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOO! AGAIN!",
+     "von": "S06~she+0.04",
+     "bis": 11.85,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ti",
+     "von": "S06~she+0.00",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~she+0.04",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       30
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kroko",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "fluss"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "zinkentier",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "wer": "krokodil",
+     "tut": "juckt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT HIM!!!",
+     "von": "S07~even+0.04",
+     "bis": "S07~sneezed-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.8,
+       31
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kroko2",
+   "von": "S07~sneezed-0.06",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "fluss"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ti",
+     "typ": "zinkentier",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "wer": "krokodil",
+     "tut": "niest",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ACHOOO!",
+     "von": "S07~us-0.05",
+     "bis": 14.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ti",
+     "von": "S07~sneezed-0.04",
+     "dauer": 1.1,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07~sneezed-0.06",
+     "dauer": 0.3,
+     "requisit": "ti",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~us-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S07~us-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.4,
+       31
+      ],
+      "blick": [
+       0,
+       7.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heim",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": false
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 15
+    },
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "schwindelig",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S08~then+0.02",
+     "dauer": 1.2,
+     "ausdruck": "schwindelig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOME!",
+     "von": "S08~home-0.15",
+     "bis": 15.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "zinkenaffe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "isst",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LUNCH!",
+     "von": "S09~lunch-0.15",
+     "bis": 17.53,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       32
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweimal",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "zinkenaffe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "isst",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TWICE!",
+     "von": "S10~twice+0.00",
+     "bis": 18.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~twice+0.00",
+     "dauer": 0.92,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.8,
+       24
+      ],
+      "blick": [
+       0,
+       8.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "zinkenaffe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "isst",
+     "miene": "stolz",
+     "richtung": -30
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S11~real-0.05",
+     "bis": 21.11,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.4,
+       27
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leer",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.3,
+      0,
+      5.0
+     ],
+     "ausdruck": "besorgt",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      1.0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "art": "leerstreuer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S12~gone-0.4",
+     "dauer": 1.3,
+     "ausdruck": "besorgt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EMPTY!",
+     "von": "S12~gone-0.15",
+     "bis": 22.96,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       19.5
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "zinkenaffe",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "niest",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?!",
+     "von": "S13~again-0.15",
+     "bis": 24.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S13~sneeze-0.1",
+     "dauer": 1.07,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~again-0.15",
+     "dauer": 0.82,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~again-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.4,
+       33
+      ],
+      "blick": [
+       0,
+       8.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arzt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": false
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "doc": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 30
+    },
+    "bgm": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "kopf_kratzen",
+     "von": "S14~smelled-0.1",
+     "dauer": 1.2,
+     "ausdruck": "nachdenklich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNIFF TEST!",
+     "von": "S14~smelled-0.1",
+     "bis": 26.63,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "test1",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bae": {
+     "pos": [
+      0,
+      0,
+      5.8
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      1.4,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "mess",
+     "text": "BAKER"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bae",
+     "was": "jubeln",
+     "von": "S15~fine-0.3",
+     "dauer": 0.9,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREAD!",
+     "von": "S15~baker-0.05",
+     "bis": 27.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "test2",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      5.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      1.4,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "mess",
+     "text": "MAYOR"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "faust_heben",
+     "von": "S16~fine-0.3",
+     "dauer": 0.9,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MONEY!",
+     "von": "S16~mayor-0.05",
+     "bis": 29.44,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "test3",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      5.8
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      1.4,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "mess",
+     "text": "GRANDPA"
+    },
+    {
+     "id": "st",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0,
+      5.4
+     ],
+     "offen": 0,
+     "art": "stink"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S17~smelled-0.1",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALARM!!!",
+     "von": "S17~grandpa-0.15",
+     "bis": 31.56,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S17~smelled+0.1",
+     "dauer": 0.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S17~grandpa-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weg",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "doc": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "doc",
+     "was": "umfallen",
+     "von": "S18~bye+0.05",
+     "dauer": 1.1,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOO STRONG!",
+     "von": "S18~bye+0.02",
+     "bis": 32.71,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~bye+0.02",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S18~bye+0.02",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nie",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.4,
+      0,
+      5.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      1.0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "art": "streuer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S19~never-0.1",
+     "dauer": 1.2,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "INNOCENT!",
+     "von": "S19~pepper-0.2",
+     "bis": 34.14,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       19.5
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "wald"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      8.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "t1",
+     "typ": "zinkentier",
+     "pos": [
+      -5.2,
+      4.0,
+      -7
+     ],
+     "offen": 0,
+     "wer": "elefant",
+     "tut": "juckt",
+     "miene": "genervt",
+     "groesse": 0.72,
+     "stadt": false
+    },
+    {
+     "id": "t2",
+     "typ": "zinkentier",
+     "pos": [
+      5.2,
+      4.0,
+      -7
+     ],
+     "offen": 0,
+     "wer": "schwein",
+     "tut": "juckt",
+     "miene": "genervt",
+     "groesse": 0.72,
+     "stadt": false
+    },
+    {
+     "id": "t3",
+     "typ": "zinkentier",
+     "pos": [
+      0,
+      0.0,
+      -1.5
+     ],
+     "offen": 0,
+     "wer": "krokodil",
+     "tut": "juckt",
+     "miene": "genervt",
+     "groesse": 0.72,
+     "stadt": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S20~allergic-0.1",
+     "dauer": 1.6,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "ALLERGIC TO GRANDPA",
+     "von": "S20~allergic-0.1",
+     "bis": 36.8,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "DIAGNOSIS",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "t1",
+     "farbe": "#ff2a50",
+     "dicke": 0.05939696961967
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "t2",
+     "farbe": "#ff2a50",
+     "dicke": 0.05939696961967
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "t3",
+     "farbe": "#ff2a50",
+     "dicke": 0.05939696961967
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~allergic-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.8,
+       30
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koffer",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": false
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -0.55,
+      0,
+      3.0
+     ],
+     "ausdruck": "heulen",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ko",
+     "typ": "koffer",
+     "pos": [
+      1.0,
+      0,
+      3.4
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "weinen",
+     "von": "S21~packed-0.2",
+     "dauer": 1.6,
+     "ausdruck": "heulen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BYE, HOUSE...",
+     "von": "S21~bag-0.4",
+     "bis": 38.85,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "markt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      5.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0.8,
+      -1.0
+     ],
+     "offen": 0,
+     "art": "markt",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S22~needed-0.1",
+     "dauer": 1.3,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM...",
+     "von": "S22~nose-0.2",
+     "bis": 40.54,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruhig",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": false
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S23~found-0.1",
+     "dauer": 1.3,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PERFECT!",
+     "von": "S23~quiet-0.15",
+     "bis": 43.44,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nah",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      1.0,
+      7.15,
+      4.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "zuschauer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S24~warm-0.1",
+     "dauer": 1.6,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VERY CLOSE...",
+     "von": "S24~close-0.2",
+     "bis": 46.46,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       22
+      ],
+      "blick": [
+       0,
+       7.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "juckt",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      1.0,
+      7.15,
+      4.6
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "zuschauer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "springen",
+     "von": "S25~nose-0.1",
+     "dauer": 1.4,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ITCHY?",
+     "von": "S25~itch-0.15",
+     "bis": 48.51,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S25~nose-0.1",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S25~itch-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S25~itch-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       21
+      ],
+      "blick": [
+       0,
+       7.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ist",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.6,
+      7.15,
+      4.6
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "zuschauer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S26~that+0.02",
+     "dauer": 1.1,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HI!!!",
+     "von": "S26~grandpa-0.15",
+     "bis": 49.71,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S26-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.5,
+       9.0,
+       13.5
+      ],
+      "blick": [
+       0.3,
+       8.7,
+       4
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zieht",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.5,
+      7.15,
+      4.6
+     ],
+     "ausdruck": "erleichtert",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.4,
+     "art": "zuschauer"
+    },
+    {
+     "id": "ko",
+     "typ": "koffer",
+     "pos": [
+      1.7,
+      7.15,
+      4.9
+     ],
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S27~he+0.02",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW HOME!",
+     "von": "S27~moved-0.1",
+     "bis": 50.98,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.4,
+       9.1,
+       14.5
+      ],
+      "blick": [
+       0.3,
+       8.7,
+       4
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "zinkenplatz",
+    "wo": "wald",
+    "leer": false
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S28~please-0.1",
+     "dauer": 1.6,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DO NOT SNEEZE!!!",
+     "von": "S28~do-0.1",
+     "bis": "S28.ende+0.45",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S28.ende+0.55",
+   "ort": {
+    "name": "zinkenwelt",
+    "wo": "himmel"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      1.0,
+      7.15,
+      4.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "zinkenkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "zuschauer"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S28.ende+0.75",
+     "dauer": 2.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "HOLD IT!!!",
+     "von": "S28.ende+0.8",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "GRANDPA LIVES HERE",
+     "balkenfarbe": "#ff4fb4"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S28.ende+0.55",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S28.ende+0.8",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.8,
+       21
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 316 · Requisit: 658 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 276 · Übergang: 5
+Stand: Ort: 318 · Requisit: 661 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 277 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -9716,6 +9716,63 @@ Art: **außen** · Standardlicht: `zikadunkel` · Aliase: `cicada_back_street` �
 
 _keine_
 
+### `zinkenplatz`
+
+Dorfplatz auf der Nase: rosa Haut als Boden mit Sommersprossen und kurzen Härchen, hinten Häuser und Dschungel. wo = wald \| himmel \| tief (Hintergrund). leer = ohne vordere Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `zinkentag` · Aliase: `nose_square` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `wald` \\| `fluss` \\| `tief` \\| `himmel` | `wald` | Hintergrund |
+| `leer` | true/false | `false` | ohne vordere Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `zinkenwelt`
+
+Offene Bühne für die Nasen-Riesen: wo = wald (Dschungel, grüner Boden) \| fluss (Dschungel mit türkisem Wasser auf y 1.2) \| tief (unter Wasser) \| himmel (Wolken, unten Baumkronen). Mitte frei bis y 24.
+
+Art: **außen** · Standardlicht: `zinkentag` · Aliase: `nose_monkey_world` · Kamera bleibt im Raum: x -25…25, y 0.1…32, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `wald` \\| `fluss` \\| `tief` \\| `himmel` | `wald` | Hintergrund |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `zungenbahn`
 
 U-Bahn-Tunnel im Schuppentier: der Boden ist eine lange rosa Zunge, links und rechts Sitzbänke darauf, cremefarbene Rippenbögen, gelbe Haltegriffe, hinten der helle Tunnel-Ausgang. faehrt = Rippen sausen vorbei. Mitte frei.
@@ -17077,6 +17134,43 @@ Backblech (1.2 m breit) mit acht Zimtsternen, zum Betrachter gekippt; kalt = eis
 |---|---|---|---|
 | `kalt` | true/false | `true` | eiskalt |
 
+### `zinkenaffe`
+
+Riesiger Nasenaffe, sitzt, von vorn (12 breit, 15 hoch, Augen y 11.8, Nase y 5 bis 9.6 mit Stadt obendrauf). wer: er \| dame (Stupsnase, Wimpern, Blume). tut: ruhig \| hupt (Ringe) \| schaukelt (Nase schwingt weit) \| isst (Zweig, kaut) \| holt_luft (offen 0 bis 1) \| niest (offen 0 bis 1, Stadt fliegt weg) \| springt (Arme hoch) \| redet \| lacht \| jubelt \| winkt \| guckt \| schlaeft \| schock \| verliebt. klammer = Wäscheklammer, pfeffer = Körner um die Nase. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `proboscis_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `er` \\| `dame` | `er` | wer |
+| `tut` | `ruhig` \\| `hupt` \\| `schaukelt` \\| `isst` \\| `holt_luft` \\| `niest` \\| `springt` \\| `redet` \\| `lacht` \\| `jubelt` \\| `winkt` \\| `guckt` \\| `schlaeft` \\| `schock` \\| `verliebt` | `ruhig` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `stadt` | true/false | `true` | Stadt auf der Nase |
+| `klammer` | true/false | `false` | Wäscheklammer auf der Nase |
+| `pfeffer` | true/false | `false` | Pfefferkörner |
+
+### `zinkenkram`
+
+Kram zur Nasenstadt: laster (Pfeffer-Laster, offen = kippt um und verliert Körner) \| streuer (Riesen-Pfefferstreuer mit Gesicht, offen = kippt) \| leerstreuer (kopfüber, leer) \| suppe (Suppenstand, text) \| bus (Schulbus als Schaukel an Seilen) \| wasch (Waschbogen mit Bürsten und Schaum) \| flug (Häuser und Palmen wirbeln durch die Luft) \| mess (Riech-Anzeige mit text und klein, offen 0 grün, 1 rot) \| stink (grüne Wolken) \| markt (drei Nasen im Regal, NOSE FOR RENT) \| zuschauer (riesiger Kopf mit Kapuze, Nase y 7.4 zum Draufstehen, z 6; offen = Nase zuckt, Augen schielen) \| noten (Musiknoten). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `nose_monkey_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `laster` \\| `streuer` \\| `leerstreuer` \\| `suppe` \\| `bus` \\| `wasch` \\| `flug` \\| `mess` \\| `stink` \\| `markt` \\| `zuschauer` \\| `noten` | `laster` | was |
+| `text` | Text | `SOUP` | großer Text |
+| `klein` | Text | `NO SMELL` | kleiner Text |
+
+### `zinkentier`
+
+Riesiger Tierkopf von vorn (12 breit, 12 hoch): wer elefant (türkis, Rüssel nach vorn hoch) \| schwein (lila, dicke Steckdosennase) \| krokodil (limette, Schnauze nach vorn). Stadt steht auf der Nase. tut: ruhig \| juckt (zittert) \| niest (offen 0 bis 1, Stadt fliegt weg). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sneeze_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `elefant` \\| `schwein` \\| `krokodil` | `elefant` | wer |
+| `tut` | `ruhig` \\| `juckt` \\| `niest` | `ruhig` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `stadt` | true/false | `true` | Stadt auf der Nase |
+
 ### `zornschatten`
 
 Das Ding aus der Dunkelheit: schwarzer Schattenriese aus Klötzen (4 m) mit sechs langen Armen, OHNE Augen, aber mit drei glühenden Mündern übereinander, die auf- und zugehen. „oeffnen“ = es richtet sich vom Boden auf (0 = flacher Schatten, 1 = ganz groß). „laut“ = wie weit die Münder aufgehen, „nur_muender“ = man sieht nur die Münder im Dunkeln. Ursprung = Boden. · Größe ≈ 4 m · Halten: mit einer Hand · Aliase: `wrath_shadow`, `faceless`
@@ -21736,6 +21830,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `zikadunkel` | Unter der Erde: dunkel mit warmem Lampenlicht, Gesichter klar. | – |
 | `zikatag` | Heller Sommertag, klare Gesichter. | – |
 | `zimtnacht` | Zimtschnee: tiefblaue Nacht mit warmem Goldlicht, gemütlich und zauberhaft. | – |
+| `zinkentag` | Helles Dschungel-Licht, Gesichter klar. | – |
 | `zornhimmel` | Zorn eines Gottes: dunkelroter Himmel mit glühendem Horizont, die Figuren hell davor. | – |
 
 ## Übergänge
