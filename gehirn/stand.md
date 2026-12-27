@@ -2,7 +2,7 @@
 
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
-**★★★★★ ALLERNEUESTER WUNSCH (27.12., 18:00 UTC): Block-Storys aller Art zuerst**, in der neuen Film-Grafik und im Aufbau des neuen Beispiels (FORMAT.md „BLOCK-STORYS ZUERST“). Dazu **deutsche Storys mit Kiez-Stimme** (FORMAT.md „DEUTSCHE STORYS“); drei Hörproben A, B, C geschickt, Antwort offen. Englisch bleibt genau wie es ist. Stand: 500 geschickt und im Ordner; 508 Silvester rechnet (vor dem 31.12. schicken); danach 510 Tintenmann (2 Teile), 477 (2 Teile), 502, 504.
+**★★★★★ ALLERNEUESTER WUNSCH (27.12., 18:00 UTC): Block-Storys aller Art zuerst**, in der neuen Film-Grafik und im Aufbau des neuen Beispiels (FORMAT.md „BLOCK-STORYS ZUERST“). Dazu **deutsche Storys mit Kiez-Stimme** (FORMAT.md „DEUTSCHE STORYS“); drei Hörproben A, B, C geschickt, Antwort offen. Englisch bleibt genau wie es ist. Stand: 500 geschickt und im Ordner; 508 Silvester rechnet (vor dem 31.12. schicken); danach 510 Tintenmann (2 Teile), 532 Morgen-Automat, 530 Der Zähler (2 Teile), 502, 504, 477 (2 Teile). Deutsche Ausgabe von 500 mit Kiez-Stimme in Arbeit (`studio/film3d/schnitt_de.sh`).
 
 **★★★★ ALLERNEUESTER WUNSCH (27.12., 12:55 UTC): Block-Filme ab sofort 1:1 in der Grafik des neuen Beispielvideos** (FORMAT.md „NEUE GRAFIK“). Neue Film-Maschine mit Blender in `studio/film3d/` wird gebaut. Bis sie steht, KEINE Block-Filme mehr in der alten Grafik (477 Ameisenlöwe ruht: Geschichte und Stimme fertig, Bilder alt).
 
