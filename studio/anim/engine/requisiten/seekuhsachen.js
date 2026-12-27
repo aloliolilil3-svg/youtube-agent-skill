@@ -51,7 +51,7 @@ const seekuh = (ctx, p, M, o = {}) => { const { THREE } = ctx, BA = o.wer === 'b
     FU.forEach(({ m: d, i }) => { const w = (t * 0.8 + 0.12 - 0.012 * i) % 1, r = w * (1.1 - w * 0.35); d.visible = pu && w > 0.02 && w < 0.92; if (!d.visible) return; const v = i % 2 ? 1 : -1; d.position.set(v * (3.2 + (3.6 + 4.4 * rnd(i)) * r * 1.3), 2.6 + (9.5 * rnd(i + 4) - 1.0) * r * 1.2 + 0.6, -9.5 + 5 * r * rnd(i + 7)); d.scale.setScalar((0.8 + 1.5 * rnd(i + 2)) * (0.35 + 1.1 * w)); d.material.opacity = 0.85 * (1 - w) ** 0.7; });
     RG.forEach(({ m: d, i }) => { const w = (t * 0.8 + 0.12 - 0.09 * i) % 1; d.visible = pu && w < 0.6; d.position.set(0, 5, -9); d.scale.setScalar(4 + 15 * Math.max(0, w)); d.material.opacity = klemm(1 - w / 0.6); });
     HE.forEach(({ m: d, i }) => { const w = (t * 0.5 + i / 7) % 1; d.position.set((i - 3) * 1.5 + 0.4 * Math.sin(t * 3 + i), 8.5 + 6 * w, 6.5); d.scale.setScalar(1.5 * Math.sin(PI * w)); });
-    if (fr) { const w = (t * 1.1) % 1; KOH.position.set(0, -2.5 + 0.2 * Math.sin(t * 9), 4.0); KOH.scale.setScalar(1.05 - 0.75 * w); KOH.rotation.y = t * 2; }
+    if (fr) { const w = (t * 1.1) % 1; KOH.position.set(0, -2.5 + 0.2 * Math.sin(t * 9), 4.0); KOH.scale.setScalar(1.05 - 0.75 * w); if (o.futter === 'blumen') KOH.rotation.z = 0.5 * Math.sin(t * 7); else KOH.rotation.y = t * 2; }
     if (!sl) blink(M, AU, t, BA ? 0.9 : 0); } }; };
 const MIE = WL(['wach', 'froh', 'zu', 'schock', 'verliebt', 'muede', 'genervt', 'stolz', 'traurig'], 'Augen'), JA = (d, t) => ({ typ: 'bool', standard: d, beschreibung: t });
 registriereRequisit({ name: 'seekuh', aliase: ['manatee_island'], art: 'deko', grundflaeche: [11, 14], blockiert: false,

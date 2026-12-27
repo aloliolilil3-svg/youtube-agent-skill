@@ -1,0 +1,16 @@
+// Trichter (456): Kugeln rollen in einem Trichter mit der Form z = −K/r (wie Schwerkraft im All). Echte Rollgleichung (5/7), Rollreibung, Luft, Stöße.
+export const K0 = 0.035, RA = 0.5, RI = 0.05, G = 9.81 * 5 / 7, HZ = 960, BILD = 120;
+export const tief = (r) => K0 / RA - K0 / Math.max(r, RI);
+// kugeln: [{ r, w, vr, vt (Anteil der Kreisbahn), ab (Startzeit), a (Radius) }] → Bahnen je 1/120 s: r, w, z; runden, raus
+export function rechne(KU, T, { mu = 0.012, luft = 0.02, stoss = true } = {}) {
+  const N = KU.length, B = KU.map((k) => { const v = Math.sqrt(G * K0 / k.r) * (k.vt ?? 1); return { r: k.r, w: k.w, vr: k.vr || 0, L: k.r * v, z: tief(k.r), vz: 0, a: k.a, ab: k.ab || 0, w0: k.w, raus: 1e9, P: [], runden: [] }; }), dt = 1 / HZ, je = HZ / BILD;
+  for (let s = 0; s * dt < T; s++) { const t = s * dt;
+    if (s % je === 0) for (const b of B) b.P.push(b.r, b.w, b.z);
+    for (const b of B) { if (t < b.ab) continue; if (b.raus < 1e8) { b.vz -= 9.81 * dt; b.z += b.vz * dt; b.w += b.L / (b.r * b.r) * dt; continue; }
+      const f1 = K0 / (b.r * b.r), f2 = -2 * K0 / b.r ** 3, q = 1 + f1 * f1, vt = b.L / b.r, ar = (vt * vt / b.r - f1 * G - f1 * f2 * b.vr * b.vr) / q; b.vr += ar * dt;
+      const v = Math.hypot(vt, b.vr * Math.sqrt(q)), sq = Math.sqrt(q), Nn = 9.81 / sq + vt * vt / b.r * f1 / sq, br = Math.max(0, 1 - (mu * Nn + luft * v * v) * dt / Math.max(v, 0.02)); b.vr *= br; b.L *= br; b.r += b.vr * dt; if (b.r > RA - 0.012) { b.r = RA - 0.012; b.vr = -Math.abs(b.vr) * 0.6; }
+      const w1 = b.w; b.w += b.L / (b.r * b.r) * dt; const n1 = Math.floor((w1 - b.w0) / (2 * Math.PI)), n2 = Math.floor((b.w - b.w0) / (2 * Math.PI)); if (n2 > n1 && n2 > b.runden.length) b.runden.push(t); b.z = tief(b.r); if (b.r <= RI) { b.raus = t; b.r = RI - b.a; b.vz = b.vr * K0 / (RI * RI); } }
+    if (stoss && N > 1 && s % 2 === 0) { const L = B.filter((b) => t >= b.ab && b.raus > 1e8); for (const b of L) { b.x = b.r * Math.cos(b.w); b.y = b.r * Math.sin(b.w); } L.sort((p, q) => p.x - q.x);
+      for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) { const p = L[i], q = L[j], d = p.a + q.a, dx = q.x - p.x; if (dx > d) break; const dy = q.y - p.y; if (Math.abs(dy) > d) continue; const dz = q.z - p.z, D = Math.sqrt(dx * dx + dy * dy + dz * dz); if (D >= d || D < 1e-6) continue; const nx = dx / D, ny = dy / D, nz = dz / D;
+        const V = (b) => { const c = b.x / b.r, s1 = b.y / b.r, vt = b.L / b.r; return [b.vr * c - vt * s1, b.vr * s1 + vt * c, b.vr * K0 / (b.r * b.r)]; }, A = V(p), C = V(q), u = (C[0] - A[0]) * nx + (C[1] - A[1]) * ny + (C[2] - A[2]) * nz; const g = d - D, set = (b, v, sg) => { const vx = v[0] + sg * nx * J, vy = v[1] + sg * ny * J, X = b.x + sg * nx * g * 0.25, Y = b.y + sg * ny * g * 0.25, r = Math.min(RA - 0.012, Math.max(RI * 1.001, Math.hypot(X, Y))); let dw = Math.atan2(Y, X) - Math.atan2(b.y, b.x); if (dw > Math.PI) dw -= 2 * Math.PI; if (dw < -Math.PI) dw += 2 * Math.PI; b.w += dw; const c = X / r, s1 = Y / r; b.vr = vx * c + vy * s1; b.L = r * (-vx * s1 + vy * c); b.x = X; b.y = Y; b.r = r; b.z = tief(r); }, J = u < 0 ? -u * 0.92 : 0; set(p, A, -1); set(q, C, 1); } } }
+  return B.map((b) => ({ P: Float32Array.from(b.P), runden: b.runden, raus: b.raus, ab: b.ab, a: b.a })); }
