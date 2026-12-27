@@ -496,3 +496,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-27 12:50 UTC: Film 475-fake-giant-2 geschickt.
 - 2026-12-27 14:01 UTC: Film 484-how-small-hole geschickt.
 - 2026-12-27 14:28 UTC: Film 486-fill-the-hole geschickt.
+- 2026-12-27 14:48 UTC: Film 488-rainbow-drum geschickt.
