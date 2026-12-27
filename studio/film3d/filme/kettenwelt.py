@@ -15,7 +15,7 @@ def los(zeiten):
     S_.shot = shot
 def start(nach=1.0):
     """python film.py ZEITEN ZIEL [--mitte ANTEIL] [--bogen t1,t2] [--br N] [--proben N] [--nur s01,s02] [--teil i/n]"""
-    A = sys.argv; g = lambda n, d=None: A[A.index(n) + 1] if n in A else d; E = sorted(S_.E, key=lambda e: e.von); ende = S_.Z.ende + nach; nur_ = g('--nur'); nur_ = nur_.split(',') if nur_ else [e.name for e in E if e.ort in g('--ort')] if '--ort' in A else None; B = None
+    A = sys.argv; g = lambda n, d=None: A[A.index(n) + 1] if n in A else d; E = sorted(S_.E, key=lambda e: e.von); ende = S_.Z.ende + nach; nur_ = g('--nur'); nur_ = nur_.split(',') if nur_ else None; nur_ = [e.name for e in E if e.ort in g('--ort') and (not nur_ or e.name in nur_)] or ['-'] if '--ort' in A else nur_; B = None
     if '--mitte' in A: q = float(g('--mitte')); G = [e.von for e in E] + [ende]; B = [a + (b - a) * q for a, b in zip(G, G[1:])]
     if '--bogen' in A: B = (B or []) + [float(x) for x in g('--bogen').split(',')]
     br = int(g('--br', 1080 if B is None else 230)); rechne_film(ORTE, E, ende, A[2], br, br * 16 // 9, int(g('--proben', 3)), nur_, B, scharf=True)
@@ -149,5 +149,10 @@ def fk(t, d, A, B, fov, roll=0.0, blende=None, scharf=None, st=.8, wucht=0, bebe
 def atme(M, x, y, d, T, A=RUHE, z=0.0): q = math.sin(T * 2.2); M.pose(x, y, z, d, 0, misch(A, {'brust': (A.get('brust', (0, 0, 0))[0] + .06, 0, 0), 'kiefer': (A.get('kiefer', (0, 0, 0))[0] + .08, 0, 0)}, .5 + .5 * q))
 def hundz(M): return -1.6 * M.gr
 def mon(M, b='kopf', p=(0, -1.0, 8.8)): return Vector(M.ort(b, p))
+def schwarz(M):
+    """nur noch ein Schatten: alles pechschwarz"""
+    m = stoff('nurschatten', '#000000', rau=1)
+    for o in [M.o] + M.netze:
+        for q in o.material_slots: q.link = 'OBJECT'; q.material = m
 def finster(D, st=.30): welt(D, st); D['sonne'].data.energy = .5; D['kalt'].data.energy = 2.6; D['glut'].data.energy = 0; [zeig(o, False) for o in D['fl']]; [setattr(f.data, 'energy', 0) for f in D['fackeln']]
 ORTE.update(r=ring, k=keller, f=ebene)
