@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 480 (Ball, Ball-Rennen) und 473 (Zwergtintenfisch, 2 Teile) fertig und im Ordner. Nächstes Tier: 475 (Putzerfisch, wird gebaut).
+**Stand 27.12.:** bis 482 (Ball, Schüttel-Kiste) und 475 (Putzerfisch, 2 Teile) fertig und im Ordner. Nächstes Tier: 477 (wird gebaut).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -533,3 +533,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Opa malt beiden einen Punkt auf die Stirn und holt einen Spiegel. Der Falsche sagt „Hallo, Hübscher“, der Echte wischt den Punkt weg. Dann schaut er weiter in den Spiegel: „Was ist das auf meinem Kopf?“ Der Schmutz sind WIR. Schluss: Jetzt wohnen wir auf dem Falschen, er beißt alle, aber er putzt nie.
 - Versteckter Hinweis: Der Falsche trägt ein Namensschild „100% REAL“, das hängt schon in Teil 1 an der Salonwand.
 - Eigener Look: hellblauer Putzerfisch mit schwarzem Streifen, durchsichtiger Duschhaube mit Stadt darunter, gelben Putzhandschuhen und mintfarbener Schürze; der Falsche mit lila Handschuhen, Fliege und Reißzähnen; Hai-Dame türkisgrau mit blondem Bob, Perlenkette und Handtasche. Nichts von Findet Nemo, Große Haie – Kleine Fische, SpongeBob.
+
+## Ameisenlöwe (Antlion): Die beste Rutsche der Welt (477)
+- Echt: Die Larve läuft nur rückwärts und malt dabei krumme Linien in den Sand, deshalb heißt sie auf Englisch „Doodlebug“. Sie gräbt einen Trichter, versteckt sich unten und wirft Sand nach allem, was wieder hochklettern will. Später rollt sie sich in eine Kugel aus Sand und Seide und kommt nach etwa einem Monat mit vier Flügeln heraus ([Missouri Department of Conservation](https://mdc.mo.gov/discover-nature/field-guide/antlion-larvae-doodlebug-larvae), [Texas A&M](https://agrilifetoday.tamu.edu/2025/06/10/pit-building-antlions-natures-sand-trap-killers)).
+- Teil 1: Von dieser Rutsche kommt niemand zurück. Opa verkauft trotzdem Karten: „Beste Rutsche der Welt, eine Münze.“ Niemand wollte je sein Geld zurück. Dann merken wir: Unsere ganze Wüste ist selbst ein Trichter, und von unten wirft jemand Sand.
+- Teil 2: Unten feiern alle 4.000 Kunden eine Party. Sie kommen nur nicht raus, weil die Treppe zehn Münzen kostet – und die gehört auch Opa. Der Riese bekommt Flügel und fliegt alle gratis raus. Schluss: Daneben ist eine noch größere Rutsche, zwei Münzen, und unten sitzt Oma: „Die Treppe kostet zwanzig.“
+- Eigener Look: himbeerrosa Ameisenlöwe mit goldenen Zangen, zwei Auto-Rückspiegeln und oranger Rundumleuchte (weil er nur rückwärts fährt), Stadt auf dem Kopf. Nichts von Star Wars (Sarlacc), Pokémon (Knacklion), Das große Krabbeln.
