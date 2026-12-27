@@ -5,13 +5,16 @@ import gesicht, random as _r
 ORD = '/tmp/film3d_gesichter'
 def klar(h, f): h = h.lstrip('#'); return '#' + ''.join(f'{max(0, min(255, int(int(h[i:i + 2], 16) * f))):02x}' for i in (0, 2, 4))
 def tuch(c, art='stoff'):
-    if art == 'strick': return stoff('strick' + c, c, klar(c, .8), rau=.92, skala=2, menge=.35, beule=.9, bart='strick', bskala=34, flaum=.4)
-    if art == 'jeans': return stoff('jeans' + c, c, klar(c, 1.35), rau=.85, skala=5, menge=.5, beule=.35, bart='gewebe', bskala=110, flaum=.2)
-    if art == 'leder': return stoff('leder' + c, c, klar(c, .6), rau=.42, skala=4, menge=.7, beule=.35, bart='voronoi', bskala=26, lack=.15)
+    if art == 'strick': return stoff('strick' + c, c, klar(c, .8), rau=.92, skala=2, menge=.35, beule=.9, bart='strick', bskala=62, flaum=.4)
+    if art == 'jeans': return stoff('jeans' + c, c, klar(c, 1.35), rau=.85, skala=5, menge=.5, beule=.35, bart='gewebe', bskala=230, flaum=.2)
+    if art == 'leder': return stoff('leder' + c, c, klar(c, .6), rau=.42, skala=4, menge=.7, beule=.18, bart='voronoi', bskala=42, lack=.15)
     if art == 'glatt': return stoff('glatt' + c, c, klar(c, .88), rau=.5, skala=3, menge=.4, beule=.08, bskala=6)
     return stoff('stoff' + c, c, klar(c, .82), rau=.86, skala=1.7, menge=.55, beule=.30, bart='noise', bskala=2.6, bstreck=(1, 1, .7), flaum=.35)
 def hautst(c): return stoff('haut' + c, c, klar(c, .94), rau=.48, skala=2, menge=.5, haut=.22, beule=.04, bskala=30)
-def haarst(c): return stoff('haar' + c, klar(c, 1.12), klar(c, .62), rau=.36, skala=1.0, streck=(7, 7, 1.2), menge=.8, insel=.16, ton=.015, glanz=.6, lack=.25)
+def haarst(c):
+    if 'haar' + c in STOFFE: return STOFFE['haar' + c]
+    m = stoff('haar' + c, klar(c, 1.05), klar(c, .72), rau=.42, skala=1.0, streck=(6, 6, 1.0), menge=.7, insel=.12, ton=.012, glanz=.45, lack=.12); K = Knoten(m); P = next(n for n in K.n if n.type == 'BSDF_PRINCIPLED'); alt = P.inputs['Base Color'].links[0].from_socket
+    pt = K.neu('ShaderNodeNewGeometry').outputs['Pointiness']; a = K.mix(K.neu('ShaderNodeMapRange', {0: pt, 1: .44, 2: .505, 3: 1.0, 4: 0.0}).outputs[0], alt, rgb(klar(c, .34))); b = K.mix(K.neu('ShaderNodeMapRange', {0: pt, 1: .515, 2: .60, 3: 0.0, 4: .75}).outputs[0], a, rgb(klar(c, 1.45))); K.l.new(b, P.inputs['Base Color']); return m
 
 def kopfstoff(name, haut, bildpfad, w, h):
     """Haut mit gemaltem Gesicht auf der Vorderseite (Objekt-Koordinaten, kein UV)"""
@@ -20,7 +23,7 @@ def kopfstoff(name, haut, bildpfad, w, h):
     T = K.neu('ShaderNodeTexImage', {'Vector': uv}, extension='CLIP', name='gesicht'); T.image = bpy.data.images.load(bildpfad, check_existing=True); vorn = K.rechne('LESS_THAN', x.outputs[1], -.2)
     K.l.new(K.mix(K.rechne('MULTIPLY', T.outputs[1], vorn), alt, T.outputs[0]), P.inputs['Base Color']); return m, T
 
-def haare(fig, art, c, eltern, w=1.25, d=1.2, h=1.12, saat=3, extra=None):
+def haare(fig, art, c, eltern, w=1.25, d=1.2, h=1.12, saat=3, extra=None, hut=False):
     """Haare aus dicken Strähnen mit Rillen. Kopfmitte = 0. art: wuschel scheitel lang bob kurz dutt pferdeschwanz zoepfe locken glatze"""
     if art == 'glatze': return None
     R = _r.Random(saat); st = haarst(c); N = Netz('haar'); W, D, H = w / 2, d / 2, h / 2; oben = H + .16
@@ -29,16 +32,23 @@ def haare(fig, art, c, eltern, w=1.25, d=1.2, h=1.12, saat=3, extra=None):
         e = 3.0; ca, sa = math.cos(a), math.sin(a); r = (abs(sa / (W + dick)) ** e + abs(ca / (D + dick)) ** e) ** (-1 / e); f = 1.0
         if z > .05: q = min(1, (z - .05) / (oben + dick * .6 - .05)); f = (max(0, 1 - q ** 2.6)) ** (1 / 2.6)
         return np.array([r * f * sa, -r * f * ca, z])
-    def straehne(a0, a1, z1, br, dick=.13, start=.93, hub=.0, spitze=.25, scheitel=(0, .1), welle=0.0, raus=0.0, fe=1.0):
+    def straehne(a0, a1, z1, br, dick=.13, start=.93, hub=.0, spitze=.22, scheitel=(0, .1), welle=0.0, raus=0.0, fe=1.0):
         pts = []; no = []; n = 12; zt = oben + dick * .5
         for i in range(n + 1):
             t = i / n; a = a0 + (a1 - a0) * t ** fe + welle * math.sin(t * 7); z = zt * start + (z1 - zt * start) * (t ** 1.55); p = huelle(a, z, dick + raus * t * t); s = np.array([scheitel[0], scheitel[1], zt]); m = max(0, 1 - t * 4.2); p = p * (1 - m) + s * m + np.array([0, 0, hub * math.sin(PI * min(1, t * 1.6))]); pts.append(p); q = p - np.array([0, .0, -.1]); no.append(q / np.linalg.norm(q))
         rad = [br * (.35 + .65 * min(1, 3.2 * i / n)) * (1 if i / n < .6 else 1 - (1 - spitze) * ((i / n - .6) / .4) ** 1.7) for i in range(n + 1)]
-        N.add(rohr(pts, rad, 14, True, .52, no, 5, .075), st)
+        N.add(rohr(pts, rad, 30, True, .55, no, 6, .10), st)
     def kappe(zu=-.12): N.add(bew(kugel(W + .07, D + .07, oben + .02, 28), (0, .03, 0), sk=(1, 1, 1)), st) if False else [straehne(TAU * i / 16, TAU * i / 16, (.36 if math.cos(TAU * i / 16) > .55 else zu), .24, .06) for i in range(16)]
     J = lambda s: R.uniform(-s, s)
+    if hut:  # unter Mütze oder Hut: nur Seiten, Nacken und ein paar Strähnen vorn
+        lang = {'lang': -1.25, 'bob': -.62, 'kurz': -.2, 'zoepfe': -.3}.get(art, -.36); q = oben; oben = .52
+        for i in range(17): a = .92 + (TAU - 1.84) * (i + .5) / 17 + J(.05); straehne(a, a + J(.1), lang + J(.07), .22, .12 + R.random() * .04, start=.98, scheitel=(0, .1))
+        if art not in ('kurz', 'dutt'): [straehne(a, a + (.12 if a > 0 else -.12), .24 - .16 * a * a + J(.03), .17, .16, start=.98, spitze=.15) for a in np.linspace(-.95, .95, 8)]
+        if art != 'zoepfe': return N.fertig(eltern, winkel=80)
+        for v in (-1, 1): N.add(kugel(.15, .15, .15, 14), tuch((extra or {}).get('band', '#e8304a')), (v * (W + .2), .1, -.12)); [N.add(kugel(.2 - .015 * i, .2 - .015 * i, .17, 14), st, (v * (W + .28 + .02 * i), .08, -.34 - .23 * i)) for i in range(5)]
+        return N.fertig(eltern, winkel=80)
     if art in ('wuschel', 'scheitel', 'lang', 'bob', 'dutt', 'pferdeschwanz', 'zoepfe'):
-        lang = {'lang': -1.25, 'bob': -.62}.get(art, -.36); kappe(lang + .25 if art in ('lang', 'bob') else -.2); pony = {'wuschel': .10, 'scheitel': .2, 'bob': .17, 'lang': .22, 'dutt': .38, 'pferdeschwanz': .22, 'zoepfe': .2}[art]; sx = {'scheitel': .28, 'lang': .1, 'pferdeschwanz': -.22}.get(art, 0)
+        lang = {'lang': -1.25, 'bob': -.62}.get(art, -.36); kappe(lang + .25 if art in ('lang', 'bob') else -.2); pony = {'wuschel': .27, 'scheitel': .34, 'bob': .30, 'lang': .34, 'dutt': .42, 'pferdeschwanz': .34, 'zoepfe': .32}[art]; sx = {'scheitel': .28, 'lang': .1, 'pferdeschwanz': -.22}.get(art, 0)
         if art in ('dutt',):
             for i in range(22): a = TAU * i / 22 + J(.05); straehne(a, a + J(.05), .36 if math.cos(a) > .5 else -.18, .2, .12, scheitel=(0, .18))
             N.add(kugel(.44, .42, .36, 24), st, (0, .2, oben + .34)); [N.add(rohr([(.42 * math.cos(b + u) * math.cos(u * 1.3 - .6), .2 + .42 * math.sin(b + u) * math.cos(u * 1.3 - .6), oben + .34 + .36 * math.sin(u * 1.3 - .6)) for u in np.linspace(0, 1.6, 9)], [.05, .1, .12, .13, .13, .12, .1, .08, .04], 10, True, .6), st) for b in np.linspace(0, TAU, 9)[:-1]]
@@ -49,9 +59,9 @@ def haare(fig, art, c, eltern, w=1.25, d=1.2, h=1.12, saat=3, extra=None):
                 a = 1.05 + (TAU - 2.1) * (i + .5) / 12; straehne(a, a + J(.15), lang * .35 + J(.1), .21, .235, spitze=.15, scheitel=(sx, .1))
             n = 9
             for i in range(n):  # Pony, vom Scheitel weggekämmt
-                t = i / (n - 1); a = lerp(-1.02, 1.02, t); ax = math.atan2(sx, .6); v = 1 if a > ax else -1; straehne(ax + (a - ax) * .35, a + v * .1, pony + .1 * abs(a) ** 2 * (-1.6) + J(.045) - (.12 if art == 'wuschel' and i % 2 else 0), .19 + J(.02), .19 + .05 * (i % 2), hub=.05, spitze=.12, scheitel=(sx, 0), fe=.8)
+                t = i / (n - 1); a = lerp(-1.02, 1.02, t); ax = math.atan2(sx, .6); v = 1 if a > ax else -1; straehne(ax + (a - ax) * .35, a + v * .1, pony + .1 * abs(a) ** 2 * (-1.6) + J(.045) - (.09 if art == 'wuschel' and i % 2 else 0), .19 + J(.02), .19 + .05 * (i % 2), hub=.05, spitze=.12, scheitel=(sx, 0), fe=.8)
             for i in range(5): t = i / 4; straehne(math.atan2(sx, .6) + lerp(-.3, .3, t), lerp(-.75, .75, t), pony + .16 + J(.04), .15, .27, hub=.08, spitze=.1, scheitel=(sx, .05), fe=.8)
-            [N.add(rohr([(sx + q * .05, .1, oben + .12), (sx + q * .22, .0, oben + .3), (sx + q * .42, -.02, oben + .22 + .04 * q)], [.05, .045, .012], 8), st) for q in (-1, 1)] if art != 'bob' else None
+            if art in ('scheitel', 'wuschel') and not hut: N.add(rohr([(sx - .02 + .30 * u, .05 - .05 * u, oben + .08 + .26 * math.sin(PI * min(1, u * 1.05)) ** .8) for u in np.linspace(0, 1, 12)], [.05] * 6 + [.045, .04, .034, .026, .018, .008], 10), st)
             if art == 'pferdeschwanz': N.add(kugel(.17, .17, .17, 14), tuch((extra or {}).get('band', '#e8304a')), (0, D + .3, .42)); [N.add(rohr([(0, D + .3, .42), (J(.1) + q * .12, D + .75, .42), (q * .2 + J(.08), D + .85, -.2), (q * .16, D + .72 + J(.1), -.95)], [.13, .22, .23, .05], 12, True, .7, (0, 1, .2), 4, .07), st) for q in (-1.3, -.5, .3, 1.1)]
             if art == 'zoepfe':
                 for v in (-1, 1): N.add(kugel(.15, .15, .15, 14), tuch((extra or {}).get('band', '#e8304a')), (v * (W + .2), .1, -.12)); [N.add(kugel(.2 - .015 * i, .2 - .015 * i, .17, 14), st, (v * (W + .28 + .02 * i), .08, -.34 - .23 * i)) for i in range(5)]
@@ -113,7 +123,7 @@ class Figur:
             N.k(Sc, .98, 1.16, .34, 0, -.08, -1.72, .12, seg=4); N.k(So, 1.04, 1.26, .15, 0, -.09, -1.925, .05); N.k(Sc, .74, .42, .13, 0, -.47, -1.58, .06); [N.k(stoff('senkel' + schuh.get('senkel', '#ffffff'), schuh.get('senkel', '#ffffff'), rau=.7), .5, .055, .045, 0, -.32 - .11 * i, -1.515 - .012 * i, .015) for i in range(3)]; N.k(So, .8, .06, .2, 0, -.68, -1.80, .03)
             N.fertig(P)
         # Kopf (Hals = 0, Mitte z .60)
-        w, h = 1.25, 1.12; N = Netz('kopf'); m, s.tex = kopfstoff(name, haut, gesicht.bild(ORD, s.ges), w, h); N.add(kasten(w, 1.2, h, .20, 6), m); s.kopfnetz = N.fertig(s.kopf, (0, 0, .60)); N = Netz('hals'); N.k(H, .72, .7, .3, 0, 0, .02, .08); [N.add(kugel(.08, .13, .16, 12), H, (v * .64, .04, .56)) for v in (-1, 1)]; N.fertig(s.kopf); s.haar = haare(s, haar[0], haar[1], s.kopf, saat=saat, extra=dict(band=(ges or {}).get('band', '#e8304a')))
+        w, h = 1.25, 1.12; N = Netz('kopf'); m, s.tex = kopfstoff(name, haut, gesicht.bild(ORD, s.ges), w, h); N.add(kasten(w, 1.2, h, .20, 6), m); s.kopfnetz = N.fertig(s.kopf, (0, 0, .60)); N = Netz('hals'); N.k(H, .72, .7, .3, 0, 0, .02, .08); [N.add(kugel(.08, .13, .16, 12), H, (v * .64, .04, .56)) for v in (-1, 1)]; N.fertig(s.kopf); s.haar = haare(s, haar[0], haar[1], s.kopf, saat=saat, extra=dict(band=(ges or {}).get('band', '#e8304a')), hut=any((e[0] if isinstance(e, tuple) else e) in ('kappe', 'schieber') for e in extra))
         if s.haar: s.haar.location = (0, 0, .60)
         for e in extra: s._extra(e, vo)
         s.au = 'neutral'; s.blick = (0, 0); s.basis = {}
@@ -127,8 +137,8 @@ class Figur:
         a, c = (e if isinstance(e, tuple) else (e, None)); N = Netz('extra'); me = stoff('messing', '#d8a030', rau=.25, metall=.9)
         if a == 'brille': r = stoff('gestell' + (c or '#5a3418'), c or '#5a3418', rau=.3, lack=.4); [N.add(rohr([(v * .27 + .19 * math.cos(t), -.655, .635 + .165 * math.sin(t)) for t in np.linspace(0, TAU, 28)], .022, 8, False), r) for v in (-1, 1)]; N.add(rohr([(-.09, -.66, .65), (0, -.68, .675), (.09, -.66, .65)], .02, 8), r); [N.add(rohr([(v * .46, -.65, .66), (v * .66, -.5, .66), (v * .68, 0, .64)], .02, 8), r) for v in (-1, 1)]
         if a == 'schnauzer': h = haarst(c or '#d8d4cc'); [N.add(rohr([(v * .02, -.66, .39), (v * .14, -.70, .385), (v * .28, -.68, .345), (v * .38, -.64, .30 + .03 * q)], [.05, .075, .06, .012], 10, True, .7), h) for v in (-1, 1) for q in (0, 1.5)]
-        if a == 'kappe': t = tuch(c or '#d82a2a'); P = [(.0, 1.52), (.35, 1.49), (.62, 1.36), (.76, 1.12), (.79, .92), (.72, .90)]; N.add(dreh(P, 32), t); N.add(prisma([(.72 * math.cos(q), .72 * math.sin(q) + .0) for q in np.linspace(0, PI, 20)] + [(-.60, -.12), (.60, -.12)], .07), t, (0, -.62, .95), (PI / 2 + .12, 0, 0), glatt=False); N.add(kugel(.07, .07, .05, 12), t, (0, 0, 1.53))
-        if a == 'schieber': t = tuch(c or '#5a7a9a', 'jeans'); N.add(kugel(.86, .90, .30, 28), t, (0, .02, 1.22)); N.add(kugel(.72, .72, .26, 28), t, (0, .05, 1.06)); N.add(kugel(.60, .34, .07, 24), t, (0, -.72, 1.02), (.25, 0, 0))
+        if a == 'kappe': t = tuch(c or '#d82a2a'); P = [(.0, 1.58), (.38, 1.54), (.68, 1.40), (.85, 1.16), (.88, .94), (.78, .92)]; N.add(dreh(P, 32), t); N.add(prisma([(.72 * math.cos(q), .72 * math.sin(q) + .0) for q in np.linspace(0, PI, 20)] + [(-.60, -.12), (.60, -.12)], .07), t, (0, -.70, .97), (-PI / 2 + .14, 0, 0), glatt=False); N.add(kugel(.07, .07, .05, 12), t, (0, 0, 1.59))
+        if a == 'schieber': t = tuch(c or '#5a7a9a', 'jeans'); N.add(dreh([(0, 1.62), (.45, 1.60), (.82, 1.50), (1.0, 1.34), (.99, 1.24), (.86, 1.12), (.80, 1.02), (.70, 1.0)], 40), t, (0, .03, 0), (.06, 0, 0)); N.add(kugel(.62, .40, .07, 28), t, (0, -.80, 1.06), (.28, 0, 0)); N.add(kugel(.09, .09, .06, 14), t, (0, .1, 1.62))
         if a == 'kopfhoerer': k = stoff('kh' + (c or '#2a6ad8'), c or '#2a6ad8', rau=.3, lack=.5); q = stoff('khs', '#22262c', rau=.5); N.add(rohr([(.86 * math.sin(t), .05, .62 + 1.02 * math.cos(t)) for t in np.linspace(-1.5, 1.5, 26)], .07, 10, True, 1.6), q); [(N.add(walze(.30, .2, 28, rk=.06), k, (v * .86, .05, .56), (0, PI / 2, 0)), N.add(walze(.24, .12, 24, rk=.04), q, (v * .74, .05, .56), (0, PI / 2, 0)), N.add(walze(.16, .06, 24, rk=.02), q, (v * .98, .05, .56), (0, PI / 2, 0))) for v in (-1, 1)]
         if a == 'schleife': t = tuch(c or '#e8304a'); [N.add(kugel(.24, .10, .19, 16), t, (v * .24, -.05, 1.52), (0, v * .35, 0)) for v in (-1, 1)]; N.add(kugel(.09, .1, .1, 12), t, (0, -.06, 1.5))
         if a == 'schal': t = tuch(c or '#d83a3a', 'strick'); N.add(rohr([(.72 * math.sin(q), -.62 * math.cos(q), .06 + .04 * math.sin(3 * q)) for q in np.linspace(0, TAU, 30)], .2, 14, False), t); N.k(t, .36, .13, 1.1, .3, -.68, -.55, .06, (.08, .06, 0))
