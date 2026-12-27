@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 470 (Ball, Kugelpendel) und 463 (Meerechse, 2 Teile) fertig und im Ordner. Nächstes Tier: 465 (Weberameise, wird gebaut).
+**Stand 27.12.:** bis 472 (Ball, Chaos) und 465 (Weberameise, 2 Teile) fertig und im Ordner. Nächstes Tier: 467 (Vampirtintenfisch, wird gerechnet).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -498,3 +498,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Die Königin schüttelt das Geschenk, hat aber schon neun Städte und will umtauschen. Schluss: Auf dem Kassenbon steht der Verkäufer – der Bürgermeister. Er wird wieder an Grandpa geklebt.
 - Versteckter Hinweis: Der Bürgermeister hat von Anfang an einen Münzsack dabei, Grandpa trägt einen Partyhut.
 - Eigener Look: Ameise bernsteinorange mit limegrünem Hinterteil und rosa Schleife, Baby cremeweiß mit Schnuller. Nichts von Antz, A Bug's Life, Ant-Man.
+
+## Vampirtintenfisch (Vampire Squid): Die Ananas-Pose (467)
+- Echt: Vampirtintenfische ziehen bei Gefahr den Mantel über den Kopf, die Stacheln zeigen nach außen – Forscher nennen es Ananas-Pose ([Science Focus](https://www.sciencefocus.com/nature/vampire-squid)). Statt Tinte werfen sie leuchtenden Schleim, und sie fressen Meeresschnee aus toten Resten und Kot ([Aquarium of the Pacific](https://aquariumofpacific.org/onlinelearningcenter/species/vampire_squid), [Scientific American](https://www.scientificamerican.com/blog/artful-amoeba/halloween-in-the-deep-the-vampire-squid-video/)). Blut trinken sie nicht.
+- Teil 1: Die Stadt unter dem Mantel wird umgestülpt. Schluss: Die Ananas-Pose liegt auf einer Riesenpizza.
+- Teil 2: Pizzakarton fährt, „eww, pineapple“, Krieg um Ananas. Schluss: Grandpa hat die Pizza vor neun Jahren bestellt und will sein Geld zurück.
+- Versteckter Hinweis: Grandpa trägt von Anfang an ein oranges Hemd mit Punkten (wie eine Salami-Pizza) und telefoniert.
+- Eigener Look: weinrot-lila Samtmantel, innen gold mit Stacheln, riesige hellblaue Augen, kleine Ohrflossen, Vampirzahn-Lücke, gelbe Fliege. Nichts von Dracula-Filmfiguren, Ursula, Squidward, Octonauts.

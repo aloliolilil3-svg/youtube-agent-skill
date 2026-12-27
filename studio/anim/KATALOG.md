@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 334 · Requisit: 678 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 174 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 283 · Übergang: 5
+Stand: Ort: 336 · Requisit: 680 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 174 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 284 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -92,6 +92,65 @@ Art: **außen** · Standardlicht: `hasentag` · Aliase: `bald_head` · Kamera bl
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Glatze von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `ananasmeer`
+
+Tiefsee der Ananas-Stadt. wo: meer (offene dunkelblaue Tiefsee, Leuchtkorallen, Meeresschnee fällt) \| mantel (unter dem Mantel: goldene Kuppel mit Rippen und Stacheln, Häuser) \| kopf (umgestülpt: die Straße mit Häusern hängt oben an der Decke) \| kaese (unter dem Mantel mit Käsehimmel und Salami). glueh: Leuchtschleim überall. leer: ohne Häuser.
+
+Art: **außen** · Standardlicht: `ananastag` · Aliase: `deep_sea_pineapple_town` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `meer` \\| `mantel` \\| `kopf` \\| `kaese` | `mantel` | wo |
+| `glueh` | true/false | `false` | Leuchtschleim überall |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `ananaspizza`
+
+Auf der Riesenpizza im Pizzakarton: gelber Käseboden mit Salamischeiben, Oliven und Riesenpilzen, hinten Teigrand und Kartonwand. wo: offen (Deckel offen, helle Küche dahinter) \| zu (Deckel zu, braune Decke, warmer Lichtspalt) \| kueche (Küche, Tisch, ohne Pizza). leer: ohne Belag.
+
+Art: **innen** · Standardlicht: `ananastag` · Aliase: `on_giant_pizza` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `offen` \\| `zu` \\| `kueche` | `offen` | wo |
+| `leer` | true/false | `false` | ohne Belag |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10366,6 +10425,28 @@ Loser schwarzer Beamtenhut mit zwei langen Flügeln (zum Wegwerfen oder Aufsetze
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `stein` | Farbe | `#7fe8c0` | Edelstein vorn |
+
+### `ananaskram`
+
+Kram zur Ananas-Stadt: schnee (großer Haufen Meeresschnee mit Schild, Flocken fallen) \| schneemann (Meeres-Schneemann mit braunen Krümeln) \| saft (rotes Glas, durchgestrichen) \| klecks (Leuchtschleim-Pfützen und Kugeln) \| huelle (Leuchtschein um eine Figur, 2 hoch) \| kaese (Käsefäden ziehen sich hoch, 3 breit) \| pizza (Riesenpizza schräg mit der Ananas-Pose darauf, dampft) \| pilz (Riesenpilz neben SCHOOL) \| karton (Pizzakarton, offen 0 bis 1 klappt zu) \| biss (OUR STREET mit Bissen) \| roller (Lieferroller mit Karton) \| olive (Oliven rollen über die BANK, offen = Rollweg) \| klingel (Knopf mit Finger, DING DONG) \| kundin (Riesenmädchen schaut über den Rand, tut eklig) \| plakat (Schild auf Stiel mit text) \| krieg (Ananasringe und Pilze fliegen hin und her) \| rechnung (Zettel auf Tomate, text mit \|) \| uhr (Kalender 9 YEARS) \| muenzen (Hand will Geld). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `pineapple_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `schnee` \\| `schneemann` \\| `saft` \\| `klecks` \\| `huelle` \\| `kaese` \\| `pizza` \\| `pilz` \\| `karton` \\| `biss` \\| `roller` \\| `olive` \\| `klingel` \\| `kundin` \\| `plakat` \\| `krieg` \\| `rechnung` \\| `uhr` \\| `muenzen` | `schnee` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `YES!` | großer Text |
+
+### `ananassquid`
+
+Riesen-Vampirtintenfisch, schaut zur Kamera (Kopfmitte y 8.6, 12 hoch, 11 breit): weinroter Samtmantel, innen gold mit Stacheln, Ohrflossen, ein Zahn, gelbe Fliege. offen 0 bis 1: der Mantel stülpt sich über den Kopf, fertig sieht er aus wie eine Ananas mit grüner Krone und guckenden Augen. ananas: ist schon umgestülpt (offen 0 bis 1 klappt zurück). tut: sitzt \| redet \| schwebt \| zittert \| schleim (Leuchtkugeln fliegen) \| dreht. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_vampire_squid`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `redet` \\| `schwebt` \\| `zittert` \\| `schleim` \\| `dreht` | `sitzt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `ananas` | true/false | `false` | ist schon die Ananas |
 
 ### `anglerkram`
 
@@ -22212,6 +22293,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `aaltag` | Blaues Meer, helle warme Gesichter. | – |
 | `abendrot_hell` | Sonnenuntergang mit hellem Vordergrund: orange-rosa Himmel, warme Kante, aber Haut und Kleidung bleiben natürlich. | `bright_sunset` |
 | `adlerschatten` | Der Adler steht vor der Sonne: Himmel tief blau-lila, hartes Licht von hinten. | – |
+| `ananastag` | Heller Tiefseetag, Gesichter klar. | – |
 | `anime_abendrot` | Helles Abendrot für Anime-Duelle: tiefe orange Sonne, pink-violetter Himmel, Gesichter bleiben gut sichtbar. | `anime_sunset` |
 | `astabend` | Warmer Abend für die Party, Gesichter klar. | – |
 | `asttag` | Heller Waldtag, klare Gesichter. | – |
