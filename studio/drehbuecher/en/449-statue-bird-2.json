@@ -1,0 +1,2511 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Live on a CHESS BOARD! ♟️ Part 2",
+ "geschichte": "en/449-statue-bird-2",
+ "zufall": 4492,
+ "figuren": {
+  "mia": {
+   "name": "Mika",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "flechtzopf",
+   "haarfarbe": "#8ae02a",
+   "oberteil": "#ff8a2a",
+   "hose": "#ff5aa8",
+   "schuhe": "#ffffff",
+   "motiv": "karo",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ff8a2a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#8a3ae0",
+   "hose": "#ff8a2a",
+   "extras": [
+    "krone",
+    "brille",
+    "dickbart"
+   ],
+   "extra_farbe": "#ffc62a",
+   "schuhe": "#ffffff",
+   "motiv": "punkte"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#ff3a4a",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "bae": {
+   "name": "Baker",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#7a3a2a",
+   "oberteil": "#ffffff",
+   "hose": "#5a8ad8",
+   "extras": [
+    "kochmuetze"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ff8ac8",
+   "motiv": "streifen"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.9,
+      0,
+      7.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "bgm": {
+     "pos": [
+      1.9,
+      0,
+      7.2
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "offen": 0.35,
+     "tut": "hebt",
+     "miene": "wach",
+     "rathaus": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY TOWN HALL!!!",
+     "von": 0,
+     "bis": "S01~moved-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": 0.03,
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.800000000000001,
+       25
+      ],
+      "blick": [
+       0,
+       7.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~moved-0.05",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "sprung",
+     "groesse": 0.74
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOOM!",
+     "von": "S01~town-0.1",
+     "bis": 2.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S01~moved",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~moved-0.05",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06021627686929839
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~town-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       26
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hinter",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.1,
+      0,
+      7.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.1,
+      0,
+      7.0
+     ],
+     "ausdruck": "angst",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      -0.5
+     ],
+     "offen": 0,
+     "tut": "starr",
+     "wer": "dunkel",
+     "miene": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erstarren",
+     "von": "S02~something-0.05",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S02~moves-0.05",
+     "dauer": 1.2,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEHIND US?!",
+     "von": "S02~behind-0.15",
+     "bis": 5.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       2.6,
+       16.5
+      ],
+      "blick": [
+       0,
+       2.4,
+       0
+      ],
+      "fov": 46,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zweiter",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "blinzelt",
+     "wer": "dunkel",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ANOTHER ONE!!!",
+     "von": "S03~second-0.1",
+     "bis": 6.77,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S03~second-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S03~second-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.6,
+       17.0
+      ],
+      "blick": [
+       0,
+       12.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "jahre",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "starr",
+     "wer": "dunkel",
+     "miene": "wach",
+     "richtung": -25
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOR YEARS!",
+     "von": "S04~for-0.1",
+     "bis": 8.51,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       27
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "denkt",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "denkt",
+     "wer": "dunkel",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMMM...",
+     "von": "S05~only-0.1",
+     "bis": 9.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.6,
+       12.0,
+       21
+      ],
+      "blick": [
+       0.6,
+       12.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oben",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "brett"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LOOK CLOSELY!",
+     "von": "S06~town-0.2",
+     "bis": 11.98,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       21,
+       16.5
+      ],
+      "blick": [
+       0,
+       0,
+       0.6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muster",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "brett",
+     "laeufer": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BLACK! WHITE!",
+     "von": "S07~black+0.05",
+     "bis": 13.55,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       14.5,
+       9.5
+      ],
+      "blick": [
+       0,
+       0,
+       0.6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "brett",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S08~chess-0.1",
+     "dauer": 0.9,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A CHESS BOARD?!",
+     "von": "S08~chess-0.15",
+     "bis": 15.28,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S08~chess-0.15",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "turm",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "figuren"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE CASTLE!",
+     "von": "S09~castle-0.2",
+     "bis": 17.23,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       26.5
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koenig",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S10~king-0.15",
+     "dauer": 1.0,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE KING",
+     "von": "S10~king-0.15",
+     "bis": 19.06,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "WEAKNESS: SNACKS",
+     "balkenfarbe": "#ffb030"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klar",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S11~that-0.05",
+     "dauer": 1.0,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH. RIGHT.",
+     "von": "S11~explains-0.1",
+     "bis": 20.59,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schritt",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "koenigsweg"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE STEP AT A TIME",
+     "von": "S12~one-0.1",
+     "bis": 23.33,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       22.5
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sofa",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      1.3,
+      0,
+      4.6
+     ],
+     "ausdruck": "froh",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      -1.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "sofa"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOFA!",
+     "von": "S13~sofa+0.02",
+     "bis": "S13~sofa+0.35",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~sofa+0.02",
+     "dauer": 0.41,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~sofa+0.02",
+     "dauer": 0.41
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       17.0
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kuehl",
+   "von": "S13~sofa+0.45",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -1.8,
+      0,
+      4.6
+     ],
+     "ausdruck": "lecker",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      1.2,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kuehlschrank"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "springen",
+     "von": "S13~sofa+0.60",
+     "dauer": 0.9,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FRIDGE!",
+     "von": "S13~sofa+0.55",
+     "bis": 25.8,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13~sofa+0.45",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~sofa+0.55",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       18.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schaut",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      7.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      -3.6
+     ],
+     "offen": 0,
+     "tut": "verbeugt",
+     "wer": "dunkel",
+     "miene": "wach"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S14~looked-0.1",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH...",
+     "von": "S14~grandpa-0.2",
+     "bis": 28.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       24
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schach",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "wer": "dunkel",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "CHECK!!!",
+     "von": "S15~check-0.15",
+     "bis": 30.63,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "GRANDPA IN DANGER",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15~check-0.15",
+     "dauer": 0.84,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S15~check-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.0,
+       16.5
+      ],
+      "blick": [
+       0,
+       11.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "idee",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "idee",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "faust_heben",
+     "von": "S16~smallest-0.1",
+     "dauer": 1.2,
+     "ausdruck": "idee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE SMALLEST...",
+     "von": "S16~smallest-0.1",
+     "bis": "S16~can-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dame",
+   "von": "S16~can-0.05",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "krone"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A QUEEN?!",
+     "von": "S16~queen-0.25",
+     "bis": 34.91,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffc83a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16~can-0.05",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ziel",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "brett"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAST STREET",
+     "von": "S17~last-0.15",
+     "bis": 36.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       20,
+       15.5
+      ],
+      "blick": [
+       0,
+       0,
+       0.6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S18~so",
+     "dauer": 0.9,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "RUN!!!",
+     "von": "S18~ran-0.2",
+     "bis": 38.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~ran-0.2",
+     "dauer": 0.9,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fuss",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "fuss"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S19~giant-0.1",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANT FOOT!!!",
+     "von": "S19~giant-0.1",
+     "bis": 39.82,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S19~under-0.05",
+     "dauer": 1.1,
+     "weit": 0.9,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       19.0
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bitte",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "knien",
+     "von": "S20~not-0.05",
+     "dauer": 1.2,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLEEEASE!",
+     "von": "S20~please-0.25",
+     "bis": 41.32,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~please-0.25",
+     "dauer": 0.82,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S20~please-0.25",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dort",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.4,
+     "art": "brett"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MADE IT!",
+     "von": "S21~last-0.05",
+     "bis": 43.09,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S21~i+0.00",
+     "dauer": 0.9,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       18,
+       14
+      ],
+      "blick": [
+       0,
+       0,
+       0.6
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "krone",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      5.6
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "schachkram",
+     "pos": [
+      0,
+      0.6,
+      -1.0
+     ],
+     "offen": 0.02,
+     "art": "krone",
+     "groesse": 0.9
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S22~crown-0.2",
+     "dauer": 1.1,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "QUEEN MIKA!",
+     "von": "S22~crown-0.15",
+     "bis": 44.83,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "LEVEL UP!",
+     "balkenfarbe": "#ffb030"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S22~boom",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.06640783086353597
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       19.0
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "beide",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "schachstadt"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      7.6
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "v1",
+     "typ": "schachvogel",
+     "pos": [
+      -3.5,
+      0,
+      -3.5
+     ],
+     "offen": 0,
+     "tut": "verbeugt",
+     "miene": "froh",
+     "groesse": 0.78,
+     "richtung": 10
+    },
+    {
+     "id": "v2",
+     "typ": "schachvogel",
+     "pos": [
+      3.5,
+      0,
+      -3.5
+     ],
+     "offen": 0,
+     "tut": "verbeugt",
+     "wer": "dunkel",
+     "miene": "froh",
+     "groesse": 0.78,
+     "richtung": -10
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S23~both-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YOUR MAJESTY!",
+     "von": "S23~bowed-0.2",
+     "bis": 46.96,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "v1",
+     "farbe": "#38e0ff",
+     "dicke": 0.061822326064294934
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "v2",
+     "farbe": "#38e0ff",
+     "dicke": 0.061822326064294934
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       24
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "zwinkern",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "verbeugen",
+     "von": "S24~bowed-0.1",
+     "dauer": 1.0,
+     "ausdruck": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OF COURSE!",
+     "von": "S24~of-0.05",
+     "bis": 48.85,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hand",
+   "von": "S25-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.9,
+      0,
+      7.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    },
+    "bae": {
+     "pos": [
+      1.9,
+      0,
+      7.2
+     ],
+     "ausdruck": "schock",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "schachvogel",
+     "pos": [
+      0,
+      0,
+      -3.4
+     ],
+     "offen": 0.02,
+     "tut": "gehoben",
+     "miene": "schock",
+     "hand": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S25~giant-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "bae",
+     "was": "panikarme",
+     "von": "S25~hand-0.1",
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A GIANT HAND!!!",
+     "von": "S25~giant-0.1",
+     "bis": 51.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S25~picked-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S25-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S25~giant-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       25
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoch",
+   "von": "S26-0.1",
+   "ort": {
+    "name": "schachstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.4,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 0
+    },
+    "bae": {
+     "pos": [
+      1.4,
+      0,
+      3.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "erstarren",
+     "von": "S26~looked-0.1",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ],
+   "effekte": []
+  },
+  {
+   "id": "riese",
+   "von": "S27-0.1",
+   "ort": {
+    "name": "schachstube"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "schachopa",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "tut": "zieht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GIANT GRANDPA?!",
+     "von": "S27~giant-0.1",
+     "bis": 54.74,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "ro",
+     "von": "S27~giant-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S27-0.1",
+     "dauer": 0.3,
+     "requisit": "ro",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.8,
+       8.6,
+       27
+      ],
+      "blick": [
+       0.8,
+       8.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schummelt",
+   "von": "S28-0.1",
+   "ort": {
+    "name": "schachstube"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "schachopa",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "grinst",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHEATER!!!",
+     "von": "S28~cheating-0.1",
+     "bis": "S28.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S28-0.1",
+     "dauer": 0.3,
+     "requisit": "ro",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S28~cheating-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S28~cheating-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       12.0,
+       19
+      ],
+      "blick": [
+       0,
+       11.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schluss",
+   "von": "S28.ende+0.6",
+   "ort": {
+    "name": "schachstube"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.9,
+      0,
+      7.4
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.9,
+      0,
+      7.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "ro",
+     "typ": "schachopa",
+     "pos": [
+      0,
+      0,
+      -4.0
+     ],
+     "offen": 0,
+     "tut": "grinst",
+     "miene": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S28.ende+0.8",
+     "dauer": 2.0,
+     "ausdruck": "wuetend"
+    },
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S28.ende+0.9",
+     "dauer": 1.4,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": "S28.ende+0.8",
+     "bis": "S28.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S28.ende+0.6",
+     "dauer": 0.3,
+     "requisit": "ro",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       26
+      ],
+      "blick": [
+       0,
+       7.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

@@ -4,15 +4,15 @@ import * as K from './kern.js';
 import { D } from './stossdaten.js';
 const { MX, TAU, klemm, lerp, rgba, mix, fuell, zieh, ell, schein } = K, PI = Math.PI, sm = (a, b, x) => { const u = klemm((x - a) / (b - a)); return u * u * (3 - 2 * u); }, zf = (i, k = 0) => { const x = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return x - Math.floor(x); };
 export const eigen = true;
-const W = 0.99, L = 1.98, SK = 740, X0 = MX - W * SK / 2, Y0 = 318, RB = 0.028575, HZ = 60, CM = 0.1, SM = 0.08;
+const W = 0.99, L = 1.98, SK = 740, X0 = MX - W * SK / 2, Y0 = 318, RB = 0.028575, HZ = 60, CM = 0.105, SM = 0.085;
 const FA = ['#ffffff', '#ffd21a', '#2a7bff', '#ff3b3b', '#9a4dff', '#ff8a1a', '#19c46a', '#ff4fb0', '#22d3ee', '#b6f01a', '#ff6f91', '#5a5cff', '#ffb347', '#14b8a6', '#e23bff', '#ff5a1f'];
 const FILZ = [['#0fa07a', '#0a6a5c'], ['#1d7fe0', '#0d4a9c'], ['#7a3fe0', '#43209a'], ['#d8327a', '#8a1850'], ['#e8902a', '#a04a10']], HG = [['#063a3a', '#0c6a5e'], ['#0a1f5c', '#1a56b0'], ['#220a5a', '#5a2ab8'], ['#4a0830', '#a02464'], ['#5a2406', '#c8681a']], RAND = ['#fff1d8', '#e8c89a'];
 // Ablauf: Versuch i (Tempo) – Rechenflut von … bis … – Versuch …
 const V = D.V, letzte = V.length - 1, DT = 1 / 240, SEG = [];
 { let t = 0; const flut = [0, 2.6, 2.3, 2.3, 2.6], TEMPO = [1.7, 1.7, 1.75, 1.75, 1.5];
   V.forEach((v, i) => { if (i) { SEG.push({ g: 1, i, a: t, e: t + flut[i], von: V[i - 1].nr, bis: v.nr }); t += flut[i]; }
-    const P = v.P.filter((p) => p[1]), zl = P.at(-1)[0], ruhe = v.F.length / HZ, ende = i === letzte ? zl + 0.5 : i === letzte - 1 ? Math.min(ruhe, zl + 5.5) : Math.min(ruhe, zl + (i ? 1.5 : 1.2)), Z = []; let z = 0, r = 1;
-    while (z < ende && Z.length < 240 * 26) { let q = TEMPO[Math.min(i, 4)]; if (z < 0.5) q = i === letzte ? 0.55 : 0.85; const nah = Math.min(...P.map((p) => (p[0] >= z - 0.05 ? p[0] - z : 9))); if (nah < 0.2 && z > 0.5) q *= 0.75; if (i === letzte) { if (zl - z < 0.9) q = 0.42; else if (zl - z < 2) q = 0.9; } r += (q - r) * (1 - Math.exp(-DT * 9)); if (!Z.length) r = q; Z.push(z); z += r * DT; }
+    const P = v.P.filter((p) => p[1]), zl = P.at(-1)[0], ruhe = v.F.length / HZ, ende = i === letzte ? zl + 0.5 : i === letzte - 1 ? Math.min(ruhe, zl + 3.4) : Math.min(ruhe, zl + (i ? 1.5 : 1.2)), Z = []; let z = 0, r = 1;
+    while (z < ende && Z.length < 240 * 26) { let q = TEMPO[Math.min(i, 4)]; if (z < 0.5) q = i === letzte ? 0.55 : 0.85; const nah = Math.min(...P.map((p) => (p[0] >= z - 0.05 ? p[0] - z : 9))); if (nah < 0.2 && z > 0.5) q *= 0.75; if (i === letzte - 1 && nah > 0.7 && z < zl) q = 2.9; if (i === letzte && nah > 0.6 && nah < 9 && zl - z > 2.2) q = 2.0; if (i === letzte) { if (zl - z < 0.9) q = 0.42; else if (zl - z < 2) q = 0.9; } r += (q - r) * (1 - Math.exp(-DT * 9)); if (!Z.length) r = q; Z.push(z); z += r * DT; }
     const d = Z.length * DT; SEG.push({ i, a: t, e: t + d, Z, P: P.map((p) => ({ k: p[1], z: p[0], x: p[2] / 1e4, y: p[3] / 1e4 })) }); t += d + (i === letzte ? 3.4 : 0); }); }
 export const dauer = Math.floor((SEG.at(-1).e + 3.4) * 60) / 60;
 const film = (s, z) => { const Z = s.Z; let a = 0, b = Z.length - 1; if (z > Z[b]) return 1e9; while (b - a > 1) { const m = (a + b) >> 1; if (Z[m] < z) a = m; else b = m; } return s.a + b * DT; };
