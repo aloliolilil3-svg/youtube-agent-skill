@@ -25,6 +25,7 @@ AUSDRUCK = {
 AUSDRUCK['zwinkert'] = dict(AUSDRUCK['laecheln'], zw=1)
 def male(ziel, sp, au='neutral', blick=(0, 0), zu=0.0):
     """sp: iris, braue, haut, wimpern (bool), alt (bool), gross (Augengröße), blush, sommer, bart"""
+    if sp.get('stil') == 'scharf': import scharf; return scharf.male(ziel, sp, au, blick, zu)
     A = AUSDRUCK[au]; g = G * SS; im = Image.new('RGBA', (g, g), (0, 0, 0, 0)); u = g / 100; gr = sp.get('gross', 1.0); auf = A['auf'] * (1 - zu); braun = sp.get('braue', '#3a2416'); dk = '#1c1210'
     def hx(h, a=255): h = h.lstrip('#'); return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)) + (a,)
     haut = hx(sp.get('haut', '#f0c090'))[:3]; dunk = tuple(int(c * .55) for c in haut)

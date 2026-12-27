@@ -1,0 +1,10 @@
+"""Geräusche für Film 542, Teil 1 (Der Schatten, der nie aufstand)."""
+DAUER_NACH = 1.0
+TON = [
+    (0.0, 'schockwelle', .9), (0.0, 'tiefdroehn', .8), (.10, 'wusch', .7), (('S01~works', 0), 'hui', .6), (('S01~works', .3), 'trippeln', .4), *[(('S02', .15 + .42 * i), n, .55 + .12 * i) for i, n in enumerate(('plopp', 'plopp', 'bonk', 'bumm'))],
+    *[(('S03', .1 + .3 * i), 'trippeln', .5) for i in range(4)], *[(('S04', .1 + .52 * i), 'bumm', .5) for i in range(3)], ('S04~house', 'knarren', .5), ('S05~giant', 'tiefdroehn', .8), ('S05~mayor', 'tada', .5), (('S06', .8), 'schweben', .6), ('S06~feet', 'trippeln', .4), (('S07', .3), 'klopfen', .5), (('S07', .75), 'klopfen', .5),
+    (('S08', .1), 'absatz', .5), (('S09', 0), 'gong', .7), (('S10', .35), 'wusch', .5), (('S10', .7), 'plumps', .8), (('S11', .2), 'trippeln', .3), (('S11', .9), 'plopp', .5), (('S11', 1.6), 'plopp', .5), (('S12', .5), 'knarren', .7), (('S13', .05), 'trippeln', .3), ('S13~buttered', 'pling', .7),
+    (('S14', .3), 'wind', .4), ('S14~tucked', 'glitzer', .5), (('S15', .15), 'wind', .6), ('S16~whispered', 'schweben', .4), (('S17', .5), 'schimmer', .6), ('S17~hats', 'pling', .5), (('S18', 0), 'tiefdroehn', 1.0), (('S18', .3), 'aufladen', .8), ('S18~noon', 'schrecken', .8), ('S19~hot', 'zisch', .6), ('S19~eats', 'strahl', .8), (('S19~eats', .4), 'hui', .6), (('S20', .25), 'zisch', .7), (('S20', .9), 'blasen', .6),
+    (('S21', .3), 'fallen', .7), (('S21', .85), 'bumm', 1.0), (('S21', 1.15), 'klirr', .6), (('S22', .1), 'boing', .5), ('S22~three', 'zisch', .8), (('S22', 1.5), 'puff', .6), (('S23', .2), 'boing', .5), (('S23', .7), 'boing', .5), (('S23', 1.6), 'plumps', .8), (('S24', .5), 'wusch', .7), ('S24~me', 'bonk', .5), (('S25', .1), 'absatz', .5), ('S25~kid', 'schrecken', .6), (('S26', .1), 'tiefdroehn', .7), (('S26', .8), 'herzschlag', .9), (('S26', 1.5), 'herzschlag', .9), ('S26.ende', 'schimmer', .8),
+]
+TEPPICH = [(0.0, 'S14', 'wind_teppich', .10), ('S14', 'S15', 'grillen_teppich', .30), ('S15', 'S18', 'wind_teppich', .12), ('S18', 'ENDE', 'grusel_teppich', .34)]
