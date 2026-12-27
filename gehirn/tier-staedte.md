@@ -491,3 +491,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Alle sind Riesen, schuld ist Grandpas Suppe (Leguan-Nieser als „Gratis-Salz“). Alle niesen es aus. Schluss: Auf dem Kopf des Kindes wohnt jetzt eine winzige Stadt, und dort ruft ein winziges Kind den ersten Satz von Teil 1.
 - Versteckter Hinweis: Der Suppentopf steht von Anfang an im Bild; in Teil 2 sitzen schon früh Häuschen auf dem Kopf.
 - Eigener Look: türkis-schwarze Echse mit Korallen-Zacken, Salzkruste als Mütze, gelbe Schwimmbrille. Nichts von Godzilla, Rango, Pascal.
+
+## Weberameise (Weaver Ant): Die zugeklebte Stadt (465)
+- Echt: Weberameisen ziehen Blätter mit lebenden Ketten zusammen und kleben sie mit der Seide ihrer Larven zu; tippen sie der Larve auf den Kopf, kommt Seide ([National Geographic](https://www.nationalgeographic.com/magazine/article/weaver-ants)). Im Team zieht jede Ameise im Schnitt rund das 100-Fache ihres Gewichts, allein nur das 59-Fache ([Scientific American](https://www.scientificamerican.com/article/weaver-ants-form-complex-chains-to-pull-more-than-100-times-their-weight/)). In einem Nest wohnen Tausende.
+- Teil 1: Eine Riesenameise klebt den Himmel zu, mit ihrem Baby als Klebepistole. Schluss: Das ist kein Nest, das ist Geschenkpapier.
+- Teil 2: Die Königin schüttelt das Geschenk, hat aber schon neun Städte und will umtauschen. Schluss: Auf dem Kassenbon steht der Verkäufer – der Bürgermeister. Er wird wieder an Grandpa geklebt.
+- Versteckter Hinweis: Der Bürgermeister hat von Anfang an einen Münzsack dabei, Grandpa trägt einen Partyhut.
+- Eigener Look: Ameise bernsteinorange mit limegrünem Hinterteil und rosa Schleife, Baby cremeweiß mit Schnuller. Nichts von Antz, A Bug's Life, Ant-Man.
