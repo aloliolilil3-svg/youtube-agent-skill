@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 299 · Requisit: 643 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 270 · Übergang: 5
+Stand: Ort: 302 · Requisit: 646 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 271 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1418,6 +1418,86 @@ Art: **innen** · Standardlicht: `kuechenlicht` · Aliase: `moose_kitchen` · Ka
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
 | `tisch` | true/false | `false` | auf dem Tisch |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `elefbuero`
+
+Telefon-Büro der Maus: lila Wand mit vielen Telefonen in Fächern, Hörer wackeln, Lampen, gemusterter Teppich. Mitte frei.
+
+Art: **innen** · Standardlicht: `eleftag` · Aliase: `mouse_call_center` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `elefstrasse`
+
+Straße auf dem Elefantenkopf: mangogelbe Haut mit Falten und Haarbüscheln, bunte Häuser, hinten zwei Riesenohren, die sanft wedeln. leer = ohne Häuser. Mitte frei.
+
+Art: **außen** · Standardlicht: `eleftag` · Aliase: `elephant_head_street` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `elefwiese`
+
+Savanne in Türkis und Rosa: Schirmbäume, Hügel, hohe Gräser, Blumen, Schmetterlinge. Mitte frei.
+
+Art: **außen** · Standardlicht: `eleftag` · Aliase: `candy_savanna` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
 
 **Spots**
 
@@ -10078,6 +10158,40 @@ Rosa Eiswagen mit Riesen-Eistüte auf dem Dach, Markise und Verkaufsfenster auf 
 | `farbe` | Farbe | `#f6a5c0` | Aufbau |
 | `farbe2` | Farbe | `#fff6e0` | Unterteil |
 | `text` | Text (≤ 16 Zeichen) | `EIS` | Schild über dem Fenster |
+
+### `elefkram`
+
+Elefanten-Kram: fuss (Riesenfuß ganz nah mit Klingel-Ringen) \| wellen (Ringe laufen über den Boden) \| trommel (Trommel mit rotem Verbotskreuz) \| tafel (große Tafel mit text und klein) \| tuer (Tür mitten in der Wiese, bebt beim Klopfen; offen) \| blume \| kuchen \| loch (Boden klappt auf, offen) \| vertrag (TRUNK WARRANTY, offen = Unterschrift). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `elephant_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `fuss` \\| `wellen` \\| `trommel` \\| `tafel` \\| `tuer` \\| `blume` \\| `kuchen` \\| `loch` \\| `vertrag` | `fuss` | was |
+| `text` | Text | `40` | großer Text der Tafel |
+| `klein` | Text | `MISSED CALLS` | kleiner Text der Tafel |
+
+### `elefmaus`
+
+Riesige türkise Maus (8 breit, 10.5 hoch, Augen y 7.4) mit lila Weste, Krawatte, Headset und Klemmbrett. tut: steht \| redet \| jubelt \| winkt \| telefoniert \| klopft. dunkel = nur schwarzer Umriss mit Augen. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `headset_mouse`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `jubelt` \\| `winkt` \\| `telefoniert` \\| `klopft` | `steht` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `dunkel` | true/false | `false` | nur Umriss |
+
+### `elefriese`
+
+Riesiger mangogelber Elefant von vorn (13 breit, 14 hoch, Augen y 9), Ringelsocken, Stadt auf dem Kopf. tut: steht \| redet \| klingelt (Vorderfuß hebt sich und klingelt mit Ringen) \| wedelt (Ohren) \| schaut (auf den Fuß) \| schock \| jubelt \| weint \| niest \| telefoniert (Fuß am Ohr) \| versteckt. knoten = Knoten im Rüssel. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `elephant_town`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `klingelt` \\| `wedelt` \\| `schaut` \\| `schock` \\| `jubelt` \\| `weint` \\| `niest` \\| `telefoniert` \\| `versteckt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `knoten` | true/false | `false` | Knoten im Rüssel |
+| `stadt` | true/false | `true` | Häuser auf dem Kopf |
 
 ### `ente`
 
@@ -20847,6 +20961,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `eisnacht` | Polarnacht mit klaren Gesichtern. | – |
 | `eistag` | Helle Polar-Dämmerung, kalt und klar. | – |
 | `eiwarm` | Warmes, gemütliches Goldlicht. | – |
+| `eleftag` | Heller Tag in der Savanne, Gesichter klar. | – |
 | `erdiabend` | Abendrot in der Savanne, Gesichter klar. | – |
 | `erdilicht` | Warmes Licht im Klassenzimmer, Gesichter klar. | – |
 | `erdisepia` | Altes braunes Foto, warm. | – |
