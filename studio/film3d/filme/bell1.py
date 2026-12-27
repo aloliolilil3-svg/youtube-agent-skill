@@ -51,10 +51,10 @@ def s10(D, t, T):
 def s11(D, t, T):
     r = Z('S11~page') - Z('S11') - .1; steh(D['oma'], 0, -2, .0, T, 2, 'ernst' if t < r else 'schock', (0, .7), kopf=(.26, 0, 0), aL=(1.25, -.12), aR=(1.25, -.12), blinz=False); steh(D['junge'], -2.9, -1.3, .35, T, 0, 'angst', (.5, .5), kopf=(.15, 0, .3), aL=(1.4, .1)); steh(D['mia'], 2.4, -1.6, -.3, T, 1, 'angst', (-.5, .4), kopf=(.05, 0, -.3)); traeg(D, D['junge'], 1, T); B = D['buch']; B.location = (0, -3.55, 2.95); B.rotation_euler = (-.55, 0, PI); B.scale = (.92,) * 3; ges(D, (-3, -8, 8), (0, -3, 3.4), 900)
     if t < r: fk(t, r, ((1.8, -11.4, 3.2), (-.1, -2, 3.7)), ((1.3, -10.2, 3.6), (0, -2, 3.7)), 46, .03, None, None, .6)
-    else: [weg(D[k]) for k in ('oma', 'junge', 'mia')]; zeig(D['lampe'], False); ges(D, (3.0, -4.6, 7.5), (0, -3.5, 3), 260, (1, .78, .5)); fk(t - r, 1.4, ((.15, -1.0, 7.0), (0, -3.5, 3.0)), ((.45, -1.7, 5.6), (.5, -3.45, 3.0)), 46, .03, None, None, .8)
+    else: [weg(D[k]) for k in ('oma', 'junge', 'mia')]; zeig(D['lampe'], False); ges(D, (3.0, -4.6, 7.5), (0, -3.5, 3), 420, (1, .82, .58)); fk(t - r, 1.4, ((0, -1.0, 6.8), (0, -3.7, 3.0)), ((-.85, -1.7, 5.9), (-1.0, -3.6, 3.0)), 42, .03, None, None, .8)
 @shot('s', 'S12', 'moos', 'br_', 'wandst', 'junge')
 def s12(D, t, T):
-    b = Z('S12~wall') - Z('S12') + .05; D['wandst'].hide_render = bool(t > b); q = klemm((t - b) / .8); D['moos'].w.scale = (2.0,) * 3; D['moos'].pose(9.0, lerp(66, 47, sanft(q)), 0, -.05, .1, misch(BEUGEN, JAGD, q)); D['br'].pose((9.2, 52, 7), t - b, 3.0, .75); steh(D['junge'], .8, 36, PI, T, 0, 'schock'); D['kalt'].data.energy = 3; ges(D, (0, 34, 16), (9, 52, 14), 16000); fk(t, 1.45, ((5.4, 21.0, 1.5), (6.4, 52, 8.5)), ((5.6, 23.0, 1.5), (7.0, 52, 12.5)), 58, .05, None, None, 1, 0, .5 * (t > b), 1.6)
+    b = Z('S12~wall') - Z('S12') + .05; D['wandst'].hide_render = bool(t > b); q = klemm((t - b) / .8); D['moos'].w.scale = (2.0,) * 3; D['moos'].pose(9.0, lerp(66, 47, sanft(q)), 0, -.05, .1, misch(BEUGEN, JAGD, q)); D['br'].pose((9.2, 52, 7), t - b, 3.0, .5); steh(D['junge'], -1.4, 27, PI, T, 0, 'schock'); D['kalt'].data.energy = 3; ges(D, (0, 34, 16), (9, 52, 14), 16000); fk(t, 1.45, ((.6, 19.0, 1.8), (5.4, 52, 9.5)), ((1.0, 22.0, 1.8), (6.4, 52, 12.5)), 58, .05, None, None, 1, 0, .5 * (t > b), 1.6)
 @shot('s', 'S13', 'moos', 'junge', 'lampe')
 def s13(D, t, T):
     a = Z('S13~screamed') - Z('S13') - .2
