@@ -73,7 +73,7 @@ def inselort(art, *mon, figs=(), bergaugen=False):
             p = punkt('kinsel%d' % i); N = Netz('kinsel'); N.add(kugel(3.0, 2.7, 1.6, 26), stoff('insels', '#f4dca0', '#e0bc74', rau=.95, skala=.4, menge=.6), (0, 0, 0)); N.add(kugel(2.4, 2.1, 1.8 + .3 * (i % 3), 24), stoff('ikr%d' % (i % 3), ('#5aa83a', '#7ab83a', '#3a9a5a')[i % 3], rau=.95, beule=.6, bskala=2), (0, 0, .3)); C = ('#e8b45e', '#e0805a', '#6aa8b8', '#f0dcb0')[i % 4]; N.add(kasten(1.1, 1, 1.0, .04), putz(C), (.4, -.4, 2.3)); N.add(prisma([(-.75, 0), (.75, 0), (0, .8)], 1.2), stoff('idach%d' % (i % 3), ('#a83a2a', '#4a4a6a', '#8a4a2a')[i % 3], rau=.8), (.4, -.4, 2.75), glatt=False); N.fertig(p); palme_(punkt('kp', p, (-1.2, -.2, 1.5)), 2.6, i); D['kl'].append(p); D['kl%d' % i] = p
         D['tr2'] = []
         for i in range(6 if art == 'nacht' else 0): p = punkt('traene%d' % i); N = Netz('traene'); N.add(kugel(1.1, .7, 1.5, 18), stoff('traenem', '#8ae0ff', '#5ab8f0', rau=.05, lack=1, licht=.7)); N.fertig(p); D['tr2'].append(p); D['traene%d' % i] = p
-        return fertig(D, 'iw', 'pranke', *figs, 'g1', 'g2', 'ringe', 'wanne', 'horn', 'mopp', *mon, *(['kl%d' % i for i in range(len(D['kl']))], *['traene%d' % i for i in range(len(D['tr2']))]))
+        return fertig(D, 'iw', 'pranke', *figs, 'g1', 'g2', 'ringe', 'wanne', 'horn', 'mopp', *mon, *['kl%d' % i for i in range(len(D['kl']))], *['traene%d' % i for i in range(len(D['tr2']))])
     return f
 def blas(D, F, an=1.0, h='horn', gr=.9):
     """Horn am Mund (an > .5) oder in der Hand"""

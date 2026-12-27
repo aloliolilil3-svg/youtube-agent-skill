@@ -138,7 +138,7 @@ class Insel:
             me.vertices.foreach_set('co', np.array(V, np.float32).ravel()); me.update()
     def pose(s, T=0.0, pos=(0, 0, 0), auf=1.0, wach=0.0, laecheln=.15, mund=0.0, heb=0.0, brauen=0.0, blick=(0, 0), beben=0.0, dreh=0.0, kipp=0.0, ruhe=0.0):
         s.w.location = (pos[0] + beben * .3 * math.sin(T * 47), pos[1], pos[2] + heb + beben * .35 * math.sin(T * 61)); s.w.rotation_euler = (kipp, 0, dreh); s.lippe(laecheln, mund, ruhe)
-        for q, pu, li, b, v in s.see: li.scale = (1, max(.03, 1 - auf), max(.05, min(1, (1 - auf) * 3))); zeig_(li, auf < .985); pu.scale = (max(.01, wach),) * 3; zeig_(pu, wach > .03); pu.location = (blick[0] * 1.2, blick[1] * 1.2, .5); b.rotation_euler = (0, 0, v * brauen); b.location = (0, 5.0 * 1.75 + .5 * abs(brauen), .3); b.scale = (1, 1, lerp(1, .5, ruhe))
+        for q, pu, li, b, v in s.see: li.scale = (1, max(.03, 1 - auf), max(.05, min(1, (1 - auf) * 3))) if auf < .985 else (.0001,) * 3; pu.scale = (wach if wach > .03 else .0001,) * 3; pu.location = (blick[0] * 1.2, blick[1] * 1.2, .5); b.rotation_euler = (0, 0, v * brauen); b.location = (0, 5.0 * 1.75 + .5 * abs(brauen), .3); b.scale = (1, 1, lerp(1, .5, ruhe))
 class Pranke:
     """Vorderpfote der Insel, etwa 14 breit; Sohle bei z 0"""
     def __init__(s, gr=1.0):
