@@ -1,7 +1,12 @@
 """Everyone Has a FLAME. Mine Never Lit (538), Teil 1."""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
 from filme.kerzwelt import *
-los(sys.argv[1]); shot, E, Z = S_.shot, S_.E, S_.Z
+import random as _r
+los(sys.argv[1]); E, Z = S_.E, S_.Z
+def shot(ort, zeit, *n):
+    """Zu jeder sichtbaren Kerze gehört ihre Flamme"""
+    if ort in 'ntrm': n += tuple(x.replace('kz', 'fk') for x in n if x[:2] == 'kz') + (('fg',) if 'gw' in n else ())
+    return S_.shot(ort, zeit, *dict.fromkeys(n))
 SW.ORTE.clear(); SW.ORTE.update(dict(n=stadt('nacht', 'loesch', 'statue'), t=stadt('tag'), r=stadt('rot'), m=stadt('morgen'), zi=lambda: zimmer_()))
 def zimmer_():
     himmel('nacht', .8); zimmer(13, 13, 9.4, '#6a4a8a', '#8a5430', True, -3.6); keller_(); D = {'li': [flaechenlicht((-2, -8, 8), (0, 2, 3), 6, 700, '#ffd8a8'), flaechenlicht((5, -4, 7), (0, 2, 3), 3, 380, '#a8b8ff')]}; D['warm'] = birne((-1.0, -4.0, 4.2), 1, '#ffb04a', .6); fig(D, 'ida', 'oma'); D['kz'] = [Kerze(1.0, saat=1)]; D['kz0'] = D['kz'][0].w; sessel(3.6, 2.6, -.5, '#5a3a7a'); buecher(4.6, 5.2, .1, 6, 4); return fertig(D, 'ida', 'oma', 'kz0')
@@ -10,7 +15,7 @@ def uhrzeit(D, h, m=0): D['uhr'][1].rotation_euler = (0, TAU * (h + m / 60) / 12
 @shot('n', 0.0, 'ole', 'kz0', 'fl0', 'fl1', 'blw', 'lene')
 def s01(D, t, T): nachts(D, T); q = math.exp(-t * 2.6); k = D['kz'][0]; steh(D['ole'], -.9, -2, .05, T, 0, 'schock' if t < .9 else 'staunt', (.4, .2), kopf=(-.20 * q, .15, -.10 * q), rumpf=(-.10 * q, 0, 0), aL=(1.45, -.35), aR=(1.1, 1.0)); halt(D['ole'], k, 1, 1.25, 1.45); k.f.pose(T, 1.3 + 2.6 * q * (.55 + .45 * klemm(t / .07)), watt=160 + 300 * q); D['blitz'].pose((.5, -3.6, 4.4), t + .06, 3.4, 4.6); steh(D['lene'], 2.9, 2.0, -.3, T, 1, 'staunt', kopf=(0, .2, 0)); fahrt(t, 1.5, ((-1.0, -13.6, 3.9), (.2, 0, 4.9)), ((-.2, -12.2, 4.0), (.2, 0, 4.7)), 52, .06, 4, None, 1.4, wucht=2)
 @shot('n', 'S01~lights', 'ole', 'kz0', 'fl0', 'fl1')
-def s01b(D, t, T): nachts(D, T); k = D['kz'][0]; stell(k, (.0, -5.0, 1.7), 1.5); g = plopp(t, .05, .35); k.f.pose(T, .15 + 1.15 * g, watt=120); steh(D['ole'], .0, -1.6, 0, T, 0, 'froh', (0, -.4), kopf=(.10, 0, .06 * math.sin(T * 2)), aL=(1.0, .5), aR=(1.0, .5)); fahrt(t, 1.8, ((.8, -11.4, 3.7), (0, 0, 3.9)), ((.2, -10.2, 3.8), (0, 0, 3.9)), 44, -.05, 5, (0, -5, 3.6), .8)
+def s01b(D, t, T): nachts(D, T); k = D['kz'][0]; stell(k, (1.25, -4.2, 1.1), 1.35); g = plopp(t, .05, .35); k.f.pose(T, .15 + 1.15 * g, watt=120); steh(D['ole'], .0, -1.6, 0, T, 0, 'froh', (0, -.4), kopf=(.10, 0, .06 * math.sin(T * 2)), aL=(1.0, .5), aR=(1.0, .5)); fahrt(t, 1.8, ((.8, -11.4, 3.7), (0, 0, 3.9)), ((.2, -10.2, 3.8), (0, 0, 3.9)), 44, -.05, 5, (0, -5, 3.6), .8)
 @shot('n', 'S02', 'fl0', 'fl1', 'koch', 'lene', 'wach2', *['kz%d' % i for i in range(7)])
 def s02(D, t, T):
     nachts(D, T); uhrzeit(D, 12); [stell(k, ((-5.4, 5.2, -4.0, 4.2, -5.8, 6.0, 3.0)[i], (2, 1, -4, -5, -2, -3, 6)[i], 0), 1.3) or k.f.pose(T, 1.0, watt=70) for i, k in enumerate(D['kz'])]; [lauf(D[n], x + v * t, y, a, T, 7, .5, 'neutral', saat=i) for i, (n, x, y, v, a) in enumerate((('koch', -4.0, 0, 1.4, PI / 2), ('lene', 4.4, 2.6, -1.2, -PI / 2), ('wach2', -3.0, 6, .9, PI / 2)))]; fahrt(t, 2.4, ((-1.5, -22, 9), (0, 0, 7.0)), ((0, -18, 6), (0, 0, 7.6)), 56, .02, None, None, .6)
@@ -30,7 +35,7 @@ def s07(D, t, T): nachts(D, T); D['statue'].location = (0, 5, 0); s = D['statue'
 @shot('n', 'S08', 'ida', 'kz0', 'koen', 'oma', 'ole', 'lene', 'fl0', 'fl1')
 def s08(D, t, T): nachts(D, T); uhrzeit(D, 6); k = D['kz'][0]; steh(D['ida'], 0, -2.4, 0, T, 0, 'staunt' if t < .8 else 'traurig', (.3, -.5), kopf=(.16, .12, 0), aL=(1.45, -.35), aR=(1.35, -.45)); halt(D['ida'], k, 1, 1.25, 1.45); k.f.pose(T, 0); [steh(D[n], x, y, -.07 * x, T, i, 'neutral' if i else 'ernst', (0, -.3), kopf=(.1, 0, .05 * math.sin(T + i)), blinz=n != 'oma') for i, (n, x, y) in enumerate((('koen', 2.5, .6), ('oma', -2.6, .4), ('ole', -1.4, 3.4), ('lene', 1.3, 3.2)))]; D['oma'].gesichtsbild('zu', (0, 0), 0); fahrt(t, 1.8, ((1.2, -13.6, 4.8), (.1, 0, 4.2)), ((.4, -10.4, 4.3), (.2, 0, 3.9)), 50, .04, 4, None, .7)
 @shot('m', 'S08~stayed', 'ida', 'kz0', 'sow', 'raw')
-def s08b(D, t, T): q = sanft(t / 1.6); D['hell'](.12 + .5 * q, .22); k = D['kz'][0]; stell(k, (-.82, -5.5, 1.85), 1.6); k.f.pose(T, 0); D['rauch'].pose((-.82, -5.5, 3.95), (t + .5) if t < .6 else 9, .7, 1.4); steh(D['ida'], 1.3, -1.2, -.35, T, 0, 'traurig', (-.4, -.4), kopf=(.18, -.2, -.06), aL=(.2, .1), aR=(.2, .1)); D['sonne'].pose((-12.5, 62, 13 + 11 * q), T, 5.0); uhrzeit(D, 6); fahrt(t, 1.6, ((.3, -12.0, 2.0), (-.1, 0, 5.2)), ((.3, -12.0, 2.0), (-.1, 0, 5.2)), 56, 0, None, None, .4)
+def s08b(D, t, T): q = sanft(t / 1.6); D['hell'](.12 + .5 * q, .22); k = D['kz'][0]; stell(k, (-.82, -5.5, 1.85), 1.6); k.f.pose(T, 0); D['rauch'].pose((-.82, -5.5, 3.95), (t + .5) if t < .6 else 9, .7, 1.4); steh(D['ida'], 1.3, -1.2, -.35, T, 0, 'traurig', (-.4, -.4), kopf=(.18, -.2, -.06), aL=(.2, .1), aR=(.2, .1)); D['sonne'].pose((-12.5, 62, 15 + 14 * q), T, 5.2); uhrzeit(D, 6); fahrt(t, 1.6, ((.3, -12.0, 2.0), (-.1, 0, 5.2)), ((.3, -12.0, 2.0), (-.1, 0, 5.2)), 56, 0, None, None, .4)
 @shot('t', 'S09', 'koen', 'ida', 'kz0')
 def s09(D, t, T): uhrzeit(D, 7); steh(D['koen'], 2.0, -.2, -.5, T, 0, 'ernst', (-.4, -.6), kopf=(.30, -.1, 0), rumpf=(.22, 0, 0), aL=(.4, .6), aR=(1.0 + .1 * math.sin(T * 6), -.3)); steh(D['ida'], -1.9, -1.4, .2, T, 0, 'traurig', (.4, .7), kopf=(-.2, .2, 0), aL=(1.35, -.3), aR=(.1, .1)); halt(D['ida'], D['kz'][0]); D['kz'][0].f.pose(T, 0); fahrt(t, 1.8, ((-.6, -14.6, 4.6), (.1, 0, 4.1)), ((.2, -13.0, 4.6), (.1, 0, 4.2)), 50, -.05, 4, None, .8)
 @shot('t', 'S10', 'koen')
@@ -50,22 +55,22 @@ def s15(D, t, T): h = plopp(t, .1, .3); [steh(D[n], x, y, -.06 * x, T, i, a, (0,
 @shot('t', 'S16', 'oma', 'koch')
 def s16(D, t, T): steh(D['koch'], 2.8, 3.2, .4, T, 1, 'neutral'); q = ein(t, .4, .9); steh(D['oma'], -.2, -1.4, .1, T, 2, 'zu', blinz=False, kopf=(-.10 * q, .25 * q, .08), aL=(.9, -.7), aR=(.9, -.7)); D['oma'].gesichtsbild('genuss' if t > .6 else 'zu', (0, 0), 0); fahrt(t, 1.8, ((1.2, -10.4, 4.2), (0, 0, 4.1)), ((.4, -8.4, 4.3), (0, 0, 4.3)), 46, .05, 3.4, None, .6)
 @shot('zi', 'S17', 'ida', 'oma')
-def s17(D, t, T): q = ein(t, .1, 1.1); w = Z('S17~whispered') - Z('S17'); D['warm'].data.energy = 20 + 620 * q; D['warm'].location = (.2, -3.4, 4.0); lauf(D['ida'], lerp(3.6, 1.35, q), -1.2, lerp(-PI / 2, -.55, ein(t, .7, 1.1)), T, 9, .5 * (1 - ein(t, .9, 1.1)), 'staunt' if t > 1.3 else 'laecheln', (0, -.15, 0), saat=0); steh(D['oma'], -1.1, -1.2, .45, T, 2, 'zu', blinz=False, kopf=(-.06, .15, -.08), aL=(1.5 * ein(t, 1.0, 1.5), -.1), aR=(.9, -.6)); D['oma'].gesichtsbild('redet' if t < w and int(T * 7) % 2 else 'zu', (0, 0), 0); fahrt(t, 3.2, ((.9, -12.0, 4.4), (.2, 0, 3.9)), ((.1, -9.6, 4.2), (.1, 0, 4.0)), 48, .04, 3.4, None, .5)
-@shot('n', 'S18', 'loesch', 'ole', 'lene', 'kz0', 'kz1', 'fl0', 'fl1')
+def s17(D, t, T): q = ein(t, .1, 1.1); w = Z('S17~whispered') - Z('S17'); D['warm'].data.energy = 20 + 620 * q; D['warm'].location = (.2, -3.4, 4.0); lauf(D['ida'], lerp(3.6, 1.35, q), -1.2, lerp(-PI / 2, -.55, ein(t, .7, 1.1)), T, 9, .5 * (1 - ein(t, .9, 1.1)), 'staunt' if t > 1.3 else 'laecheln', (0, -.15, 0), saat=0); steh(D['oma'], -1.1, -1.2, .45, T, 2, 'zu', blinz=False, kopf=(-.06, .15, -.08), aL=(1.5 * ein(t, 1.0, 1.5), -.1), aR=(.9, -.6)); D['oma'].gesichtsbild('zu_redet' if t < w and int(T * 7) % 2 else 'zu', (0, 0), 0); fahrt(t, 3.2, ((.9, -12.0, 4.4), (.2, 0, 3.9)), ((.1, -9.6, 4.2), (.1, 0, 4.0)), 48, .04, 3.4, None, .5)
+@shot('n', 'S18', 'loesch', 'hutw', 'ole', 'lene', 'kz0', 'kz1', 'fl0', 'fl1')
 def s18(D, t, T): nachts(D, T); uhrzeit(D, 12); q = 1 - (1 - klemm(t / 1.2)) ** 3; D['l'].pose(0, 15, lerp(-19, 0, q), 0, T, .1, (0, -.7), .42, (.25 * q, 0, 0), aL=(.9 * q, .5), aR=(.9 * q, .5)); [steh(D[n], x, -2.6, PI - .15 * x, T, i, kopf=(-.35 * q, 0, 0), aL=(1.35, -.2) if i == 0 else (.6, .8), aR=(.6, .8)) for i, (n, x) in enumerate((('ole', -1.4), ('lene', 1.5)))]; halt(D['ole'], D['kz'][0]); D['kz'][0].f.pose(T, .9, watt=60); stell(D['kz'][1], (4.2, -3, 0), 1.3); D['kz'][1].f.pose(T, .9, watt=80); fahrt(t, 1.6, ((1.4, -16.5, 1.8), (0, 0, 6.5)), ((.6, -18.5, 1.6), (0, 0, 9.4)), 60, .05, None, None, 1.8)
-@shot('n', 'S19', 'loesch', 'fl0', 'fl1')
+@shot('n', 'S19', 'loesch', 'hutw', 'fl0', 'fl1')
 def s19(D, t, T): nachts(D, T); D['l'].pose(0, 9, 0, .12, T, .25 + .7 * abs(math.sin(t * 2.2)), (.7 * math.sin(t * 2.4), -.5), .40, (-.02, .15 * math.sin(t * 2), .05), beug=.12); fahrt(t, 2.4, ((2.4, -9, 8.6), (.2, 5, 13.0)), ((1.2, -6.4, 9.4), (.1, 5, 13.2)), 52, -.06, None, None, .9)
 def saug(D, i, k, t, T, w, von, gr=1.0, ziel=(0, 6, 12), watt=80):
     """Flamme steht bis w, fliegt dann ins Maul"""
     f = k.f; q = klemm((t - w) / .42)
     if q <= 0: f.w.parent = k.w; f.w.location = (0, 0, k.h - .06); f.pose(T, gr, (0, .5 * ein(t, w - .3, w)), watt); return
     f.w.parent = None; a = Vector(von); b = Vector(ziel); p = a.lerp(b, q * q); p.z += 2.2 * math.sin(PI * q); f.w.location = p; f.pose(T, gr * (1 - .75 * q) if q < 1 else 0, (0, 1.0), watt * (1 - q)); f.w.location = p
-@shot('n', 'S20', 'loesch', 'fl0', 'fl1', 'koch', 'topf', *['kz%d' % i for i in range(7)])
+@shot('n', 'S20', 'loesch', 'hutw', 'fl0', 'fl1', 'koch', 'topf', *['kz%d' % i for i in range(7)], *['fk%d' % i for i in range(7)])
 def s20(D, t, T):
     nachts(D, T); w = Z('S20~breath') - Z('S20') - .35; D['l'].pose(0, 12, 0, 0, T, 1.0 * ein(t, w - .5, w), (0, -.7), .35, (.12, 0, 0), beug=.16); D['topf'].location = (3.6, -2.6, 0)
     for i, k in enumerate(D['kz']): x, y = (-4.6 + 1.5 * i, -3.4 + .5 * (i % 2)); stell(k, (x, y, 0), 1.3); saug(D, i, k, t, T, w + .05 * i, (x, y, 1.75), 1.2, (0, 8.2, 12.2))
     d = ein(t, w + .3, w + .7); steh(D['koch'], .4, -1.2, .1 + 2.6 * 0, T, 1, 'angst' if t < w else 'schock', (0, .8), kopf=(-.1, 0, 0), aL=(2.4, .6), aR=(2.4, .6)); fahrt(t, 2.4, ((-1.6, -16, 3.0), (0, 0, 7.0)), ((-.6, -17, 2.8), (0, 0, 7.6)), 58, .05, None, None, 1.2)
-@shot('n', 'S21', 'loesch', 'fl0', 'fl1', 'wach2', 'gw')
+@shot('n', 'S21', 'loesch', 'hutw', 'fl0', 'fl1', 'wach2', 'gw', 'fg')
 def s21(D, t, T): nachts(D, T); w = Z('S21~two') - Z('S21') - .1; k = D['gross']; D['l'].pose(1.5, 11, 0, .05, T, 1.0 * ein(t, .1, .5), (0, -.8), .35, (.12, 0, 0), beug=.16); h = .5 if t < w else 0; stell(k, (1.5, -3.4, 2.0), 1.0, (-.2, .1, 0)); u = ein(t, .35, .6); saug(D, 0, k, t, T, w, (1.5, -3.8, 4.5), 2.2 - 1.1 * u, (1.2, 8, 12.4), 380); steh(D['wach2'], 0, -2.6, PI - .3 if False else .25, T, 1, 'wut' if t < w - .2 else 'schock', kopf=(-.1, 0, 0), aL=(1.55, .0), aR=(.8, .8)); fahrt(t, 1.8, ((-1.8, -15, 2.2), (.5, 0, 6.4)), ((-1.0, -13.4, 2.4), (.5, 0, 6.8)), 58, -.06, None, None, 1.2)
 @shot('n', 'S22', 'koen', 'rw', 'raw', 'fl0', 'fl1')
 def s22(D, t, T): nachts(D, T); w = Z('S22~out') - Z('S22') + .05; k = D['riese']; stell(k, (2.4, 1.4, 0), 1.0); q = klemm((t - w) / .16); k.f.pose(T, 4.0 * (1 - q), (0, .4 * q), 1300); D['rauch'].pose((2.4, 1.2, 3.9), t - w, 2.2, 3.0); steh(D['koen'], -.8, -1.2, .15, T, 0, 'ernst' if t < w else 'schock' if t < w + .9 else 'muede', (.5, .3), kopf=(0, .35 * (t > w), 0), aL=(.2, .4), aR=(.2, .4), hoch=.3 * math.sin(PI * klemm((t - w) / .3))); fahrt(t, 2.2, ((-.6, -14.4, 3.6), (.7, 0, 5.0)), ((.0, -12.8, 3.8), (.6, 0, 5.0)), 54, .04, None, None, .9)
@@ -73,6 +78,6 @@ def s22(D, t, T): nachts(D, T); w = Z('S22~out') - Z('S22') + .05; k = D['riese'
 def s23(D, t, T): nachts(D, T); w = Z('S23~pointed') - Z('S23') - .1; q = plopp(t, w, .25); steh(D['koen'], 0, -1.4, 0, T, 0, 'angst' if t < w else 'wut_redet', kopf=(0, .4 * (1 - q), 0), aR=(1.60 * q, -.1), aL=(.2, .3)); [steh(D[n], x, 1.2, -.08 * x, T, i, 'angst', (0, -.2), kopf=(0, 0, .06 * math.sin(T * 13))) for i, (n, x) in enumerate((('wach2', 2.6), ('koch', -2.6)))]; fahrt(t, 1.8, ((-.7, -13, 4.0), (0, 0, 4.4)), ((-.1, -9.8, 4.2), (0, 0, 4.6)), 50, .05, 4, None, 1)
 @shot('n', 'S24', 'ida', 'besen', 'koen', 'wach2', 'fl0', 'fl1')
 def s24(D, t, T): nachts(D, T); steh(D['ida'], 0, -2.6, 0, T, 0, 'staunt', (0, .5), kopf=(-.15, 0, 0), aL=(1.2, -.5), aR=(1.35, -.45)); stell(D['besen'], (.1, -3.7, .2), .95, (0, .14, 0)); [steh(D[n], x, -.2, -.25 * x, T, i, 'wut', (0, -.5), kopf=(.15, 0, 0), aL=(1.4, .2), aR=(1.4, .2)) for i, (n, x) in enumerate((('koen', -2.3), ('wach2', 2.3)))]; fahrt(t, 1.3, ((.8, -12.4, 5.2), (0, 0, 3.8)), ((.3, -10.8, 4.8), (0, 0, 3.8)), 50, -.05, 4, None, 1.1)
-@shot('n', 'S25', 'ida', 'besen', 'loesch', 'fl0', 'fl1')
+@shot('n', 'S25', 'ida', 'besen', 'loesch', 'hutw', 'fl0', 'fl1')
 def s25(D, t, T): nachts(D, T); q = ein(t, .3, 1.8); D['l'].pose(0, 9, 0, 0, T, .3, (0, -.9), .38, (.18, 0, 0), aL=(.6, .3), aR=(2.2, .25), beug=.22, hut=(0, 0, 0, 0)); steh(D['ida'], 0, -3.4, 0, T, 0, 'schock', (0, .9), kopf=(-.22 * q, 0, 0), aL=(.3, .3), aR=(1.2, .1)); stell(D['besen'], (-.95, -4.6, .2), .95, (0, -.1, 0)); fahrt(t, 2.4, ((1.0, -15.0, 1.6), (0, 0, 7.4)), ((.2, -11.8, 1.9), (0, 0, 6.6)), 60, .06, None, None, 1.2, wucht=2)
 start(1.0)

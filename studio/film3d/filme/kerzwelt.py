@@ -24,17 +24,18 @@ def licht2(art, D):
     def hell(q, rest=.10): bg.inputs[1].default_value = st * lerp(rest, 1, q); so.energy = e0 * q; [setattr(x.data, 'energy', e * lerp(.35, 1, q)) for x, e in zip(f, E)]
     D['hell'] = hell
 def stadt(art, *extra, volk=ALLE, kerzen=7):
-    """Platz im Schnee mit Fachwerkhäusern, Stadttor links hinten, Uhrturm rechts"""
+    """Platz im Schnee mit Fachwerkhäusern, Stadttor links hinten, in der Mitte die alte Stadtkerze mit Uhr, die nie brannte"""
     def f():
         D = {}; licht2(art, D); nl = '#ffc060' if art in ('nacht', 'morgen') else None; s = schneest(); N = Netz('boden'); N.k(s, 200, 160, .4, 0, 40, -.20, 0); R = _r.Random(4); [N.add(kugel(R.uniform(1.0, 2.4), R.uniform(.8, 1.6), R.uniform(.15, .45), 18), s, (x, y, .0)) for x, y in ((-9.5, 5), (9.2, 4.6), (-8, -5), (9, -6), (-12, 0), (12.5, 1), (-4.6, 8), (4.9, 8.2), (15, 5), (-15, 5))]; N.fertig(); pflaster(-5.5, 5.5, -13, 9, .62, '#a89a94', z=.03)
         dd = '#e8eef8'; [haus(x, y, w, 6, h, 4.0, c, dd, dreh=dr_, fensterl=[(-1.9, 2.9, 1.6, 2.1), (1.9, 2.9, 1.6, 2.1)], tuerx=0, tuerc=tc, licht=nl) for x, y, w, h, c, dr_, tc in ((-11.5, 9, 8.0, 5.4, '#e0a060', .30, '#7a3a2a'), (11.8, 9, 8.0, 5.8, '#c87a6a', -.30, '#3a5a7a'), (-6.8, 17, 7.6, 6.4, '#8aa0b8', .08, '#8a5a2a'), (7.4, 17.5, 7.6, 6.0, '#e8c890', -.08, '#5a3a6a'), (-15, 19, 7.4, 7.4, '#d89a8a', .1, '#3a5a4a'), (16, 20, 7.4, 7.6, '#a8b89a', -.1, '#7a3a2a'))]
-        N = Netz('turm2'); t_ = stein('#8a8490'); N.k(t_, 5.2, 5.2, 15, 0, 25, 7.5, .1); N.add(dreh([(4.4, 0), (3.6, 1.0), (0, 7.0)], 4), stoff('tdach', '#e8eef8', '#c8d4ea', rau=.9), (0, 25, 15), (0, 0, PI / 4), glatt=False); N.fertig(); D['uhr'] = uhr(0, 22.2, 12.0, 1.7); [tanne(x, y, h, i) for i, (x, y, h) in enumerate(((-21, 26, 14), (22, 28, 15), (-13, 32, 16), (12, 33, 16), (28, 22, 12), (-28, 20, 13)))]; [huegel(x, y, a, b, h, '#dfe9f8') for x, y, a, b, h in ((-30, 64, 40, 18, 17), (28, 68, 42, 18, 21))]
+        D['turmw'] = wachsturm_(); D['uhr'] = uhr(0, 22.0, 11.6, 1.7, D['turmw']); [tanne(x, y, h, i) for i, (x, y, h) in enumerate(((-21, 26, 14), (22, 28, 15), (-13, 32, 16), (12, 33, 16), (28, 22, 12), (-28, 20, 13)))]; [huegel(x, y, a, b, h, '#dfe9f8') for x, y, a, b, h in ((-30, 64, 40, 18, 17), (28, 68, 42, 18, 21))]
         fig(D, *volk); D['krone'] = krone_(D['koen']) if 'koen' in volk else None; D['kz'] = [Kerze(1.0 + .1 * (i % 3), saat=i) for i in range(kerzen)]; [D.__setitem__('kz%d' % i, k.w) for i, k in enumerate(D['kz'])]; D['gross'] = Kerze(2.2, .42, 200, saat=9); D['gw'] = D['gross'].w; D['riese'] = Kerze(3.6, .85, 700, saat=10); D['rw'] = D['riese'].w; D['besen'] = besen(); D['rauch'] = Rauch(); D['raw'] = D['rauch'].w; D['sonne'] = Sonne(*(('#ff7a4a', '#ff4a2a', 'sor') if art == 'rot' else ())); D['sow'] = D['sonne'].w; D['sm'] = Schneemann(); D['smw'] = D['sm'].w; D['flocken'], D['zieh'] = schneewolke(300, 16, (-14, 14), (-8, 14)); D['fl0'], D['fl1'] = D['flocken']
         D['tr'] = Tropfen(30, stoff('nass_', '#d8f4ff', rau=.1, lack=1, licht=.4), 5, .10); D['trw'] = D['tr'].w; D['blitz'] = Tropfen(34, flst(1), 7, .07); D['blw'] = D['blitz'].w; D['topf'] = topf_(); D['statue'] = statue_() if 'statue' in extra else None
-        if 'loesch' in extra: D['l'] = Loescher(); D['loesch'] = D['l'].w
+        if 'loesch' in extra: D['l'] = Loescher(); D['loesch'] = D['l'].w; D['hutw'] = D['l'].hut
+        [D.__setitem__('fk%d' % i, k.f.w) for i, k in enumerate(D['kz'])]; D['fg'] = D['gross'].f.w
         if art == 'tag': D['huts'] = punkt('huts'); N = Netz('huts'); N.add(hutform(), stoff('hutg', '#ff8a2a', '#e0501a', rau=.35, metall=.4, skala=.35, licht=.9)); N.fertig(D['huts']); D['asche'] = Aschling(); D['aschew'] = D['asche'].w; extra2 = ('huts', 'aschew')
         else: extra2 = ()
-        return fertig(D, *volk, *['kz%d' % i for i in range(kerzen)], 'gw', 'rw', 'besen', 'raw', 'sow', 'smw', 'fl0', 'fl1', 'blw', 'trw', 'topf', *extra, *extra2)
+        return fertig(D, *(['hutw'] if 'loesch' in extra else []), *['fk%d' % i for i in range(kerzen)], 'fg', *volk, *['kz%d' % i for i in range(kerzen)], 'gw', 'rw', 'besen', 'raw', 'sow', 'smw', 'fl0', 'fl1', 'blw', 'trw', 'topf', *extra, *extra2)
     return f
 def topf_():
     """Suppentopf auf Dreibein, darunter Platz für die Kerze"""
@@ -42,5 +43,13 @@ def topf_():
 def statue_():
     """Steinfigur aus alten Zeiten: ein Kind, dessen Flamme eine goldene Scheibe ist"""
     p = punkt('statue'); st = stein('#9a98a8'); N = Netz('statue'); N.k(st, 4.2, 4.2, 2.4, 0, 0, 1.2, .12); N.k(st, 3.4, 3.4, .5, 0, 0, 2.6, .1); [N.k(st, .84, .9, 2.0, v * .45, 0, 3.85, .1) for v in (-1, 1)]; N.k(st, 1.95, .98, 2.0, 0, 0, 5.8, .12); N.k(st, 1.25, 1.2, 1.2, 0, 0, 7.5, .22); [N.k(st, .84, .9, 2.0, v * 1.15, -.1, 7.6, .1, (0, v * .35, 0)) for v in (-1, 1)]; N.add(walze(.30, 1.0, 16), st, (0, -.1, 8.9)); N.fertig(p); q = punkt('scheibe', p, (0, -.1, 11.3)); N = Netz('scheibe'); g = stoff('goldl', '#f0b030', '#c8801a', rau=.22, metall=.9, licht=.25); N.add(walze(1.5, .35, 48, rk=.1), g, (0, 0, 0), (PI / 2, 0, 0)); [N.add(prisma([(-.2, 0), (.2, 0), (0, .8 if i % 2 else 1.2)], .2), g, (1.6 * math.sin(a), 0, 1.6 * math.cos(a)), (0, a, 0), glatt=False) for i, a in enumerate(np.linspace(0, TAU, 17)[:-1])]; N.fertig(q); p.rotation_euler = (0, 0, 0); return p
-def halt(F, k, v=1, gr=1.0, vor=1.35): k = getattr(k, 'w', k); k.parent = F.armL if v > 0 else F.armR; k.location = (0, -.42, -1.98); k.rotation_euler = (vor, 0, 0); k.scale = (gr / F.gr,) * 3
-def stell(k, pos, gr=1.0, rot=(0, 0, 0)): k = getattr(k, 'w', k); k.parent = None; setz(k, pos, gr, rot)
+def heim_(k):
+    if isinstance(k, Kerze) and k.f.w.parent is None: k.f.w.parent = k.w; k.f.w.location = (0, 0, k.h - .06); k.f.w.rotation_euler = (0, 0, 0)
+def wachsturm_():
+    """Die Stadtkerze: ein Turm aus Wachs mit Uhr und kaltem Docht"""
+    p = punkt('turmw'); w = stoff('turmwachs', '#c9a2b8', '#a87a98', rau=.5, lack=.2, haut=.25, skala=.6); d = stoff('turmdocht', '#241a18', rau=.9); g = metall('#b87a34', .35); N = Netz('turmw'); R = _r.Random(9)
+    N.add(dreh([(0, 0), (4.6, .1), (5.0, .9), (4.6, 1.0), (3.4, .7), (0, .7)], 48), g, (0, 25, 0)); N.add(dreh([(3.0, .6), (2.85, 8), (2.75, 15.0), (3.05, 15.7), (2.8, 16.3), (2.2, 16.1), (0, 15.5)], 48), w, (0, 25, 0))
+    for i in range(19): a = TAU * i / 19 + R.uniform(-.1, .1); L = R.uniform(1.0, 4.6) * (.35 if abs(math.sin(a) + 1) < .35 else 1); N.add(rohr([(2.9 * math.cos(a), 25 + 2.9 * math.sin(a), 15.8), (2.98 * math.cos(a), 25 + 2.98 * math.sin(a), 15.8 - L)], [.36, .46], 10), w); N.add(kugel(.48, .48, .56, 12), w, (2.98 * math.cos(a), 25 + 2.98 * math.sin(a), 15.8 - L))
+    N.add(rohr([(0, 25, 15.4), (.1, 25, 17.2), (.5, 25, 18.3)], [.26, .24, .16], 10), d); [N.k(leuchte('turmf', '#ffd070', 2.6), .7, .2, 1.0, x, 22.05, z, .05) for x, z in ((-.9, 6.4), (.9, 4.8))]; N.fertig(p); return p
+def halt(F, k, v=1, gr=1.0, vor=1.35): heim_(k); k = getattr(k, 'w', k); k.parent = F.armL if v > 0 else F.armR; k.location = (0, -.42, -1.98); k.rotation_euler = (vor, 0, 0); k.scale = (gr / F.gr,) * 3
+def stell(k, pos, gr=1.0, rot=(0, 0, 0)): heim_(k); k = getattr(k, 'w', k); k.parent = None; setz(k, pos, gr, rot)
