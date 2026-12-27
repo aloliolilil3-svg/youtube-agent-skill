@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 331 · Requisit: 675 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 282 · Übergang: 5
+Stand: Ort: 334 · Requisit: 678 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 174 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 283 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -3917,6 +3917,93 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `klasse`, `classr
 |---|---|
 | `plakat` | Plakat an der rechten Wand (1.0 × 0.7 m) |
 | `tafel` | die grüne Tafel (3.2 × 1.25 m) – Kreideschrift, z. B. „2 + 2 = ?“ |
+
+### `klebedrin`
+
+Im eingerollten, zugeklebten Blatt: grün leuchtende Röhre mit Adern, oben die weiße Seidennaht im Zickzack, Häuser und Lampions. schleife: rosa Geschenkband scheint von außen durch.
+
+Art: **innen** · Standardlicht: `klebetag` · Aliase: `inside_rolled_leaf` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `schleife` | true/false | `false` | Geschenkband scheint durch |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `klebefest`
+
+Geburtstagssaal der Ameisenkönigin: lila Blatt-Halle mit Girlanden, Luftballons, Konfetti, rosa Boden. farbe: rosa \| blau.
+
+Art: **innen** · Standardlicht: `klebetag` · Aliase: `ant_queen_party` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `farbe` | `rosa` \\| `blau` | `rosa` | Wandfarbe |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `klebestadt`
+
+Stadt auf einem Riesenblatt hoch im Baum: hellgrüner Boden mit Adern, Häuser, hinten Äste und andere Blätter. himmel: tag \| abend \| nacht. zu 0 bis 3: das Nachbarblatt kommt von hinten hoch und deckt immer mehr Himmel ab. leer: ohne Häuser.
+
+Art: **außen** · Standardlicht: `klebetag` · Aliase: `leaf_town_glued` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+| `zu` | ganze Zahl (≥ 0, ≤ 3) | `0` | wie weit das Nachbarblatt zu ist |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `koalbank`
 
@@ -12298,6 +12385,39 @@ Rote Krabbe (2.4 m breit, 1.7 m hoch, steht bei y 0, Blick +Z) im roten Kinosess
 | `spirale` | true/false | `true` | Spiral-Augen |
 | `bart` | true/false | `false` | langer weißer Bart (sitzt schon ewig da) |
 
+### `klebeameise`
+
+Riesen-Weberameise, schaut zur Kamera (Kopfmitte y 8, 12.6 hoch, 12 breit): bernsteinorange, limegrünes Hinterteil, rosa Schleife und Schuhe. wer koenigin: rosa mit Krone und Wimpern. tut: sitzt \| redet \| klebt (drückt das Baby, Seide fliegt nach oben) \| tippt (tippt dem Baby auf den Kopf) \| jubelt \| schuettelt \| zieht. baby: hält das Baby im Arm. pos y negativ = schaut über einen Rand. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_weaver_ant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `redet` \\| `klebt` \\| `tippt` \\| `jubelt` \\| `schuettelt` \\| `zieht` | `sitzt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `wer` | `arbeiterin` \\| `koenigin` | `arbeiterin` | wer |
+| `baby` | true/false | `false` | Baby im Arm |
+
+### `klebebaby`
+
+Das Ameisenbaby allein (weiche cremeweiße Made mit rosa Schnuller, 5.6 hoch). tut: sitzt \| klebt (spritzt Seide im Bogen nach vorn) \| lacht \| platsch (offen 0 bis 1: ein Klecks fliegt auf die Kamera zu und wird riesig). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `glue_gun_baby`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `klebt` \\| `lacht` \\| `platsch` | `sitzt` | was es tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+
+### `klebekram`
+
+Kram zur zugeklebten Stadt: blaetter (zwei Riesenblätter, offen 0 bis 1 gehen zu, Seide näht) \| kette (Ameisenkette zieht zwei Blätter) \| schule (SCHOOL, mit Seide zugeklebt) \| faeden (weiße Seidenbänder für zwei Figuren nebeneinander, 2.4 breit) \| team (eine Ameise zieht einen Klotz mit text) \| burrito (eingerolltes Blatt mit Stadt drin) \| geschenk (Blatt-Paket mit rosa Schleife, wackelt) \| auge (Blattwand reißt auf, offen 0 bis 1, Riesenauge schaut herein) \| regal (Regal mit neun kleinen Städten, sie winken) \| bon (Kassenbon, text mit \| als Zeilen) \| laden (Ladentheke mit Ameise und Schild) \| hutbon (Zylinder, offen 0 bis 1: Kassenbon kommt heraus) \| sack (Münzsack) \| puzzle (Stadt aus Puzzleteilen, offen 0 bis 1 fällt auseinander) \| flug (Schule, Bank und Häuser fliegen herum) \| schleife (rosa Riesenschleife) \| gaeste (Ameisen mit Partyhüten). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `glued_town_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `blaetter` \\| `kette` \\| `schule` \\| `faeden` \\| `team` \\| `burrito` \\| `geschenk` \\| `auge` \\| `regal` \\| `bon` \\| `laden` \\| `hutbon` \\| `sack` \\| `puzzle` \\| `flug` \\| `schleife` \\| `gaeste` | `blaetter` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `x100` | großer Text |
+
 ### `kloesschenregen`
 
 Heiße Hackbällchen regnen vom Himmel und springen am Boden; oeffnen 0→1 = einmaliger Schauer über weite Meter. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `meatball_rain`
@@ -14810,7 +14930,7 @@ Kram für die Salat-Stadt: gabel (Riesengabel, offen = saust von oben herab), cr
 
 ### `salzechse`
 
-Riesen-Meerechse, schaut zur Kamera (Kopfmitte y 5.6, Rücken y 7.2, 12 breit): türkis, Korallen-Zacken, weiße Salzkruste, gelbe Schwimmbrille. tut: sitzt \| redet \| niest (Salz fliegt) \| zittert \| isst \| schwimmt (Brille auf, paddelt) \| weint. stadt 0 bis 3: 3 = viele kleine Häuser auf dem Rücken, 2 = sechs mittlere, 1 = drei viel zu große. Kleiner mit groesse. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shrinking_giant`
+Riesen-Meerechse, schaut zur Kamera (Kopfmitte y 5.6, Rücken y 7.2, 12 breit): türkis, Korallen-Zacken, weiße Salzkruste, gelbe Schwimmbrille. tut: sitzt \| redet \| niest (Salz fliegt) \| zittert \| isst \| schwimmt (Brille auf, paddelt) \| weint. stadt 0 bis 3: 3 = viele kleine Häuser auf dem Rücken, 2 = sechs mittlere, 1 = drei viel zu große. offen 0 bis 1: sie schrumpft auf die Hälfte, die Häuser bleiben gleich groß. Kleiner mit groesse. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shrinking_giant`
 
 | Parameter | Typ / Werte | Standard | Bedeutung |
 |---|---|---|---|
@@ -21914,6 +22034,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `koenigsumhang` | koerper | Schwerer wehender Umhang in extra_farbe mit hellem Fellkragen und Goldsaum (Könige, Champions). |
 | `kohlebart` | kopf | Kurzer, eckig gelockter schwarzer Bart (Schmied der Götter). |
 | `kompasshut` | kopf | Pips kleiner Posthut mit wackeligem Kompass-Zeiger obendrauf (Hutfarbe: extra_farbe). |
+| `kopfdorf` | kopf | Fünf winzige bunte Häuser oben auf den Haaren. |
 | `kopfhoerer` | kopf | Große Kopfhörer. |
 | `kopfschale` | kopf | große Wasserschale mit blauem Wellenrand auf dem Kopf, randvoll; das Wasser kippt mit und läuft nie aus |
 | `kopfschale_deckel` | kopf | große Wasserschale mit Holzdeckel; der Stiel reicht zur rechten Hand (Geste deckel_halten) |
@@ -22188,6 +22309,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `kerzenhuette` | Holzhütte bei Kerzenlicht: warmes, enges Licht, dunkle Ecken. | – |
 | `kickinnen` | Warmes helles Büro-Licht, Gesichter klar. | – |
 | `kicktag` | Heller Tag im hohen Gras, Gesichter klar. | – |
+| `klebetag` | Heller Blättertag, Gesichter klar. | – |
 | `koaltag` | Heller Tag, Gesichter klar. | – |
 | `kolinacht` | Mondnacht, Gesichter gut sichtbar. | – |
 | `kolitag` | Heller Sommermorgen, klare Gesichter. | – |
