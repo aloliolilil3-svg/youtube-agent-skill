@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 339 · Requisit: 690 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 176 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 287 · Übergang: 5
+Stand: Ort: 340 · Requisit: 693 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 176 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 288 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6765,6 +6765,36 @@ Art: **außen** · Standardlicht: `puppenlicht` · Aliase: `inside_chrysalis` ·
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Höhle von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `putzwelt`
+
+Welt zum Putzer-Salon. wo: riff (helles buntes Korallenriff, Lagune, rosa Sand) \| salon (Salon innen: Kacheln, Lampenreihe, Regal mit Flaschen, Schild 100% REAL an der Wand, Seifenblasen) \| haube (unter der Duschhaube auf dem Kopf des Riesen: Straße, Häuser, durchsichtige Kuppel mit rosa Punkten). dunkel: Abend, violett. leer: ohne Häuser und Lampen.
+
+Art: **außen** · Standardlicht: `putztag` · Aliase: `fish_salon_world` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `wo` | `riff` \\| `salon` \\| `haube` | `riff` | wo |
+| `dunkel` | true/false | `false` | Abend |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -14378,6 +14408,41 @@ Schwere Prunkwaffe des Drachenkönigs: „art“ dreizack \| hellebarde \| hamme
 | `farbe` | Farbe | `#5fd0e0` | Klingen |
 | `schaft` | Farbe | `#24506a` | Schaft |
 | `neigen` | Zahl (≥ 0, ≤ 1) | `0.9` | wie stark sie dem Arm folgt |
+
+### `putzhai`
+
+Riesige Hai-Dame von vorn (Kopfmitte y 8, 12.5 hoch, 10 breit): türkisgrau, blonder Bob, Perlenkette, rosa Handtasche, viele Zähne. offen 0 bis 1 = Maul auf. tut: schwimmt \| redet \| wuetend (Dampf aus den Ohren) \| maul (Maul weit auf) \| jagt \| froh. pflaster: Pflaster auf der Nase (Standard an). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `shark_lady`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `schwimmt` \\| `redet` \\| `wuetend` \\| `maul` \\| `jagt` \\| `froh` | `schwimmt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `pflaster` | true/false | `true` | Pflaster auf der Nase |
+
+### `putzkram`
+
+Kram zum Putzer-Salon: schlange (Hai, Aal, Schildkröte und Fische warten mit Nummern) \| zaehler (Anzeigetafel zählt bis 2,300, offen) \| maul (riesiges Maul, kleiner Putzerfisch schrubbt Zähne) \| deal (Vertrag mit Flossen-Handschlag) \| kaefer (Teller mit grünem Käfer) \| kunde (Fisch als Eisbecher mit Kirsche) \| biss (offen = Fisch wird gezwickt und springt hoch, Bissloch) \| suppe (Suppe fliegt aus der Schüssel) \| hochstuhl (Rettungsschwimmer-Stuhl, Sitzhöhe y 3.6) \| sterne (fünf Sterne, offen) \| laden (Salon von außen bei Nacht, offen = Licht geht an, Schatten eines zweiten Riesen) \| spiegel (riesiger Spiegelrahmen, durchsichtig, steht VOR dem Riesen) \| farbe (rosa Farbtopf mit Riesenpinsel) \| lupe (Lupe zeigt unsere Stadt als Schmutz) \| umzug (Häuser, Sofa, Koffer, Katze fliegen vorbei) \| urkunde (Medaille) \| koch (Schild 100% REAL) \| tafel (Text). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fish_salon_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `schlange` \\| `zaehler` \\| `maul` \\| `deal` \\| `kaefer` \\| `kunde` \\| `biss` \\| `suppe` \\| `hochstuhl` \\| `sterne` \\| `laden` \\| `spiegel` \\| `farbe` \\| `lupe` \\| `umzug` \\| `urkunde` \\| `tafel` | `schlange` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `FISH\|SALON` | großer Text |
+
+### `putzriese`
+
+Riesen-Putzerfisch, steht aufrecht und schaut zur Kamera (Kopfmitte y 8.3, mit Duschhaube 13 hoch, 8 breit): hellblau, schwarzer Streifen, gelbe Handschuhe, mintfarbene Schürze. stadt: kleine Stadt unter der durchsichtigen Duschhaube (Standard an). falsch: der Fälscher (lila-blau, lila Handschuhe, rote Fliege, Reißzähne, sobald der Mund aufgeht; keine Stadt, außer stadt: true). punkt: rosa Punkt auf der Stirn. tut: steht \| redet \| putzt (schrubbt mit Schaum) \| beisst (schnappt nach vorn) \| tanzt \| engel (Heiligenschein) \| flieht \| grinst (offen = Mund geht auf) \| wischt (offen = Hand wischt den Punkt weg) \| schaut (beugt sich vor und mustert sich). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `giant_cleaner_fish`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `redet` \\| `putzt` \\| `beisst` \\| `tanzt` \\| `engel` \\| `flieht` \\| `grinst` \\| `wischt` \\| `schaut` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `falsch` | true/false | `false` | der Fälscher |
+| `stadt` | true/false | `true` | Stadt unter der Haube |
+| `punkt` | true/false | `false` | Punkt auf der Stirn |
 
 ### `quallenkram`
 
@@ -22665,6 +22730,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `possumabend` | Waldlichtung im Abendlicht: rosa-violetter Himmel, goldene Sonne, gut lesbar. | – |
 | `possumtag` | Waldlichtung am Tag: hellblauer Himmel, warme Sonne, sattes Grün. | – |
 | `puppenlicht` | In der Puppe: honiggoldenes Licht durch die grüne Wand. | – |
+| `putztag` | Heller Tag, Gesichter klar. | – |
 | `quallendunkel` | Fast dunkel, nur Umrisse und Augen. | – |
 | `quallenklasse` | Freundliches Klassenlicht. | – |
 | `quallennacht` | Dunkles Nachtmeer, Gesichter gut sichtbar. | – |
