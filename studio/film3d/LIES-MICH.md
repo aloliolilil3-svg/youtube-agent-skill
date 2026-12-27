@@ -3,6 +3,7 @@
 Python-Umgebung: `python3 -m venv v; v/bin/pip install bpy pillow numpy` (ungefähr 1 GB). Alles rechnet auf dem Prozessor.
 
 - `kern.py` Stoffe, Formen, Licht, Himmel, Kamera · `gesicht.py` gemalte Gesichter · `figur.py` Figuren mit Gelenken · `natur.py` Rasen, Bäume, Büsche · `bauten.py` Häuser, Pflaster, Türen, Laternen · `sachen.py` Brief, Torte, Tisch, Ziege, Bett, Zimmer, Lampe
+- `bahn.py` Bahnhof im Schnee, Dampflok mit Wagen, Tannen, Uhr, Lichterkette, Schneefall (`zieh(T - Einstellungs-Anfang)`, nie umspringen lassen, sonst Streifen), Feuerwerk, `Flausch` (Fell-Wesen), `Robo`, `Kaefig` (Film 508 `filme/zug.py`)
 - `spiel.py` Schauspiel: `steh`, `lauf`, `hocke`, `fahrt` (Kamera), `augen` (Blick durch die Augen), `plopp`, `nur` (was ist zu sehen)
 - `film.py` Ablauf: `Einst` je Einstellung, `Zeit('S03~duck')` = Wortzeit, rechnet nur fehlende Bilder (kann jederzeit weitermachen); Untertitel und Farbe
 - `ton.py` + `filme/NAME_ton.py` Geräusche-Liste · Vorlage: `filme/letter.py` (Geschichte 500)

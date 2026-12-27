@@ -8,7 +8,7 @@ def los(zeiten):
     def shot(ort, von, *an, start=None):
         def w(f):
             def st(D):
-                BODEN[0] = D.get('G'); nur(D['dinge'], *[y for a in an for y in (D[a] if isinstance(D[a], list) else [D[a]])]); (start(D) if start else None)
+                BODEN[0] = D.get('G'); D['_von'] = Z(von) if isinstance(von, str) else von; nur(D['dinge'], *[y for a in an for y in (D[a] if isinstance(D[a], list) else [D[a]])]); (start(D) if start else None)
             S_.E.append(Einst(f.__name__, Z(von) if isinstance(von, str) else von, ort, f, st)); return f
         return w
     S_.shot = shot

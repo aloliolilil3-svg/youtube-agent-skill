@@ -35,11 +35,11 @@ class Zug:
     def _lok(s, x0):
         N = Netz('lok'); b = lackst('#23283a'); r = lackst('#c22a20'); g = gold(); q = (0, PI / 2, 0); N.k(r, 15, 3.6, .5, x0, 6.9, .1, .06); [rad(N, x, 4.75, 1.45, .1) for x in (x0 - 3.6, x0 - .2, x0 + 3.2)]; rad(N, x0 + 6.4, 4.75, .8, -.6); N.k(metall('#c8ccd4'), 7.6, .2, .3, x0 - .2, 4.45, -.2, .05); N.add(walze(2.1, 9.4, 40, rk=.15), b, (x0 + 2.2, 6.9, 4.0), q); [N.add(walze(2.16, .22, 40), g, (x0 + x, 6.9, 4.0), q) for x in (-1.6, 1.0, 3.6, 6.2)]; N.add(walze(1.9, .3, 40, rk=.1), r, (x0 + 7.0, 6.9, 4.0), q); N.add(dreh([(0, 0), (.62, 0), (.55, 2.2), (.95, 3.0), (1.0, 3.3), (.8, 3.3), (0, 3.0)], 28), b, (x0 + 4.7, 6.9, 5.8)); N.add(walze(.99, .24, 28), g, (x0 + 4.7, 6.9, 9.0)); [N.add(dreh([(0, 0), (.7, 0), (.72, .6), (.4, 1.1), (0, 1.2)], 26), g, (x0 + x, 6.9, 5.95)) for x in (.2, 2.3)]
         N.k(r, 4.2, 4.2, 4.2, x0 - 4.9, 6.9, 2.3, .06); [N.k(r, .4, .3, 3.2, x0 - 4.9 + v * 1.85, 4.85, 5.9, .04) for v in (-1, 1)]; N.k(b, 5.0, 4.9, .3, x0 - 4.9, 6.9, 7.65, .1); N.k(schneest(), 4.8, 4.7, .3, x0 - 4.9, 6.9, 7.9, .14); N.add(kugel(.6, .6, .6, 20), leuchte('loklicht', '#fff0c0', 14), (x0 + 7.4, 6.9, 5.6)); N.add(walze(.72, .5, 24), g, (x0 + 7.15, 6.9, 5.6), q); N.fertig(s.w); schrift('2026', 1.2, g, (x0 - 4.9, 4.74, 2.6), eltern=s.w, dicke=.05)
-def schneewolke(n=420, hoch=16.0, x=(-13, 13), y=(-13, 4.2), saat=1):
+def schneewolke(n=260, hoch=16.0, x=(-13, 13), y=(-3.6, 4.2), saat=1):
     R = np.random.default_rng(saat); pos = np.stack([R.uniform(*x, n), R.uniform(*y, n), R.uniform(0, hoch, n)], 1); g = kugel(1, 1, 1, 6); st = stoff('flocke', '#ffffff', rau=1, licht=.55); L = []
     for i in range(2): p = punkt('schnee%d' % i); viele('flocken', g, st, pos, np.zeros(n), R.uniform(.028, .062, n), eltern=p); L.append(p)
     def zieh(T, tempo=1.7):
-        u = (T * tempo) % hoch
+        u = T * tempo + 1.0
         for i, p in enumerate(L): p.location = (.35 * math.sin(T * .7), .2 * math.sin(T * .5), hoch * i - u)
     return L, zieh
 class Rakete:
@@ -59,7 +59,7 @@ class Flausch:
         if beine: b = stoff('spbein', '#1c1624', rau=.8, flaum=.4); N = Netz('sb'); [N.add(rohr([(v * .7 * r, y * r, 0), (v * 1.25 * r, y * 1.5 * r, .55 * r), (v * 1.65 * r, y * 1.9 * r, -.85 * r)], [.085 * r, .075 * r, .05 * r], 8), b) for v in (-1, 1) for y in (-.5, -.17, .17, .5)]; N.fertig(s.w)
     def pose(s, x, y, z, dreh=0.0, T=0.0, auge=1.0, maul=.1, blick=(0, 0), atem=.03, zitter=0.0, kipp=0.0, gr=1.0):
         q = zitter * math.sin(T * 47); a = 1 + atem * math.sin(T * 2.2); s.w.location = (x + q, y, z); s.w.rotation_euler = (0, kipp, dreh); s.w.scale = (gr,) * 3; s.k.scale = (2 - a, 2 - a, a)
-        for p, l in zip(s.a, s.lid): p.location = (blick[0] * .10 * s.r, -.09 * s.r, blick[1] * .11 * s.r); l.location = (0, .03, .0 if auge < .5 else 0); l.scale = (1, 1, 1) if auge < .5 else (.01, .01, .01)
+        for p, l in zip(s.a, s.lid): p.location = (blick[0] * .10 * s.r, -.09 * s.r, blick[1] * .11 * s.r); p.scale = (1, 1, 1) if auge > .5 else (.01, .01, .01); l.location = (0, .03, .0 if auge < .5 else 0); l.scale = (1, 1, 1) if auge < .5 else (.01, .01, .01)
         s.m.scale = (.75 + .35 * maul, 1, max(.12, maul))
 def spinne(vorlage, eltern=None):
     """leichte Kopie eines Flausch-Wesens (gleiche Netze)"""
@@ -82,7 +82,7 @@ def listenwagen(x0, eltern, saat=1):
     [rolle(N, x0 + R.uniform(-2.9, 2.9) * (1 - j / 5), 5.6 + R.uniform(0, 2.6), 2.4 + .95 * j, R.uniform(.55, .85), R.uniform(2, 2.8), (0, PI / 2 + R.uniform(-.25, .25), R.uniform(-.5, .5))) for j in range(4) for _ in range(5 - j)]
     p = stoff('papierr', '#f7eed6'); t = stoff('tinteb', '#2b3a6a', rau=.9)
     for k in (-2.2, 1.6):
-        W = [(x0 + k + .25 * math.sin(q * 3), 4.55 - .28 * math.sin(q * 2.2), 3.4 - 2.9 * q) for q in np.linspace(0, 1, 14)]; P = [(x + v * .62, y, z) for x, y, z in W for v in (-1, 1)]; N.add((np.array(P), [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(13)] + [(2 * i + 2, 2 * i + 3, 2 * i + 1, 2 * i) for i in range(13)]), p); [N.k(t, R.uniform(.5, .95), .02, .05, W[i][0], W[i][1] - .03, W[i][2], .005) for i in range(1, 13)]
+        W = [(x0 + k + .25 * math.sin(q * 3), 4.50 - .18 * abs(math.sin(q * 4.5)), 3.4 - 2.9 * q) for q in np.linspace(0, 1, 14)]; P = [(x + v * .62, y, z) for x, y, z in W for v in (-1, 1)]; N.add((np.array(P), [(2 * i + 2, 2 * i + 3, 2 * i + 1, 2 * i) for i in range(13)]), p); [N.k(t, R.uniform(.5, .95), .02, .035, W[i][0], W[i][1] - .03, W[i][2], .005) for i in range(1, 13, 1)]
     N.k(schneest(), .01, .01, .01, x0, 6, 0, 0); return N.fertig(eltern)
 def uhr(x, y, z, r=1.7, eltern=None):
     """große Bahnhofsuhr mit Zeigern -> (punkt, stunde, minute)"""
