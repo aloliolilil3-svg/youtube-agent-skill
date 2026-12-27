@@ -27,11 +27,11 @@ def kmuetze(F):
 def umhang(F, c='#c82a3a'):
     p = punkt('umhang', F.rumpf, (0, .55, 1.95)); n = 12; P = [(lerp(-.95, .95, i / n) * (1 + .5 * j / 10), .10 + .06 * j + .10 * math.sin(i * 1.9 + j * .5), -.36 * j) for j in range(11) for i in range(n + 1)]; N = Netz('umhang'); N.add((np.array(P), [(j * 13 + i, j * 13 + i + 1, (j + 1) * 13 + i + 1, (j + 1) * 13 + i) for j in range(10) for i in range(n)]), tuch(c)); o = N.fertig(p, gewicht=False, winkel=90); q = o.modifiers.new('d', 'SOLIDIFY'); q.thickness = .05; return p
 def buch_(name, zeilen, gr=120, b=2.0, h=2.6): return tafel_(name, zeilen, gr, b, h)
-def tafel_(name, zeilen, gr, b, h): p = punkt(name); N = Netz(name); N.k(tuch('#8a3a2a', 'leder'), b + .16, .10, h + .16, 0, .09, 0, .05); N.k(stoff('seitenm', '#f6eed8', '#e0d2b0', rau=.9), b, .10, h, 0, .02, 0, .02); N.fertig(p); tafelbild(name + 'b', b * .97, h * .97, bildstoff(name + '_' + SPR, papierbild(name + '_' + SPR, zeilen, gr=gr, br=1000, ho=int(1000 * h / b)), .85, .06), p, (0, -.045, 0)); return p
+def tafel_(name, zeilen, gr, b, h): p = punkt(name); N = Netz(name); N.k(tuch('#8a3a2a', 'leder'), b + .16, .10, h + .16, 0, .09, 0, .05); N.k(stoff('seitenm', '#f6eed8', '#e0d2b0', rau=.9), b, .10, h, 0, .02, 0, .02); N.fertig(p); tafelbild(name + 'b', b * .97, h * .97, bildstoff(name + '_' + SPR, papierbild(name + '_' + SPR, zeilen, gr=gr, br=1000, ho=int(1000 * h / b), farbe='#efe0ba', linien=True), .9, 0), p, (0, -.045, 0)); return p
 def licht_(art):
     if art == 'tag': himmel('tag', .95); sonne(4.4, '#fff0d4', von=(-6, -9, 9)); flaechenlicht((7, -14, 9), (0, 0, 4), 7, 900, '#ffe8d0')
     elif art == 'abend': himmel('abend', .85); sonne(3.6, '#ffc890', von=(-8, -7, 6)); flaechenlicht((7, -13, 8), (0, 0, 4), 7, 1100, '#ffd8b0')
-    else: himmel('nacht', 1.15); sonne(1.5, '#9ad0ff', von=(-7, -7, 11), weich=4); flaechenlicht((-7, -13, 9), (0, 0, 4), 7, 2600, '#ffdcb0'); flaechenlicht((9, -8, 9), (0, 1, 5), 6, 1700, '#6ad8f0')
+    else: himmel('nacht', 1.15); sonne(1.5, '#9ad0ff', von=(-7, -7, 11), weich=4); flaechenlicht((-7, -13, 9), (0, 0, 4), 7, 2600, '#ffdcb0'); flaechenlicht((9, -8, 9), (0, 1, 5), 6, 1700, '#a8ccf4')
 def steg_(y0, y1, b=7.0, x=0.0, z=0.0):
     N = Netz('steg'); h = holz('#b8824e', 'x'); R = _r.Random(3); n = int((y1 - y0) / .72); [N.k(h, b + R.uniform(-.25, .25), .66, .20, x + R.uniform(-.08, .08), y0 + .72 * (i + .5), z - .10 + R.uniform(-.02, .02), .04) for i in range(n)]; p = holz('#7a5230')
     for v in (-1, 1): N.k(p, .4, y1 - y0, .4, x + v * b * .36, (y0 + y1) / 2, z - .4, .05); [(N.add(walze(.30, 7, 14), p, (x + v * (b / 2 - .1), y, z - 1.9)), N.add(kugel(.32, .32, .16, 14), p, (x + v * (b / 2 - .1), y, z + 1.6)), N.add(rohr([(x + v * (b / 2 - .1) + .36 * math.cos(a), y + .36 * math.sin(a), z + 1.0 + .03 * a) for a in np.linspace(0, TAU * 2, 40)], .07, 7), stoff('seil', '#d8c08a', rau=1))) for y in np.arange(y0 + .5, y1, 4.6)]
@@ -61,7 +61,7 @@ def hafen(art, *mon):
             [baum(x, y, h, i, 3600, z=z) for i, (x, y, h, z) in enumerate(((-19, 25, 9, 0), (20, 26, 9, 0)))]
         gruppe(dorf, D['bew']); R = _r.Random(4); N = Netz('hbaum'); [N.add(kugel(r, r, r * 1.15, 14), stoff('ikr#4a9030', '#4a9030', klar('#4a9030', .7), rau=.9, skala=1, beule=.8, bskala=3), (x, y, z)) for x, y, z, r in [(R.uniform(-30, 30), R.uniform(33, 40), R.uniform(8.0, 15.5) , R.uniform(1.0, 1.9)) for _ in range(60)] if z < 4.5 + 17 * math.sqrt(max(0, 1 - (x / 52) ** 2 - ((y - 46) / 22) ** 2)) * .92]; N.fertig(D['bew'], gewicht=False)
         D['turm'] = punkt('turmw', None, (15.5, 31, 7.5)); turm_(D['turm'], 15); [setattr(palme_(punkt('p', None, (x, y, z)), h, i), 'name', 'pal') for i, (x, y, z, h) in enumerate(((-8.5, 14.6, -.8, 6), (9.0, 14.9, -.8, 6.6), (-16, 15.4, -.8, 5)))]
-        D['brunnen'] = None; return fertig(D, *LEU, *DING, *mon)
+        D['buch'] = tafel_('kbuch', L(['', 'NONE.', ''], ['', 'NICHTS.', '']), 250, 2.6, 2.6); return fertig(D, *LEU, *DING, *mon, 'buch')
     return f
 def inselort(art, *mon, figs=(), bergaugen=False):
     """Die ganze Insel von vorn, vom Meer aus"""
@@ -71,7 +71,9 @@ def inselort(art, *mon, figs=(), bergaugen=False):
         R = _r.Random(9)
         for i in range(9 if 'schl' in mon else 0):
             p = punkt('kinsel%d' % i); N = Netz('kinsel'); N.add(kugel(3.0, 2.7, 1.6, 26), stoff('insels', '#f4dca0', '#e0bc74', rau=.95, skala=.4, menge=.6), (0, 0, 0)); N.add(kugel(2.4, 2.1, 1.8 + .3 * (i % 3), 24), stoff('ikr%d' % (i % 3), ('#5aa83a', '#7ab83a', '#3a9a5a')[i % 3], rau=.95, beule=.6, bskala=2), (0, 0, .3)); C = ('#e8b45e', '#e0805a', '#6aa8b8', '#f0dcb0')[i % 4]; N.add(kasten(1.1, 1, 1.0, .04), putz(C), (.4, -.4, 2.3)); N.add(prisma([(-.75, 0), (.75, 0), (0, .8)], 1.2), stoff('idach%d' % (i % 3), ('#a83a2a', '#4a4a6a', '#8a4a2a')[i % 3], rau=.8), (.4, -.4, 2.75), glatt=False); N.fertig(p); palme_(punkt('kp', p, (-1.2, -.2, 1.5)), 2.6, i); D['kl'].append(p); D['kl%d' % i] = p
-        return fertig(D, 'iw', 'pranke', *figs, 'g1', 'g2', 'ringe', 'wanne', 'horn', 'mopp', *mon, *(['kl%d' % i for i in range(len(D['kl']))]))
+        D['tr2'] = []
+        for i in range(6 if art == 'nacht' else 0): p = punkt('traene%d' % i); N = Netz('traene'); N.add(kugel(1.1, .7, 1.5, 18), stoff('traenem', '#8ae0ff', '#5ab8f0', rau=.05, lack=1, licht=.7)); N.fertig(p); D['tr2'].append(p); D['traene%d' % i] = p
+        return fertig(D, 'iw', 'pranke', *figs, 'g1', 'g2', 'ringe', 'wanne', 'horn', 'mopp', *mon, *(['kl%d' % i for i in range(len(D['kl']))], *['traene%d' % i for i in range(len(D['tr2']))]))
     return f
 def blas(D, F, an=1.0, h='horn', gr=.9):
     """Horn am Mund (an > .5) oder in der Hand"""

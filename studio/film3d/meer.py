@@ -127,18 +127,18 @@ class Insel:
             for i, (a, e) in enumerate([(v * (.92 + .13 * k), .30 + .10 * (k % 2)) for v in (-1, 1) for k in range(5)] + [(-.12, .50), (.10, .57), (0, .68), (-1.1, .62), (1.08, .60), (.02, .44)]): p, _ = s.fl(a, e); q = dr(0, 0, a * .8); N.add(kasten(2.3, 2.0, 1.9, .05), putz(C[i % 5]), tuple(p + Vector((0, 0, .7))), q); N.add(prisma([(-1.45, 0), (1.45, 0), (0, 1.35)], 2.3), stoff('idach%d' % (i % 3), ('#a83a2a', '#4a4a6a', '#8a4a2a')[i % 3], rau=.8), tuple(p + Vector((0, 0, 1.65))), q, glatt=False); N.add(kasten(.5, .1, .6, .02), stoff('fensterg', '#ffd27a', rau=.4, licht=1.6), tuple(p + Vector(q @ np.array((.45, -1.02, .8)))), q)
             N.fertig(s.w)
         s.turm = punkt('iturm', s.w, tuple(s.fl(1.05, .95, -.3)[0])); turm_(s.turm, 9.5); s.steg = punkt('isteg', s.w); N = Netz('isteg'); [N.k(holz('#a8764a', 'x'), 1.8, .55, .16, 0, -i * .62, 0, .03) for i in range(20)]; [N.add(walze(.16, 3, 8), holz('#7a5230'), (v * .8, -i * 2.4, -1.2)) for v in (-1, 1) for i in range(6)]; N.fertig(s.steg); p = s.fl(-.78, .02)[0]; s.steg.location = (p.x, p.y + 1.0, 1.1); s.steg.rotation_euler = (0, 0, -.5); s.pose()
-    def lippe(s, l, m):
-        if s.zu == (round(l, 3), round(m, 3)): return
-        s.zu = (round(l, 3), round(m, 3)); n = 60; U = np.linspace(-1, 1, n)
-        def e(u, o): return .10 + .135 * l * (u * u - .28) + o * (1 - .72 * u * u)
-        for me, (a, b), d in zip(s.mu, ((m / 2, m / 2 + .11), (-m / 2 - .085, -m / 2), (-m / 2 - .01, m / 2 + .01)), (.55, .55, .22)):
+    def lippe(s, l, m, ruhe=0.0):
+        if s.zu == (round(l, 3), round(m, 3), round(ruhe, 3)): return
+        s.zu = (round(l, 3), round(m, 3), round(ruhe, 3)); n = 60; U = np.linspace(-1, 1, n)
+        def e(u, o): return lerp(.10, .015, ruhe) + .135 * l * (u * u - .28) * (1 - ruhe) + (.035 * math.sin(u * 5 + 1) + .02 * math.sin(u * 11)) * ruhe + o * (1 - .72 * u * u)
+        for me, (a, b), d in zip(s.mu, ((m / 2 - (.05 if m < .015 else 0), m / 2 + .11), (-m / 2 - .085, -m / 2 - (.03 if m < .015 else 0)), (-m / 2 - .01, m / 2 + .01)), (.55, .55, .22)):
             V = []
             for u in U:
                 for j in range(5): q = j / 4; V.append(tuple(s.fl(.74 * u * (1 - .18 * m), max(-.25, e(u, lerp(a, b, q)) + (0 if m < .02 else 0)), d * math.sin(PI * q) ** .5 + .12)[0]))
             me.vertices.foreach_set('co', np.array(V, np.float32).ravel()); me.update()
-    def pose(s, T=0.0, pos=(0, 0, 0), auf=1.0, wach=0.0, laecheln=.15, mund=0.0, heb=0.0, brauen=0.0, blick=(0, 0), beben=0.0, dreh=0.0, kipp=0.0):
-        s.w.location = (pos[0] + beben * .3 * math.sin(T * 47), pos[1], pos[2] + heb + beben * .35 * math.sin(T * 61)); s.w.rotation_euler = (kipp, 0, dreh); s.lippe(laecheln, mund)
-        for q, pu, li, b, v in s.see: li.scale = (1, max(.03, 1 - auf), max(.05, min(1, (1 - auf) * 3))); zeig_(li, auf < .985); pu.scale = (max(.01, wach),) * 3; zeig_(pu, wach > .03); pu.location = (blick[0] * 1.2, blick[1] * 1.2, .5); b.rotation_euler = (0, 0, v * brauen); b.location = (0, 5.0 * 1.75 + .5 * abs(brauen), .3)
+    def pose(s, T=0.0, pos=(0, 0, 0), auf=1.0, wach=0.0, laecheln=.15, mund=0.0, heb=0.0, brauen=0.0, blick=(0, 0), beben=0.0, dreh=0.0, kipp=0.0, ruhe=0.0):
+        s.w.location = (pos[0] + beben * .3 * math.sin(T * 47), pos[1], pos[2] + heb + beben * .35 * math.sin(T * 61)); s.w.rotation_euler = (kipp, 0, dreh); s.lippe(laecheln, mund, ruhe)
+        for q, pu, li, b, v in s.see: li.scale = (1, max(.03, 1 - auf), max(.05, min(1, (1 - auf) * 3))); zeig_(li, auf < .985); pu.scale = (max(.01, wach),) * 3; zeig_(pu, wach > .03); pu.location = (blick[0] * 1.2, blick[1] * 1.2, .5); b.rotation_euler = (0, 0, v * brauen); b.location = (0, 5.0 * 1.75 + .5 * abs(brauen), .3); b.scale = (1, 1, lerp(1, .5, ruhe))
 class Pranke:
     """Vorderpfote der Insel, etwa 14 breit; Sohle bei z 0"""
     def __init__(s, gr=1.0):
@@ -147,9 +147,9 @@ class Pranke:
     def pose(s, pos, dreh=0.0, kipp=0.0, gr=None): s.w.location = pos; s.w.rotation_euler = (kipp, 0, dreh); s.w.scale = (gr or s.gr,) * 3
 class Gischt:
     """Wasser-Aufschlag: Kranz aus Tropfen und Schaumballen. pose(pos, t, gr)"""
-    def __init__(s, n=70, saat=1):
+    def __init__(s, n=190, saat=1):
         s.w = punkt('gischt'); R = _r.Random(saat); st = stoff('gischt', '#eefaff', '#b8e4f4', rau=.35, lack=.5, licht=.25, skala=1); s.o = []
-        for i in range(n): o = punkt('gi', s.w); Netz('gi').add(kugel(1, 1, 1.25, 10), st).fertig(o, gewicht=False); s.o.append((o, R.uniform(0, TAU), R.uniform(.35, 1.0), R.uniform(.45, 1.0), R.uniform(.05, .20) * (1.9 if i % 6 == 0 else 1)))
+        for i in range(n): o = punkt('gi', s.w); Netz('gi').add(kugel(1, 1, 1.25, 10), st).fertig(o, gewicht=False); s.o.append((o, R.uniform(0, TAU), R.uniform(.35, 1.0), R.uniform(.45, 1.0), R.uniform(.012, .042) * (1.8 if i % 9 == 0 else 1)))
     def pose(s, pos, t, gr=5.0, hoch=1.6):
         s.w.location = pos; s.w.scale = (gr,) * 3; q = t / (.55 * math.sqrt(gr) * .62 + .35)
-        for o, a, r, h, g in s.o: z = hoch * h * (4 * q * .62 - 2.6 * q * q); an = 0 < q and z > -.12; d = .35 + r * q * 1.1; o.location = (d * math.cos(a), d * math.sin(a), z); o.scale = ((g * (1 + .3 * q)) if an else .0005,) * 3
+        for o, a, r, h, g in s.o: z = hoch * h * (4 * q * .62 - 2.6 * q * q); an = 0 < q and z > -.12; d = .35 + r * q * 1.1; o.location = (d * math.cos(a), d * math.sin(a), z); o.scale = ((g * (1 + .3 * q) * min(1.3, (6 / gr) ** .55)) if an else .0005,) * 3
