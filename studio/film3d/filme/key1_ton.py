@@ -1,0 +1,9 @@
+"""Geräusche für Film 540, Teil 1 (Der Schlüssel, der nirgends passt)."""
+DAUER_NACH = 1.0
+TON = [
+    (0.0, 'tuer', 1.0), (0.0, 'aufladen', .5), (.08, 'glitzer', .8), (('S01~whole', 0), 'tada', .5), (('S02', .9), 'puff', .5), (('S02~pillow', 0), 'pling', .8), (('S03', .4), 'klopfen', .6), (('S03', .75), 'tuer', .6), ('S04~buns', 'plopp', .8), (('S05', .6), 'knarren', .8), ('S06~guard', 'bonk', .6), (('S07', .5), 'tuer', .8), (('S07', .6), 'glitzer', .6), (('S08', .1), 'tada', .6),
+    (('S09', .1), 'tiefdroehn', .7), (('S09', .3), 'aufladen', .7), (('S09', 1.0), 'schockwelle', .7), ('S09~world', 'bumm', .9), (('S10', .4), 'glitzer', .5), *[(('S10~fit', .05 + .35 * i), 'klirr', .6) for i in range(3)], *[(('S11', .28 + .5 * i), 'bumm' if i % 2 else 'klopfen', .8) for i in range(4)], (('S12', .1), 'absatz', .5), ('S13', 'bonk', 1.0), (('S14', .4), 'hui', .4), (('S14~oil', 0), 'tropfen', .8), (('S15', .2), 'ticken', .6), (('S15', 1.0), 'tiefdroehn', .4),
+    *[(('S16', .3 + .5 * i), 'ticken', .8) for i in range(2)], ('S16~three', 'uhrschlag', .7), (('S17', 0), 'pfiff', .5), (('S17', .7), 'licht_aus', .4), (('S18', .1), 'schweben', .5), (('S18~morning', .1), 'tropfen', .9), (('S19', .15), 'boing', .4), (('S20~look', 0), 'schimmer', .5), ('S20~hole', 'glitzer', .5), (('S21', .1), 'ticken', .8), (('S21', .5), 'ticken', .6), ('S21~stopped', 'licht_aus', .8), (('S22', .3), 'herzschlag', .8),
+    (('S23', .1), 'knusper', .8), (('S23', .5), 'knusper', .8), (('S23', 1.1), 'licht_aus', .7), ('S24~guards', 'licht_aus', .7), (('S25', .1), 'trippeln', .8), (('S25~locked', 0), 'bumm', 1.0), (('S25~door', 0), 'klirr', .6), *[(('S26', .05 + .35 * i), 'klopfen', .9) for i in range(5)], (('S28', 0), 'tuer', .9), (('S28~outside', .3), 'bumm', 1.0),
+]
+TEPPICH = [(0.0, 'S15', 'wind_teppich', .10), ('S15', 'S21', 'wind_teppich', .16), ('S21', 'ENDE', 'grusel_teppich', .36)]
