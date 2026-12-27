@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 448 (Ball, ein Ball = 1.000 Bälle) und 441 (Elefant mit Klingel-Fuß, 2 Teile) geschickt und im Ordner. Nächstes Tier: 443 (Aye-Aye, klopft an den Baum).
+**Stand 27.12.:** bis 450 (Ball, sechs Gläser) und 443 (Aye-Aye, 2 Teile) geschickt und im Ordner. Nächstes Tier: 445 (Fangschreckenkrebs, der Schlag lässt das Meer kochen).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -427,3 +427,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Stadt im Baumstamm. Regel: immer langweilig klingen (Steuern machen). Grandpa schnarcht wie ein fetter Wurm, der Finger holt ihn – und dann bohrt sie in der Nase, Grandpa hängt noch dran.
 - Teil 2: Grandpa wohnt in der Nase (warm, keine Miete). Feder, Niesen, auch der verirrte Postbote fliegt heraus. Schluss: Sie wollte nur einen Klopf-Klopf-Witz erzählen („Aye aye, captain“). Sie kennt viertausend davon, also schnarchen alle: Bitte friss uns.
 - Eigener Look: Aye-Aye türkis mit pinken Riesenohren, goldenen Augen und gepunkteter Fliege (Witz-Hinweis). Nicht wie Maurice aus Madagascar.
+
+## Fangschreckenkrebs, dessen Schlag das Meer kochen lässt (445)
+- Echt: Der Schlag erreicht 12 bis 23 Meter pro Sekunde, dabei entstehen Dampfblasen, deren Zusammenfallen Wärme, Licht und Schall macht ([Patek Lab](https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/)); populär „das Wasser kocht“ ([Science News Explores](https://www.snexplores.org/article/shrimp-packs-punch)). Sie sehen kreisförmig polarisiertes Licht ([National Geographic](https://www.nationalgeographic.com/science/article/mantis-shrimps-have-a-unique-way-of-seeing)). Sie prüfen Wohnhöhlen genau, bevor sie den Besitzer vertreiben ([Exeter](https://news-archive.exeter.ac.uk/2020/october/title_823228_en.html)). Beim Streit schlagen sie abwechselnd auf den Schwanzschild, es gewinnt, wer mehr schlägt, nicht wer härter schlägt ([Phys.org](https://phys.org/news/2015-09-mantis-shrimp-spar-safely-deadly.html)). Nur wenige Arten leben als Paar in einer Höhle ([SICB](https://sicb.org/?p=25450)) → im Text „some“.
+- Teil 1: Sie besichtigt unsere Stadt. Wir machen alles hässlich. Jeder Schlag kocht das Wasser, Grandpa kocht Nudeln damit. Schluss: Aus dem Keller kommt ein zweiter Riese: Wer kocht in meinem Haus?
+- Teil 2: Kampf mit Schild und Abwechseln. Sie sind verheiratet, sie hatte nur den Schlüssel verloren. Der Verlierer bringt den Müll raus – und auf der Rückseite unseres Ortsschilds steht „Trash“. Der Wagen kommt um sieben, es ist sechs Uhr neunundfünfzig.
+- Eigener Look: sie pink mit Limette, Lockenwicklern und Handtasche; er indigo mit Bademantel und Schnurrbart. Keine Boxhandschuhe, kein Boxring.

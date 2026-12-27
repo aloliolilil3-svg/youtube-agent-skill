@@ -1,0 +1,2379 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "She Punched the SEA and It BOILED! 🥊 Part 1",
+ "geschichte": "en/445-punch-town-1",
+ "zufall": 4451,
+ "figuren": {
+  "mia": {
+   "name": "Pax",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "wellen",
+   "haarfarbe": "#c88aff",
+   "oberteil": "#ffd84a",
+   "hose": "#1ac8b0",
+   "schuhe": "#ffffff",
+   "motiv": "fussball",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ff5ad0",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#c4c8d4",
+   "oberteil": "#8ad83a",
+   "hose": "#5a3ac8",
+   "extras": [
+    "kochmuetze",
+    "brille",
+    "dickbart"
+   ],
+   "extra_farbe": "#ffffff",
+   "schuhe": "#ff5a3a",
+   "motiv": "karo"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#c83a5a",
+   "hose": "#2a2a4a",
+   "extras": [
+    "krawatte",
+    "hut"
+   ],
+   "extra_farbe": "#3ae0d8",
+   "schuhe": "#2a2a2a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.7,
+      0,
+      8.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.7,
+      0,
+      8.4
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "offen": 0,
+     "tut": "schlaegt",
+     "miene": "wach",
+     "groesse": 1.05
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MEGA PUNCH!!!",
+     "von": 0,
+     "bis": "S01~sea-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.0717286553617172
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       21.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~sea-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "kochen",
+     "groesse": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE SEA BOILS!",
+     "von": "S01~sea",
+     "bis": 2.48,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S01~sea-0.05",
+     "dauer": 0.9,
+     "weit": 0.95,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~sea",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       17.0
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaegt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S02~real-0.35",
+     "bis": 5.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S02-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       20.5
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "MANTIS SHRIMP",
+     "von": "S03~mantis-0.1",
+     "bis": 7.3,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "PUNCH POWER: MAX",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       23.5
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.9,
+      0,
+      4.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 160
+    },
+    "opa": {
+     "pos": [
+      0.9,
+      0,
+      4.6
+     ],
+     "ausdruck": "schock",
+     "richtung": -160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      1.0,
+      -7.2
+     ],
+     "offen": 0,
+     "tut": "guckt",
+     "miene": "verliebt",
+     "groesse": 0.82
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOUSE HUNTING!",
+     "von": "S04~wants-0.1",
+     "bis": 9.3,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06338769596696192
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       18.2
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unser",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "fangstadt"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "angstsprung",
+     "von": "S05~our-0.05",
+     "dauer": 0.8,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR HOUSE?!",
+     "von": "S05~our-0.05",
+     "bis": 10.44,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S05~our-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S05~our-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pruefen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "guckt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 2",
+     "von": "S06~real-0.05",
+     "bis": "S06~house-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.299999999999999,
+       17.0
+      ],
+      "blick": [
+       0,
+       8.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raus",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaegt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GET OUT!!!",
+     "von": "S07~punch-0.1",
+     "bis": 14.97,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S07~punch-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       19.0
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "fangstadt"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "idee",
+     "richtung": 10
+    },
+    "mia": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "faust_heben",
+     "von": "S08~made-0.1",
+     "dauer": 1.4,
+     "ausdruck": "idee"
+    },
+    {
+     "wer": "mia",
+     "was": "nicken",
+     "von": "S08~town-0.1",
+     "dauer": 1.0,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAKE IT UGLY!",
+     "von": "S08~made-0.1",
+     "bis": 17.8,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klo",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "fangstadt"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.2,
+      0,
+      5.0
+     ],
+     "ausdruck": "fies",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0.5,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "klo"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S09~broke-0.1",
+     "dauer": 1.3,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO TOILET!",
+     "von": "S09~broke-0.05",
+     "bis": 19.54,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~broke-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09~broke-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3,
+       18.0
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "socken",
+     "groesse": 1.02
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S10~old-0.1",
+     "dauer": 1.2,
+     "ausdruck": "ekel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STINKY SOCKS!",
+     "von": "S10~old-0.15",
+     "bis": 21.25,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07069653456853456
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       18.4
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "singt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S11~grandpa-0.1",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "LAAA LAAA!!!",
+     "von": "S11~sang-0.25",
+     "bis": 22.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S11~sang-0.25",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "farbe",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "blau": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "farbe"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PAINT IT BLUE!",
+     "von": "S12~painted-0.1",
+     "bis": "S12~so-0.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       17.0
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "unsichtbar",
+   "von": "S12~so-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "blau": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "zahngrinsen",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "arme_verschraenken",
+     "von": "S12~so",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "INVISIBLE!",
+     "von": "S12~cannot-0.1",
+     "bis": 25.71,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "augen",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "guckt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SUPER EYES",
+     "von": "S13~eyes-0.1",
+     "bis": 28.54,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "PAINT TRICK: FAILED",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.899999999999999,
+       15.6
+      ],
+      "blick": [
+       0,
+       9.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "disco",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      -0.6,
+      -4.5
+     ],
+     "offen": 0,
+     "art": "disco",
+     "groesse": 0.8
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S14~looked-0.1",
+     "dauer": 1.6,
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DISCO GRANDPA!",
+     "von": "S14~grandpa-0.1",
+     "bis": 31.11,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S14~grandpa-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S14~grandpa-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.9,
+       11.4
+      ],
+      "blick": [
+       0,
+       2.2,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hebt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.7,
+      0,
+      8.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 10
+    },
+    "bgm": {
+     "pos": [
+      1.7,
+      0,
+      8.0
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      -2.6
+     ],
+     "offen": 0,
+     "tut": "hebt",
+     "miene": "genervt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S15~lifted-0.1",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    },
+    {
+     "wer": "bgm",
+     "was": "erstarren",
+     "von": "S15~lifted-0.1",
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO...",
+     "von": "S15~lifted-0.1",
+     "bis": "S15~punched-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       20.8
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlag",
+   "von": "S15~punched-0.15",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaegt",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PUNCH!!!",
+     "von": "S15~punched-0.1",
+     "bis": 33.72,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15~punched-0.15",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S15~punched-0.1",
+     "dauer": 0.87,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       17.6
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kocht",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "fangstadt"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "kochen",
+     "groesse": 1.1
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "IT BOILS!!!",
+     "von": "S16~water-0.05",
+     "bis": 34.96,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S16~the-0.05",
+     "dauer": 0.9,
+     "weit": 0.95,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S16~water-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S16~water-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       16.6
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nudeln",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.35,
+      0,
+      4.6
+     ],
+     "ausdruck": "entschlossen",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0.8,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "topf",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S17~ran-0.1",
+     "dauer": 1.8,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOODLES?!?!",
+     "von": "S17~noodles-0.35",
+     "bis": 37.85,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06822756041366275
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       18.4
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hart",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "faust_heben",
+     "von": "S18~again-0.4",
+     "dauer": 1.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S18~still-0.1",
+     "dauer": 1.0,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN, PLEASE!",
+     "von": "S18~do-0.1",
+     "bis": "S18~they-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STILL HARD!",
+     "von": "S18~still",
+     "bis": 41.16,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaegt",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONE MORE!",
+     "von": "S19~punched-0.1",
+     "bis": 42.6,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S19~punched-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       18.8
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "undnoch",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.1,
+     "art": "topf",
+     "groesse": 1.05
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND MORE!",
+     "von": "S20~and-0.05",
+     "bis": 43.87,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S20~and-0.05",
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.0717286553617172
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S20~and-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S20~and-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       16.6
+      ],
+      "blick": [
+       0,
+       4.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "fangstadt"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.35,
+      0,
+      3.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      3.2
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.35,
+      0,
+      3.2
+     ],
+     "ausdruck": "lecker",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      0,
+      -1.6
+     ],
+     "offen": 0.6,
+     "art": "topf",
+     "groesse": 0.62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "springen",
+     "von": "S21~whole-0.1",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bgm",
+     "was": "jubeln",
+     "von": "S21~town-0.1",
+     "dauer": 1.2,
+     "ausdruck": "lecker"
+    },
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S21~whole",
+     "dauer": 1.2,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DINNER TIME!",
+     "von": "S21~whole-0.1",
+     "bis": 45.41,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.05511805511808268
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tuer",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "fangstadt"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.3,
+      0,
+      5.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 35
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "fangkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.02,
+     "art": "keller",
+     "groesse": 0.98
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erstarren",
+     "von": "S22~basement-0.1",
+     "dauer": 1.4,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO IS THAT?!",
+     "von": "S22~basement-0.1",
+     "bis": 47.14,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S22~basement-0.05",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.06929646455628166
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       19.4
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      0,
+      7.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      1.8,
+      0,
+      7.6
+     ],
+     "ausdruck": "panik",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      -3.0
+     ],
+     "offen": 0,
+     "tut": "wuetend",
+     "miene": "genervt",
+     "wer": "er"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S23~giant-0.2",
+     "dauer": 1.3,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "angstsprung",
+     "von": "S23~giant-0.2",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "GIANT NO. 2",
+     "von": "S23~second-0.1",
+     "bis": 49.15,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "HE LIVES DOWNSTAIRS",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23~second-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       20.8
+      ],
+      "blick": [
+       0,
+       5.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wer",
+   "von": "S24-0.1",
+   "ort": {
+    "name": "fangstadt",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "er",
+     "typ": "fangriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "genervt",
+     "wer": "er"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO IS COOKING?!",
+     "von": "S24~who-0.05",
+     "bis": "S24~in-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY HOUSE!!!",
+     "von": "S24~my",
+     "bis": "S24.ende+0.5",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24-0.1",
+     "dauer": 0.3,
+     "requisit": "er",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S24~who-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S24~who-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.299999999999999,
+       16.5
+      ],
+      "blick": [
+       0,
+       8.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S24.ende+0.6",
+   "ort": {
+    "name": "fangriff"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.9,
+      0,
+      8.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.9,
+      0,
+      8.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "e1",
+     "typ": "fangriese",
+     "pos": [
+      -2.5,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "tut": "schlaegt",
+     "miene": "genervt",
+     "groesse": 0.64
+    },
+    {
+     "id": "e2",
+     "typ": "fangriese",
+     "pos": [
+      2.5,
+      0,
+      -1.5
+     ],
+     "offen": 0,
+     "tut": "wuetend",
+     "miene": "genervt",
+     "wer": "er",
+     "groesse": 0.64
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S24.ende+0.8",
+     "dauer": 2.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S24.ende+0.8",
+     "dauer": 2.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S24.ende+1.0",
+     "bis": "S24.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24.ende+0.6",
+     "dauer": 0.3,
+     "requisit": "e1",
+     "farbe": "#ffb030",
+     "dicke": 0.05600000000000001
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S24.ende+0.6",
+     "dauer": 0.3,
+     "requisit": "e2",
+     "farbe": "#ffb030",
+     "dicke": 0.05600000000000001
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       20.6
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

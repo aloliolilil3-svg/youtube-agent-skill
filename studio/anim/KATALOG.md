@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 305 · Requisit: 648 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 272 · Übergang: 5
+Stand: Ort: 308 · Requisit: 650 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 273 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1842,6 +1842,87 @@ Art: **außen** · Standardlicht: `eulenabend` · Aliase: `owl_forest` · Kamera
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Wald von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `fangriff`
+
+Buntes Riff: gelber Sand, riesige Fächerkorallen in Magenta und Lila, Röhrenschwämme, Lichtstrahlen, Blasen, kleine Fische. Mitte frei.
+
+Art: **außen** · Standardlicht: `fangtag` · Aliase: `punch_reef` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `fangstadt`
+
+Unsere Stadt in einer runden Wohnhöhle: lila Wände mit Muscheln, hinten ein großes rundes Bullauge zum Meer, Quallenlampen. leer = ohne vordere Häuser, blau = alles ist blau angestrichen. Mitte frei.
+
+Art: **außen** · Standardlicht: `fangtag` · Aliase: `burrow_reef_town` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `leer` | true/false | `false` | ohne vordere Häuser |
+| `blau` | true/false | `false` | alles blau gestrichen |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `fangstrasse`
+
+Meeresstraße am Abend: dunkelblaue Fahrbahn mit gelben Strichen auf uns zu, runde Laternen, bunte Mülltonnen am Rand, hinten Korallentürme mit Fenstern. Mitte frei.
+
+Art: **außen** · Standardlicht: `fangtag` · Aliase: `trash_day_road` · Kamera bleibt im Raum: x -25…25, y 0.1…30, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -10359,6 +10440,28 @@ Flauschige rosa-gelbe Falter-Mama (etwa 3 hoch, schwebt) mit fedrigen Fühlern u
 | `pulli` | true/false | `false` | frisst einen Pullover |
 | `klickt` | true/false | `false` | Schallringe |
 | `miene` | `traurig` \\| `froh` \\| `wach` \\| `muede` \\| `schock` \\| `zu` | `traurig` | Gesicht |
+
+### `fangkram`
+
+Kram zu den Fangschreckenkrebsen: kochen (Wasser brodelt, offen = Knall) \| topf (Riesentopf Nudeln, offen = Nudeln steigen) \| klo (kaputtes Klo spritzt) \| socken (Leine mit alten Socken) \| keller (Kellertür, offen = auf, dahinter Augen) \| schluessel (Riesenschlüssel) \| ortsschild (dreht sich mit offen: vorne text, hinten TRASH) \| tonne (Riesen-Mülltonne mit unserer Stadt darin, offen = Deckel hoch) \| wagen (Müllwagen, offen = kommt näher) \| disco (bunte Strahlen und Discokugel) \| farbe (blauer Eimer mit Pinsel) \| schnecke (Schneckenhaus, offen = zerspringt) \| tafel (Schild mit text und klein). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `mantis_shrimp_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `kochen` \\| `topf` \\| `klo` \\| `socken` \\| `keller` \\| `schluessel` \\| `ortsschild` \\| `tonne` \\| `wagen` \\| `disco` \\| `farbe` \\| `schnecke` \\| `tafel` | `kochen` | was |
+| `text` | Text | `NICE TOWN` | großer Text |
+| `klein` | Text | `WELCOME` | kleiner Text |
+
+### `fangriese`
+
+Riesiger Fangschreckenkrebs von vorn (11 breit, 12.5 hoch, Stielaugen y 10.4), bunter Schwanzfächer, zwei orange Schlagkeulen. wer = sie (pink, Lockenwickler, Handtasche) \| er (indigo, Bademantel, Schnurrbart). tut: steht \| redet \| guckt (Augen wandern einzeln) \| hebt (Keule oben) \| schlaegt (Schlag mit Blasenring) \| schild (Schwanz als Schild vorn) \| jubelt \| lacht \| schock \| wuetend \| erschoepft. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `mantis_shrimp_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `wer` | `sie` \\| `er` | `sie` | welcher Krebs |
+| `tut` | `steht` \\| `redet` \\| `guckt` \\| `hebt` \\| `schlaegt` \\| `schild` \\| `jubelt` \\| `lacht` \\| `schock` \\| `wuetend` \\| `erschoepft` | `steht` | was der Krebs tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
 
 ### `farbbrett`
 
@@ -21077,6 +21180,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `eulenabend` | Violetter Abendwald, warmes Mondlicht, gut sichtbare Gesichter. | – |
 | `eulennacht` | Tiefblaue Nacht mit hellem Mond, Figuren noch gut zu sehen. | – |
 | `ewigkeit` | Am Ende des Himmels: zartes Gold und Lavendel, überall sanftes Licht (große Hand, fünf Säulen). | – |
+| `fangtag` | Helles Meereslicht, Gesichter klar. | – |
 | `finsternis` | Alle Lampen der Stadt sind aus: fast schwarz, nur Leuchtkanten; Gesichter bleiben erkennbar. | – |
 | `flamingonacht` | Warme Sommernacht an der Lagune, violett-blauer Himmel, Figuren gut zu sehen. | – |
 | `flamingotag` | Heißer Sommertag an der Lagune, türkis-pfirsichfarbener Himmel, helle Gesichter. | – |
