@@ -500,3 +500,4 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-27 15:25 UTC: Film 490-bounce-relay geschickt.
 - 2026-12-27 15:36 UTC: Film 492-double-trouble geschickt.
 - 2026-12-27 16:07 UTC: Film 494-until-it-snaps geschickt.
+- 2026-12-27 16:13 UTC: Film 506-two-left-hands geschickt.

@@ -57,7 +57,7 @@
 5. **Anime-Kampf 06 ohne Credits:** `nacht1.sh` läuft (Bilder → Nachbesserung → Texte → 8 Clips), danach weitere Clips, dann `schnitt.py t06.py` (ca. 49 s), prüfen, schicken, Ordner. Alle Stimmen der Block-Filme sind fertig.
 6. **Look:** Neon-Licht, Spiel-Tafeln und coolere Figuren in allen neuen Block-Geschichten (`studio/FORMAT.md`).
 7. **Schluss-Twist (Wunsch vom 24.12.):** jede neue Geschichte endet mit einer wirklich unerwarteten Wendung, Regeln in `studio/FORMAT.md` („Der Schluss-Twist“), Muster: 128.
-8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): bis 285 Südkorea geschickt und im Ordner. Danach: Vietnam (ma da), dann Serbien (Drekavac).
+8. **Reihe „Legenden der Welt“** (`studio/legenden/LIES-MICH.md`): bis 506 Vietnam (ma da) geschickt und im Ordner. Danach: Serbien (Drekavac).
 9. **Stimme immer ohne Echo**; El Silbón (130) mit Pfiff im Intro geschickt.
 10. **Keine Kreaturen-Geräusche mehr** (Wunsch 24.12., `mischen.py` lässt sie automatisch weg).
 11. **Die ersten 2 Sekunden** müssen maximal packen (Wunsch 24.12., `FORMAT.md` Abschnitt 4): Prüfbogen vor jedem Rechnen.
