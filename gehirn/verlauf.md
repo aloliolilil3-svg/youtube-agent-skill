@@ -431,3 +431,6 @@ Was wann gemacht wurde. Neueste unten. Format: `- JJJJ-MM-TT HH:MM UTC: Was`.
 - 2026-12-27 00:12 UTC: Film 440-how-many-balls geschickt.
 - 2026-12-27 00:31 UTC: Film 433-net-town-1 geschickt.
 - 2026-12-27 00:33 UTC: Film 433-net-town-2 geschickt.
+- 2026-12-27 00:51 UTC: Film 435-owl-hole-1 geschickt.
+- 2026-12-27 01:06 UTC: Film 435-owl-hole-2 geschickt.
+- 2026-12-27 01:06 UTC: Film 442-spins-forever geschickt.
