@@ -1,4 +1,4 @@
-"""Riesen-Tiere und Wüste: Ameisenlöwe, Ameise, Sandtrichter, Kaktus, Sandwurf."""
+"""Riesen-Tiere und Wüste: Ameisenlöwe, Ameise, Dinosaurier, Riesenfisch, Sandtrichter, Kaktus, Sandwurf."""
 from kern import *
 from natur import klar
 from bauten import holz, metall, gold, stein, haus, laterne
@@ -114,3 +114,37 @@ class Sandwurf:
         zeig = t >= -.02
         for p, r in zip(s.K, s.R):
             q = (t - r[0] * .22) / (dauer * (.8 + .4 * r[1])); q = max(0, q); a = np.array(von, float); b = np.array(nach, float) + (r[2:5] - .5) * 2 * streu; x = a + (b - a) * q; x[2] += 4 * hoehe * q * (1 - q) * (.7 + .6 * r[5]); p.location = x if zeig and q > 0 else (0, 0, -300); p.rotation_euler = (q * 6 * r[2], q * 5 * r[3], q * 4); p.scale = (.55 + .9 * min(q, 1.4),) * 3
+class Dino:
+    """Block-Dinosaurier auf zwei Beinen, Höhe etwa 8, Blick -Y. maul 0..1 = offen"""
+    def __init__(s, c='#35a88c', c2='#f08c2a', bauch='#f6e4ae', gr=1.0):
+        f = stoff('dhaut' + c, c, klar(c, .68), rau=.62, skala=.9, menge=.8, beule=.5, bart='voronoi', bskala=5.5, haut=.12, flaum=.15); f2 = stoff('dfleck' + c2, c2, klar(c2, .75), rau=.6, skala=1.4, menge=.6, beule=.4, bart='voronoi', bskala=5.5); b = stoff('dbauch' + bauch, bauch, klar(bauch, .82), rau=.65, skala=1.2, menge=.6, beule=.4, bskala=4, haut=.15); z = stoff('dzahn', '#fbf6e6', rau=.25, lack=.4); sw = stoff('augschwarz', '#0a0708', rau=.06, lack=1); w = stoff('augweiss', '#fbf8f0', rau=.12, lack=.8); rot = stoff('dmaul', '#b8283a', rau=.45, haut=.2)
+        s.w = punkt('dino'); s.w.scale = (gr,) * 3; s.leib = punkt('dleib', s.w, (0, .9, 3.7)); N = Netz('dleib'); N.k(f, 2.9, 4.0, 2.9, 0, .1, .1, .75, (.18, 0, 0), 6); N.k(b, 2.2, 3.3, 2.5, 0, -.35, -.20, .7, (.30, 0, 0), 6); N.k(f, 2.1, 1.8, 2.5, 0, -1.55, 1.3, .6, (.35, 0, 0), 6); N.k(b, 1.55, 1.3, 2.3, 0, -1.95, 1.05, .5, (.35, 0, 0), 5)
+        for i, (y, h, g_) in enumerate(((-1.05, 2.75, .62), (-.2, 1.95, .75), (.7, 1.75, .78), (1.6, 1.4, .66))): N.add(prisma([(-g_ * .75, -.2), (g_ * .75, -.2), (.1, g_ * 1.15), (-.1, g_ * 1.15)], .34), f2, (0, y, h), (-.12 * i, 0, PI / 2), glatt=False)
+        for v in (-1, 1): [N.k(f2, .16, .75 - .1 * i, .42, v * 1.42, -.6 + 1.0 * i, .9 - .15 * i, .07, (.5, 0, 0)) for i in range(3)]
+        N.fertig(s.leib, winkel=60); s.kopf = punkt('dkopf', s.leib, (0, -1.95, 2.55)); N = Netz('dkopf'); N.k(f, 2.35, 1.9, 1.75, 0, -.35, .75, .5, seg=6); N.k(f, 1.95, 2.0, 1.05, 0, -1.7, .58, .42, seg=6); N.k(rot, 1.6, 2.3, .2, 0, -1.4, .10, .08)
+        for v in (-1, 1):
+            N.add(kugel(.50, .38, .54, 28), w, (v * .62, -1.12, 1.42)); N.add(kugel(.25, .16, .30, 22), sw, (v * .56, -1.44, 1.42)); N.add(kugel(.075, .05, .075, 10), leuchte('augglanz', '#ffffff', 1.4), (v * .56 - .08, -1.60, 1.54)); N.k(f, 1.15, .5, .24, v * .62, -1.24, 1.84, .1, (0, v * -.18, 0)); N.add(kugel(.13, .08, .10, 12), sw, (v * .42, -2.68, .88))
+            for i in range(5): N.add(dreh([(0, -.34), (.13, .02), (0, .04)], 8), z, (v * .80, -2.35 + .42 * i, .10))
+        for x in (-.55, -.18, .18, .55): N.add(dreh([(0, -.36), (.13, .02), (0, .04)], 8), z, (x, -2.55, .12))
+        N.fertig(s.kopf, winkel=60); s.maul = punkt('dmaul', s.kopf, (0, -.35, .05)); N = Netz('dmaul'); N.k(f, 1.85, 2.35, .52, 0, -1.05, -.22, .22, seg=5); N.k(rot, 1.5, 2.1, .16, 0, -1.02, .03, .06); N.add(kugel(.48, .85, .16, 20), stoff('zunge', '#f07a8a', rau=.4, haut=.2), (0, -1.2, .12))
+        for v in (-1, 1): [N.add(dreh([(0, .30), (.11, -.02), (0, -.04)], 8), z, (v * .74, -2.0 + .44 * i, .05)) for i in range(4)]
+        for x in (-.4, 0, .4): N.add(dreh([(0, .30), (.11, -.02), (0, -.04)], 8), z, (x, -2.12, .05))
+        N.fertig(s.maul, winkel=60); s.arme = []; s.beine = []; s.schwanz = []
+        for v in (-1, 1):
+            a = punkt('darm', s.leib, (v * 1.15, -2.15, .55)); N = Netz('darm'); N.k(f, .42, .5, .95, 0, -.05, -.38, .16, (-.3, 0, 0), 4); N.k(f, .38, .8, .36, 0, -.45, -.85, .13, seg=4); [N.add(dreh([(0, -.22), (.08, .02), (0, .03)], 7), z, (x, -.88, -.88), (-1.2, 0, 0)) for x in (-.1, .1)]; N.fertig(a, winkel=60); s.arme.append(a)
+            g_ = punkt('dbein', s.w, (v * 1.35, 1.1, 3.3)); N = Netz('dbein'); N.k(f, 1.25, 2.0, 2.2, 0, 0, -.55, .5, (-.2, 0, 0), 5); N.k(f, .85, .95, 1.7, 0, .15, -2.0, .28, seg=4); N.k(f, 1.3, 2.0, .62, 0, -.45, -3.0, .24, seg=4); [N.add(dreh([(0, -.42), (.17, .05), (0, .08)], 9), z, (x, -1.42, -3.08), (-1.35, 0, 0)) for x in (-.4, 0, .4)]; N.fertig(g_, winkel=60); s.beine.append(g_)
+        e = s.leib; p = (0, 1.8, .0)
+        for i, (b_, L) in enumerate(((2.0, 1.7), (1.5, 1.6), (1.0, 1.5), (.55, 1.4))): q = punkt('dschw', e, p); N = Netz('dschw'); N.k(f, b_, L + .5, b_ * .95, 0, L / 2 - .1, 0, min(.4, b_ * .3), seg=4); N.add(prisma([(-.4 + .06 * i, 0), (.4 - .06 * i, 0), (.06, .62 - .1 * i), (-.06, .62 - .1 * i)], .26), f2, (0, L / 2, b_ * .42), (0, 0, PI / 2), glatt=False); N.fertig(q, winkel=60); s.schwanz.append(q); e = q; p = (0, L, 0)
+    def pose(s, x, y, z=0, dreh=0.0, T=0.0, lauf=0.0, kopf=(0, 0, 0), maul=0.0, hoch=0.0, beug=0.0):
+        q = T * 9; s.w.location = (x, y, z + hoch + .22 * abs(math.sin(q)) * lauf); s.w.rotation_euler = (0, .05 * math.sin(q) * lauf, dreh); s.leib.rotation_euler = (beug + .03 * math.sin(T * 2.2), 0, .05 * math.sin(q) * lauf); s.kopf.rotation_euler = (kopf[0] - beug * .6, kopf[2], kopf[1]); s.maul.rotation_euler = (.75 * maul, 0, 0)
+        for i, b in enumerate(s.beine): b.rotation_euler = (.55 * math.sin(q + PI * i) * lauf, 0, 0)
+        for i, a in enumerate(s.arme): a.rotation_euler = (.35 * math.sin(T * 7 + i * 1.5), 0, 0)
+        for i, a in enumerate(s.schwanz): a.rotation_euler = ((.16 if i else -.18), 0, .24 * math.sin(T * 3.2 - i * .8))
+class Fisch:
+    """Riesiger Block-Fisch, Länge etwa 9 (bei gr 1), Kopf nach +X, Seite zur Kamera. pose: kipp = Zappeln"""
+    def __init__(s, c='#5a8ad8', c2='#f2f0e4', gr=1.0):
+        f = stoff('schuppe' + c, c, klar(c, .7), rau=.32, skala=1.3, menge=.7, beule=.55, bart='voronoi', bskala=4.5, lack=.6); b = stoff('fbauch', c2, klar(c2, .85), rau=.35, lack=.5, beule=.4, bart='voronoi', bskala=4.5); fl = stoff('flosse', '#f0a030', '#c86a1a', rau=.5, skala=2, streck=(6, 1, 1), menge=.7, durch=.2); sw = stoff('augschwarz', '#0a0708', rau=.06, lack=1); w = stoff('augweiss', '#fbf8f0', rau=.12, lack=.8); s.w = punkt('fisch'); s.w.scale = (gr,) * 3; s.leib = punkt('fleib', s.w); N = Netz('fleib'); N.k(f, 4.6, 1.9, 3.1, .3, 0, 0, .85, seg=7); N.k(b, 4.2, 1.6, 1.4, .3, 0, -.98, .6, seg=6); N.k(f, 2.4, 1.75, 2.5, 2.4, 0, -.05, .8, seg=7); N.k(b, .55, 1.35, 1.0, 3.6, 0, -.35, .25, seg=5); N.k(stoff('fmund', '#5a1c2a', rau=.6), .3, 1.0, .5, 3.80, 0, -.32, .12)
+        N.add(prisma([(-1.8, 0), (1.3, 0), (.5, 1.25), (-1.5, 1.6)], .3), fl, (.1, 0, 1.4), glatt=False)
+        for v in (-1, 1): N.add(kugel(.48, .30, .48, 26), w, (2.55, v * .80, .55)); N.add(kugel(.25, .16, .27, 20), sw, (2.62, v * 1.02, .55)); N.add(kugel(.08, .05, .08, 10), leuchte('augglanz', '#ffffff', 1.4), (2.54, v * 1.16, .68)); N.add(prisma([(0, 0), (-1.4, -.75), (-1.5, .1), (-.3, .5)], .16), fl, (1.0, v * 1.02, -.3), (.0, 0, v * .25), glatt=False)
+        N.fertig(s.leib, winkel=60); s.heck = punkt('fheck', s.w, (-1.7, 0, 0)); N = Netz('fheck'); N.k(f, 1.9, 1.2, 1.7, -.6, 0, 0, .5, seg=6); N.add(prisma([(-1.2, 0), (-3.0, -1.7), (-2.6, 0), (-3.0, 1.7)][::1], .32), fl, (0, 0, 0), glatt=False); N.fertig(s.heck, winkel=60)
+    def pose(s, x, y, z, dreh=0.0, T=0.0, zappel=0.0, kipp=0.0, liegt=0.0): s.w.location = (x, y, z); s.w.rotation_euler = (liegt, kipp + .16 * zappel * math.sin(T * 13), dreh); s.heck.rotation_euler = (0, .35 * zappel * math.sin(T * 13 + 1), .45 * zappel * math.sin(T * 13))
