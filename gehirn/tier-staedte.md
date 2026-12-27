@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 460 (Ball, 100 Fäden) und 455 (Röhrenaale, 2 Teile) fertig und im Ordner. Nächstes Tier: 457 (Saiga oder Pfauenspinne).
+**Stand 27.12.:** bis 462 (Ball, Blockwand) und 457 (Pfauenspinne, 2 Teile) fertig und im Ordner. Nächstes Tier: 459 (Papageifisch, Stimme fertig).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -464,3 +464,16 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Auf jedem Kopf steht ein Haus. Erschrecken sie, fällt die ganze Stadt in den Sand. Schluss: Jemand schaut uns zu – DU.
 - Teil 2: Der Zuschauer ist der Video-Anruf und muss lächeln und winken. Schluss: Alle schauen hinter dich. „Oh, that is only Grandpa.“ – aber Grandpa ist hier unten bei uns. „So who is that?“
 - Eigener Look: mintgrün-gelbe Aale mit pinken Punkten und Schleife/Brille/Mütze. Nichts von Flotsam/Jetsam, Findet Nemo, SpongeBob.
+
+## Pfauenspinne: Tanz, oder sie frisst dich (457)
+- Echt: Männchen heben das dritte Beinpaar, winken und klappen einen bunten Fächer am Hinterleib auf; dazu trommeln sie, und das Weibchen spürt das Zittern mit den Beinen ([Animal Diversity Web](https://animaldiversity.org/accounts/Maratus/), [Discover](https://www.discovermagazine.com/the-bewitching-dance-of-australias-peacock-spiders-42485)). Gefällt ihr der Tanz nicht, frisst sie ihn manchmal ([CBC](https://www.cbc.ca/news/technology/peacock-spiders-1.3618025)). Über 90 beschriebene Arten, jede mit eigenem Muster und Tanz ([Girard u. a. 2021](https://nature.berkeley.edu/eliaslab/Publications/GirardEtAl2021.pdf)). Im Schnitt 4 Millimeter groß.
+- Teil 1: Bei jedem Stampfer wechselt der Himmel (Tag, Nacht). Grandpa bringt ihm „The Potato“ bei. Schluss: Sie sagt nur „Next!“ – dahinter warten 400 Tänzer.
+- Teil 2: Der Himmel verkauft kurz einen Mixer. Alle tanzen in Socken (400 × 8 = 3.200), Ruhe. Schluss: Unsere Stadt steht auf einer Fernbedienung (Street 1–9!), der Himmel ist der Fernseher, das Rathaus ist der rote Knopf – und der Daumen kommt.
+- Eigener Look: runde Plüschspinne, türkis-orange-pinker Strahlenfächer, neongrünes Stirnband; die Dame pflaumenblau mit Perlenkette. Nichts von Lucas the Spider, Charlotte, Spider-Man.
+
+## Papageifisch: Unser Strand ist Fisch-Kacka (459)
+- Echt: Papageifische beißen Riff ab, mahlen es klein und scheiden weißen Sand aus; in der Karibik und auf Hawaii sind laut Schätzung bis zu 70 Prozent des Strandsands durch einen Papageifisch gewandert; Zähne härter als Gold ([Natural History Museum](https://nhm.ac.uk/discover/parrotfish-and-sand.html)). Manche Arten schlafen in einer Schleimblase ([PBS NOVA](https://www.pbs.org/wgbh/nova/nature/beaches-fish-poo.html)).
+- Teil 1: Sir Plops frisst Berge, der Strand wächst, Grandpa verkauft den Sand im Glas. Schluss: Der Fisch schläft, der Sand wächst weiter – „That is not mine!“
+- Teil 2: Wer war es? Schildkröte, Möwe, Grandpa („not since Tuesday“), Windel für den Fisch. Schluss: Loch im Himmel, Himmel aus Glas – unsere Stadt steht in einer Sanduhr. „My egg is ready“ – und der Riese dreht uns für das zweite Ei um.
+- Versteckte Hinweise: ganz hinten rieselt in jedem Bild ein dünner Sandfaden vom Himmel, am Himmel sind Glas-Spiegelungen.
+- Eigener Look: runder türkis-pinker Fisch mit goldenen Zähnen und Schlafmütze. Nichts von Findet Nemo, SpongeBob, Arielle.

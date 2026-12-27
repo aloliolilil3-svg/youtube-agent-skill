@@ -1,0 +1,2234 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "This Beach Is Made of POOP! 🐟 Part 1",
+ "geschichte": "en/459-fish-sand-1",
+ "zufall": 4591,
+ "figuren": {
+  "mia": {
+   "name": "Tilda",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "zwei_dutts",
+   "haarfarbe": "#ff7a1a",
+   "oberteil": "#6a4af8",
+   "hose": "#ffd83a",
+   "schuhe": "#ffffff",
+   "motiv": "smiley",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#3af0ff",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff6a3a",
+   "hose": "#12b8a8",
+   "motiv": "blume",
+   "extras": [
+    "dickbart",
+    "brille",
+    "muetze"
+   ],
+   "extra_farbe": "#ffe04a",
+   "schuhe": "#ffffff"
+  },
+  "ta": {
+   "name": "Tourist",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "tolle",
+   "haarfarbe": "#ffe04a",
+   "oberteil": "#ff5aa0",
+   "hose": "#5ae0ff",
+   "unterteil": "badehose",
+   "extras": [
+    "schwimmring",
+    "sonnenbrille"
+   ],
+   "extra_farbe": "#5ad84a",
+   "schuhe": "#ffffff",
+   "motiv": "sonne"
+  },
+  "tb": {
+   "name": "Tourist 2",
+   "alter": "erwachsen",
+   "haut": "#c08050",
+   "haare": "locken",
+   "haarfarbe": "#5a2a1a",
+   "oberteil": "#ffe04a",
+   "hose": "#ff5a5a",
+   "unterteil": "badehose",
+   "extras": [
+    "hut"
+   ],
+   "extra_farbe": "#ff3a7a",
+   "schuhe": "#ffffff",
+   "motiv": "punkte"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      7.2
+     ],
+     "ausdruck": "ekel",
+     "richtung": 8
+    },
+    "opa": {
+     "pos": [
+      2.0,
+      0,
+      7.2
+     ],
+     "ausdruck": "freude",
+     "richtung": -8
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      -1.7,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "tut": "plumpst",
+     "miene": "stolz",
+     "richtung": -62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "ekel"
+    },
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOP BEACH!!!",
+     "von": 0,
+     "bis": "S01~poop-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3999999999999995,
+       28
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~poop-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": -20
+    },
+    "mia": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S01~poop-0.05",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE LIE ON IT!",
+     "von": "S01~poop-0.05",
+     "bis": 3.31,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "frisst",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "tut": "frisst",
+     "miene": "froh"
+    },
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      0,
+      0,
+      4.0
+     ],
+     "offen": 0,
+     "art": "berg",
+     "groesse": 0.46
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "EATS ROCKS",
+     "von": "S03~eat-0.1",
+     "bis": "S03~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S03-0.1",
+     "dauer": 1.6,
+     "weit": 0.9,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       27
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sand",
+   "von": "S03~and-0.05",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "plumpst",
+     "miene": "stolz",
+     "richtung": -62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MAKES SAND",
+     "von": "S03~white-0.1",
+     "bis": 6.99,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03~and-0.05",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       28
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S04~real-0.05",
+     "bis": 8.49,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       26
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hawaii",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.3,
+      0,
+      5.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      0.6,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "tafel",
+     "text": "HAWAII|UP TO 70%",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S05~seventy-0.1",
+     "dauer": 1.4,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO WAY!",
+     "von": "S05~seventy-0.1",
+     "bis": "S05~of-0.0",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       20.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hawaii2",
+   "von": "S05~the-0.05",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "ta": {
+     "pos": [
+      -1.4,
+      0,
+      7.0
+     ],
+     "ausdruck": "schock",
+     "richtung": 10
+    },
+    "tb": {
+     "pos": [
+      1.4,
+      0,
+      7.0
+     ],
+     "ausdruck": "ekel",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      -0.6,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "tut": "plumpst",
+     "miene": "zu",
+     "richtung": -62
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "ta",
+     "was": "erschrecken",
+     "von": "S05~beach-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THROUGH A FISH!",
+     "von": "S05~went-0.1",
+     "bis": 13.05,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05~the-0.05",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.199999999999999,
+       26
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liebt",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.9,
+      0,
+      7.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      1.9,
+      0,
+      7.2
+     ],
+     "ausdruck": "verliebt",
+     "richtung": -10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "miene": "verliebt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S06~so+0.02",
+     "dauer": 1.2,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S06~loves-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BEST FISH EVER",
+     "von": "S06~town-0.1",
+     "bis": 14.75,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.0,
+       26
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "steht",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SIR PLOPS",
+     "von": "S07~sir-0.1",
+     "bis": 16.72,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "BEACH MAKER",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       25
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "berg",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      -3.7,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "beisst",
+     "miene": "wach",
+     "richtung": 48,
+     "groesse": 0.72
+    },
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      4.0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "berg",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BREAKFAST",
+     "von": "S08~eats-0.1",
+     "bis": 19.3,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S08~every",
+     "dauer": 0.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S08~eats-0.1",
+     "dauer": 1.1,
+     "weit": 0.95,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.05939696961967
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       30
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zahn",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "lacht",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 2",
+     "von": "S09~harder-0.1",
+     "bis": 21.4,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       18
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laecheln",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "plumpst",
+     "miene": "zu",
+     "richtung": -62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOP.",
+     "von": "S10~smiles-0.1",
+     "bis": "S10~and-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       26
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "groesser",
+   "von": "S10~and",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      7.4
+     ],
+     "ausdruck": "jubel",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      0.4,
+      0,
+      -1
+     ],
+     "offen": 0.2,
+     "art": "sandberg"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "springen",
+     "von": "S10~beach-0.1",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIGGER BEACH!",
+     "von": "S10~bigger-0.2",
+     "bis": 24.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S10~our-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3999999999999995,
+       27
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "touris",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "ta": {
+     "pos": [
+      -0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 12
+    },
+    "tb": {
+     "pos": [
+      0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "freude",
+     "richtung": -12
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "ta",
+     "was": "winken",
+     "von": "S11~tourists+0.02",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "tb",
+     "was": "jubeln",
+     "von": "S11~everywhere-0.2",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "VACATION!!!",
+     "von": "S11~came-0.1",
+     "bis": 26.66,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "glas",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.4,
+      0,
+      5.0
+     ],
+     "ausdruck": "grinsen",
+     "richtung": 22
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      0.5,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "glaeser",
+     "text": "FRESH SAND",
+     "groesse": 0.88
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S12~sells-0.1",
+     "dauer": 1.5,
+     "ausdruck": "grinsen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ONLY $9!",
+     "von": "S12~sand-0.1",
+     "bis": 29.41,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.9,
+       20.0
+      ],
+      "blick": [
+       0,
+       3.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geheim",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 15
+    },
+    "ta": {
+     "pos": [
+      0.9,
+      0,
+      3.0
+     ],
+     "ausdruck": "lecker",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S13~nobody",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHHH...",
+     "von": "S13~nobody",
+     "bis": "S13~the-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schlaeft",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaeft",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SLIME BUBBLE",
+     "von": "S14~bubble-0.1",
+     "bis": 34.38,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S14-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.199999999999999,
+       30
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "echt3",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "nacht"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      7.6
+     ],
+     "ausdruck": "ekel",
+     "richtung": 160
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "tut": "schlaeft",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 3",
+     "von": "S15~real-0.1",
+     "bis": 35.75,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.5,
+       27
+      ],
+      "blick": [
+       0,
+       4.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoert",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "angst",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S16~heard-0.2",
+     "dauer": 1.3,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLOP?!",
+     "von": "S16~heard-0.1",
+     "bis": 37.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tief",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "nacht"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schlaeft",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT HIM!",
+     "von": "S17~asleep-0.2",
+     "bis": 39.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.199999999999999,
+       27
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "waechst",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      7.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 165
+    },
+    "opa": {
+     "pos": [
+      2.0,
+      0,
+      7.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 195
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0.35,
+     "art": "sandberg"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S18~still-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "STILL GROWING!",
+     "von": "S18~still-0.1",
+     "bis": 42.37,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "WHO IS IT?",
+     "balkenfarbe": "#ff2a50"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S18~sand-0.1",
+     "dauer": 1.2,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S18~still-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       28
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "autos",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag",
+    "tief": 1
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      7.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "autos"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "panikarme",
+     "von": "S19~cars-0.1",
+     "dauer": 1.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY CAR!!!",
+     "von": "S19~cars-0.1",
+     "bis": 44.57,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S19~morning",
+     "dauer": 1.6,
+     "weit": 0.55,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.4,
+       21.0
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fragt",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag",
+    "tief": 1
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      7.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "tut": "fragt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOP LESS?",
+     "von": "S20~poop-0.1",
+     "bis": 47.28,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       24
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blick",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend",
+    "tief": 1
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "fragt",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HMM...",
+     "von": "S21~looked-0.1",
+     "bis": "S21~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       26
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blass",
+   "von": "S21~and-0.05",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag",
+    "tief": 1
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "blass",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH",
+     "von": "S21~pale-0.1",
+     "bis": 50.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S21~got-0.1",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21~and-0.05",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       19
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sagt",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "abend",
+    "tief": 1
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      0,
+      7.4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 170
+    },
+    "opa": {
+     "pos": [
+      1.8,
+      0,
+      7.4
+     ],
+     "ausdruck": "nachdenklich",
+     "richtung": 190
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0.8,
+     "tut": "blass",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...",
+     "von": "S22~then-0.05",
+     "bis": 51.01,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8999999999999995,
+       24
+      ],
+      "blick": [
+       0,
+       4.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nichtmeins",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "tag",
+    "tief": 1
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "plopsfisch",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "redet",
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "NOT MINE!!!",
+     "von": "S23~not-0.1",
+     "bis": "S23.ende+0.35",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "CASE OPEN",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23~not-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23~not-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.3,
+       20
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S23.ende+0.45",
+   "ort": {
+    "name": "plopsstrand",
+    "himmel": "nacht",
+    "tief": 1.4
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      0,
+      7.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 5
+    },
+    "opa": {
+     "pos": [
+      1.8,
+      0,
+      7.6
+     ],
+     "ausdruck": "panik",
+     "richtung": -5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "plopskram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0.5,
+     "art": "sandberg"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S23.ende+0.7",
+     "dauer": 2.3,
+     "ausdruck": "entsetzt"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S23.ende+0.7",
+     "dauer": 2.3,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THEN WHO?!",
+     "von": "S23.ende+0.6",
+     "bis": "S23.ende+1.7",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S23.ende+2.0",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S23.ende+0.5",
+     "dauer": 2.4,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       28
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

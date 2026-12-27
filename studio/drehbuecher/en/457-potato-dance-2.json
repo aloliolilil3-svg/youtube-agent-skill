@@ -1,0 +1,2279 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "400 Giants on Our Town! 😱 Part 2",
+ "geschichte": "en/457-potato-dance-2",
+ "zufall": 4572,
+ "figuren": {
+  "mia": {
+   "name": "Otis",
+   "alter": "kind",
+   "haut": "#c08050",
+   "haare": "afro",
+   "haarfarbe": "#8a3ae8",
+   "oberteil": "#1ac8c0",
+   "hose": "#ff4a4a",
+   "schuhe": "#ffffff",
+   "motiv": "note",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ff5ad0",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff3ab8",
+   "hose": "#ffffff",
+   "motiv": "stern",
+   "extras": [
+    "dickbart",
+    "sonnenbrille",
+    "stirnband"
+   ],
+   "extra_farbe": "#ffb02a",
+   "schuhe": "#ffd83a"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#5a3af0",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "fliege"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "om": {
+   "name": "Grandma",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "dutt",
+   "haarfarbe": "#d8dcec",
+   "oberteil": "#ffb02a",
+   "hose": "#8a4af0",
+   "unterteil": "rock",
+   "extras": [
+    "brille",
+    "schal"
+   ],
+   "extra_farbe": "#ff5a8a",
+   "schuhe": "#8a4af0"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.8,
+      0,
+      7.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 5
+    },
+    "opa": {
+     "pos": [
+      1.8,
+      0,
+      7.8
+     ],
+     "ausdruck": "panik",
+     "richtung": -5
+    }
+   },
+   "requisiten": [
+    {
+     "id": "me",
+     "typ": "tanzmenge",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "stampft",
+     "vorne": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.7,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.7,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "400 GIANTS!!!",
+     "von": 0,
+     "bis": "S01~stomping-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       23
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~stomping-0.05",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "stampft",
+     "miene": "froh",
+     "farbe": "gold"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT MY HOUSE!",
+     "von": "S01~on-0.1",
+     "bis": 3.03,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~stomping-0.05",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~on-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.9,
+       24.0
+      ],
+      "blick": [
+       0,
+       4.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "verrueckt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "bunt"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "me",
+     "typ": "tanzmenge",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "stampft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "WHAT IS THAT?!",
+     "von": "S02~sky-0.1",
+     "bis": 5.27,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "SKY ERROR",
+     "balkenfarbe": "#38e0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.2,
+       33
+      ],
+      "blick": [
+       0,
+       8.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mittag",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": -15
+    },
+    "mia": {
+     "pos": [
+      -0.8,
+      0,
+      3.0
+     ],
+     "ausdruck": "gaehnen",
+     "richtung": 15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "umschauen",
+     "von": "S03~noon-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "12:00 NOON",
+     "von": "S03~noon-0.1",
+     "bis": 6.91,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnee",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "schnee"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      1.6,
+      0,
+      7.2
+     ],
+     "ausdruck": "frieren",
+     "richtung": -10
+    },
+    "mia": {
+     "pos": [
+      -1.6,
+      0,
+      7.2
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "tut": "stampft",
+     "miene": "schock",
+     "farbe": "eis"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S04~snowed-0.2",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1:00 SNOW",
+     "von": "S04~one-0.1",
+     "bis": 8.83,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.1,
+       26
+      ],
+      "blick": [
+       0,
+       5.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "mixer"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.7,
+      0,
+      5.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 165
+    },
+    "opa": {
+     "pos": [
+      1.7,
+      0,
+      5.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 195
+    }
+   },
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A BLENDER?!",
+     "von": "S05~nine-0.1",
+     "bis": "S05~the-0.1",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.6,
+       28
+      ],
+      "blick": [
+       0,
+       8.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mixer",
+   "von": "S05~the-0.05",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "mixer"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      1.0,
+      0,
+      7.6
+     ],
+     "ausdruck": "freude",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "telefonieren",
+     "von": "S05~sky-0.1",
+     "dauer": 2.0,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "I WILL TAKE TWO!",
+     "von": "S05~sold-0.1",
+     "bis": 12.2,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       28
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neunzig",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "v1",
+     "typ": "tanzspinne",
+     "pos": [
+      -4.2,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "miene": "froh",
+     "farbe": "feuer",
+     "groesse": 0.5
+    },
+    {
+     "id": "v2",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "miene": "froh",
+     "farbe": "wald",
+     "groesse": 0.62
+    },
+    {
+     "id": "v3",
+     "typ": "tanzspinne",
+     "pos": [
+      4.2,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "miene": "froh",
+     "farbe": "nacht",
+     "groesse": 0.5
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S06~over-0.1",
+     "bis": 15.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "v1",
+     "farbe": "#ff4fb4",
+     "dicke": 0.04949747468305833
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "v2",
+     "farbe": "#ff4fb4",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "v3",
+     "farbe": "#ff4fb4",
+     "dicke": 0.04949747468305833
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8000000000000003,
+       28
+      ],
+      "blick": [
+       0,
+       3.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "farben",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "me",
+     "typ": "tanzmenge",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tanzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO MANY COLORS!",
+     "von": "S07~colors-0.3",
+     "bis": "S07~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.3999999999999995,
+       31
+      ],
+      "blick": [
+       0,
+       6.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "moves",
+   "von": "S07~and-0.05",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "v1",
+     "typ": "tanzspinne",
+     "pos": [
+      -3.7,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "winkt",
+     "miene": "froh",
+     "farbe": "gold",
+     "groesse": 0.62
+    },
+    {
+     "id": "v2",
+     "typ": "tanzspinne",
+     "pos": [
+      3.7,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "stampft",
+     "miene": "stolz",
+     "farbe": "eis",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO MANY MOVES!",
+     "von": "S07~and-0.05",
+     "bis": 19.09,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07~and-0.05",
+     "dauer": 0.3,
+     "requisit": "v1",
+     "farbe": "#38e0ff",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07~and-0.05",
+     "dauer": 0.3,
+     "requisit": "v2",
+     "farbe": "#38e0ff",
+     "dicke": 0.05511805511808268
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.2,
+       29
+      ],
+      "blick": [
+       0,
+       3.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "disco",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0,
+      2.5,
+      -2
+     ],
+     "offen": 0,
+     "art": "disco"
+    },
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "miene": "stolz",
+     "farbe": "gold",
+     "groesse": 0.8
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NUMBER 12",
+     "von": "S08~twelve-0.2",
+     "bis": 21.11,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S08-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06260990336999411
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.0,
+       31
+      ],
+      "blick": [
+       0,
+       8.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weint",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "weint",
+     "miene": "traurig",
+     "farbe": "eis"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NUMBER 30",
+     "von": "S09~thirty-0.2",
+     "bis": 23.14,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.7,
+       21.0
+      ],
+      "blick": [
+       0,
+       3.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "next3",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "bunt"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "da",
+     "typ": "tanzdame",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ruft",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEXT! NEXT! NEXT!",
+     "von": "S10~next-0.08",
+     "bis": 25.65,
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "da",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~next-0.08",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff2a50",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S10~next-0.08",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1000000000000005,
+       23
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "springt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "tut": "stampft",
+     "miene": "froh",
+     "farbe": "wald"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BOING! BOING!",
+     "von": "S11~houses-0.1",
+     "bis": "S11~so-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S11~houses-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       19,
+       25
+      ],
+      "blick": [
+       0,
+       2.4,
+       -1
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regel",
+   "von": "S11~so-0.05",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.2,
+      0,
+      5.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0.5,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "karte",
+     "text": "NEW|RULE!",
+     "groesse": 0.85
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "faust_heben",
+     "von": "S11~mayor-0.1",
+     "dauer": 1.4,
+     "ausdruck": "wuetend"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ENOUGH!!!",
+     "von": "S11~mayor-0.1",
+     "bis": 28.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11~so-0.05",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06453681120105022
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       20.0
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "tanzt",
+     "miene": "schock",
+     "socken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOCKS?!",
+     "von": "S12~socks-0.15",
+     "bis": 30.98,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8999999999999995,
+       28
+      ],
+      "blick": [
+       0,
+       5.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gestrickt",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "om": {
+     "pos": [
+      -2.2,
+      0,
+      6.0
+     ],
+     "ausdruck": "erschoepft",
+     "richtung": 15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0.8,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "sockenberg",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "om",
+     "was": "winken",
+     "von": "S13~grandma-0.05",
+     "dauer": 1.6,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "3,200 SOCKS",
+     "von": "S13~three-0.1",
+     "bis": 33.76,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "GRANDMA: LEGEND",
+     "balkenfarbe": "#4ad0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       22.0
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leise",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht",
+    "haeuser": false
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "me",
+     "typ": "tanzmenge",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "schleicht",
+     "socken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "(shhh...)",
+     "von": "S14~quiet-0.2",
+     "bis": 35.61,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       32
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sanft",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag",
+    "haeuser": false
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "leise",
+     "miene": "wach",
+     "socken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOFT POTATO",
+     "von": "S15~very-0.1",
+     "bis": 38.31,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8999999999999995,
+       28
+      ],
+      "blick": [
+       0,
+       5.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auf",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag",
+    "haeuser": false
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "da",
+     "typ": "tanzdame",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "tut": "ruft",
+     "miene": "verliebt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT... WHAT?",
+     "von": "S16~got-0.1",
+     "bis": "S16~danced-0.35",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16-0.1",
+     "dauer": 0.3,
+     "requisit": "da",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.1000000000000005,
+       24
+      ],
+      "blick": [
+       0,
+       4.7,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paar",
+   "von": "S16~danced-0.3",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht",
+    "haeuser": false
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      -3.6,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "leise",
+     "miene": "verliebt",
+     "socken": true,
+     "groesse": 0.62,
+     "richtung": 20
+    },
+    {
+     "id": "da",
+     "typ": "tanzdame",
+     "pos": [
+      3.7,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "tut": "leise",
+     "miene": "verliebt",
+     "groesse": 0.62,
+     "richtung": -20
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE LOVES IT!",
+     "von": "S16~danced-0.05",
+     "bis": 40.87,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16~danced-0.3",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S16~danced-0.3",
+     "dauer": 0.3,
+     "requisit": "da",
+     "farbe": "#4ad0ff",
+     "dicke": 0.05511805511808268
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.0,
+       28
+      ],
+      "blick": [
+       0,
+       3.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "buch",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "tag",
+    "haeuser": false
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "buch",
+     "groesse": 0.74
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT 2",
+     "von": "S17~four-0.1",
+     "bis": 43.54,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.06021627686929839
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       20.0
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "nacht",
+    "haeuser": false
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S18~small-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO.",
+     "von": "S18~are-0.1",
+     "bis": 45.25,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schwarz",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "schwarz",
+    "haeuser": false
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.7,
+      0,
+      7.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 165
+    },
+    "opa": {
+     "pos": [
+      1.7,
+      0,
+      7.2
+     ],
+     "ausdruck": "angst",
+     "richtung": 195
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "tanzspinne",
+     "pos": [
+      0,
+      0,
+      -4
+     ],
+     "offen": 0,
+     "tut": "bittet",
+     "miene": "schock",
+     "socken": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO TURNED IT OFF?",
+     "von": "S19~black-0.1",
+     "bis": 48.02,
+     "bild_y": 0.12,
+     "breite": 0.92,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S19-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.699999999999999,
+       26
+      ],
+      "blick": [
+       0,
+       5.1,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "oma",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "tanzsofa"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "oma"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHO?!",
+     "von": "S20~who+0.02",
+     "bis": 49.88,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S20~changing-0.1",
+     "dauer": 1.0,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S20-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       15,
+       34
+      ],
+      "blick": [
+       0,
+       11.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fern",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "tanzsofa"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "fernbedienung"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THAT IS US!!!",
+     "von": "S21~tv-0.1",
+     "bis": 51.99,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       24,
+       23
+      ],
+      "blick": [
+       0,
+       1.6,
+       0.6
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knopf",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "schwarz",
+    "haeuser": false,
+    "huegel": false
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      2.7,
+      5.0
+     ],
+     "ausdruck": "freude",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "daumen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "winken",
+     "von": "S22~big-0.1",
+     "dauer": 1.8,
+     "ausdruck": "freude"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OUR TOWN HALL",
+     "von": "S22~town-0.2",
+     "bis": 54.6,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.0,
+       26
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "daumen",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "schwarz",
+    "haeuser": false,
+    "huegel": false
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      2.7,
+      5.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "daumen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S23~comes-0.1",
+     "dauer": 1.2,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THE RED BUTTON!!!",
+     "von": "S23~here-0.0",
+     "bis": "S23.ende+0.3",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S23~comes-0.1",
+     "dauer": 1.45,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       10.5,
+       31
+      ],
+      "blick": [
+       0,
+       9.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "druck",
+   "von": "S23.ende+0.4",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "schwarz",
+    "haeuser": false,
+    "huegel": false
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      2.7,
+      5.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "tanzkram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.55,
+     "art": "daumen"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S23.ende+0.55",
+     "dauer": 1.2,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "NO NO NO NO!",
+     "von": "S23.ende+0.55",
+     "bis": "S23.ende+1.7",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "POWER OFF",
+     "balkenfarbe": "#38e0ff"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S23.ende+0.45",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23.ende+0.4",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S23.ende+0.55",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#38e0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S23.ende+0.55",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.5,
+       24
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "klick",
+   "von": "S23.ende+1.8",
+   "ort": {
+    "name": "tanzstadt",
+    "himmel": "schwarz",
+    "haeuser": false,
+    "huegel": false
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLICK.",
+     "von": "S23.ende+2.0",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       30,
+       -6
+      ],
+      "blick": [
+       0,
+       30,
+       -20
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

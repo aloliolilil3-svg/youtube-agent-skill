@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 320 · Requisit: 665 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 278 · Übergang: 5
+Stand: Ort: 324 · Requisit: 671 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 280 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6283,6 +6283,63 @@ Art: **außen** · Standardlicht: `eistag` · Aliase: `penguin_street` · Kamera
 
 _keine_
 
+### `plopskueche`
+
+Riesige Küche: heller Holztisch vorne, mintgrüne Fliesenwand, Fenster, Regal mit Töpfen. Mitte frei.
+
+Art: **innen** · Standardlicht: `plopstag` · Aliase: `egg_timer_kitchen` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `plopsstrand`
+
+Weißer Strand mit türkisem Meer hinten, Häusern, Palmen, Sonnenschirmen. Hinten rieselt immer ein dünner Sandfaden vom Himmel, am Himmel sind feine Glas-Spiegelungen. himmel: tag \| abend \| nacht. tief 0 bis 3: wie hoch der Sand steht (3 = nur noch Dächer). still = true: kein Rieseln mehr. kopf = true: die Stadt hängt oben verkehrt herum, unten leerer Glasboden.
+
+Art: **außen** · Standardlicht: `plopstag` · Aliase: `fish_sand_beach` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+| `tief` | Zahl (≥ 0, ≤ 3) | `0` | Sandhöhe |
+| `still` | true/false | `false` | kein Rieseln |
+| `kopf` | true/false | `false` | verkehrt herum |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
 ### `pombuehne`
 
 Unterwasser-Arena: runde Bühne mit Leuchtrand und Stern, dahinter volle Ränge mit bunten Fischen und Leuchtstäben, schwenkende Scheinwerfer, Blasen. jubel = Publikum springt, Konfetti. Mitte frei.
@@ -8361,6 +8418,62 @@ Art: **innen** · Standardlicht: `innen_gemuetlich` · Aliase: `supermarket`, `l
 | `angebot` | großes Schild an der Rückwand (3 × 0.8 m), ohne Text „SUPERMARKT“ |
 | `schild_gang` | Hängeschild über dem mittleren Gang (1.6 × 0.5 m), ohne Text „SÜSSES“ |
 | `schild_truhen` | Hängeschild über den Truhen (1.6 × 0.5 m), ohne Text „TIEFKÜHL“ |
+
+### `tanzsofa`
+
+Riesiges Wohnzimmer bei Nacht: Couchtisch vorne, blaues Fernsehlicht, Tapete mit Punkten, Lampe, Bild. Mitte frei.
+
+Art: **innen** · Standardlicht: `tanztag` · Aliase: `spider_tv_room` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `tanzstadt`
+
+Unsere Stadt auf dunklem Gummi-Boden mit neun großen weißen Feldern 1 bis 9, Häuser am Rand, hinten ein runder roter Hügel mit Rathaus. Mitte frei bis y 24. himmel: tag \| nacht \| schnee \| bunt (Testbild) \| mixer (Werbung) \| schwarz. Alle Himmel haben ganz feine Fernseh-Linien.
+
+Art: **außen** · Standardlicht: `tanztag` · Aliase: `remote_town` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `nacht` \\| `schnee` \\| `bunt` \\| `mixer` \\| `schwarz` | `tag` | Himmel |
+| `haeuser` | true/false | `true` | Häuser hüpfen |
+| `huegel` | true/false | `true` | roter Hügel mit Rathaus |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `tauchblase`
 
@@ -13616,6 +13729,28 @@ Unterseite der rosa Gartenfigur aus Sicht der Winzlinge: riesiger glänzender ro
 | `text` | Text | `GARDEN SHOP` | Etikett |
 | `etikett` | true/false | `true` | Etikett zeigen |
 
+### `plopsfisch`
+
+Sir Plops, ein riesiger runder Papageifisch mit Goldzähnen, schaut zur Kamera (Mitte y 5.4, 10 hoch, 12 breit). tut: steht \| lacht (Zähne blitzen) \| frisst (kaut) \| beisst (offen 0 bis 1: Maul riesig auf) \| plumpst (Sand rieselt hinten heraus, am besten mit richtung -70) \| schlaeft (Schleimblase und Schlafmütze) \| redet \| blass (offen 0 bis 1 wird grau) \| fragt. windel true/false. kopf = true hängt er verkehrt herum. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sand_parrotfish`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `lacht` \\| `frisst` \\| `beisst` \\| `plumpst` \\| `schlaeft` \\| `redet` \\| `blass` \\| `fragt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `windel` | true/false | `false` | Windel |
+| `kopf` | true/false | `false` | verkehrt herum |
+
+### `plopskram`
+
+Kram zum Sand-Rätsel: berg (Fels, offen 0 bis 1 wird Bissen für Bissen kleiner) \| glaeser (Stand mit Sandgläsern, text auf dem Schild) \| tafel (Tafel mit text) \| autos (drei Autos, offen 0 bis 1 versinken im Sand) \| haus (Haus mit drei Stockwerken, offen 0 bis 1 versinkt) \| kamine (nur Schornsteine schauen heraus) \| kroete (Riesenschildkröte zuckt) \| moewe (Riesenmöwe) \| sandberg (Haufen, Sand rieselt von oben, offen wächst) \| loch (rundes Loch im Himmel auf y 13, Sand fällt) \| ballons (Traube, offen 0 bis 1 steigt 12 hoch) \| glas (Glaswand mit Stoß-Ringen) \| riese (Mann im Schlafanzug hinter Glas) \| riesenrede (lacht und redet) \| sanduhr (Eieruhr mit unserer Stadt, offen 0 bis 1 dreht sich um) \| korn (letztes Sandkorn, offen 0 bis 1 fällt) \| ei (gekochtes Ei mit Gesicht im Becher). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fish_sand_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `berg` \\| `glaeser` \\| `tafel` \\| `autos` \\| `haus` \\| `kamine` \\| `kroete` \\| `moewe` \\| `sandberg` \\| `loch` \\| `ballons` \\| `glas` \\| `riese` \\| `riesenrede` \\| `sanduhr` \\| `korn` \\| `ei` | `berg` | was |
+| `text` | Text | `NOT ME` | großer Text |
+
 ### `pokal`
 
 Goldener Pokal mit Henkeln und Stern. · Größe ≈ 0.5 m · Halten: mit beiden Händen · Aliase: `trophaee`, `trophy`
@@ -16441,6 +16576,53 @@ Rotes Fahrrad von vorn (Blick +Z) für die Flucht: Toby-Sitz bei (0,0.55,0.1), G
 |---|---|---|---|
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `farbe` | Farbe | `#e0303a` | Rahmen |
+
+### `tanzdame`
+
+Die Jury: riesige pflaumenblaue Spinnen-Dame mit Perlenkette, Wimpern und Hut (Kopf auf y 5, 12 breit, 9 hoch). tut: sitzt (gelangweilt, tippt mit dem Fuß) \| lauscht (Ringe laufen in ihre Füße) \| naeher (offen 0 bis 1: kommt auf die Kamera zu) \| mund (offen 0 bis 1: Mund geht riesig auf) \| ruft \| tanzt \| leise (tanzt sanft mit). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `peacock_spider_judge`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `lauscht` \\| `naeher` \\| `mund` \\| `ruft` \\| `tanzt` \\| `leise` | `sitzt` | was sie tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `socken` | true/false | `false` | Socken |
+
+### `tanzkram`
+
+Kram zum Spinnen-Tanz: tisch (Frühstück hüpft vom Tisch) \| kartoffel (tanzende Riesen-Kartoffel mit Sonnenbrille) \| disco (Discokugel mit Strahlen, hängt auf y 13) \| karte (Tafel mit text) \| sockenberg \| socke (eine Riesensocke mit text) \| buch (offenes Buch: winzige Spinne neben Lineal, 4 MM) \| oma (Riesen-Oma im Sessel hinter der Fernbedienung, offen = beugt sich vor, redet) \| fernbedienung (Riesen-Fernbedienung mit unserer winzigen Stadt darauf) \| daumen (roter Knopf mit Rathaus, offen 0 bis 1: Riesendaumen kommt von oben) \| schild (Straßenschild mit text). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `potato_dance_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `tisch` \\| `kartoffel` \\| `disco` \\| `karte` \\| `sockenberg` \\| `socke` \\| `buch` \\| `oma` \\| `fernbedienung` \\| `daumen` \\| `schild` | `tisch` | was |
+| `text` | Text | `NEXT!` | großer Text |
+| `klein` | Text | "" | kleiner Text |
+
+### `tanzmenge`
+
+Sehr viele Tänzer in Reihen bis zum Horizont (30 breit, hinten höher). tut: wartet \| stampft (alle springen durcheinander) \| tanzt (alle gleich) \| schleicht (Socken, ganz sanft). socken true/false. vorne = false lässt die erste Reihe weg. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `peacock_spider_crowd`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `wartet` \\| `stampft` \\| `tanzt` \\| `schleicht` | `wartet` | was sie tun |
+| `socken` | true/false | `false` | Socken |
+| `vorne` | true/false | `true` | erste Reihe |
+
+### `tanzspinne`
+
+Ein riesiger Pfauenspinnen-Tänzer, schaut zur Kamera (Kopf auf y 5, Fächer bis y 13, 12 breit). farbe bunt \| feuer \| eis \| wald \| gold \| nacht, band (Stirnband), socken. tut: steht \| tanzt \| winkt (nur die zwei erhobenen Beine) \| trommelt (Vorderbeine) \| stampft (Sprünge) \| kartoffel (graben, graben, schälen, schälen) \| leise (kartoffel ganz sanft) \| faecher (offen 0 bis 1 klappt auf) \| weint \| bittet \| schlecht (stolpert). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `peacock_spider_dancer`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `farbe` | `bunt` \\| `feuer` \\| `eis` \\| `wald` \\| `gold` \\| `nacht` | `bunt` | Fächer |
+| `band` | true/false | `true` | Stirnband |
+| `socken` | true/false | `false` | Socken |
+| `start` | Zahl (≥ 0, ≤ 60) | `0` | Film-Sekunde, in der der Kartoffel-Tanz mit dem Graben beginnt |
+| `tut` | `steht` \\| `tanzt` \\| `winkt` \\| `trommelt` \\| `stampft` \\| `kartoffel` \\| `leise` \\| `faecher` \\| `weint` \\| `bittet` \\| `schlecht` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
 
 ### `taschenuhr`
 
@@ -21819,6 +22001,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `pangotag` | Warmer heller Savannentag, Gesichter klar. | – |
 | `pfauabend` | Garten am Abend: rosa-violetter Himmel, warme Fensterlichter. | – |
 | `pfautag` | Garten am Sommertag: blauer Himmel, warme Sonne. | – |
+| `plopstag` | Heller Strandtag, Gesichter klar. | – |
 | `pomabend` | Nacht im Meer, Gesichter klar. | – |
 | `pomshow` | Arena im Meer, Scheinwerfer, Gesichter klar. | – |
 | `pomtag` | Heller Tag im Riff, Gesichter klar. | – |
@@ -21889,6 +22072,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `stygisch` | Unterwelt am Totenfluss: fast schwarz, türkisgrünes Licht von unten, violette Schatten. | – |
 | `sumpftag` | Heller Tag am Teich, klare Gesichter. | – |
 | `tag` | Heller Mittag: blauer Himmel, weißes Licht, kräftige Farben. | `day`, `mittag` |
+| `tanztag` | Helles Bühnenlicht, Gesichter klar. | – |
 | `tauchhoch` | Leuchtender Himmel über den Wolken, Gesichter klar. | – |
 | `tauchtag` | Heller Tag am Fluss im Regenwald, Gesichter klar. | – |
 | `tauchtief` | Klares türkises Wasser im Flussbett, Gesichter klar. | – |
