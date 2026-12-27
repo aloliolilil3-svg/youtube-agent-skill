@@ -463,6 +463,15 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
   19.12.2026 (high: Daten CC0, weitertrainiert aus `en_US-lessac`; medium: aus der CC0-Basis „rdh“); Lizenz der
   lessac-Daten (Blizzard 2013, nur Forschung) und Diskussion rhasspy/piper #271 nur als Suchauszug
 
+## ★★★ NEUE GRAFIK FÜR JEDEN BLOCK-FILM (Pflicht ab 27.12.2026, Wunsch des Besitzers: „Genau diese Grafik will ich … schaue auf Schatten, Beleuchtung, Qualität, alles. Und ab heute machst du die Blockvideos genauso, in dieser Qualität. Ohne abzuschweifen. Genauso 1:1.“)
+Gilt VOR dem Kampf-Look: neue Block-Filme entstehen in der Film-Maschine `studio/film3d/` (Blender, kostenlos, Paket `bpy`), nicht mehr in `studio/anim/`. Gemessen am Beispielvideo:
+- **Licht:** echte Lichtrechnung. Tag: eine warme Sonne, weiche Schattenkanten, blaues Himmelslicht im Schatten. Nacht: tiefblauer Himmel, warme Laternen und Fenster. Innen: kühles Blaugrau mit warmem Licht aus Türen. Immer Kontaktschatten unter Füßen und in Ecken.
+- **Stoffe:** jede Fläche hat ein Material: Holzmaserung, Putz, Pflastersteine, Rasen aus Halmen, Rinde, Blätter, Leder, Stoff, Metall, Beton. Nie glatte leere Farbflächen.
+- **Figuren:** runde Kanten, steife Arme und Beine ohne Hände, dicke Haarsträhnen mit Glanz, gemaltes Gesicht (Mandelaugen, dicke Brauen, kleine Nase, kleiner Mund), Kleidung mit Nähten, Knöpfen, Taschen, Bündchen, Schuhe mit Sohle. Ruhige, kleine Bewegungen mit Gewicht.
+- **Kamera:** nah an den Figuren, leicht schräg und handgeführt, unscharfer Hintergrund bei Nahaufnahmen, Bewegungsunschärfe, Schnitt alle 1–3 Sekunden.
+- **Kein Schnickschnack im Bild:** keine Neon-Ränder, keine bunten Schilder-Texte, keine Tafeln, keine Funken. Nur Untertitel: zwei bis drei Wörter, weiß, fett, dicker schwarzer Rand, bei 68 % der Höhe.
+- Farben satt und warm, Orange gegen Blau.
+
 ## ★ KAMPF-LOOK FÜR JEDEN BLOCK-FILM (Pflicht, Wunsch des Besitzers, 26.12.2026: „bitte mache bei jeder Blockanimation die Qualität wie bei den Battles“)
 
 Gilt für ALLE Block-Filme: Tier-Städte, Stadt-Geschichten, Götter, Grusel, Battles. Nie mehr blasser Tageshimmel, graue Wolken oder schlichte Figuren.
