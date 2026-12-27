@@ -2,6 +2,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
 from festung import *; from held import Held, Tuch, eisenst, klar; import bestie; from bauten import pflaster; from spiel import *; from film import Einst, Zeit, rechne_film
 import random as _r
+from mathutils import Matrix
 class S_: E = []; Z = None; shot = None
 ORTE = {}
 def los(zeiten):
@@ -154,5 +155,14 @@ def schwarz(M):
     m = stoff('nurschatten', '#000000', rau=1)
     for o in [M.o] + M.netze:
         for q in o.material_slots: q.link = 'OBJECT'; q.material = m
+def zwischen(cam, a, b, q=.5):
+    """Blickpunkt so, dass a und b beide im Bild sind"""
+    c = Vector(cam); u = (Vector(a) - c).normalized(); v = (Vector(b) - c).normalized(); return c + (u * (1 - q) + v * q).normalized() * 10
+def ringe(D, F, v=1):
+    """eiserner Ring um ein Handgelenk (Kette 2 hängt daran)"""
+    o = D.get('ring2')
+    if o is None:
+        N = Netz('ring2'); m = eisenst('#34343c'); N.add(rohr([(math.cos(a) * .67, math.sin(a) * .67, 0) for a in np.linspace(0, 6.2832, 25)], .13, 10), m); N.add(rohr([(math.cos(a) * .67, math.sin(a) * .67, .2) for a in np.linspace(0, 6.2832, 25)], .13, 10), m); o = D['ring2'] = N.fertig(D['k2'])
+    A = F.armL if v > 0 else F.armR; bpy.context.view_layer.update(); o.matrix_world = A.matrix_world @ Matrix.Translation((0, 0, -.78))
 def finster(D, st=.30): welt(D, st); D['sonne'].data.energy = .5; D['kalt'].data.energy = 2.6; D['glut'].data.energy = 0; [zeig(o, False) for o in D['fl']]; [setattr(f.data, 'energy', 0) for f in D['fackeln']]
 ORTE.update(r=ring, k=keller, f=ebene)

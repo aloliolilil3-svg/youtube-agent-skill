@@ -1,0 +1,10 @@
+"""Geräusche für Film 544, Teil 1 (Die leere Kette)."""
+DAUER_NACH = 1.3
+TON = [
+    (0.0, 'gebruell', 1.0), (0.0, 'schockwelle', .7), (.25, 'scheppern', .5), (('S02', .1), 'monster_knurren', .9), (('S03', .1), 'absatz', .5), (('S03', .5), 'monster_knurren', .6), (('S04', .1), 'scheppern', .4), (('S04', .5), 'gebruell_kurz', .55), (('S05', .1), 'gebruell_lang', .75), (('S06', .3), 'tiefdroehn', .9), ('S06~hold', 'scheppern', .8), ('S06~hold', 'gebruell_kurz', .7),
+    (('S07', .6), 'wusch', .5), ('S07~threw', 'scheppern', .7), ('S07~pit', 'fallen', .5), (('S08', .1), 'bumm', 1.0), (('S08', .5), 'donner', .8), (('S08', .3), 'stein', .7), ('S09~out', 'licht_aus', 1.0), ('S09~out', 'blasen', .6), (('S10', .2), 'scheppern', .5), ('S10~nothing', 'herzschlag', .9), (('S11', .3), 'tiefdroehn', .7), ('S12', 'bumm', .9),
+    (('S13', .2), 'kratzen', .5), (('S13', .8), 'kratzen', .5), (('S14', .1), 'monster_knurren', .5), (('S15', .2), 'plumps', .8), (('S15', .6), 'schnauben', .7), (('S16', .2), 'aufladen', .6), ('S16~screamed', 'gebruell', .95), (('S17', .1), 'wind', .3), (('S18', .2), 'scheppern', .3), ('S18~tight', 'herzschlag', .8),
+    (('S19', .3), 'gong', 1.0), (('S19', .9), 'gong', .8), (('S20', .1), 'donner', .9), ('S20~storm', 'monster_knurren', .9), ('S20~dragging', 'scheppern', .8), ('S20~chains', 'bumm', .9), (('S21', .2), 'monster_knurren', 1.0), ('S21~master', 'monster_lachen', .6), (('S22', .25), 'bumm', 1.0), (('S22', .3), 'scheppern', .8), (('S23', .3), 'gebruell_kurz', .8), (('S23', .5), 'bumm', 1.0), (('S23', .6), 'scheppern', .9),
+    (('S24', .2), 'gebruell_kurz', .7), ('S24~go', 'scheppern', .8), ('S24~caught', 'bumm', .9), ('S24~monster', 'monster_jaulen', .7), (('S25', .15), 'tuer', .7), ('S25~gate', 'bumm', .9), ('S25~pointed', 'wusch', .5), (('S26', .05), 'monster_knurren', .9), (('S26.ende', -.85), 'gebruell_lang', 1.0),
+]
+TEPPICH = [(0.0, 'S06', 'wind_teppich', .12), ('S06', 'S13', 'grusel_teppich', .34), ('S13', 'S17', 'grusel_teppich', .28), ('S17', 'S19', 'wind_teppich', .12), ('S19', 'ENDE', 'grusel_teppich', .40)]
