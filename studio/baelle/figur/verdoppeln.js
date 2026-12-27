@@ -1,0 +1,40 @@
+// Verdoppeln (492): Ein Ball im Glas. Alle 3 Sekunden macht ein Lichtstrahl aus jedem Ball zwei. Erst passiert fast nichts, dann ist plötzlich alles voll – und noch ein Strahl kommt.
+// Bewegung vorher echt gerechnet (../werkzeug/doppelt.c). Daten neu erzeugen (Ordner daten492, nicht im Repo): gcc -O3 -march=native -ffast-math ../werkzeug/doppelt.c -o /tmp/do -lm; /tmp/do daten492/k.bin 2 20 470 11 40
+import * as K from './kern.js';
+import { E } from './dopdaten.js';
+const { klemm, lerp, glatt, TAU } = K, PI = Math.PI; export const eigen = true, dauer = 39.4;
+const P = new Int16Array(await fetch('./daten492/k.bin').then((r) => r.arrayBuffer())), OF = []; for (let o = 0; o < P.length; o += 2 + 3 * P[o]) OF.push(o); const FR = OF.length;
+const L = 62, R = 1018, B = 1800, O = 470, DU = '#1a1446', WEISS = '#ffffff', ROT = '#ff2d55', F = ['#ff2d55', '#ff8a1f', '#ffc800', '#35c94a', '#12b8d8', '#3a6bff', '#9a4dff', '#ff5ac0'];
+const FB = (i) => F[Math.floor(((i * 0.6180339887) % 1) * 8)], strahl = (t) => Math.floor((t - 0.4) / 3), ab = (k) => 0.4 + 3 * k, NS = 11, SUCH = 35.4;
+const GEB = []; { let n = P[0]; for (let f = 1; f < FR; f++) { const m = P[OF[f]]; for (; n < m; n++) GEB[n] = f / 60; } }
+export const stand = { dauer, FR, max: P[OF[FR - 1]] };
+const TON = []; { const p = (t, ...a) => { if (t >= 0 && t < dauer - 0.03) TON.push([t, ...a]); }, SK = [57, 60, 64, 67, 69, 72, 76, 79, 81, 84];
+  for (let k = 0; k < NS; k++) { const t = ab(k); p(t, 'wisch', 0.55, 540); p(t, 'dumpf', 0.35 + 0.03 * k, 540); let l = -1, z = 0; for (let j = 2 ** k; j < Math.min(GEB.length, 2 ** (k + 1)); j++) { const g = GEB[j]; if (g - l < 0.055) continue; l = g; p(g, 'marimba', 0.42, 200 + (z * 137) % 680, SK[Math.min(9, z % 10)] + (k % 4 === 1 ? -2 : k % 4 === 2 ? 3 : 0)); if (k > 3) p(g + 0.02, 'plopp', 0.26, 200 + (z * 211) % 680); z++; } }
+  for (const [t, x, v, a] of E) { const q = klemm(v / 2000, 0.08, 0.8); if (t < 12 || v > 420) p(t, a ? 'tapp' : 'ping', (a ? 0.3 : 0.4) * q + 0.06, x); if (!a && v > 700 && t < 19) p(t, 'dumpf', 0.4 * q, x); }
+  p(27.9, 'treffer', 0.7, 540); p(28.6, 'akkord', 0.7, 540, 9); for (let t = 29.1; t < 30.3; t += 0.42) p(t, 'herz', 1, 540); p(30.45, 'knall', 0.7, 540); for (let t = 30.6; t < 34.6; t += 0.11) { p(t, 'rieseln', 0.5 * (1 - (t - 30.6) / 5), t * 100 % 2 ? 60 : 1020); p(t, 'plopp', 0.3, 100 + (t * 7919) % 880); } p(31.3, 'treffer', 1, 540);
+  p(SUCH, 'wisch', 0.8, 540); p(SUCH + 0.1, 'zupf', 0.7, 540, 52); p(SUCH + 1.7, 'treffer', 0.8, 300); for (let i = 0; i < 9; i++) p(SUCH + 1.8 + i * 0.08, 'harfe', 0.55, 250 + i * 60, i + 3); }
+export function neu() { return Object.assign(K.neueWelt({ farben: ['#ffffff'], fr: 0, stoss: false }), { ruck: 0 }); }
+export function schritt(w, dt) { const t = w.t; for (const [z, ...a] of TON) if (t <= z && z < t + dt) w.laut(...a); }
+function text(c, s, x, y, p, f, z = 1, a = 1, r = DU, mb = 960) { if (a <= 0 || z <= 0) return; c.save(); c.globalAlpha *= klemm(a); c.translate(x, y); c.font = `900 ${p}px Zahl`; const q = Math.min(z, mb / (c.measureText(s).width + p * 0.2)); c.scale(q, q); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; if (r) { c.strokeStyle = r; c.lineWidth = p * 0.22; c.strokeText(s, 0, 0); } c.fillStyle = f; c.fillText(s, 0, 0); c.restore(); }
+const auf = (s, d = 0.28) => (s < 0 ? 0 : s >= d ? 1 : 1 + 0.3 * Math.sin(PI * s / d) - (1 - s / d) ** 3), komma = (n) => String(n).replace(/(\d)(\d{3})$/, '$1,$2');
+const BILD = {}; function ball(c, x, y, r, f) { const k = f; if (!BILD[k]) { const b = document.createElement('canvas'); b.width = b.height = 80; const d = b.getContext('2d'); d.translate(40, 40); const g = d.createRadialGradient(-11, -13, 3, 0, 0, 38); const schw = f === DU; g.addColorStop(0, schw ? '#7a74c0' : '#ffffff'); g.addColorStop(schw ? 0.4 : 0.28, f); g.addColorStop(1, f); d.fillStyle = g; d.beginPath(); d.arc(0, 0, 37, 0, TAU); d.fill(); d.strokeStyle = 'rgba(20,10,60,0.35)'; d.lineWidth = 3.5; d.beginPath(); d.arc(0, 0, 35.5, 0, TAU); d.stroke(); BILD[k] = b; } const q = r * 40 / 37; c.drawImage(BILD[k], x - q, y - q, 2 * q, 2 * q); }
+export function male(c, w) { const t = Math.min(w.t, dauer - 1e-4), f = Math.min(FR - 1, Math.floor(t * 60 + 1e-6)), o = OF[f], n = P[o], ys = P[o + 1], k = strahl(t), s = t - ab(k), such = t - SUCH;
+  const H = c.createLinearGradient(0, 0, 0, 1920); H.addColorStop(0, '#fff6dc'); H.addColorStop(1, '#ffe2b0'); c.fillStyle = H; c.fillRect(0, 0, 1080, 1920);
+  // Glas mit Füllstrichen
+  c.fillStyle = 'rgba(255,255,255,0.55)'; c.fillRect(L, O, R - L, B - O); c.strokeStyle = 'rgba(26,20,70,0.13)'; c.lineWidth = 4; for (let i = 1; i < 4; i++) { const y = lerp(B, 470, i / 4); c.beginPath(); c.moveTo(L, y); c.lineTo(R, y); c.stroke(); text(c, `${i * 25}%`, 955, y - 30, 40, 'rgba(26,20,70,0.28)', 1, 1, null); }
+  // Schweif, solange es wenige sind
+  if (n <= 16) for (let j = 8; j > 0; j--) { const g = f - j * 2; if (g < 0) continue; const q = OF[g]; c.globalAlpha = 0.16 * (1 - j / 9); for (let i = 0; i < P[q]; i++) { c.fillStyle = i ? FB(i) : DU; c.beginPath(); c.arc(P[q + 2 + 3 * i] / 16, P[q + 3 + 3 * i] / 16, P[q + 4 + 3 * i] / 16 * (1 - j * 0.06), 0, TAU); c.fill(); } } c.globalAlpha = 1;
+  for (let i = n - 1; i >= 0; i--) { const x = P[o + 2 + 3 * i] / 16, y = P[o + 3 + 3 * i] / 16, r = P[o + 4 + 3 * i] / 16; if (y > 1945 || y < -30) continue; ball(c, x, y, r + 0.4, i ? FB(i) : DU); if (GEB[i] !== undefined && t - GEB[i] < 0.16 && n <= 256) { c.globalAlpha = 1 - (t - GEB[i]) / 0.16; c.strokeStyle = ROT; c.lineWidth = 5; c.beginPath(); c.arc(x, y, r + 8 + 160 * (t - GEB[i]), 0, TAU); c.stroke(); c.globalAlpha = 1; } }
+  // Glaswände (dunkel, gerade)
+  c.fillStyle = DU; c.fillRect(L - 6, O, 6, B - O + 10); c.fillRect(R, O, 6, B - O + 10); c.fillRect(L - 6, B, R - L + 12, 12);
+  // Strahl
+  if (ys > 0) { const g = c.createLinearGradient(0, ys - 90, 0, ys); g.addColorStop(0, 'rgba(255,45,85,0)'); g.addColorStop(1, 'rgba(255,45,85,0.35)'); c.fillStyle = g; c.fillRect(L, Math.max(O - 60, ys - 90), R - L, Math.min(90, ys - O + 60)); c.fillStyle = ROT; c.fillRect(L - 24, ys - 7, R - L + 48, 14); c.fillStyle = WEISS; c.fillRect(L - 24, ys - 2, R - L + 48, 4); c.fillStyle = ROT; c.beginPath(); c.roundRect(478, ys - 44, 124, 88, 26); c.fill(); text(c, 'x2', 540, ys + 3, 66, WEISS, 1, 1, null); }
+  // Suche nach dem ersten Ball
+  if (such > 0) { const x = P[o + 2] / 16, y = P[o + 3] / 16, a = glatt(klemm((such - 1.5) / 0.35)), r = lerp(1500, 62, a); if (a > 0) { c.save(); c.fillStyle = 'rgba(20,10,60,0.72)'; c.beginPath(); c.rect(0, 0, 1080, 1920); c.arc(x, y, r, 0, TAU, true); c.fill(); c.strokeStyle = WEISS; c.lineWidth = 10; c.beginPath(); c.arc(x, y, r + 5 + 4 * Math.sin(t * 9), 0, TAU); c.stroke(); c.restore(); } }
+  // Texte
+  const pro = Math.min(100, n / 1024 * 100), pt = pro < 1 ? pro.toFixed(1) : Math.round(pro), voll = 2 ** (k + 1);
+  if (such > 0) { const oben = such > 1.55 ? 1 : 0; text(c, oben ? 'BALL NUMBER 1!' : 'WHERE IS THE', 540, oben ? 1010 : 175, 135, WEISS, auf(such - (oben ? 1.55 : 0))); text(c, oben ? 'DID YOU FIND IT?' : 'BLACK ONE?', 540, oben ? 1160 : 330, 135, '#ffd21a', auf(such - (oben ? 1.75 : 0.1))); }
+  else if (t < 2.6) { text(c, 'x2 EVERY 3 SECONDS', 540, 165, 130, WEISS, 1); text(c, 'WHEN IS IT FULL?', 540, 315, 130, '#ffd21a', 1 + 0.03 * Math.sin(t * 8)); }
+  else if (k < 10) { const jetzt = k >= 0 ? n : 1; text(c, `${komma(jetzt)} BALLS`, 540, 165, 165, WEISS, s > 0.9 ? auf(s - 0.9 + 0.14, 0.28) : 1); text(c, k === 9 && s > 1.2 ? '100% FULL!' : k === 8 && s > 1.2 ? 'ONE MORE...' : k === 5 && s > 1.2 ? 'STILL EMPTY?' : k === 3 && s > 1.2 ? 'BORING?' : `${pt}% FULL`, 540, 325, 120, '#ffd21a', [3, 5, 8, 9].includes(k) && s > 1.2 ? auf(s - 1.2) : 1); }
+  else if (t < 31.7) { text(c, 'WAIT...', 540, 165, 165, WEISS, auf(s)); text(c, 'IT DOES IT AGAIN!', 540, 325, 125, '#ffd21a', auf(s - 0.15)); }
+  else { text(c, '2,048 BALLS', 540, 165, 165, WEISS, auf(t - 31.7)); text(c, 'WAY TOO MANY!', 540, 325, 130, '#ffd21a', auf(t - 31.9)); } }
