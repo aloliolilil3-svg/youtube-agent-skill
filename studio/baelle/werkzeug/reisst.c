@@ -1,0 +1,32 @@
+// Reißt (Film 494): vier gespannte Schnüre übereinander, immer mehr Bälle fallen darauf. Jede Schnur dehnt sich echt (Federkette, XPBD) und reißt genau dort, wo der Zug zuerst zu groß wird – dann stürzt alles auf die nächste.
+// reisst AUSGABE SAAT SEKUNDEN Z1 Z2 Z3 Z4 (Reißgrenzen); 1,95 s nach dem letzten Riss bricht auch der Boden – je Bild (60/s): int16 n, dann 4 Schnüre: gerissen-Stelle (-1 heil), Zug in %, 49 Knoten x*8,y*8; dann n Bälle x*8,y*8,Farbe. Datei .e: Zeit x Stärke Art (0 Ball/Ball, 1 Schnur, 2 Boden, 3 RISS, 4 neuer Ball)
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+#include <string.h>
+#define M 900
+#define K 49
+#define S 4
+#define C 9000
+static double x[M],y[M],px[M],py[M],vx[M],vy[M]; static int N; static double sx[S][K],sy[S][K],qx[S][K],qy[S][K],ux[S][K],uy[S][K],zug[S][K],la[S][K],mitt[S]; static int riss[S]; static unsigned long long s; static double rnd(){ s^=s<<13; s^=s>>7; s^=s<<17; return (s%1000000007ULL)/1000000007.0; }
+static int ca[C],cb[C],ct[C],nc; static double cv[C]; static int kopf[60][130],nx[M];
+static double auf=1e9; static const double G=2300,R=22,L=60,W=1020,BO=1838,YS[S]={650,900,1160,1420},EA[S]={6e5,8e5,2.6e6,3e6},MK=.16;
+int main(int c,char**v){ s=strtoull(v[2],0,10)*2654435761ULL+99991; double TE=atof(v[3]),Z[S]; for(int i=0;i<S;i++) Z[i]=atof(v[4+i]); FILE*o=fopen(v[1],"wb"); char p[300]; snprintf(p,300,"%s.e",v[1]); FILE*e=fopen(p,"w"); const int U=30,IT=6; const double dt=1/60.0/U,l0=(W-L)/(double)(K-1);
+ for(int a=0;a<S;a++){ riss[a]=-1; for(int i=0;i<K;i++){ sx[a][i]=L+l0*i; sy[a][i]=YS[a]; } } double neu=.02,frei=0; int st=0; static short aus[M*3+S*(2*K+2)+4];
+ for(int f=0;f<TE*60;f++){ double t=f/60.0; { int k=0; aus[k++]=N; for(int a=0;a<S;a++){ aus[k++]=riss[a]; aus[k++]=(short)lrint(100*mitt[a]/Z[a]); for(int i=0;i<K;i++){ aus[k++]=lrint(sx[a][i]*8); aus[k++]=lrint(fmin(4000,sy[a][i])*8);} } for(int i=0;i<N;i++){ aus[k++]=lrint(x[i]*8); aus[k++]=lrint(y[i]*8); aus[k++]=i%8; } fwrite(aus,2,k,o); }
+  for(int q=0;q<U;q++){ t=f/60.0+q*dt; st=0; while(st<S&&riss[st]>=0) st++;
+   if(t>=neu&&st<S&&N<M-8){ int m=st<1?1:st<2?1:st<3?4:10; for(int j=0;j<m;j++){ x[N]=540+(j-(m-1)/2.)*70+(rnd()-.5)*120; y[N]=440+(j%2)*4; vx[N]=(rnd()-.5)*160; vy[N]=0; N++; } fprintf(e,"%.3f %d 0 4\n",t,N); neu+=st<1?.7:st<2?.35:st<3?.4:.3; }
+   for(int i=0;i<N;i++){ vy[i]+=G*dt; px[i]=x[i];py[i]=y[i]; x[i]+=vx[i]*dt;y[i]+=vy[i]*dt; }
+   for(int a=0;a<S;a++) for(int i=0;i<K;i++){ qx[a][i]=sx[a][i];qy[a][i]=sy[a][i]; if(i&&i<K-1){ uy[a][i]+=G*dt*.25; ux[a][i]*=1-1.6*dt; uy[a][i]*=1-1.6*dt; sx[a][i]+=ux[a][i]*dt; sy[a][i]+=uy[a][i]*dt; } la[a][i]=0; }
+   memset(kopf,-1,sizeof kopf); double ZZ=2*R+2; nc=0; for(int i=0;i<N;i++){ if(y[i]>2300) continue; int a=fmax(0,fmin(59,(x[i]+40)/ZZ)),b=fmax(0,fmin(129,(y[i]+200)/ZZ)); nx[i]=kopf[a][b]; kopf[a][b]=i; }
+   for(int a=0;a<60;a++) for(int b=0;b<130;b++) for(int i=kopf[a][b];i>=0;i=nx[i]) for(int da=0;da<=1;da++) for(int db=-1;db<=1;db++){ if(!da&&db<0) continue; if(a+da>59||b+db<0||b+db>129) continue; for(int j=(da||db)?kopf[a+da][b+db]:nx[i];j>=0;j=nx[j]){ double dx=x[j]-x[i],dy=y[j]-y[i],d=dx*dx+dy*dy; if(d<(2*R+1)*(2*R+1)&&nc<C){ d=sqrt(d)+1e-9; cv[nc]=((vx[j]-vx[i])*dx+(vy[j]-vy[i])*dy)/d; ca[nc]=i;cb[nc]=j;ct[nc++]=-1; if(cv[nc-1]<-300&&d<2*R) fprintf(e,"%.3f %.0f %.0f 0\n",t,x[i],-cv[nc-1]); } } }
+   for(int i=0;i<N;i++) for(int a=0;a<S;a++){ if(y[i]<YS[a]-R-200||y[i]>YS[a]+700) continue; if(riss[a]>=0) continue; int m=(x[i]-L)/l0; for(int h=m-3;h<=m+3;h++) if(h>=0&&h<K-1&&nc<C){ double my=(sy[a][h]+sy[a][h+1])/2,mx=(sx[a][h]+sx[a][h+1])/2; if(fabs(mx-x[i])<R+20&&fabs(my-y[i])<R+20&&y[i]<my+8){ ca[nc]=i;cb[nc]=h;ct[nc++]=a; } } }
+   for(int it=0;it<IT;it++){ for(int a=0;a<S;a++) for(int z=0;z<K-1;z++){ int i=(f+q)&1?K-2-z:z; if(i==riss[a]) continue; double w1=i?1/MK:0,w2=i<K-2?1/MK:0,dx=sx[a][i+1]-sx[a][i],dy=sy[a][i+1]-sy[a][i],d=sqrt(dx*dx+dy*dy)+1e-9,al=l0/EA[a]/dt/dt,co=d-l0*.985; double dl=(-co-al*la[a][i])/(w1+w2+al); if(la[a][i]+dl>0) dl=-la[a][i]; la[a][i]+=dl; dx/=d;dy/=d; sx[a][i]-=w1*dl*dx;sy[a][i]-=w1*dl*dy;sx[a][i+1]+=w2*dl*dx;sy[a][i+1]+=w2*dl*dy; }
+    for(int h=0;h<nc;h++){ int i=ca[h],j=cb[h],a=ct[h]; if(a<0){ double dx=x[j]-x[i],dy=y[j]-y[i],d=sqrt(dx*dx+dy*dy)+1e-9; if(d<2*R){ double g=.5*(2*R-d)/d; x[i]-=dx*g;y[i]-=dy*g;x[j]+=dx*g;y[j]+=dy*g; } }
+     else { double ax=sx[a][j],ay=sy[a][j],bx=sx[a][j+1]-ax,by=sy[a][j+1]-ay,u=((x[i]-ax)*bx+(y[i]-ay)*by)/(bx*bx+by*by+1e-9); u=u<0?0:u>1?1:u; double dx=x[i]-ax-u*bx,dy=y[i]-ay-u*by,d=sqrt(dx*dx+dy*dy)+1e-9,D=R+4; if(dy>0&&d<D){dx=0;dy=-1;d=1e-3;} else {dx/=d;dy/=d;} if(d<D){ double w1=j?1/MK:0,w2=j<K-2?1/MK:0,g=(D-d)/(1+w1*(1-u)*(1-u)+w2*u*u); x[i]+=g*dx;y[i]+=g*dy; sx[a][j]-=g*w1*(1-u)*dx;sy[a][j]-=g*w1*(1-u)*dy;sx[a][j+1]-=g*w2*u*dx;sy[a][j+1]-=g*w2*u*dy; if(it==0&&vy[i]>330) fprintf(e,"%.3f %.0f %.0f 1\n",t,x[i],vy[i]); } } }
+    for(int i=0;i<N;i++){ if(x[i]<L-8+R)x[i]=L-8+R; if(x[i]>W+8-R)x[i]=W+8-R; if(y[i]>2500){y[i]=2500;x[i]=540;} else if(y[i]>BO-R&&t<auf&&y[i]<BO+30){ if(it==0&&vy[i]>330) fprintf(e,"%.3f %.0f %.0f 2\n",t,x[i],vy[i]); y[i]=BO-R; } } }
+   for(int i=0;i<N;i++){ double ox=vx[i],oy=vy[i]; vx[i]=(x[i]-px[i])/dt; vy[i]=(y[i]-py[i])/dt; if(t<auf&&y[i]>=BO-R-.01&&oy>250) vy[i]=-.4*oy; if(y[i]>=2500){vx[i]=vy[i]=0;} if(x[i]<=L-8+R+.01&&ox<-60) vx[i]=-.5*ox; if(x[i]>=W+8-R-.01&&ox>60) vx[i]=-.5*ox; double V=hypot(vx[i],vy[i]),m=V>2600?2600/V:1; vx[i]*=m;vy[i]*=m; if(t<auf&&y[i]>=BO-R-.01) vx[i]*=.999; }
+   for(int h=0;h<nc;h++) if(ct[h]<0){ int i=ca[h],j=cb[h]; double dx=x[j]-x[i],dy=y[j]-y[i],d=sqrt(dx*dx+dy*dy)+1e-9; if(d<2*R+.3){ dx/=d;dy/=d; double r=(vx[j]-vx[i])*dx+(vy[j]-vy[i])*dy,w=cv[h]<-160?-.45*cv[h]:0; double J=(w-r)/2; if(r>w&&cv[h]>=-160) J*=.25; vx[i]-=J*dx;vy[i]-=J*dy;vx[j]+=J*dx;vy[j]+=J*dy; } }
+   for(int a=0;a<S;a++){ double mx=0; int mi=0; for(int i=0;i<K;i++){ ux[a][i]=(sx[a][i]-qx[a][i])/dt;uy[a][i]=(sy[a][i]-qy[a][i])/dt; if(i<K-1){ zug[a][i]+=(-la[a][i]/dt/dt-zug[a][i])*.004; if(zug[a][i]>mx){mx=zug[a][i];mi=i;} } } mitt[a]=mx; if(riss[a]<0&&t>1&&mx>Z[a]){ riss[a]=mi; fprintf(e,"%.3f %.0f %d 3\n",t,sx[a][mi],N); fprintf(stderr,"\nRISS %d bei %.2f s, %d Baelle, Stelle %d\n",a,t,N,mi); if(a<S-1) neu=t+1.3; else auf=t+1.95; } } }
+  if(f%60==0){ int a=0; while(a<S-1&&riss[a]>=0)a++; double h=0; for(int i=0;i<K;i++) if(sy[a][i]>h)h=sy[a][i]; fprintf(stderr,"%d:%d Zug%.0fk durch%.0f | ",f/60,N,mitt[a]/1000,h-YS[a]); } }
+ fprintf(stderr,"\n"); return 0; }

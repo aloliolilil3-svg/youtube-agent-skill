@@ -184,6 +184,7 @@ NAMEN = {
     "norwegen_teppich": "eigene Gruselmusik für die norwegische Küste: einsames Bockshorn (weiche Rufe mit langem Nachhall), gezupfte Langeleik mit Bordun, dunkle Dünung und ein Nebelhorn-Grund; für stetige Musik im Hintergrund",
     "schottland_teppich": "eigene Gruselmusik für die schottischen Highlands: Sackpfeife mit durchgehenden Bordunen und langsamer Klage mit Vorschlägen, dazu eine tiefe Trommel in der Ferne; für stetige Musik im Hintergrund",
     "korea_teppich": "eigene Gruselmusik für Korea: tiefe gezupfte Zither mit gebogenen Tönen, eine hauchige Bambusflöte und eine ferne Sanduhrtrommel über dunklem Grund",
+    "vietnam_teppich": "eigene Gruselmusik für Vietnam: einsaitige Zither (Đàn bầu) mit langen, gleitenden Klagetönen, Holzklapper, tiefe Trommel und Wasser unter dem Haus",
 }
 EINZEL = tuple(n for n in NAMEN if not n.endswith("_teppich"))
 TEPPICHE = tuple(n for n in NAMEN if n.endswith("_teppich"))
@@ -3480,6 +3481,54 @@ def _korea_teppich(k, n):
             _lege_kreis(trommel, a * np.sin(2 * np.pi * (hz * u + 1.4 * (1 - np.exp(-u / 0.02)))) * np.exp(-u / (0.2 if hz < 100 else 0.06)), int((runde * 24 + s) * schritt) % n, 0.1, 1.0)
     wind = _kreis_rauschen(rng, n, lambda f: _band(f, 420, 1.2))
     return 0.05 * grund + 0.012 * wind + _hall_kreis(0.075 * zither + 0.034 * floete + 0.12 * trommel, 3.2, 0.42, hell=0.4, samen=285)
+
+
+@_teppich("vietnam_teppich")
+def _vietnam_teppich(k, n):
+    # Eigene Gruselmusik für Vietnam (27.12.2026): eine einzelne Saite, deren Töne mit dem Biegestab weit gezogen werden und
+    # beben (wie eine Đàn bầu), dazu Holzklapper, ferne Trommel und Tropfen. Eigene Melodie aus fünf Tönen auf d.
+    rng = k.rng
+    t = np.arange(n) / RATE
+    grund, saiten, holz, trommel, tropf = (np.zeros((n, 2)) for _ in range(5))
+    for hz, a, pos in ((36.7, 1.0, 0.0), (55.0, 0.55, -0.4), (73.4, 0.6, 0.4)):
+        ph = 2 * np.pi * _kreis_hz(hz, n) * t
+        grund += _pan(a * (0.7 + 0.3 * np.sin(2 * np.pi * _kreis_hz(0.11, n) * t + 4 * pos)) * (np.sin(ph) + 0.3 * np.sin(2 * ph + 1)), pos)
+
+    def saite(hz, zuege, lang, a):
+        # zuege: (Zeitpunkt, Halbtöne) – der Ton gleitet weich von Stufe zu Stufe
+        m = int(lang * RATE)
+        u = np.arange(m) / RATE
+        halb = np.interp(u, [z[0] * lang for z in zuege], [z[1] for z in zuege])
+        w = int(0.09 * RATE)
+        halb = np.convolve(np.pad(halb, (w, w), mode="edge"), np.ones(w) / w, "same")[w:-w]
+        halb = halb + 0.42 * np.clip((u - 0.35) / 0.5, 0, 1) * np.sin(2 * np.pi * 5.4 * u)
+        ph = 2 * np.pi * np.cumsum(hz * 2 ** (halb / 12)) / RATE
+        ton = np.sin(ph) + 0.42 * np.sin(2 * ph) * np.exp(-u * 1.1) + 0.2 * np.sin(3 * ph) * np.exp(-u * 2.2) + 0.08 * np.sin(5 * ph) * np.exp(-u * 4)
+        return a * (ton * np.exp(-u * 1.05 / (lang / 3)) * np.clip(u / 0.006, 0, 1) + 0.25 * rng.standard_normal(m) * np.exp(-u / 0.006)) * np.clip((lang - u) / 0.3, 0, 1)
+
+    lied = ((0, 293.7, ((0, -2), (0.12, 0), (0.6, 0), (0.8, -3), (1, -3)), 4.2), (5, 349.2, ((0, 0), (0.3, 0), (0.5, 2), (1, 2)), 3.4), (9, 440.0, ((0, -5), (0.2, 0), (0.7, 0), (1, -5)), 4.6),
+            (14, 392.0, ((0, 0), (0.4, 0), (0.55, -2), (1, -2)), 3.2), (18, 293.7, ((0, 0), (0.5, 0), (0.75, 3), (0.9, 0), (1, 0)), 4.6))
+    schlag = 0.85
+    runden = max(1, round(n / RATE / (24 * schlag)))
+    schritt = n / (runden * 24)
+    for runde in range(runden):
+        for s, hz, zuege, lang in lied:
+            _lege_kreis(saiten, saite(hz, zuege, lang, 1.0), int((runde * 24 + s) * schritt) % n, 0.15, 1.0)
+        for s, a in ((3, 0.6), (3.5, 0.4), (7, 0.7), (12, 0.6), (12.5, 0.4), (17, 0.7), (22, 0.6), (22.25, 0.45), (22.5, 0.35)):
+            m = int(0.25 * RATE)
+            u = np.arange(m) / RATE
+            _lege_kreis(holz, a * (np.sin(2 * np.pi * 1180 * u) + 0.5 * np.sin(2 * np.pi * 2710 * u)) * np.exp(-u / 0.022), int((runde * 24 + s) * schritt) % n, -0.45, 1.0)
+        for s, a in ((0, 1.0), (1, 0.5), (8, 0.8), (16, 1.0), (17, 0.5)):
+            m = int(1.0 * RATE)
+            u = np.arange(m) / RATE
+            _lege_kreis(trommel, a * np.sin(2 * np.pi * (52 * u + 1.6 * (1 - np.exp(-u / 0.025)))) * np.exp(-u / 0.24), int((runde * 24 + s) * schritt) % n, 0.0, 1.0)
+        for s in (2.3, 6.1, 10.7, 13.4, 19.2, 20.9):
+            m = int(0.3 * RATE)
+            u = np.arange(m) / RATE
+            hz = 700 + 500 * rng.random()
+            _lege_kreis(tropf, np.sin(2 * np.pi * np.cumsum(hz * (1 + 2.2 * u)) / RATE) * np.exp(-u / 0.045), int((runde * 24 + s) * schritt) % n, rng.random() * 1.2 - 0.6, 1.0)
+    wasser = _kreis_rauschen(rng, n, lambda f: _band(f, 260, 1.4))
+    return 0.05 * grund + 0.02 * wasser + _hall_kreis(0.085 * saiten + 0.03 * holz + 0.13 * trommel + 0.028 * tropf, 3.4, 0.42, hell=0.4, samen=506)
 
 
 @_teppich("grillen_teppich")
