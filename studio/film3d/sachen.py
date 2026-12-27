@@ -93,7 +93,7 @@ def decke(eltern, br=3.9, la=4.6, c='#2a5aa8', c2='#f0c040', hoch=.0, y=-1.0, z=
     n, m = 60, 60; P = []; F = []
     for j in range(m + 1):
         for i in range(n + 1):
-            u, v = i / n * 2 - 1, j / m; x = u * br / 2; yy = -la / 2 + v * la; k = max(0, abs(u) - .86) / .14; q = math.exp(-(u / .42) ** 2) * (.62 + hoch) * (1 if v > .06 else v / .06) * (1.0 if v < .97 else .9); w = .05 * math.sin(6 * u + 5 * v * 3) * math.sin(9 * v + 2 * u) + .03 * math.sin(17 * v + 6 * u); P.append((x * (1 - .04 * k), yy, q + w - 1.0 * k ** 1.3 + (.10 if v > .93 else 0)))
+            u, v = i / n * 2 - 1, j / m; x = u * br / 2; yy = -la / 2 + v * la; k = max(0, abs(u) - .86) / .14; q = math.exp(-(u / .60) ** 4) * (.62 + hoch) * (1 if v > .06 else v / .06) * (1.0 if v < .97 else .9); w = .05 * math.sin(6 * u + 5 * v * 3) * math.sin(9 * v + 2 * u) + .03 * math.sin(17 * v + 6 * u); P.append((x * (1 - .04 * k), yy, q + w - 1.0 * k ** 1.3 + (.10 if v > .93 else 0)))
     F = [(j * (n + 1) + i, j * (n + 1) + i + 1, (j + 1) * (n + 1) + i + 1, (j + 1) * (n + 1) + i) for j in range(m) for i in range(n)]; N = Netz('decke'); a, b = tuch(c), tuch(c2); p = np.array(P); N.add((p, F), a); N.M = [((f // n) // 10 + (f % n) // 10) % 2 for f in range(len(F))]; N.st = [a, b]; o = N.fertig(eltern, (0, y, z), gewicht=False, winkel=90); q = o.modifiers.new('d', 'SOLIDIFY'); q.thickness = .14; q.offset = -1; return o
 def zimmer(b=13.0, t=13.0, h=8.5, wand='#4f7fa8', boden='#9a6434', nacht=True, fx=-3.0):
     """Zimmer: Rückwand y = t/2, offen zur Kamera; Fenster in der Rückwand bei fx"""

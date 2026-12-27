@@ -19,7 +19,7 @@ def mia(alt=False): return Figur('mia' + str(alt), '#e8b08a', ('zoepfe', '#e6e2d
 def opa(): return Figur('opa', '#e6b48e', ('kurz', '#b8b4ac'), dict(iris='#3a3a3a', alt=True, braue='#a8a49c'), dict(art='jacke', c='#4a6a3a'), dict(c='#5a4a3a', art='stoff'), dict(c='#3a2618', art='leder', sohle='#1a120c', senkel='#c8a060'), extra=[('schal', '#c8482e')], saat=9)
 # ------------------------------------------------ Briefe
 P0 = lambda: papierbild('leer', (), '#fbf5e4')
-def zettel(eltern, bild_, pos=(0, -1.72, 2.55), rot=(0, 0, 0), b=1.95, h=2.5, licht=.22, rueck='#efe5c8'): p = punkt('zettel', eltern, pos); p.rotation_euler = rot; B = Brief('brief_' + os.path.basename(bild_)[:-4], bild_, b, h, p, licht, rueck); B.w = p; return B
+def zettel(eltern, bild_, pos=(0, -1.72, 2.55), rot=(0, 0, 0), b=1.95, h=2.5, licht=.07, rueck='#efe5c8'): p = punkt('zettel', eltern, pos); p.rotation_euler = rot; B = Brief('brief_' + os.path.basename(bild_)[:-4], bild_, b, h, p, licht, rueck); B.w = p; return B
 def halt(neig=.0): return dict(aL=(1.42 + neig, -.17), aR=(1.42 + neig, -.17))
 # ------------------------------------------------ Orte
 def platz():
@@ -129,7 +129,7 @@ def s14(D, t, T):
 def nachtzimmer():
     himmel('nacht', .9); zimmer(13, 13, 8.5, '#4a6f98', '#8a5630', True, -2.6); bett(1.6, 2.6); sonne(1.6, '#6f98ff', (-5, 11, 9), 3); flaechenlicht((-2.6, 7.4, 5.2), (0, 0, 1.5), 3, 1100, '#5f8cff', 3.4); flaechenlicht((-2, -8, 7), (0, 2, 2), 7, 1500, '#7a98ff'); schreibtisch(-3.4, 5.2, 3.6, 1.9); buecher(-4.4, 5.3, 2.56, 4); tischlampe(-2.75, 5.1, 2.55, True, 260); N = Netz('nt'); N.k(holz('#8a5228', 'x'), 1.7, 1.7, 2.0, 4.7, 5.0, 1.0, .08); N.fertig(); tischlampe(4.7, 5.0, 2.0, True, 420); buecher(-5.6, 3.0, 0, 5, 4)
     N = Netz('teppich'); N.add(walze(2.4, .08, 48, rk=.03), tuch('#c8663a', 'strick'), (-2.6, .3, .05)); N.add(walze(1.8, .09, 48, rk=.03), tuch('#f0d8a0', 'strick'), (-2.6, .3, .055)); N.fertig(); st = leuchte('stern', '#fff6d8', 7); R = _r.Random(3); viele('sterne', kasten(.17, .17, .17, .05, 2), st, np.array([(R.uniform(-16, 8), 40, R.uniform(3, 26)) for _ in range(70)]), np.zeros(70), np.array([R.uniform(.5, 1.5) for _ in range(70)])); N = Netz('mond'); N.add(kugel(1.7, 1.7, 1.7, 32), leuchte('mond', '#fff2cc', 3)); N.fertig(None, (-5.2, 38, 10.5))
-    D = dict(held=held(), ben=bruder(), decke=decke(None, 3.9, 4.4, '#2a5aa8', '#e8b83a', hoch=.30, y=1.05)); D['decke'].location.x = 1.6
+    D = dict(held=held(), ben=bruder(), decke=decke(None, 3.9, 4.4, '#2a5aa8', '#e8b83a', hoch=.58, y=1.25)); D['decke'].location.x = 1.6
     V = [papierbild(f'geheim{i}', ('Nice. You found it.', '', "DON'T TELL", 'ANYBODY!', '', 'Free cake', 'until we are 90!'), '#f6e6b8', '#fffef6', 124, stark=i / 8, leuchten=True) for i in range(9)]; D['V'] = V; D['brief'] = zettel(None, V[0], (0, 0, 0), licht=.9, rueck='#c98a3a'); K = punkt('kissen'); N = Netz('kissen'); N.add(kugel(1.1, .6, .32, 26), tuch('#fbf8f0')); N.fertig(K); D['kissen'] = K; D['dinge'] = [D['held'], D['ben'], D['brief'], D['decke'], K]; return D
 def liegt(F, T, au, blick=(0, 0), kopf=(0, 0, 0), x=1.6, aL=(0, .05), aR=(0, .05), saat=0):
     """liegt auf dem Rücken im Bett, Kopf bei +Y"""
@@ -140,7 +140,7 @@ def s15(D, t, T):
 @shot('nacht', 'S16', 'held', 'decke')
 def s16(D, t, T):
     D['glanz'].data.energy = 60; D['glanz'].location = (4.0, 4.2, 4.2); liegt(D['held'], T, 'muede' if t < .5 else 'staunt', (.5 * math.sin(t * 3), .1), (0, .12 * math.sin(t * 2.2), 0)); fahrt(t, 1.9, ((2.3, 2.7, 7.9), (1.65, 4.75, 2.6)), ((1.9, 3.3, 6.9), (1.62, 4.85, 2.6)), 42, .12, 2.0, (1.6, 4.9, 2.9), .7)
-@shot('nacht', 'S17', 'held', 'brief', 'decke')
+@shot('nacht', 'S17', 'held', 'brief')
 def s17(D, t, T):
     k = ein(t, .15, .75); D['brief'].bild(D['V'][0]); hocke(D['held'], 2.3, 4.0, PI / 2 + .12, 1.15, 'schief' if t < .9 else 'staunt', (0, .3), kopf=(-.12 * k, 0, 0)) if False else hocke(D['held'], 2.3, 4.0, PI / 2 - .15, 1.15, 'staunt' if t > .9 else 'schief', kopf=(-.12 * k, -.1, 0), aL=(.9 + .75 * k, -.1), aR=(.9 + .75 * k, -.1), z=2.05); D['brief'].w.location = (4.0, 3.85, 2.6 + 1.3 * k); D['brief'].w.rotation_euler = (0, 0, -PI / 2 + .75); D['brief'].w.scale = (.74,) * 3; D['glanz'].data.energy = 90; D['glanz'].location = (3.9, 3.3, 4.2); fahrt(t, 1.6, ((2.2, -3.2, 4.8), (3.1, 4.2, 3.5)), ((2.5, -2.0, 4.7), (3.2, 4.2, 3.7)), 44, .02, 1.8, (3, 3.8, 3.7))
 @shot('nacht', 'S18', 'held', 'brief')
@@ -181,7 +181,7 @@ def nachtort():
     D = nachtzimmer(); D['glanz'] = birne((3, .3, 2.6), 0, '#ffd890', .5); return D
 ORTE = dict(platz=platz, flur=flur, nacht=nachtort, garten=garten); ENDE = Z.ende + 1.3
 if __name__ == '__main__':
-    import argparse; a = argparse.ArgumentParser(); a.add_argument('zeiten'); a.add_argument('ziel'); a.add_argument('--bogen'); a.add_argument('--nur'); a.add_argument('--br', type=int, default=720); a.add_argument('--proben', type=int, default=8); a.add_argument('--schritt', type=int, default=1); a.add_argument('--mitte', type=float); q = a.parse_args(); B = None; e = sorted(E, key=lambda x: x.von)
+    import argparse; a = argparse.ArgumentParser(); a.add_argument('zeiten'); a.add_argument('ziel'); a.add_argument('--bogen'); a.add_argument('--nur'); a.add_argument('--br', type=int, default=720); a.add_argument('--proben', type=int, default=5); a.add_argument('--schritt', type=int, default=1); a.add_argument('--mitte', type=float); q = a.parse_args(); B = None; e = sorted(E, key=lambda x: x.von)
     if q.bogen: B = [float(x) for x in q.bogen.split(',')]
     if q.mitte is not None: B = [x.von + q.mitte * ((e[i + 1].von if i + 1 < len(e) else ENDE) - x.von) for i, x in enumerate(e)]
     print('Dauer', ENDE, [(x.name, round(x.von, 2)) for x in e]); rechne_film(ORTE, E, ENDE, q.ziel, q.br, q.br * 16 // 9, q.proben, q.nur.split(',') if q.nur else None, B, schritt=q.schritt)
