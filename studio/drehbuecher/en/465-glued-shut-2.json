@@ -1,0 +1,1971 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "We Are a Birthday Present 🎁 Part 2",
+ "geschichte": "en/465-glued-shut-2",
+ "zufall": 4652,
+ "figuren": {
+  "mia": {
+   "name": "Fay",
+   "alter": "kind",
+   "haut": "mittel",
+   "haare": "locken",
+   "haarfarbe": "#ffb0d8",
+   "oberteil": "#1a5aff",
+   "hose": "#ffe02a",
+   "schuhe": "#ff7a1a",
+   "motiv": "rakete",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#ff8a1a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff4ab0",
+   "hose": "#3a4af0",
+   "motiv": "regenbogen",
+   "extras": [
+    "dickbart",
+    "brille",
+    "partyhut"
+   ],
+   "extra_farbe": "#ffd23a",
+   "schuhe": "#ffffff"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#12b8a8",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "fliege"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "karo"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "klebedrin",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.4,
+      0,
+      8.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 20
+    },
+    "opa": {
+     "pos": [
+      2.4,
+      0,
+      8.0
+     ],
+     "ausdruck": "panik",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      -1.4,
+      -1
+     ],
+     "offen": 0,
+     "art": "flug"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": 0,
+     "dauer": 1.5,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STOP SHAKING US!",
+     "von": 0,
+     "bis": "S01~somebody-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       29
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~somebody-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "tut": "schuettelt",
+     "wer": "koenigin",
+     "miene": "froh"
+    },
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 1,
+     "art": "geschenk",
+     "groesse": 0.62
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHAKE SHAKE",
+     "von": "S01~shaking-0.15",
+     "bis": 3.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~somebody-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~somebody-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.05511805511808268
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~shaking-0.15",
+     "dauer": 0.88,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       29
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "flug",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "klebedrin",
+    "leer": true
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      2.6,
+      5.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      -0.4,
+      -2
+     ],
+     "offen": 0,
+     "art": "flug"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S02~bank",
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FLYING GRANDPA",
+     "von": "S02~bank+0.2",
+     "bis": 5.92,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       26
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "socken",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "blau"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "redet",
+     "wer": "koenigin",
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SOCKS?",
+     "von": "S03~socks-0.25",
+     "bis": 8.27,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.800000000000001,
+       24
+      ],
+      "blick": [
+       0,
+       6.1000000000000005,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "koenigin",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "sitzt",
+     "wer": "koenigin",
+     "miene": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE ANT QUEEN",
+     "von": "S04~queen-0.3",
+     "bis": 10.02,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "AGE: DO NOT ASK",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       27
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaeste",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "blau"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "gaeste"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "THOUSANDS!",
+     "von": "S05~thousands-0.1",
+     "bis": "S05~came-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       19
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gaeste2",
+   "von": "S05~came-0.07",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      8.2
+     ],
+     "ausdruck": "panik",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "gaeste"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S05~came",
+     "dauer": 1.0,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "ALL INVITED",
+     "von": "S05~came",
+     "bis": 14.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.8,
+       20
+      ],
+      "blick": [
+       0,
+       3.3,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nochmal",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 1,
+     "art": "geschenk"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AGAIN?!",
+     "von": "S06~she-0.05",
+     "bis": 15.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S06-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S06~she-0.05",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S06~she-0.05",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       28
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "raetsel",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "blau"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "redet",
+     "wer": "koenigin",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "A PUZZLE?",
+     "von": "S07~is-0.05",
+     "bis": 17.37,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.800000000000001,
+       23
+      ],
+      "blick": [
+       0,
+       6.1000000000000005,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "puzzle",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "klebedrin",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "puzzle"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YES.",
+     "von": "S08~yes-0.1",
+     "bis": 18.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S08~now-0.05",
+     "dauer": 0.78,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       27
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "auge",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "klebedrin"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0.05,
+     "art": "auge"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PEEKABOO",
+     "von": "S09~giant-0.1",
+     "bis": 21.77,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S09~ripped-0.1",
+     "dauer": 1.3,
+     "weit": 1,
+     "federn": false
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       27
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "surprise",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "jubel",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S10~surprise-0.2",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "springen",
+     "von": "S10~surprise-0.2",
+     "dauer": 1.0,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "bgm",
+     "was": "jubeln",
+     "von": "S10~surprise-0.15",
+     "dauer": 0.95,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SURPRISE!!!",
+     "von": "S10~surprise-0.1",
+     "bis": 23.22,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~surprise-0.1",
+     "dauer": 0.53,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sauer",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "blau"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "sitzt",
+     "wer": "koenigin",
+     "miene": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO...",
+     "von": "S11~not-0.1",
+     "bis": 24.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.800000000000001,
+       23
+      ],
+      "blick": [
+       0,
+       6.1000000000000005,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.5,
+      0,
+      7.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 165
+    },
+    "opa": {
+     "pos": [
+      2.5,
+      0,
+      7.4
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 195
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "redet",
+     "wer": "koenigin",
+     "miene": "genervt"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S12~already-0.1",
+     "dauer": 1.2,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NINE ALREADY",
+     "von": "S12~nine-0.25",
+     "bis": 27.32,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.3999999999999995,
+       28
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "regal",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "blau"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "regal"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TOWN COLLECTION",
+     "von": "S13~shelf-0.1",
+     "bis": 30.27,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       9.4,
+       31
+      ],
+      "blick": [
+       0,
+       7.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "winkt",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      -8.6,
+      0
+     ],
+     "offen": 0,
+     "art": "regal",
+     "groesse": 1.7
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIIII!!!",
+     "von": "S14~they-0.05",
+     "bis": 31.42,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       8.2,
+       20
+      ],
+      "blick": [
+       0,
+       7.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zurueck",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "blau"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "tut": "sitzt",
+     "wer": "koenigin",
+     "miene": "traurig"
+    },
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      4
+     ],
+     "offen": 0,
+     "art": "geschenk",
+     "groesse": 0.6
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REFUND, PLEASE",
+     "von": "S15~return-0.2",
+     "bis": 33.47,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.05422176684690384
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       29
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "laden",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "laden"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOPE.",
+     "von": "S16~receipt-0.1",
+     "bis": 36.12,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       26
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hut",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "klebedrin"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "hutbon"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FOUND IT!",
+     "von": "S17~hat-0.15",
+     "bis": 38.47,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S17~found",
+     "dauer": 1.4,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       24
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bon",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "blau"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      -0.6,
+      0
+     ],
+     "offen": 0,
+     "art": "bon",
+     "text": "1 USED TOWN|9 COINS|SOLD BY|???"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO CHEAP?!",
+     "von": "S18~nine-0.1",
+     "bis": 40.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       24
+      ],
+      "blick": [
+       0,
+       5.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taeter",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "klebedrin"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -0.4,
+      0,
+      2.8
+     ],
+     "ausdruck": "peinlich",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      1.0,
+      0,
+      3.4
+     ],
+     "offen": 0,
+     "art": "sack",
+     "groesse": 0.72
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "erschrecken",
+     "von": "S19~mayor-0.15",
+     "dauer": 1.0,
+     "ausdruck": "peinlich"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "THE MAYOR?!",
+     "von": "S19~mayor-0.15",
+     "bis": 42.27,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "SELLER FOUND",
+     "balkenfarbe": "#4ad0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "preis",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "klebefest",
+    "farbe": "rosa"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": 40
+    },
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      2.6
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    },
+    "opa": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "wuetend",
+     "richtung": -40
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "schulterzucken",
+     "von": "S20~good-0.2",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD PRICE!",
+     "von": "S20~good-0.1",
+     "bis": 44.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leihen",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "klebedrin"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      4.4
+     ],
+     "ausdruck": "fies",
+     "richtung": 25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "by",
+     "typ": "klebebaby",
+     "pos": [
+      0.9,
+      0,
+      0
+     ],
+     "tut": "sitzt",
+     "offen": 0,
+     "miene": "froh",
+     "groesse": 0.95
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "faust_heben",
+     "von": "S21~so+0.05",
+     "dauer": 1.1,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REVENGE TIME",
+     "von": "S21~borrowed-0.1",
+     "bis": 46.37,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "by",
+     "farbe": "#ff4fb4",
+     "dicke": 0.06822756041366275
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       3.8,
+       14.5
+      ],
+      "blick": [
+       0,
+       3.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kleben",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "klebestadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -0.72,
+      0,
+      2.8
+     ],
+     "ausdruck": "heulen",
+     "richtung": 12
+    },
+    "opa": {
+     "pos": [
+      0.72,
+      0,
+      2.8
+     ],
+     "ausdruck": "schock",
+     "richtung": -12
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0.1,
+      2.8
+     ],
+     "offen": 0,
+     "art": "faeden",
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": "S22~glued",
+     "dauer": 1.6,
+     "ausdruck": "heulen"
+    },
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S22~forever-0.1",
+     "dauer": 1.0,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLUED FOREVER",
+     "von": "S22~forever-0.3",
+     "bis": 48.72,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       9.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mecker",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "klebestadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -0.72,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 25
+    },
+    "opa": {
+     "pos": [
+      0.72,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": -25
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "klebekram",
+     "pos": [
+      0,
+      0.1,
+      2.8
+     ],
+     "offen": 0,
+     "art": "faeden",
+     "groesse": 1.15
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "kopfschuetteln",
+     "von": "S23~both+0.00",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "kopfschuetteln",
+     "von": "S23~both+0.05",
+     "dauer": 1.1,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!!!",
+     "von": "S23~both-0.05",
+     "bis": "S23.ende+0.6",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ende",
+   "von": "S23.ende+0.7",
+   "ort": {
+    "name": "klebestadt",
+    "himmel": "tag"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.5,
+      0,
+      7.6
+     ],
+     "ausdruck": "lachen",
+     "richtung": 150
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "klebeameise",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "klebt",
+     "miene": "froh"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S23.ende+0.8",
+     "dauer": 1.6,
+     "ausdruck": "lachen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GOOD BABY!",
+     "von": "S23.ende+0.9",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23.ende+0.7",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       29
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

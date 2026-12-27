@@ -1,0 +1,5 @@
+// Winzige Stadt auf dem Kopf (Geschichte 463: auf dem Kind wohnt längst schon jemand). Dateiname nach „kleidung.js“.
+import { registriereAccessoire } from '../registry.js';
+import { kiste } from '../bau.js';
+registriereAccessoire({ name: 'kopfdorf', ort: 'kopf', beschreibung: 'Fünf winzige bunte Häuser oben auf den Haaren.', baue: (c, o) => { const k = o.kopf, s = c.skala, t = k.mitte + k.h / 2 + 0.2 * s, g = new c.THREE.Group();
+  [[-0.27, 0.05], [-0.09, 0.12], [0.09, 0.04], [0.27, 0.1], [0, -0.14]].forEach(([x, z], i) => { const b = 0.15 * s, w = kiste(b, b, b, ['#fff4d8', '#ffd2dc', '#d8f4ff', '#fff0a0', '#f0e0ff'][i], { rund: 0.005, rau: 0.8 }), d = new c.THREE.Mesh(new c.THREE.ConeGeometry(b * 0.86, b * 0.8, 4).rotateY(Math.PI / 4), new c.THREE.MeshStandardMaterial({ color: ['#ff4a5a', '#8a4af0', '#ff8a2a', '#1ab8a0', '#ff4aa8'][i] })), tu = kiste(b * 0.28, b * 0.5, 0.01 * s, '#7a4a2a', { rund: 0.002 }); w.position.set(x * s, t, z * s); d.position.set(x * s, t + b * 0.88, z * s); tu.position.set(x * s, t - b * 0.22, z * s + b / 2); d.castShadow = true; g.add(w, d, tu); }); return g; } });
