@@ -484,3 +484,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Stöpsel raus, er hat vor allem Angst, bellt Häuser weg und rennt mit der Stadt am Po davon. Grandpa redet ihn müde. Schluss: Die Mama setzt sich auf alle – auch mit Stöpseln (passt zum Anfang von Teil 1).
 - Versteckter Hinweis: Die orangen Stöpsel sind von der ersten Sekunde an zu sehen.
 - Eigener Look: eckig-runder brauner Riese mit rosa Handtuch-Turban, Mama mit Lockenwicklern. Nichts von Encanto oder bekannten Capybara-Figuren.
+
+## Meerechse (Marine Iguana): Der schrumpfende Riese (463)
+- Echt: Wenn das Futter knapp wird, werden Meerechsen auf Galápagos kürzer, bis zu 20 Prozent in zwei Jahren, vermutlich auch die Knochen; später wachsen sie wieder ([Natural History Museum](https://www.nhm.ac.uk/discover/shrinking-galapagos-marine-iguanas.html), [Science News](https://www.sciencenews.org/?p=31747)). Überschüssiges Salz niesen sie aus ([Discover Wildlife](https://www.discoverwildlife.com/animal-facts/reptiles/marine-iguana-sneeze-galapagos)).
+- Teil 1: Die Stadt lebt auf dem Rücken, der Riese wird jeden Tag kleiner, am Ende trägt Grandpa ihn. Schluss: Er schrumpft nicht – WIR wachsen.
+- Teil 2: Alle sind Riesen, schuld ist Grandpas Suppe (Leguan-Nieser als „Gratis-Salz“). Alle niesen es aus. Schluss: Auf dem Kopf des Kindes wohnt jetzt eine winzige Stadt, und dort ruft ein winziges Kind den ersten Satz von Teil 1.
+- Versteckter Hinweis: Der Suppentopf steht von Anfang an im Bild; in Teil 2 sitzen schon früh Häuschen auf dem Kopf.
+- Eigener Look: türkis-schwarze Echse mit Korallen-Zacken, Salzkruste als Mütze, gelbe Schwimmbrille. Nichts von Godzilla, Rango, Pascal.
