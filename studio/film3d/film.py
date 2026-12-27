@@ -19,28 +19,28 @@ class Einst:
     def __init__(s, name, von, ort, tu, start=None): s.name = name; s.von = von; s.ort = ort; s.tu = tu; s.start = start
 def wackel(t, st=1.0, saat=0.0): return Vector((math.sin(t * 1.3 + saat) * .6 + math.sin(t * 2.9 + 2 * saat) * .4, math.sin(t * 1.1 + 4 + saat) * .5, math.sin(t * 1.7 + 1 + saat) * .6 + math.sin(t * 3.7 + saat) * .25)) * .035 * st
 def alle_beweglich(): return [o for o in bpy.context.scene.objects if o.type in ('EMPTY', 'CAMERA', 'LIGHT') or o.get('beweglich')]
-def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder=None, teil=(0, 1), schritt=1):
+def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder=None, teil=(0, 1), schritt=1, scharf=False):
     """orte = {name: baufunktion() -> dict der Dinge}; E = Einstellungen; bilder = Liste Sekunden (Vorschau) statt aller Bilder"""
-    os.makedirs(ziel, exist_ok=True); E = sorted(E, key=lambda e: e.von); G = [(e, round(e.von * FPS), round((E[i + 1].von if i + 1 < len(E) else ende) * FPS)) for i, e in enumerate(E)]; auftrag = []
+    os.makedirs(ziel, exist_ok=True); en = 'jpg' if scharf and bilder is None else 'png'; E = sorted(E, key=lambda e: e.von); G = [(e, round(e.von * FPS), round((E[i + 1].von if i + 1 < len(E) else ende) * FPS)) for i, e in enumerate(E)]; auftrag = []
     for i, (e, a, b) in enumerate(G):
         F = range(a, b, schritt) if bilder is None else [f for f in (round(x * FPS) for x in bilder) if a <= f < b]
-        F = [f for f in F if not os.path.exists(f'{ziel}/{f:05d}.png')]
+        F = [f for f in F if not os.path.exists(f'{ziel}/{f:05d}.{en}')]
         if nur and e.name not in nur: continue
         if F: auftrag.append((i, e, a, b, F))
     n = sum(len(q[4]) for q in auftrag); print(f'{n} Bilder, {len(auftrag)} Einstellungen', flush=True); fertig = 0; t0 = time.time()
     for ort in dict.fromkeys(q[1].ort for q in auftrag):
-        leer(); s = bpy.context.scene; D = orte[ort](); rechnen(br, ho, proben, True); c = s.cycles; c.adaptive_threshold = .1; c.use_fast_gi = True; c.fast_gi_method = 'REPLACE'; c.ao_bounces_render = D.get('_ao', 1); c.denoising_prefilter = 'FAST'; c.samples = D.get('_proben', proben); c.use_adaptive_sampling = proben > 6; c.adaptive_min_samples = 4; c.denoising_quality = os.environ.get('RAUSCH', 'HIGH'); kamera((0, -10, 3), (0, 0, 3)); sicht = {o.name: o.hide_render for o in s.objects}
+        leer(); s = bpy.context.scene; D = orte[ort](); rechnen(br, ho, proben, not scharf); s.render.image_settings.file_format = 'JPEG' if en == 'jpg' else 'PNG'; s.render.image_settings.quality = 96; c = s.cycles; c.adaptive_threshold = .1; c.use_fast_gi = True; c.fast_gi_method = 'REPLACE'; c.ao_bounces_render = D.get('_ao', 1); c.denoising_prefilter = 'FAST'; c.samples = D.get('_proben', proben); c.use_adaptive_sampling = proben > 6; c.adaptive_min_samples = 4; c.denoising_quality = os.environ.get('RAUSCH', 'HIGH'); kamera((0, -10, 3), (0, 0, 3)); sicht = {o.name: o.hide_render for o in s.objects}
         for i, e, a, b, F in auftrag:
             if e.ort != ort: continue
             for o in s.objects: o.animation_data_clear(); o.hide_render = sicht.get(o.name, False)
             if e.start: e.start(D)
             basis = 10000 * (i % 90); O = alle_beweglich()
-            for f in sorted({g for x in F for g in (x - 1, x, x + 1)}):
+            for f in [] if scharf else sorted({g for x in F for g in (x - 1, x, x + 1)}):
                 bpy.app.driver_namespace.__setitem__('T', f / FPS); e.tu(D, f / FPS - e.von, f / FPS)
                 for o in O: o.keyframe_insert('location', frame=basis + f - a + 5); o.keyframe_insert('rotation_quaternion' if o.rotation_mode == 'QUATERNION' else 'rotation_euler', frame=basis + f - a + 5); o.keyframe_insert('scale', frame=basis + f - a + 5) if o.type == 'EMPTY' else None
             K = s.camera
             for f in F:
-                s.frame_set(basis + f - a + 5); bpy.app.driver_namespace.__setitem__('T', f / FPS); e.tu(D, f / FPS - e.von, f / FPS); p = f'{ziel}/{f:05d}.png'; s.render.filepath = p + '.t.png'; bpy.ops.render.render(write_still=True); os.replace(p + '.t.png', p); fertig += 1
+                scharf or s.frame_set(basis + f - a + 5); bpy.app.driver_namespace.__setitem__('T', f / FPS); e.tu(D, f / FPS - e.von, f / FPS); p = f'{ziel}/{f:05d}.{en}'; s.render.filepath = p + '.t.' + en; bpy.ops.render.render(write_still=True); os.replace(p + '.t.' + en, p); fertig += 1
                 if fertig % 10 == 0 or fertig < 4: print(f'BILD {fertig}/{n} {e.name} {f} {(time.time() - t0) / fertig:.1f}s/Bild', flush=True)
 def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
     """Zwei bis drei Wörter, weiß, fett, dicker schwarzer Rand"""
@@ -57,6 +57,8 @@ def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
     hh = lambda t: .885 if any(x <= t < y for x, y in tief) else hoehe
     o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\pos({br // 2},{int(ho * hh(a))})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
 FARBE = 'eq=contrast=1.10:saturation=1.26:gamma=1.02,colorbalance=rs=-.015:bs=.03:rh=.03:bh=-.035'
-def schneiden(bilder, zeiten, ton, ziel, dauer, farbe=FARBE):
+DUNKEL = "eq=contrast=1.20:saturation=1.22:gamma=.97,colorbalance=rs=-.03:bs=.06:rh=.04:bh=-.04,vignette=PI/5.2"
+def schneiden(bilder, zeiten, ton, ziel, dauer, farbe=None):
+    hell = not os.path.exists(bilder + '/00000.jpg'); en = 'png' if hell else 'jpg'; farbe = farbe or (FARBE if hell else DUNKEL); gl = '0.35' if hell else '0.22'; us = '0.7' if hell else '0.45'
     a = zeiten.replace('.json', '.ass'); untertitel(zeiten, a)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', bilder + '/%05d.png', '-i', ton, '-t', f'{dauer:.3f}', '-filter_complex', f"[0:v]format=gbrp,split[a][b];[b]gblur=sigma=14,lutrgb=r='max(val-150\\,0)*0.9':g='max(val-150\\,0)*0.8':b='max(val-160\\,0)*0.7'[g];[a][g]blend=all_mode=screen:all_opacity=0.35,{farbe},scale=1080:1920:flags=lanczos,unsharp=5:5:0.7,subtitles=f={a}:fontsdir={HIER}/schrift,format=yuv420p[v]", '-map', '[v]', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-maxrate', '9M', '-bufsize', '18M', '-c:a', 'copy', '-movflags', '+faststart', ziel], check=True, stdin=subprocess.DEVNULL)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', bilder + '/%05d.' + en, '-i', ton, '-t', f'{dauer:.3f}', '-filter_complex', f"[0:v]format=gbrp,split[a][b];[b]gblur=sigma=14,lutrgb=r='max(val-150\\,0)*0.9':g='max(val-150\\,0)*0.8':b='max(val-160\\,0)*0.7'[g];[a][g]blend=all_mode=screen:all_opacity={gl},{farbe},scale=1080:1920:flags=lanczos,unsharp=5:5:{us},subtitles=f={a}:fontsdir={HIER}/schrift,format=yuv420p[v]", '-map', '[v]', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-maxrate', '14M', '-bufsize', '28M', '-c:a', 'copy', '-movflags', '+faststart', ziel], check=True, stdin=subprocess.DEVNULL)

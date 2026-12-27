@@ -2,7 +2,7 @@
 from kern import *
 BODEN = [None]  # Gelände (mit hoehe(x, y)): die Kamera bleibt immer darüber
 def zeig(o, an=True):
-    for q in ([o] + list(o.children_recursive)): q.hide_render = not an
+    for q in ([o] + list(o.children_recursive)): q.hide_render = not bool(an)
 def nur(alle, *an):
     """Von allen Dingen nur diese zeigen (Figur, Objekt oder leerer Punkt)"""
     k = lambda x: getattr(x, 'w', x)

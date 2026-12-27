@@ -108,6 +108,47 @@ def kettenlage(K, weg, eng=1.0, dreh0=0.0):
         o.hide_render = i >= m
         if i >= m: continue
         d = s * (i + .5); p = np.array([np.interp(d, D, X[:, j]) for j in range(3)]); q = np.array([np.interp(min(D[-1], d + .1), D, X[:, j]) for j in range(3)]) - np.array([np.interp(max(0, d - .1), D, X[:, j]) for j in range(3)]); o.location = p; o.rotation_quaternion = Vector(q).to_track_quat('Z', 'Y') @ Euler((0, 0, dreh0 + (PI / 2 if i % 2 else 0))).to_quaternion()
+def _maske(s, kst, gl, Y, Z0, hoerner, zst=None, nh=13):
+    dk = stoff('hoehle', '#030203', rau=1); zst = zst or kst
+    # Knochenmaske: langer Schädel mit tiefen Augenhöhlen
+    N = Netz('maske'); F = [('m', (0, Y + .1, Z0 + .95), (0, Y - .35, Z0 + .92), .56, .50), ('m', (0, Y - .5, Z0 + .62), (0, Y - 1.35, Z0 + .10), .30, .24), ('m', (.14, Y - .7, Z0 + .40), (.16, Y - 1.35, Z0 + .02), .20, .18), ('m', (.08, Y - .62, Z0 + .90), (.60, Y - .30, Z0 + 1.02), .16, .15), ('m', (.60, Y - .30, Z0 + 1.02), (.66, Y - .05, Z0 + .55), .14, .15), ('m', (.64, Y - .15, Z0 + .45), (.30, Y - .72, Z0 + .30), .15, .16)]; F += [(a, (-p[0], *p[1:]), (-q[0], *q[1:]), u, v) for a, p, q, u, v in F if p[0] or q[0]]; P, Fa = giess(F, .045, .12); N.add((P, [tuple(q) for q in Fa]), kst)
+    [N.add(kugel(.20, .22, .17, 14), dk, (v * .34, Y - .42, Z0 + .66)) for v in (-1, 1)]; [N.add(kugel(.105, .09, .075, 14), gl, (v * .35, Y - .60, Z0 + .67), (0, v * -.35, 0)) for v in (-1, 1)]; [N.add(kugel(.07, .1, .11, 10), dk, (v * .10, Y - 1.56, Z0 + .16), (.3, 0, 0)) for v in (-1, 1)]
+    gebiss(N, zst, Y - .72, Z0 - .02, .36, .78, nh, .36); [[horn([(v * w[0][0], *w[0][1:])] + [(v * a, b, c) for a, b, c in w[1:]], r, kst, N) for w, r in hoerner(Y + .1, Z0 + .35)] for v in (-1, 1)]
+    s.teil('kopf', N, 60); N = Netz('unter'); gebiss(N, zst, Y - .52, Z0 - .36, .32, .72, nh, .32, -1); s.teil('kiefer', N)
+def _kopfform(b, Y, Z0): b['form'] += [('kopf', (0, Y + .35, Z0 + .55), (0, Y - .05, Z0 + .6), .72, .66), ('hals', (0, .3, 8.0), (0, Y + .3, Z0 + .2), .62, .5), ('kiefer', (.55, Y + .05, Z0 + .15), (.40, Y - .60, Z0 - .42), .17, .16), ('kiefer', (.36, Y - .55, Z0 - .42), (.12, Y - 1.05, Z0 - .44), .17, .15), ('kiefer', (0, Y - .2, Z0 - .30), (0, Y - .8, Z0 - .40), .22, .16)]; return b
+def _fesseln(s, sch, arm, ei):
+    for v, q in ((1, 'L'), (-1, 'R')):
+        N = Netz('fessel'); x0, zz = v * (sch + .54), 7.75 - 3.35 * arm; N.add(walze(.50, .75, 28, rk=.06), ei, (x0, -.03, zz)); [N.add(walze(.56, .13, 28, rk=.04), ei, (x0, -.03, zz + dz)) for dz in (-.3, .3)]; [N.add(kugel(.07, .07, .07, 8), ei, (x0 + .5 * math.cos(a), -.03 + .5 * math.sin(a), zz)) for a in np.linspace(0, TAU, 9)[:-1]]
+        s.teil('unterarm' + q, N, 60)
+
+def knochenhund(name='hund', gr=.62, h=.08):
+    """Rang 1: ausgezehrter Kettenhund, Totenschädel mit langen Ohrenhörnern, giftgrüne Augen"""
+    b = _kopfform(mensch(schulter=1.55, brust=.95, arm=1.05, bauch=.55, mager=.62, hals=.6), -.95, 8.55); b['form'] += [('brust', (0, .8 + .05 * i, 8.0 - .42 * i), (0, 1.35, 8.35 - .42 * i), .15, .02) for i in range(7)]
+    s = Bestie(name, b, hautmonster('hundhaut', '#1a1614', '#6a5a4c', None, rau=.5), h, gr); kst = knochenst('#cfc6b0', 'hundkn'); _maske(s, kst, leuchte('gruenauge', '#7aff3a', 40), -.95, 8.55, lambda y, z: [([(.45, y + .2, z + .9), (.9, y + .9, z + 1.7), (1.0, y + 1.9, z + 1.9)], .20)]); _fesseln(s, 1.55, 1.05, eisen()); return s
+def hornbulle(name='bulle', gr=.95, h=.08):
+    """Rang 3: Rammbock aus Muskeln, Stierhörner, rote Glut"""
+    b = _kopfform(mensch(schulter=2.55, brust=1.45, arm=1.05, bauch=1.0, mager=-.12, hals=.5), -.95, 8.45); b['form'] += [('brust', (.5, .7, 7.7), (1.8, .5, 8.0), .7, .55), ('brust', (0, .8, 8.2), (0, .9, 7.4), .6, .6)]
+    s = Bestie(name, b, hautmonster('bullhaut', '#2a0e10', '#8a3a30', None, rau=.42), h, gr); kst = knochenst('#e0d0a8', 'bullkn'); _maske(s, kst, leuchte('rotauge', '#ff2410', 50), -.95, 8.45, lambda y, z: [([(.5, y + .1, z + .8), (1.9, y + .2, z + 1.0), (2.5, y - .6, z + 1.7), (2.3, y - 1.7, z + 2.3)], .36), ([(.35, y - .1, z + 1.0), (.55, y - .1, z + 1.6)], .13)]); _fesseln(s, 2.55, 1.05, eisen()); return s
+def dornenkoenig(name='koenig', gr=1.35, h=.08):
+    """Rang 10, das Monster der Legende: violett leuchtende Risse, Dornenkrone, zerfetzte Flügel"""
+    b = _kopfform(mensch(schulter=2.2, brust=1.2, arm=1.12, bauch=.75, mager=.05, hals=.5), -.95, 8.55); b['form'] += [('brust', (0, .85, 8.0 - .5 * i), (0, 1.7, 8.6 - .5 * i), .2, .03) for i in range(5)]
+    s = Bestie(name, b, hautmonster('koenighaut', '#100a1c', '#4a3a68', '#b03aff', 12.0, risse=.62, rau=.4, rissgr=1.5, ohne=8.3, kern_=(0, -.3, 7.0, 3.9)), h, gr); kst = knochenst('#8f86a4', 'koenigkn')
+    _maske(s, kst, leuchte('lilaauge', '#c860ff', 60), -.95, 8.55, lambda y, z: [([(.25 + .13 * i, y - .1 + .15 * i, z + 1.0 - .06 * i), (.45 + .32 * i, y + .2 * i, z + 1.9 - .10 * i), (.40 + .45 * i, y + .1 + .3 * i, z + 2.9 - .35 * i)], .16) for i in range(4)]); _fesseln(s, 2.2, 1.12, eisen())
+    fl = stoff('fluegelhaut', '#2a1838', '#0c0614', rau=.55, skala=1.4, menge=.8, beule=.5, bskala=6)
+    for v, q in ((1, 'L'), (-1, 'R')):
+        N = Netz('fluegel'); A = np.array([v * .7, .75, 7.9]); T = [np.array(p) * (v, 1, 1) for p in ((3.2, 2.0, 11.8), (6.8, 2.6, 13.0), (7.6, 2.8, 8.6), (6.0, 2.7, 5.6), (3.4, 2.2, 4.0))]; E = T[0]; horn([A, (A + E) / 2 + (0, .2, .3), E, E + (v * .2, 0, .9)], .28, kst, N, False); [horn([E, (E + t) / 2 + (0, .25, .35), t], .16, kst, N, False) for t in T[1:]]; F_ = [A + (0, 0, -.6)] + T[::-1][:4]; V = []; Q = []
+        for a, b_ in zip(F_[:-1], F_[1:]):
+            n0 = len(V); n = 8
+            for i in range(n + 1):
+                for j in range(n + 1): u, w = i / n, j / n; rand = a + (b_ - a) * u; m = rand + (E - rand) * (.30 * math.sin(PI * u) * (1 - .3 * ((i * 7) % 3))); V.append(tuple(E + (m - E) * w + np.array([0, .35 * math.sin(PI * u) * w, 0])))
+            Q += [(n0 + i * (n + 1) + j, n0 + (i + 1) * (n + 1) + j, n0 + (i + 1) * (n + 1) + j + 1, n0 + i * (n + 1) + j + 1) for i in range(n) for j in range(n)]
+        N.add((V, Q), fl); s.teil('schluessel' + q, N, 80)
+    return s
+def nachtwesen(name='nacht', gr=1.0, h=.07):
+    """Das Monster, das keine Kette hält (Kaels wahre Gestalt): pechschwarz, schlank, riesige geschwungene Hörner, kaltes Licht"""
+    b = _kopfform(mensch(schulter=2.5, brust=1.3, arm=1.22, bauch=.7, mager=0.0, hals=.5), -.95, 8.55); b['form'] += [('brust', (.25 * v, .85, 8.2 - .5 * i), (.5 * v, 2.0 - .12 * i, 9.0 - .5 * i), .22, .02) for i in range(5) for v in (1,)] + [('oberarmL', (2.6, .2, 8.0), (3.2 + .2 * i, .4 + .4 * i, 9.0 - .2 * i), .24, .02) for i in range(3)]
+    s = Bestie(name, b, hautmonster('nachthaut', '#040408', '#22242e', '#5adcff', 12.0, risse=.60, rau=.30, lack=.5, rissgr=1.3, ohne=8.3, kern_=(0, -.4, 7.2, 3.4)), h, gr); kst = stoff('nachtkn', '#15151c', '#050508', rau=.32, skala=2, beule=.4, bskala=8, lack=.5); zst = knochenst('#e8e6e0', 'nachtzahn')
+    _maske(s, kst, leuchte('weissauge', '#dff8ff', 90), -.95, 8.55, lambda y, z: [([(.42, y + .1, z + .95), (1.5, y + .7, z + 1.5), (2.3, y + .5, z + 2.9), (1.7, y - .5, z + 4.3), (.9, y - 1.2, z + 4.7)], .36), ([(.6, y + .3, z + .8), (1.5, y + 1.2, z + .9), (2.1, y + 1.5, z + 1.7)], .20)], zst); _fesseln(s, 2.5, 1.22, eisen()); return s
 # ------------------------------------------------ Die Monster aus „Leere Kette“ (544)
 def kettenfresser(name='fresser', gr=1.0, h=.07):
     """Der Koloss, der seinen Meister fraß: schwarze Muskeln, Hochofen in der Brust, Knochenmaske mit Geweih, zerrissene Ketten"""

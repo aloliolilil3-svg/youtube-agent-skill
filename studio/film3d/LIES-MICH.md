@@ -23,3 +23,11 @@ Gelernt:
 - `filme/inkwelt.py` + `inkman1.py`, `inkman2.py`: Film 510 in zwei Teilen.
 - `film.py`: Umgebung `TIEF="39.1-44.0"` setzt die Untertitel in diesen Zeiten tiefer, wenn Text im Bild steht.
 - Fertige Dateien nie anfassen, solange noch geschnitten wird: erst unter anderem Namen fertig schreiben, dann umbenennen.
+
+## ★ Der neue dunkle Look (27.12. nachts, Pflicht für alle neuen Block-Filme)
+- `held.py` (Figuren mit gemalter Kleidung, wehendem Stoff), `scharf.py` (scharfe Gesichter), `bestie.py` (Monster), `festung.py` (Mauern, Türme, Ketten, Käfige, Asche). Vorlage: `filme/kettenwelt.py` + `chain1.py` + `chain2.py` (Geschichte 544).
+- `rechne_film(..., scharf=True)`: 1080×1920, 3 Proben, JPEG, keine Bewegungsunschärfe. Zwei Prozesse nach Orten getrennt (`--ort rk` und `--ort f`) = etwa 9 s je Bild, 4–5 Stunden je Teil.
+- Schreie: `gebruell`, `gebruell_lang` (Schlag bei 1,0 s), `gebruell_kurz`, `monster_knurren`, `monster_lachen`, `monster_jaulen`. Für den größten Schrei eine Sprechpause einbauen (`pause_rein.py ORDNER NR=SEK`).
+- Gesichtslicht `ges(D, wo, ziel, watt)` in jeder Einstellung, sonst saufen Gesichter ab. Riese und kleine Figur zugleich im Bild: `zwischen(kamera, a, b)`.
+- Riesen sind viel höher als gedacht (Größe 3,4 = etwa 33 hoch): Kamera weit weg oder Blick steil nach oben. Für Szenen mit einem Menschen daneben den Riesen kleiner machen (`M.w.scale`).
+- Kamera nie in die Menge stellen (Köpfe verdecken alles).
