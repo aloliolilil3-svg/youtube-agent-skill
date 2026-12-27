@@ -1,0 +1,1878 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "Our Giant Turned Inside Out 🍍 Part 1",
+ "geschichte": "en/467-pineapple-pose-1",
+ "zufall": 4671,
+ "figuren": {
+  "mia": {
+   "name": "Kiko",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "tolle",
+   "haarfarbe": "#2a4aff",
+   "oberteil": "#fff04a",
+   "hose": "#ff3a6a",
+   "schuhe": "#ffffff",
+   "motiv": "blitz",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#2ae8ff",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#ff8a1a",
+   "hose": "#1a9a5a",
+   "motiv": "punkte",
+   "extras": [
+    "dickbart",
+    "brille",
+    "kappe"
+   ],
+   "extra_farbe": "#e0202a",
+   "schuhe": "#ffffff"
+  },
+  "opal": {
+   "name": "Lamp",
+   "alter": "senior",
+   "haut": "#7affc0",
+   "haare": "haarkranz",
+   "haarfarbe": "#d8fff0",
+   "oberteil": "#ff8a1a",
+   "hose": "#1a9a5a",
+   "motiv": "punkte",
+   "extras": [
+    "dickbart",
+    "brille",
+    "lampenschirm"
+   ],
+   "extra_farbe": "#ffe04a",
+   "schuhe": "#ffffff"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#7a3af0",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "fliege"
+   ],
+   "extra_farbe": "#5affe0",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "pip": {
+   "name": "Pip",
+   "alter": "erwachsen",
+   "groesse": 0.86,
+   "haut": "dunkel",
+   "haare": "locken",
+   "haarfarbe": "#e8e0f0",
+   "augenfarbe": "#3a2418",
+   "oberteil": "#ff8a2a",
+   "aermel": "lang",
+   "hose": "#ff8a2a",
+   "schuhe": "#6a4ab8",
+   "extras": [
+    "posttasche",
+    "kompasshut"
+   ],
+   "extra_farbe": "#6a4ab8"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.6,
+      0,
+      7.6
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "opa": {
+     "pos": [
+      2.6,
+      0,
+      7.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "zittert",
+     "offen": 0.3,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.9,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "erschrecken",
+     "von": 0.2,
+     "dauer": 1.2,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "INSIDE OUT!!!",
+     "von": 0,
+     "bis": "S01~and-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": 0,
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": 0,
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.2,
+       29
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    },
+    {
+     "von": 1.3,
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       21
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~and-0.07",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "kopf"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      4.4,
+      3.0
+     ],
+     "ausdruck": "schreien",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      2.0,
+      5.6,
+      2.6
+     ],
+     "ausdruck": "panik",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S01~and",
+     "dauer": 1.4,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "zappeln",
+     "von": "S01~and",
+     "dauer": 1.4,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE LIVE IN THERE!",
+     "von": "S01~we",
+     "bis": 3.52,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       24
+      ],
+      "blick": [
+       0,
+       6.9,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "kippen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "mantel"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "froh",
+     "richtung": 15
+    },
+    "opa": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "gelangweilt",
+     "richtung": -15
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S02~our+0.10",
+     "dauer": 1.5,
+     "ausdruck": "froh"
+    },
+    {
+     "wer": "opa",
+     "was": "telefonieren",
+     "von": "S02~lives",
+     "dauer": 2.2,
+     "ausdruck": "gelangweilt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOAK TOWN",
+     "von": "S02~cloak-0.15",
+     "bis": 6.93,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "schwebt",
+     "offen": 0,
+     "miene": "wach"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "VAMPIRE SQUID",
+     "von": "S03~vampire-0.1",
+     "bis": 9.12,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "BLOOD: 0 PERCENT",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       28
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "blut",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0.4,
+      0
+     ],
+     "offen": 0,
+     "art": "saft"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO BLOOD",
+     "von": "S04~drink-0.1",
+     "bis": 11.5,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       25
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schnee",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "mantel",
+    "leer": true
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "redet",
+     "offen": 0,
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SNOW? YUM!",
+     "von": "S05~snow-0.2",
+     "bis": 13.25,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       24
+      ],
+      "blick": [
+       0,
+       6.300000000000001,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haufen",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schnee"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "DEAD STUFF",
+     "von": "S06~dead-0.1",
+     "bis": "S06~poop-0.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AND POOP!",
+     "von": "S06~poop-0.05",
+     "bis": 16.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.8,
+       22
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mann",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "mantel"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      -2.7,
+      0,
+      4.4
+     ],
+     "ausdruck": "stolz",
+     "richtung": 20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0.7,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "schneemann",
+     "miene": "froh",
+     "groesse": 0.92
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "jubeln",
+     "von": "S07~built-0.1",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POOP SNOWMAN",
+     "von": "S07~snowman-0.4",
+     "bis": 18.34,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S07-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.06714164132637808
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       21
+      ],
+      "blick": [
+       0,
+       4.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leck",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "mantel"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "lecker",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "nicken",
+     "von": "S08~licked",
+     "dauer": 0.9,
+     "ausdruck": "lecker"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WHY?!",
+     "von": "S08~licked-0.1",
+     "bis": 19.8,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "schnell_ran"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      2.7,
+      0,
+      7.4
+     ],
+     "ausdruck": "panik",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "zittert",
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S09~something-0.1",
+     "dauer": 0.9,
+     "ausdruck": "panik"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "UH-OH...",
+     "von": "S09~scared-0.25",
+     "bis": 22.14,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S09~scared-0.25",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S09~scared-0.25",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.6,
+       28
+      ],
+      "blick": [
+       0,
+       6.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuelp",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "sitzt",
+     "offen": 0.05,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CLOAK UP!",
+     "von": "S10~cloak-0.15",
+     "bis": 26.09,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "vo",
+     "von": "S10~pull",
+     "dauer": 1.7,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S10-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       29
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "decke",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "kopf"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.2,
+      0,
+      5.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 150
+    },
+    "bgm": {
+     "pos": [
+      2.2,
+      0,
+      5.6
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 210
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S11~suddenly+0.02",
+     "dauer": 1.8,
+     "ausdruck": "baff"
+    },
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S11~ceiling-0.2",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "STREET UP THERE?!",
+     "von": "S11~street-0.1",
+     "bis": 28.42,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.4,
+       25
+      ],
+      "blick": [
+       0,
+       7.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stachel",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      7.6
+     ],
+     "ausdruck": "schock",
+     "richtung": 180
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "tut": "sitzt",
+     "offen": 0,
+     "ananas": true
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "erschrecken",
+     "von": "S12~spikes-0.1",
+     "dauer": 0.9,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SO SPIKY",
+     "von": "S12~spikes-0.1",
+     "bis": "S12~scientists-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.8,
+       28
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pose",
+   "von": "S12~scientists-0.07",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "dreht",
+     "offen": 0,
+     "ananas": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "PINEAPPLE POSE",
+     "von": "S12~pineapple-0.2",
+     "bis": 32.86,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "DEFENSE: MAX LEVEL",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12~scientists-0.07",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.800000000000001,
+       28
+      ],
+      "blick": [
+       0,
+       6.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schleim",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer",
+    "glueh": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "schleim",
+     "offen": 0,
+     "miene": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLOW SLIME!",
+     "von": "S13~glowing-0.1",
+     "bis": "S13~ink-0.12",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       25
+      ],
+      "blick": [
+       0,
+       6.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dunkel",
+   "von": "S13~ink-0.07",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "meer",
+    "glueh": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      6.2
+     ],
+     "ausdruck": "verwirrt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "klecks"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "umschauen",
+     "von": "S13~useless-0.1",
+     "dauer": 1.2,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "INK? NOPE.",
+     "von": "S13~useless-0.1",
+     "bis": 37.21,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#d8c0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       4.6,
+       19
+      ],
+      "blick": [
+       0,
+       3.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "leucht",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "mantel",
+    "glueh": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": 15
+    },
+    "pip": {
+     "pos": [
+      0.95,
+      0,
+      3.0
+     ],
+     "ausdruck": "stern_augen",
+     "richtung": -15
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "art": "klecks"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S14~whole-0.1",
+     "dauer": 1.2,
+     "ausdruck": "stern_augen"
+    },
+    {
+     "wer": "pip",
+     "was": "umschauen",
+     "von": "S14~now+0.10",
+     "dauer": 1.3,
+     "ausdruck": "stern_augen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GLOW TOWN",
+     "von": "S14~glows-0.3",
+     "bis": 39.02,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lampe",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "mantel",
+    "glueh": true
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opal": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "genervt",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "offen": 0,
+     "art": "huelle"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opal",
+     "was": "arme_verschraenken",
+     "von": "S15~grandpa+0.00",
+     "dauer": 1.3,
+     "ausdruck": "genervt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NEW LAMP",
+     "von": "S15~lamp-0.3",
+     "bis": 40.55,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "ananasmeer",
+    "wo": "mantel"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      6.4
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 20
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "umschauen",
+     "von": "S16~then+0.00",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "...?",
+     "von": "S16~quiet-0.1",
+     "bis": 42.03,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       22
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warm",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "ananaspizza",
+    "wo": "zu"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "heiss",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S17~the+0.00",
+     "dauer": 1.2,
+     "ausdruck": "heiss"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HOT HOT HOT",
+     "von": "S17~warm-0.2",
+     "bis": 43.79,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.8
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "weich",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "ananaspizza",
+    "wo": "zu"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "ekel",
+     "richtung": 0
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "offen": 0,
+     "art": "kaese"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S18~and-0.05",
+     "dauer": 1.6,
+     "ausdruck": "verwirrt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "CHEESY?!",
+     "von": "S19~cheesy-0.15",
+     "bis": 46.07,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "guck",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "ananaspizza",
+    "wo": "offen"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      6.0
+     ],
+     "ausdruck": "kinnlade",
+     "richtung": 180
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S20~looked",
+     "dauer": 0.8,
+     "ausdruck": "kinnlade"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WAIT...",
+     "von": "S20~looked-0.05",
+     "bis": 47.14,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.2,
+       23
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "ananaspizza",
+    "wo": "kueche"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "ananassquid",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "sitzt",
+     "offen": 0,
+     "ananas": true
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SHE DID WHAT?",
+     "von": "S21~did",
+     "bis": "S21~giant-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       27
+      ],
+      "blick": [
+       0,
+       6.2,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pizza2",
+   "von": "S21~giant-0.1",
+   "ort": {
+    "name": "ananaspizza",
+    "wo": "kueche"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "pizza"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WE ARE A TOPPING!!!",
+     "von": "S21~pizza",
+     "bis": "S21.ende+1.1",
+     "bild_y": 0.12,
+     "breite": 0.9,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.0,
+       28
+      ],
+      "blick": [
+       0,
+       5.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "rausfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "teil2",
+   "von": "S21.ende+1.2",
+   "ort": {
+    "name": "ananaspizza",
+    "wo": "kueche"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "ananaskram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0.05,
+     "art": "karton"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PART 2!!!",
+     "von": "S21.ende+2.2",
+     "bis": "S21.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S21.ende+1.5",
+     "dauer": 1.6,
+     "weit": 0.9,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21.ende+1.2",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.199999999999999,
+       28
+      ],
+      "blick": [
+       0,
+       5.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}
