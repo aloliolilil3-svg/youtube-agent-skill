@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 450 (Ball, sechs Gläser) und 443 (Aye-Aye, 2 Teile) geschickt und im Ordner. Nächstes Tier: 445 (Fangschreckenkrebs, der Schlag lässt das Meer kochen).
+**Stand 27.12.:** bis 452 (Ball, Goldkugel gegen Wände) und 445 (Fangschreckenkrebs, 2 Teile) fertig. Nächstes Tier: 447.
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -433,3 +433,9 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 1: Sie besichtigt unsere Stadt. Wir machen alles hässlich. Jeder Schlag kocht das Wasser, Grandpa kocht Nudeln damit. Schluss: Aus dem Keller kommt ein zweiter Riese: Wer kocht in meinem Haus?
 - Teil 2: Kampf mit Schild und Abwechseln. Sie sind verheiratet, sie hatte nur den Schlüssel verloren. Der Verlierer bringt den Müll raus – und auf der Rückseite unseres Ortsschilds steht „Trash“. Der Wagen kommt um sieben, es ist sechs Uhr neunundfünfzig.
 - Eigener Look: sie pink mit Limette, Lockenwicklern und Handtasche; er indigo mit Bademantel und Schnurrbart. Keine Boxhandschuhe, kein Boxring.
+
+## Honigtopf-Ameisen als Sonnen an der Höhlendecke (447)
+- Echt: Einzelne Arbeiterinnen werden von ihren Schwestern gefüttert, bis der Hinterleib so groß wie eine Traube ist; sie können nicht mehr laufen und hängen monatelang an der Decke tiefer Kammern ([Wikipedia](https://en.wikipedia.org/wiki/Honeypot_ant), [San Diego Zoo Kids](https://kids.sandiegozoo.org/animals/honeypot-ant), [KQED](https://www.kqed.org/science/1978892/honeypot-ants-turn-their-biggest-sisters-into-jugs-of-nectar)). Hungrige Ameisen streicheln die Fühler, dann kommt ein Tropfen; leer getrunken schrumpfen sie wieder.
+- Teil 1: Unsere Sonnen sind Ameisen voller Honig. Grandpa kitzelt nachts eine für einen Snack. „Du siehst dünn aus!“ – eine lange Schlange Ameisen mit Löffeln füttert ihn. Schluss: Eine neue Sonne mit Schnurrbart hängt an der Decke: mehr Kuchen, bitte!
+- Teil 2: Grandpa ist die Sonne und platzt gleich. Schild: All you can eat, Grandpa. Danach ist er klein, aber die ganze Stadt ist kugelrund. Wir hängen an einer Decke und leuchten, tief unter uns ruft ein winziges Kind: Mom, our sun just burped! (= erster Satz von Teil 1, Endlos-Schleife)
+- Eigener Look: Ameisen in Petrol mit goldenen durchsichtigen Bäuchen, Schlafmasken und Schürzen. Nichts von Antz, A Bug's Life, Ant-Man, Winnie Puuh.
