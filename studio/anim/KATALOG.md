@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 322 · Requisit: 669 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 279 · Übergang: 5
+Stand: Ort: 324 · Requisit: 671 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 280 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -6278,6 +6278,63 @@ Art: **außen** · Standardlicht: `eistag` · Aliase: `penguin_street` · Kamera
 | Ansicht | Beschreibung |
 |---|---|
 | `totale` | Straße von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `plopskueche`
+
+Riesige Küche: heller Holztisch vorne, mintgrüne Fliesenwand, Fenster, Regal mit Töpfen. Mitte frei.
+
+Art: **innen** · Standardlicht: `plopstag` · Aliase: `egg_timer_kitchen` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `plopsstrand`
+
+Weißer Strand mit türkisem Meer hinten, Häusern, Palmen, Sonnenschirmen. Hinten rieselt immer ein dünner Sandfaden vom Himmel, am Himmel sind feine Glas-Spiegelungen. himmel: tag \| abend \| nacht. tief 0 bis 3: wie hoch der Sand steht (3 = nur noch Dächer). still = true: kein Rieseln mehr. kopf = true: die Stadt hängt oben verkehrt herum, unten leerer Glasboden.
+
+Art: **außen** · Standardlicht: `plopstag` · Aliase: `fish_sand_beach` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+| `tief` | Zahl (≥ 0, ≤ 3) | `0` | Sandhöhe |
+| `still` | true/false | `false` | kein Rieseln |
+| `kopf` | true/false | `false` | verkehrt herum |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
 
 **Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
 
@@ -13671,6 +13728,28 @@ Unterseite der rosa Gartenfigur aus Sicht der Winzlinge: riesiger glänzender ro
 | `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
 | `text` | Text | `GARDEN SHOP` | Etikett |
 | `etikett` | true/false | `true` | Etikett zeigen |
+
+### `plopsfisch`
+
+Sir Plops, ein riesiger runder Papageifisch mit Goldzähnen, schaut zur Kamera (Mitte y 5.4, 10 hoch, 12 breit). tut: steht \| lacht (Zähne blitzen) \| frisst (kaut) \| beisst (offen 0 bis 1: Maul riesig auf) \| plumpst (Sand rieselt hinten heraus, am besten mit richtung -70) \| schlaeft (Schleimblase und Schlafmütze) \| redet \| blass (offen 0 bis 1 wird grau) \| fragt. windel true/false. kopf = true hängt er verkehrt herum. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `sand_parrotfish`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `steht` \\| `lacht` \\| `frisst` \\| `beisst` \\| `plumpst` \\| `schlaeft` \\| `redet` \\| `blass` \\| `fragt` | `steht` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `windel` | true/false | `false` | Windel |
+| `kopf` | true/false | `false` | verkehrt herum |
+
+### `plopskram`
+
+Kram zum Sand-Rätsel: berg (Fels, offen 0 bis 1 wird Bissen für Bissen kleiner) \| glaeser (Stand mit Sandgläsern, text auf dem Schild) \| tafel (Tafel mit text) \| autos (drei Autos, offen 0 bis 1 versinken im Sand) \| haus (Haus mit drei Stockwerken, offen 0 bis 1 versinkt) \| kamine (nur Schornsteine schauen heraus) \| kroete (Riesenschildkröte zuckt) \| moewe (Riesenmöwe) \| sandberg (Haufen, Sand rieselt von oben, offen wächst) \| loch (rundes Loch im Himmel auf y 13, Sand fällt) \| ballons (Traube, offen 0 bis 1 steigt 12 hoch) \| glas (Glaswand mit Stoß-Ringen) \| riese (Mann im Schlafanzug hinter Glas) \| riesenrede (lacht und redet) \| sanduhr (Eieruhr mit unserer Stadt, offen 0 bis 1 dreht sich um) \| korn (letztes Sandkorn, offen 0 bis 1 fällt) \| ei (gekochtes Ei mit Gesicht im Becher). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `fish_sand_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `berg` \\| `glaeser` \\| `tafel` \\| `autos` \\| `haus` \\| `kamine` \\| `kroete` \\| `moewe` \\| `sandberg` \\| `loch` \\| `ballons` \\| `glas` \\| `riese` \\| `riesenrede` \\| `sanduhr` \\| `korn` \\| `ei` | `berg` | was |
+| `text` | Text | `NOT ME` | großer Text |
 
 ### `pokal`
 
@@ -21922,6 +22001,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `pangotag` | Warmer heller Savannentag, Gesichter klar. | – |
 | `pfauabend` | Garten am Abend: rosa-violetter Himmel, warme Fensterlichter. | – |
 | `pfautag` | Garten am Sommertag: blauer Himmel, warme Sonne. | – |
+| `plopstag` | Heller Strandtag, Gesichter klar. | – |
 | `pomabend` | Nacht im Meer, Gesichter klar. | – |
 | `pomshow` | Arena im Meer, Scheinwerfer, Gesichter klar. | – |
 | `pomtag` | Heller Tag im Riff, Gesichter klar. | – |
