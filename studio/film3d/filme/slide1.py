@@ -67,9 +67,9 @@ def s19(D, t, T): D['loewe'].pose(0, -6.0, D['G'].hoehe(0, -6.0) + .2, 0, T, 0, 
 def s20(D, t, T): k = ein(t, .2, .5); steh(D['nilo'], -.9, -3, .15, T, 0, 'staunt' if t < .45 else 'schock', (0, .8 * k), kopf=(-.42 * k, 0, 0)); steh(D['opa'], 1.7, -1.4, -.1, T, 2, 'schock', (0, .8 * k), kopf=(-.36 * k, 0, 0)); steh(D['lia'], -3.2, -.8, .2, T, 1, 'schock', (0, .8 * k), kopf=(-.36 * k, 0, 0)); fahrt(t, 1.0, ((.2, -11.0, 8.6), (.2, -2, 3.7)), ((.1, -8.6, 8.4), (.2, -2, 3.9)), 46, .04, 2.6, (-.5, -3, 4), 1.4)
 @shot('riesig', 'S21', 'loewe')
 def s21(D, t, T): x, y = 3, -34; D['loewe'].pose(x, y, D['G'].hoehe(x, y) + .1, 0, T, .6, (0, 0, 0), .5); D['loewe'].w.rotation_euler[0] = -.6; fahrt(t, 2.8, ((6.2, -47.0, D['G'].hoehe(6, -47) + 5.5), (2.5, -33, -14)), ((26, -108, 58), (0, -2, -22)), 52, .03, 9, None, .6, wucht=0)
-@shot('riesig', 'S22', 'loewe', 'boss', 'wurf', 'wurf2')
+@shot('riesig', 'S22', 'loewe', 'lichter', 'wurf', 'wurf2')
 def s22(D, t, T):
-    x, y = 3, -30; D['loewe'].pose(x, y, D['G'].hoehe(x, y) + .1, 0, T, .4, (0, 0, 0), .6, .5); D['loewe'].w.rotation_euler[0] = -.6; w = Z('S22~threw') - Z('S22') - .3; k = ein(t, .2, .8); D['boss'].pose(0, 2, -52 + 5.5 * k, 0, 0, auf=.3 + .6 * ein(t, w - .3, w), kopf=(-.62, 0, 0)); D['boss'].blick(.05, .1, .75 - .75 * k); c = np.array((2.0, -45.0, D['G'].hoehe(2, -45) + 9))
-    for i, q in enumerate(('wurf', 'wurf2')): D[q].pose(t - w - .14 * i, (0, -4, -38), tuple(c + (np.array((0, 1, 0)))), 9, .95, 3)
+    x, y = 3, -30; D['loewe'].pose(x, y, D['G'].hoehe(x, y) + .1, 0, T, .4, (0, 0, 0), .6, .5); D['loewe'].w.rotation_euler[0] = -.6; w = Z('S22~threw') - Z('S22') - .3; k = ein(t, .3, .7); D['lichter'].location = (0, 0, -43.5); D['lichter'].scale = (1, 1, .02 + .98 * k * (1 if not 1.15 < t < 1.25 else .05)); c = np.array((2.0, -45.0, D['G'].hoehe(2, -45) + 9))
+    for i, q in enumerate(('wurf', 'wurf2')): D[q].pose(t - w - .14 * i, (0, -2, -42), tuple(c + (np.array((0, 1, 0)))), 9, .95, 3)
     fahrt(t, 2.9, (tuple(c), (.6, -8, -36)), (tuple(c + np.array((-1, 1.5, .4))), (.4, -6, -38)), 54, -.03, 9, None, 1 + 2 * ein(t, w + .6, w + .9))
 start(1.0)

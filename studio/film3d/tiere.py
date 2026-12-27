@@ -62,6 +62,20 @@ class Loewe:
         """Rückspiegel und Rundumleuchte: er fährt ja nur rückwärts"""
         for v in (-1, 1): N = Netz('spiegel'); N.add(rohr([(v * 1.2, -.9, .4), (v * 2.0, -1.0, .9), (v * 2.15, -1.0, 1.15)], .07, 10), metall('#2a2c34')); N.k(stoff('spiegelrot', '#2a9ab0', rau=.25, lack=.8), .95, .38, .68, v * 2.45, -.95, 1.35, .16, (0, 0, v * .18), seg=5); N.k(stoff('spiegelglas', '#dfeaf2', rau=.03, metall=1), .78, .06, .52, v * 2.45, -1.15, 1.35, .1, (0, 0, v * .18), seg=4); N.fertig(s.kopf)
         N = Netz('leuchte'); N.add(walze(.36, .16, 28, rk=.04), metall('#2a2c34'), (0, 0, 0)); N.add(dreh([(.30, .08), (.30, .40), (.2, .56), (0, .60)], 28), leuchte('rundum', '#ff8a1a', 5)); s.leuchte = punkt('rund', s.leib, (0, 4.0, 1.05)); N.fertig(s.leuchte)
+    def fluegel(s):
+        """Vier lange, zarte Flügel mit Adern (erwachsener Ameisenlöwe)"""
+        h = stoff('fluegelhaut', '#f7e3ef', '#ffc2dc', rau=.25, skala=.5, menge=.6, lack=.5, durch=.55); a = stoff('ader', '#a02c58', rau=.5); s.fl = []
+        for v in (-1, 1):
+            for i, (y, L, b) in enumerate(((-.4, 9.5, 1.5), (.9, 8.2, 1.35))):
+                W = punkt('fluegel', s.leib, (v * .9, y, 1.35)); W['i'] = i; N = Netz('fluegel'); t = np.linspace(0, 1, 26); o = [(v * L * q, 0, b * (.25 + .85 * math.sin(PI * min(1, q * .92 + .04)) ** .6 * q ** .35)) for q in t]; u = [(v * L * q, 0, -b * (.12 + .75 * math.sin(PI * min(1, q * .92 + .04)) ** .8 * q ** .5)) for q in t]; U = [(p[0], p[2]) for p in u] + [(p[0], p[2]) for p in o[::-1]]; U = U if v > 0 else U[::-1]; N.add(prisma(U, .035), h, (0, 0, 0), (-PI / 2, 0, 0)); dreh_ = lambda P: [(x, z, 0) for x, _, z in P]
+                N.add(rohr(dreh_(o), .075, 6), a); N.add(rohr(dreh_(u), .05, 6), a); N.add(rohr([(0, 0, 0), (v * L * .5, .1, .0), (v * L * .97, .1, 0)], .06, 6), a)
+                for k in range(3, 24, 2): N.add(rohr([(o[k][0], o[k][2], 0), (o[k][0] + v * .25, .1, 0), (u[k][0], u[k][2], 0)], .025, 5), a)
+                for k in (19, 21): N.add(kugel(.32, .22, .05, 12), a, (o[k][0], o[k][2] - .35, 0))
+                N.fertig(W, winkel=30); s.fl.append((v, i, W))
+        return s
+    def schlag(s, T, tempo=16.0, weit=.55, zu=0.0):
+        """Flügelschlag; zu=1: nach hinten angelegt"""
+        for v, i, W in s.fl: q = weit * math.sin(T * tempo + i * 1.1) * (1 - zu) + .12; W.rotation_euler = (0, -v * (q + .25 * zu), v * ((.22 if i == 0 else -.28) * (1 - zu) + 1.25 * zu))
     def _stadt(s):
         """Kleine Stadt auf dem Rücken"""
         F = ['#e9b65c', '#5aa0a8', '#e8e0c8', '#d9785a', '#8ab070', '#f0c8a0']; R = _r.Random(8)
