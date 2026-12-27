@@ -9,7 +9,7 @@ TON = [
     (('S05', .1), 'tiefdroehn', .5), (('S05', .5), 'ticken', .5), (('S05', .95), 'ticken', .5), ('S05~top', 'herzschlag', .8), (('S05~top', .7), 'herzschlag', .8), ('S05~must', 'schrecken', .5),
     (('S06', .1), 'wind', .4), ('S06~watch', 'schimmer', .5), (('S07.ende', -.1), 'wind', .35), (('S08', .4), 'herz', .4), (('S09', .1), 'tropfen', .6), (('S09', .55), 'tropfen', .5),
     (('S10~ripped', -.10), 'donner', 1.0), ('S10~ripped', 'blitz_zing', .7), (('S10~ripped', .15), 'tiefdroehn', .9), (('S11', .1), 'fallen', .6), (('S11', .55), 'schockwelle', 1.0), (('S11', .57), 'bumm', 1.0), (('S11', .60), 'stein', .7), (('S11', 1.0), 'gebruell', 1.0),
-    (('S12~triangle', -.10), 'ticken', 1.0), *V('S13', .28), (('S13', .50), 'gebruell_kurz', .9), (('S14~back', -.45), 'wusch_lang', .7), (('S14~back', -.25), 'bumm', 1.0), (('S14~back', -.05), 'monster_jaulen', .9), (('S14~back', .1), 'wusch_lang', .6),
+    (('S12~triangle', -.10), 'ticken', 1.0), *V('S13', .28), (('S13', .50), 'gebruell_kurz', .9), (('S14~back', -.15), 'wusch_lang', .7), (('S14~back', .10), 'bumm', 1.0), (('S14~back', .20), 'monster_jaulen', .9), (('S14~back', .35), 'wusch_lang', .6),
     (('S15', .15), 'bumm', .9), (('S15', .85), 'bumm', 1.0), (('S15', 1.35), 'gebruell', 1.0), (('S15', 2.1), 'bumm', .8), ('S16~turned', 'ticken', 1.0), (('S16~again', -.05), 'wusch', .8),
     *V('S17', .16), (('S17', .30), 'feuerwerk', .5), (('S17', .45), 'wusch', .8), (('S17', .80), 'wusch_lang', .8), (('S17', 1.16), 'schockwelle', 1.0), (('S17', 1.18), 'donner', .9), (('S17', 1.25), 'monster_jaulen', .9),
     (('S18', .15), 'hui', .4), (('S18', .55), 'absatz', .4), (('S18', 1.0), 'absatz', .4), (('S19', .2), 'schimmer', .4),
