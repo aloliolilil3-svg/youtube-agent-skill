@@ -20,7 +20,7 @@ AUSDRUCK = {
  'neutral': dict(auf=1.0, br=0, wi=.10, mu='strich', mw=1.0), 'froh': dict(auf=.95, br=.15, wi=.05, mu='lachen', mw=1.25, un=.18), 'laecheln': dict(auf=.95, br=.1, wi=.05, mu='bogen', mw=1.15, un=.1),
  'traurig': dict(auf=.78, br=.1, wi=.62, mu='runter', mw=1.0), 'muede': dict(auf=.5, br=-.1, wi=.35, mu='strich', mw=.9), 'schock': dict(auf=1.38, br=.7, wi=.25, mu='o', mw=1.0), 'angst': dict(auf=1.25, br=.5, wi=.7, mu='zitter', mw=1.1),
  'wut': dict(auf=.78, br=-.45, wi=-.75, mu='zaehne', mw=1.1), 'ernst': dict(auf=.82, br=-.25, wi=-.3, mu='strich', mw=1.0), 'redet': dict(auf=1.0, br=.1, wi=.12, mu='auf', mw=1.0), 'redet2': dict(auf=1.0, br=.15, wi=.12, mu='halb', mw=1.0), 'schief': dict(auf=.85, br=.1, wi=-.1, mu='schief', mw=1.1),
- 'zu': dict(auf=0, br=.05, wi=.15, mu='strich', mw=1.0), 'genuss': dict(auf=0, br=.25, wi=.15, mu='bogen', mw=1.2), 'gruselig': dict(auf=1.32, br=.45, wi=-.05, mu='grinsen', mw=2.0), 'weint': dict(auf=.6, br=.25, wi=.85, mu='runter', mw=1.25, traene=1),
+ 'zu': dict(auf=0, br=.05, wi=.15, mu='strich', mw=1.0), 'zu_redet': dict(auf=0, br=.2, wi=.15, mu='auf', mw=1.0), 'genuss': dict(auf=0, br=.25, wi=.15, mu='bogen', mw=1.2), 'gruselig': dict(auf=1.32, br=.45, wi=-.05, mu='grinsen', mw=2.0), 'weint': dict(auf=.6, br=.25, wi=.85, mu='runter', mw=1.25, traene=1),
  'staunt': dict(auf=1.25, br=.55, wi=.1, mu='oklein', mw=1.0), 'traurig_redet': dict(auf=.8, br=.15, wi=.65, mu='halb', mw=.9), 'wut_redet': dict(auf=.85, br=-.4, wi=-.7, mu='auf', mw=1.1), 'froh_redet': dict(auf=.95, br=.2, wi=.05, mu='auf', mw=1.2, un=.15)}
 AUSDRUCK['zwinkert'] = dict(AUSDRUCK['laecheln'], zw=1)
 def male(ziel, sp, au='neutral', blick=(0, 0), zu=0.0):
