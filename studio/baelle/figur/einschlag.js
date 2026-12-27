@@ -1,0 +1,38 @@
+// 2.000 Bälle gegen 5 schwere (498): Jeder schwere Ball ist doppelt so breit wie der davor. Die kleinen spritzen aus dem Becken, oben läuft der Zähler.
+// Bewegung vorher echt gerechnet (../werkzeug/einschlag.c). Daten (Ordner daten498, nicht im Repo) neu: /tmp/ei daten498/k.bin 3 8 1070 0.08 3
+import * as K from './kern.js';
+import { E } from './einschlagdaten.js';
+const { klemm, lerp, glatt, TAU } = K, PI = Math.PI; export const eigen = true;
+const P = new Int16Array(await fetch('./daten498/k.bin').then((r) => r.arrayBuffer())), N = 2000, Z = 2 + 2 * N + 15, FR = Math.floor(P.length / Z);
+const L = 90, RR = 990, TOP = 1070, BOD = 1640, WEISS = '#ffffff', GELB = '#ffe04a', DU = '#0d1b3e', F = ['#ff4d6d', '#ff9a3c', '#ffe14d', '#3ddc84', '#35b6ff', '#a47bff'], R = [19, 38, 76, 152, 304], HIT = E.hit.map((h) => h[0]);
+// Filmzeit → Rechenzeit: Zeitlupe bei Einschlag 4 und 5, Pausen gekürzt
+const h = HIT, STUECKE = [[0, h[1] - 0.04, 1], [h[1] - 0.04, h[1] + 1.0, 0.5], [h[1] + 1.0, h[2] - 0.05, 1.15], [h[2] - 0.05, h[2] + 1.4, 0.42], [h[2] + 1.4, h[3] - 0.05, 1.3], [h[3] - 0.05, h[3] + 1.5, 0.36], [h[3] + 1.5, h[4] - 0.06, 1.3], [h[4] - 0.06, h[4] + 2.2, 0.32], [h[4] + 2.2, 28.4, 1]].map(((t) => ([a, b, v]) => { const d = (b - a) / v, o = { a, b, v, t, e: t + d }; t += d; return o; })(0));
+const zeit = (t) => { const q = STUECKE.find((s) => t < s.e) || STUECKE.at(-1); return Math.min(q.b, q.a + (t - q.t) * q.v); }, film = (s) => { const q = STUECKE.find((k) => s < k.b) || STUECKE.at(-1); return q.t + Math.max(0, s - q.a) / q.v; };
+const FH = HIT.map((h, i) => i ? film(h) : 0), AB = [0, film(3.6), film(8.4), film(14.0), film(20.6)], ENDE = STUECKE.at(-1).e; export const dauer = ENDE + 1.6;
+const zahl = (s) => P[Math.min(FR - 1, Math.max(0, Math.round(s * 120))) * Z], REST = [3.6, 8.4, 14, 20.6, 28.4].map((s) => zahl(s - 0.05));
+const TON = []; { const p = (t, ...a) => { if (t >= 0 && t < dauer - 0.03) TON.push([t, ...a]); }; HIT.forEach((h, i) => { const t = i ? FH[i] : 0.01; if (i) p(t - 0.62, 'wisch', 0.35 + 0.1 * i, 540); p(t, i < 2 ? 'dumpf' : 'treffer', [0.7, 0.85, 0.9, 1, 1][i], E.hit[i][1]); if (i > 1) p(t, 'knall', [0, 0, 0.4, 0.75, 1][i], 540); if (i > 2) p(t + 0.02, 'druck', 0.6, 540, 1400); });
+  let l = -1; for (let t = 0.02; t < ENDE; t += 1 / 60) { const n0 = zahl(zeit(t - 1 / 60)), n1 = zahl(zeit(t)), d = n0 - n1; if (d > 0 && t - l > 0.045) { l = t; p(t, 'tapp', klemm(0.18 + d * 0.03, 0, 0.5), 80 + 920 * ((t * 7.3) % 1)); if (d > 3) p(t + 0.02, 'plopp', klemm(0.12 + d * 0.015, 0, 0.35), 540); } }
+  for (let i = 1; i < 5; i++) p(AB[i] - 0.05, 'klick', 0.6, 200 + 160 * i); [0, 1, 2, 3, 4].forEach((i) => p(film([2.6, 7.4, 12.6, 18.8, 27.0][i]), 'marimba', 0.6, 540, 60 + 3 * i)); p(ENDE, 'akkord', 0.6, 540, 9); p(ENDE + 0.1, 'plopp', 0.6, 540); }
+export const stand = { dauer, FH, AB, REST, ENDE };
+export function neu() { return Object.assign(K.neueWelt({ farben: ['#ffffff'], fr: 0, stoss: false }), {}); }
+export function schritt(w, dt) { const t = w.t; for (const [z, ...a] of TON) if (t <= z && z < t + dt) w.laut(...a); }
+function text(c, s, x, y, p, f, z = 1, a = 1, r = DU, mb = 980) { if (a <= 0 || z <= 0) return; c.save(); c.globalAlpha *= klemm(a); c.translate(x, y); c.font = `900 ${p}px Zahl`; const q = Math.min(z, mb / (c.measureText(s).width + p * 0.2)); c.scale(q, q); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; if (r) { c.strokeStyle = r; c.lineWidth = p * 0.2; c.strokeText(s, 0, 0); } c.fillStyle = f; c.fillText(s, 0, 0); c.restore(); }
+const auf = (s, d = 0.28) => (s < 0 ? 0 : s >= d ? 1 : 1 + 0.3 * Math.sin(PI * s / d) - (1 - s / d) ** 3);
+function stahl(c, x, y, r, w = 0) { c.save(); c.translate(x, y); const g = c.createRadialGradient(-r * .35, -r * .4, r * .05, 0, 0, r); g.addColorStop(0, '#ffffff'); g.addColorStop(.25, '#c9d3ea'); g.addColorStop(.75, '#6f7fa8'); g.addColorStop(1, '#3a4670'); c.fillStyle = g; c.beginPath(); c.arc(0, 0, r, 0, TAU); c.fill(); c.strokeStyle = DU; c.lineWidth = Math.max(3, Math.min(9, r * .07)); c.stroke(); c.rotate(w); c.strokeStyle = 'rgba(13,27,62,.55)'; c.lineWidth = Math.max(2, r * .045); c.beginPath(); c.moveTo(-r * .94, 0); c.quadraticCurveTo(0, r * .3, r * .94, 0); c.stroke(); for (let i = 0; i < 6; i++) { const a = i / 6 * TAU; c.fillStyle = 'rgba(13,27,62,.5)'; c.beginPath(); c.arc(Math.cos(a) * r * .74, Math.sin(a) * r * .74, r * .05, 0, TAU); c.fill(); } c.restore(); }
+export function male(c, w) { const t = Math.min(w.t, dauer - 1e-4), s = zeit(t), f = klemm(s * 120, 0, FR - 1.001), a = Math.floor(f), k = f - a, o = a * Z, q = o + Z; let i = 0; for (let j = 1; j < 5; j++) if (t >= AB[j]) i = j; const seit = t - FH[i], aus = t >= ENDE;
+  const beb = seit > 0 ? [0, 3, 10, 24, 46][i] * Math.exp(-seit * (i > 2 ? 2.4 : 5)) : 0, H = c.createLinearGradient(0, 0, 0, 1920); H.addColorStop(0, '#1d2f6f'); H.addColorStop(1, '#0f1a42'); c.fillStyle = H; c.fillRect(0, 0, 1080, 1920);
+  c.save(); c.translate(beb * Math.sin(t * 91), beb * Math.cos(t * 79)); c.fillStyle = 'rgba(255,255,255,.07)'; c.fillRect(L, TOP, RR - L, BOD - TOP);
+  // kleine Bälle
+  const B = F.map(() => new Path2D()); for (let j = 0; j < N; j++) { const p = o + 2 + 2 * j, y0 = P[p + 1], y1 = P[q + 3 + 2 * j]; if (y0 > 31900 || y1 > 31900) continue; const x = lerp(P[p], P[q + 2 + 2 * j], k) / 16, y = lerp(y0, y1, k) / 16; if (y < -30 || y > 1960) continue; const r = E.r[j] / 10 + .5, z = B[+E.f[j]]; z.moveTo(x + r, y); z.arc(x, y, r, 0, TAU); }
+  F.forEach((g, j) => { c.fillStyle = g; c.fill(B[j]); c.strokeStyle = 'rgba(13,27,62,.55)'; c.lineWidth = 1.6; c.stroke(B[j]); });
+  // schwere Bälle
+  for (let j = 0; j < 5; j++) { const p = o + 2 + 2 * N + 3 * j, y0 = P[p + 1], y1 = P[q + 2 + 2 * N + 3 * j + 1]; if (y0 < -31000 || y1 < -31000) continue; stahl(c, lerp(P[p], P[q + 2 + 2 * N + 3 * j], k) / 16, lerp(y0, y1, k) / 16, R[j], P[p + 2] / 100); }
+  // Becken
+  c.strokeStyle = WEISS; c.lineWidth = 18; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(L - 9, TOP); c.lineTo(L - 9, BOD + 9); c.lineTo(RR + 9, BOD + 9); c.lineTo(RR + 9, TOP); c.stroke();
+  if (seit > 0 && seit < .5 && i > 0) { const u = seit / .5; c.strokeStyle = K.rgba(WEISS, .8 * (1 - u)); c.lineWidth = 30 * (1 - u); c.beginPath(); c.arc(E.hit[i][1], E.hit[i][2] + R[i] * .6, R[i] + (120 + 130 * i) * K.raus(u), 0, TAU); c.stroke(); } c.restore();
+  // Reihe der fünf Größen unten
+  for (let j = 0, x = 150; j < 5; j++) { const r = [10, 18, 30, 48, 74][j], d = [0, 110, 135, 180, 230][j]; x += d; c.save(); c.globalAlpha = j <= i || aus ? 1 : .35; stahl(c, x, 1785, r); if (j === i && !aus) { c.strokeStyle = GELB; c.lineWidth = 9; c.beginPath(); c.arc(x, 1785, r + 13 + 3 * Math.sin(t * 8), 0, TAU); c.stroke(); } c.restore(); }
+  // Texte
+  const n = P[o]; if (aus) { text(c, `${n} LEFT`, 540, 165, 170, WEISS, 1); text(c, 'WHAT DO WE DROP NEXT?', 540, 330, 130, GELB, auf(t - ENDE)); }
+  else if (t < 1.9) { text(c, '2,000 BALLS', 540, 165, 170, WEISS, 1); text(c, 'VS. 5 HEAVY ONES', 540, 330, 130, GELB, 1 + .03 * Math.sin(t * 9)); }
+  else { text(c, `${n.toLocaleString('en-US')} LEFT`, 540, 165, 170, n < zahl(Math.max(0, s - .1)) ? '#ff8a9a' : WEISS, 1); const u = t - AB[i], v = seit > .15; text(c, i === 0 ? 'NOTHING HAPPENED' : !v ? (i === 4 ? 'THE GIANT ONE!' : '2X WIDER') : seit < 3.4 || i === 4 && s < 26.5 ? ['', 'A LITTLE SPLASH', 'SPLASH!', 'BOOM!', 'EVERYTHING FLIES!'][i] : `-${((i ? REST[i - 1] : 2000) - n).toLocaleString('en-US')} BALLS`, 540, 330, 130, GELB, auf(i === 0 ? t - 1.9 : v ? (seit < 3.4 || i === 4 && s < 26.5 ? seit - .15 : i === 4 ? t - film(26.5) : seit - 3.4) : u)); } }
