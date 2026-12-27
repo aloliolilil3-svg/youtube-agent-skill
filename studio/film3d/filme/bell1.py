@@ -5,7 +5,7 @@ los(sys.argv[1]); shot, E, Z = S_.shot, S_.E, S_.Z
 # ------------------------------------------------ Die Regel
 @shot('s', 0.0, 'junge', 'mia', 'moos', 'lampe')
 def s01(D, t, T):
-    q = klemm(t / .9); geh(D['moos'], 1.0, lerp(9.5, 6.0, q), 0, T + .6, 7, .5, JAGD); lauf(D['junge'], -1.9, lerp(-3.4, -5.4, q), .10, T, 13, .85, 'schrei', kopf=(.02, 0, -.12), arme=(-.9, .9), saat=1); lauf(D['mia'], 1.3, lerp(-3.9, -6.2, q), -.06, T + .2, 14, .8, 'angst', arme=(.7, -.8), saat=2); traeg(D, D['junge'], 1, T); ges(D, (-4, -13, 8), (0, 2, 9), 2600); fk(t, .95, ((-.5, -14.6, 1.0), (.1, 0, 7.8)), ((-.4, -13.4, 1.1), (.1, 0, 8.6)), 66, .06, None, None, 1.1, 2, .10)
+    q = klemm(t / .9); geh(D['moos'], 1.0, lerp(9.5, 6.0, q), 0, T + .6, 7, .5, JAGD); lauf(D['junge'], -1.9, lerp(-3.4, -5.4, q), .10, T, 13, .85, 'schrei', kopf=(.02, 0, -.12), arme=(-.9, .9), saat=1); lauf(D['mia'], 1.3, lerp(-3.9, -6.2, q), -.06, T + .2, 14, .8, 'angst', arme=(.7, -.8), saat=2); D['mia'].gesichtsbild('schrei', (0, 0), 0.0); D['junge'].gesichtsbild('schrei', (0, 0), 0.0); traeg(D, D['junge'], 1, T); ges(D, (-4, -13, 8), (0, 2, 9), 2600); fk(t, .95, ((-.5, -14.6, 1.0), (.1, 0, 7.8)), ((-.4, -13.4, 1.1), (.1, 0, 8.6)), 66, .06, None, None, 1.1, 2, .10)
 @shot('t', Z('S01~once') - .10, 'papa')
 def s01b(D, t, T): oben(D, t, T, [.02], 'zu_wut'); ges(D, (5, -5, 5), (0, 0, 7), 900); fk(t, .6, ((2.6, -3.9, 1.8), (-.1, 0, 8.6)), ((2.4, -3.6, 1.7), (0, 0, 8.8)), 74, .06, None, None, 1, 2, .14)
 @shot('s', Z('S01~hide') - .12, 'junge', 'mia', 'faesser')
