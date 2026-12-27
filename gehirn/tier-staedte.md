@@ -1,6 +1,6 @@
 # Tier-Städte („In dieser Stadt sind wir die Haut von einem Riesentier“) – Wunsch vom 25.12.2026
 
-**Stand 27.12.:** bis 464 (Ball, Wasserbecken) und 459 (Papageifisch, 2 Teile) fertig und im Ordner. Nächstes Tier: 461.
+**Stand 27.12.:** bis 466 (Ball, Geburtsmonate) und 459 (Papageifisch, 2 Teile) fertig und im Ordner. Nächstes Tier: 461 (Wasserschwein, wird gerechnet).
 
 **★ Ab 409 gilt für jeden Film der KAMPF-LOOK (FORMAT.md): dunkle satte Lichter, Neonrand ums Tier, Kind im Helden-Paket, Druckwellen, Spiel-Tafeln.**
 **Wunsch des Besitzers:** „Machen wir auch solche Tiervideos. Zum Beispiel jetzt bei einem Oktopus. Analysiere alles, Witz für Witz. Wenn sich die Tentakel zusammenrollen, sind alle nah beieinander, wenn nicht, mega weit entfernt. Auch das Farbewechseln. Und mach das bei mehreren Tieren, die sich anpassen können.“
@@ -477,3 +477,10 @@ Kamel (316): [Library of Congress](https://www.loc.gov/everyday-mysteries/zoolog
 - Teil 2: Wer war es? Schildkröte, Möwe, Grandpa („not since Tuesday“), Windel für den Fisch. Schluss: Loch im Himmel, Himmel aus Glas – unsere Stadt steht in einer Sanduhr. „My egg is ready“ – und der Riese dreht uns für das zweite Ei um.
 - Versteckte Hinweise: ganz hinten rieselt in jedem Bild ein dünner Sandfaden vom Himmel, am Himmel sind Glas-Spiegelungen.
 - Eigener Look: runder türkis-pinker Fisch mit goldenen Zähnen und Schlafmütze. Nichts von Findet Nemo, SpongeBob, Arielle.
+
+## Wasserschwein (Capybara): Der ruhigste Riese (461)
+- Echt: Capybaras sind die größten Nagetiere der Welt; Vögel und Affen sitzen auf ihnen ([Discover Magazine](https://www.discovermagazine.com/planet-earth/6-reasons-why-capybaras-are-so-popular)). Bei Gefahr bellen sie, und sie können bis zu fünf Minuten ganz unter Wasser bleiben ([Animal Diversity Web](https://animaldiversity.org/accounts/Hydrochoerus_hydrochaeris/)).
+- Teil 1: Der Riese sitzt auf der Stadt, nichts stört ihn. Schluss: Er ist gar nicht ruhig – er hat Ohrstöpsel drin.
+- Teil 2: Stöpsel raus, er hat vor allem Angst, bellt Häuser weg und rennt mit der Stadt am Po davon. Grandpa redet ihn müde. Schluss: Die Mama setzt sich auf alle – auch mit Stöpseln (passt zum Anfang von Teil 1).
+- Versteckter Hinweis: Die orangen Stöpsel sind von der ersten Sekunde an zu sehen.
+- Eigener Look: eckig-runder brauner Riese mit rosa Handtuch-Turban, Mama mit Lockenwicklern. Nichts von Encanto oder bekannten Capybara-Figuren.

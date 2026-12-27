@@ -1,0 +1,2368 @@
+{
+ "format": "rryum-drehbuch/1",
+ "titel": "He Was NEVER Relaxed 😱 Part 2",
+ "geschichte": "en/461-calm-giant-2",
+ "zufall": 4612,
+ "figuren": {
+  "mia": {
+   "name": "Lola",
+   "alter": "kind",
+   "haut": "hell",
+   "haare": "bob",
+   "haarfarbe": "#ff2a5a",
+   "oberteil": "#12b8d8",
+   "hose": "#ffffff",
+   "schuhe": "#ffe04a",
+   "motiv": "eis",
+   "extras": [
+    "heldenaugen",
+    "kampfjacke",
+    "neonstiefel",
+    "neonkopfhoerer"
+   ],
+   "extra_farbe": "#b0ff3a",
+   "aermel": "lang",
+   "groesse": 1.12
+  },
+  "opa": {
+   "name": "Grandpa",
+   "alter": "senior",
+   "haut": "hell",
+   "haare": "haarkranz",
+   "haarfarbe": "#e4e8f4",
+   "oberteil": "#3ae0c0",
+   "hose": "#ff8a2a",
+   "motiv": "karo",
+   "extras": [
+    "dickbart",
+    "brille",
+    "helm"
+   ],
+   "extra_farbe": "#a85af8",
+   "schuhe": "#ffffff"
+  },
+  "bgm": {
+   "name": "Mayor",
+   "alter": "erwachsen",
+   "haut": "mittel",
+   "haare": "kurz",
+   "haarfarbe": "#2a1a2a",
+   "oberteil": "#5a3af0",
+   "hose": "#2a2a4a",
+   "extras": [
+    "hut",
+    "fliege"
+   ],
+   "extra_farbe": "#ffc83a",
+   "schuhe": "#2a2a2a",
+   "motiv": "streifen"
+  },
+  "brt": {
+   "name": "Bride",
+   "alter": "erwachsen",
+   "haut": "#c08050",
+   "haare": "dauerwelle",
+   "haarfarbe": "#3a1a1a",
+   "oberteil": "#ffffff",
+   "hose": "#ffffff",
+   "unterteil": "kleid",
+   "extras": [
+    "schleife"
+   ],
+   "extra_farbe": "#ff8ac0",
+   "schuhe": "#ffffff"
+  },
+  "brg": {
+   "name": "Groom",
+   "alter": "erwachsen",
+   "haut": "hell",
+   "haare": "seitenscheitel",
+   "haarfarbe": "#5a3a1a",
+   "oberteil": "#2a2a6a",
+   "hose": "#2a2a6a",
+   "extras": [
+    "fliege"
+   ],
+   "extra_farbe": "#ff3a7a",
+   "schuhe": "#1a1a1a"
+  }
+ },
+ "szenen": [
+  {
+   "id": "hook",
+   "von": 0,
+   "ort": {
+    "name": "capykopf"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.3,
+      0,
+      6.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0.25,
+     "art": "ohr"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": 0,
+     "dauer": 1.6,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "POP!!!",
+     "von": 0,
+     "bis": "S01~out-0.05",
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": 0,
+     "dauer": 0.6,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": 0,
+     "dauer": 0.78,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": 0,
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       26
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "von": "S01~out",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.5,
+      0,
+      7.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 160
+    },
+    "bgm": {
+     "pos": [
+      2.5,
+      0,
+      7.4
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 200
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "schreit",
+     "miene": "schock",
+     "stopfen": false
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S01~out+0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    },
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S01~out+0.1",
+     "dauer": 2.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "AAAAAAH!!!",
+     "von": "S01~ears-0.1",
+     "bis": 3.82,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S01~out",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S01~ears-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       29
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neun",
+   "von": "S02-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      6.6
+     ],
+     "ausdruck": "baff",
+     "richtung": 10
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0.2,
+      0.6,
+      -1
+     ],
+     "offen": 0,
+     "art": "uhr",
+     "text": "9 YEARS"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopf_kratzen",
+     "von": "S02~anything-0.1",
+     "dauer": 1.4,
+     "ausdruck": "baff"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT ONE SOUND",
+     "von": "S02~heard-0.1",
+     "bis": 6.69,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       23
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "warum",
+   "von": "S03-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "schreit",
+     "miene": "schock",
+     "stopfen": false,
+     "gaeste": 3
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GET OFF ME!!!",
+     "von": "S03~crocodile-0.1",
+     "bis": 9.34,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S03-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S03~crocodile-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S03~crocodile-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.6,
+       33
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angst",
+   "von": "S04-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "redet",
+     "miene": "schock",
+     "stopfen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MOST RELAXED?",
+     "von": "S04~relaxed-0.1",
+     "bis": "S04~scared-0.15",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.7,
+       22.5
+      ],
+      "blick": [
+       0,
+       6.1000000000000005,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alles",
+   "von": "S04~scared-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      -2.2,
+      0,
+      7.4
+     ],
+     "ausdruck": "baff",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "tut": "schreit",
+     "miene": "schock",
+     "stopfen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "SCARED OF ALL",
+     "von": "S04~everything-0.15",
+     "bis": 12.66,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "STRESS LEVEL: 999",
+     "balkenfarbe": "#4ad0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S04~scared-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S04~everything-0.15",
+     "dauer": 0.98,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       29
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "v1",
+   "von": "S05-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "vogel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "BIRDS!",
+     "von": "S05~birds-0.05",
+     "bis": 13.58,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S05-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.4,
+       27
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "von": "S06-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "trompeten"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TRUMPETS!",
+     "von": "S06~trumpets-0.05",
+     "bis": 14.53,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       25
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "von": "S07-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfnacht",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "fies",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S07~grandpa+0.00",
+     "dauer": 0.8,
+     "ausdruck": "fies"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA!!!",
+     "von": "S07~grandpa-0.05",
+     "bis": 15.56,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.4
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alle",
+   "von": "S08-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": 35
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.4
+     ],
+     "ausdruck": "unschuldig",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      1.45,
+      0,
+      3.0
+     ],
+     "ausdruck": "angst",
+     "richtung": -35
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "schulterzucken",
+     "von": "S08~everybody",
+     "dauer": 1.3,
+     "ausdruck": "unschuldig"
+    },
+    {
+     "wer": "mia",
+     "was": "zappeln",
+     "von": "S08~scared-0.1",
+     "dauer": 1.0,
+     "ausdruck": "angst"
+    },
+    {
+     "wer": "bgm",
+     "was": "zappeln",
+     "von": "S08~scared-0.1",
+     "dauer": 1.0,
+     "ausdruck": "angst"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FAIR ENOUGH",
+     "von": "S08~scared-0.1",
+     "bis": 18.2,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.6,
+       12.6
+      ],
+      "blick": [
+       0,
+       1.7,
+       0
+      ],
+      "fov": 44,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bellt",
+   "von": "S09-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "bellt",
+     "miene": "schock",
+     "stopfen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "REAL FACT",
+     "von": "S09~bark-0.1",
+     "bis": 20.7,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S09-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ffb030",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       28
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "von": "S10-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.2,
+      0,
+      7.4
+     ],
+     "ausdruck": "schock",
+     "richtung": 165
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -2
+     ],
+     "offen": 0,
+     "art": "haus"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "erschrecken",
+     "von": "S10~blew-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "WOOF = NO HOUSE",
+     "von": "S10~blew-0.1",
+     "bis": 23.38,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S10~bark-0.05",
+     "dauer": 1.5,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S10~blew-0.1",
+     "dauer": 1.0,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S10~blew-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       29
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rennt",
+   "von": "S11-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "tut": "rennt",
+     "miene": "schock",
+     "stopfen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S11-0.1",
+     "dauer": 1.6,
+     "nach": [
+      0,
+      0,
+      2.0
+     ],
+     "ausrichten": false,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "OH NO...",
+     "von": "S11~run-0.2",
+     "bis": 25.23,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S11-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.07
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S11~run-0.2",
+     "dauer": 0.87,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.199999999999999,
+       30
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "popo",
+   "von": "S12-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend",
+    "leer": true
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "popo"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "OUR TOWN",
+     "von": "S12~town-0.1",
+     "bis": 27.6,
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "NEW ADDRESS",
+     "balkenfarbe": "#ff4fb4"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S12-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       29
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dschungel",
+   "von": "S13-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag",
+    "leer": true
+   },
+   "licht": "kampftag",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      -5
+     ],
+     "tut": "rennt",
+     "miene": "schock",
+     "stopfen": false,
+     "groesse": 0.8
+    },
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "offen": 0,
+     "art": "palmen"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S13-0.1",
+     "dauer": 1.4,
+     "nach": [
+      0,
+      0,
+      1.0
+     ],
+     "ausrichten": false,
+     "verlauf": "linear"
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "JUNGLE: FLAT",
+     "von": "S13~jungle-0.15",
+     "bis": "S13~two-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#a8f05a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S13~through",
+     "dauer": 0.8,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S13-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#4ad0ff",
+     "dicke": 0.06260990336999411
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~jungle-0.15",
+     "dauer": 0.88,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#4ad0ff",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~jungle-0.15",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       31
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schule",
+   "von": "S13~two-0.05",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampfgold",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "bruch",
+     "text": "SCHOOL 1"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NO HOMEWORK!",
+     "von": "S13~two",
+     "bis": "S13~and-0.12",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S13~two+0.1",
+     "dauer": 0.8,
+     "weit": 0.85,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~two",
+     "dauer": 0.99,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ffb030",
+     "staerke": 0.45
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.800000000000001,
+       31
+      ],
+      "blick": [
+       0,
+       5.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hochzeit",
+   "von": "S13~and-0.07",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "brt": {
+     "pos": [
+      -2.3,
+      0,
+      6.4
+     ],
+     "ausdruck": "schreien",
+     "richtung": 20
+    },
+    "brg": {
+     "pos": [
+      2.3,
+      0,
+      6.4
+     ],
+     "ausdruck": "schock",
+     "richtung": -20
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -1
+     ],
+     "offen": 0,
+     "art": "torte"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "brt",
+     "was": "panikarme",
+     "von": "S13~and",
+     "dauer": 1.8,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "brg",
+     "was": "erschrecken",
+     "von": "S13~wedding-0.1",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY CAKE!!!",
+     "von": "S13~wedding-0.1",
+     "bis": 31.34,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S13~wedding-0.15",
+     "dauer": 0.81,
+     "weit": 1,
+     "federn": false
+    },
+    {
+     "typ": "anime_druckwelle",
+     "von": "S13~wedding-0.1",
+     "dauer": 0.77,
+     "pos": [
+      0,
+      0.3,
+      1.5
+     ],
+     "radius": 9,
+     "farbe": "#ff4fb4",
+     "staerke": 0.45
+    },
+    {
+     "typ": "anime_tempolinien",
+     "von": "S13~wedding-0.1",
+     "dauer": 0.7
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.3999999999999995,
+       28
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "wackeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stopfen",
+   "von": "S14-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "bgm": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "schreien",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "bgm",
+     "was": "panikarme",
+     "von": "S14~put+0.02",
+     "dauer": 2.2,
+     "ausdruck": "schreien"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "PLUGS! NOW!",
+     "von": "S14~plugs-0.05",
+     "bis": 34.03,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       8.2
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "satt",
+   "von": "S15-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "krokosatt",
+     "miene": "froh"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "TASTY.",
+     "von": "S15~eaten-0.15",
+     "bis": 35.92,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffa94a"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S15-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       25
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knie",
+   "von": "S16-0.1",
+   "ort": {
+    "name": "capykopf"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      3.75,
+      1.0
+     ],
+     "ausdruck": "stolz",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "art": "ohr",
+     "text": "LEER"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "winken",
+     "von": "S16~sat-0.1",
+     "dauer": 1.3,
+     "ausdruck": "stolz"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "GRANDPA TIME",
+     "von": "S16~sat-0.1",
+     "bis": "S16~and-0.1",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       20
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "knie2",
+   "von": "S16~and-0.05",
+   "ort": {
+    "name": "capykopf"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "opa": {
+     "pos": [
+      0,
+      3.75,
+      1.0
+     ],
+     "ausdruck": "vertraeumt",
+     "richtung": 0,
+     "haltung": "sitzen"
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "art": "ohr",
+     "text": "LEER"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "opa",
+     "was": "kopf_kratzen",
+     "von": "S16~knees-0.3",
+     "dauer": 1.0,
+     "ausdruck": "vertraeumt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "MY LEFT KNEE...",
+     "von": "S16~told-0.05",
+     "bis": 40.2,
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#8ae0ff"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.2,
+       13
+      ],
+      "blick": [
+       0,
+       4.4,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eins",
+   "von": "S17-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "schlaeft",
+     "miene": "zu",
+     "stopfen": false
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "1 MINUTE",
+     "von": "S17~one-0.1",
+     "bis": 42.67,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S17-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       26
+      ],
+      "blick": [
+       0,
+       4.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zwei",
+   "von": "S18-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfnacht",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "offen": 0,
+     "art": "kroko",
+     "miene": "zu"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "2 MINUTES",
+     "von": "S18~two-0.1",
+     "bis": 45.62,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#8ae0ff"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S18-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#38e0ff",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.0,
+       25
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "du",
+   "von": "S19-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      0,
+      0,
+      2.8
+     ],
+     "ausdruck": "skeptisch",
+     "richtung": 0
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "winken",
+     "von": "S19~are-0.1",
+     "dauer": 1.2,
+     "ausdruck": "skeptisch"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "YES, YOU!",
+     "von": "S19~you-0.05",
+     "bis": 47.54,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ffd34d"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       1.75,
+       7.0
+      ],
+      "blick": [
+       0,
+       1.02,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sicher",
+   "von": "S20-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampftag",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": 10
+    },
+    "opa": {
+     "pos": [
+      0.85,
+      0,
+      3.0
+     ],
+     "ausdruck": "jubel",
+     "richtung": -10
+    }
+   },
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "jubeln",
+     "von": "S20~we+0.02",
+     "dauer": 1.5,
+     "ausdruck": "jubel"
+    },
+    {
+     "wer": "opa",
+     "was": "tanzen",
+     "von": "S20~we+0.10",
+     "dauer": 1.4,
+     "ausdruck": "jubel"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "SAFE!!!",
+     "von": "S20~safe-0.15",
+     "bis": 49.3,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#a8f05a"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0.05,
+       2.2,
+       11.8
+      ],
+      "blick": [
+       0,
+       1.5,
+       0
+      ],
+      "fov": 42,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pelz",
+   "von": "S21-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "abend"
+   },
+   "licht": "kampfabend",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.0,
+      0,
+      6.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 165
+    },
+    "opa": {
+     "pos": [
+      2.0,
+      0,
+      6.8
+     ],
+     "ausdruck": "baff",
+     "richtung": 195
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "art": "mamapo"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "FURRY SKY?!",
+     "von": "S21~very-0.1",
+     "bis": 51.89,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff5a4a"
+    },
+    {
+     "typ": "oeffnen",
+     "requisit": "kr",
+     "von": "S21~then+0.10",
+     "dauer": 2.0,
+     "weit": 0.72,
+     "federn": false
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S21-0.1",
+     "dauer": 0.3,
+     "requisit": "kr",
+     "farbe": "#ff4fb4",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       6.4,
+       30
+      ],
+      "blick": [
+       0,
+       6.6,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mama",
+   "von": "S22-0.1",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "nacht"
+   },
+   "licht": "kampfboss",
+   "figuren": {},
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "tut": "sitzt",
+     "miene": "muede",
+     "wer": "mama"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "HIS MOM",
+     "von": "S22~mom-0.15",
+     "bis": 53.09,
+     "bild_y": 0.12,
+     "breite": 0.95,
+     "farbe": "#ff8ac0"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S22-0.1",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       7.1,
+       23
+      ],
+      "blick": [
+       0,
+       6.5,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ohren",
+   "von": "S23-0.1",
+   "ort": {
+    "name": "capykopf"
+   },
+   "licht": "kampfgold",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.2,
+      0,
+      6.8
+     ],
+     "ausdruck": "entsetzt",
+     "richtung": 165
+    },
+    "opa": {
+     "pos": [
+      2.2,
+      0,
+      6.8
+     ],
+     "ausdruck": "schock",
+     "richtung": 195
+    }
+   },
+   "requisiten": [
+    {
+     "id": "kr",
+     "typ": "capykram",
+     "pos": [
+      0,
+      0,
+      -3
+     ],
+     "offen": 0,
+     "art": "mamaohr"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "kopfschuetteln",
+     "von": "S23~ears-0.1",
+     "dauer": 1.0,
+     "ausdruck": "entsetzt"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "meme",
+     "stil": "system",
+     "text": "EARPLUGS. AGAIN.",
+     "von": "S23~ears-0.2",
+     "bis": "S23.ende+0.8",
+     "bild_y": 0.13,
+     "breite": 0.9,
+     "farbe": "#c4cadc",
+     "text2": "GAME OVER",
+     "balkenfarbe": "#ffb030"
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       26
+      ],
+      "blick": [
+       0,
+       4.8,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "ranfahren"
+     }
+    }
+   ]
+  },
+  {
+   "id": "neu",
+   "von": "S23.ende+0.9",
+   "ort": {
+    "name": "capystadt",
+    "himmel": "tag"
+   },
+   "licht": "kampfboss",
+   "figuren": {
+    "mia": {
+     "pos": [
+      -2.4,
+      0,
+      7.2
+     ],
+     "ausdruck": "schreien",
+     "richtung": 150
+    },
+    "opa": {
+     "pos": [
+      0,
+      0,
+      2.0
+     ],
+     "ausdruck": "panik",
+     "richtung": 0
+    },
+    "bgm": {
+     "pos": [
+      2.4,
+      0,
+      7.2
+     ],
+     "ausdruck": "schock",
+     "richtung": 210
+    }
+   },
+   "requisiten": [
+    {
+     "id": "vo",
+     "typ": "capyriese",
+     "pos": [
+      0,
+      17,
+      -1.4
+     ],
+     "tut": "sitzt",
+     "miene": "muede",
+     "wer": "mama"
+    }
+   ],
+   "aktionen": [
+    {
+     "wer": "mia",
+     "was": "panikarme",
+     "von": "S23.ende+1.0",
+     "dauer": 2.2,
+     "ausdruck": "schreien"
+    },
+    {
+     "wer": "opa",
+     "was": "facepalm",
+     "von": "S23.ende+1.0",
+     "dauer": 1.0,
+     "ausdruck": "genervt"
+    },
+    {
+     "wer": "bgm",
+     "was": "erschrecken",
+     "von": "S23.ende+1.9",
+     "dauer": 1.0,
+     "ausdruck": "schock"
+    }
+   ],
+   "effekte": [
+    {
+     "typ": "bewegen",
+     "requisit": "vo",
+     "von": "S23.ende+1.1",
+     "dauer": 1.0,
+     "nach": [
+      0,
+      0,
+      -1.4
+     ],
+     "ausrichten": false
+    },
+    {
+     "typ": "meme",
+     "stil": "label",
+     "text": "NOT AGAIN!!!",
+     "von": "S23.ende+1.2",
+     "bis": "S23.ende+3.2",
+     "bild_y": 0.12,
+     "breite": 0.88,
+     "farbe": "#ffd34d"
+    },
+    {
+     "typ": "leuchtrand",
+     "von": "S23.ende+0.9",
+     "dauer": 0.3,
+     "requisit": "vo",
+     "farbe": "#ff2a50",
+     "dicke": 0.07
+    }
+   ],
+   "einstellungen": [
+    {
+     "kamera": {
+      "pos": [
+       0,
+       5.6,
+       28
+      ],
+      "blick": [
+       0,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "bewegung": "statisch"
+     }
+    }
+   ]
+  }
+ ],
+ "ende": {
+  "uebergang": "schwarzblende",
+  "dauer": 0.6
+ }
+}

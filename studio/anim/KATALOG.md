@@ -2,7 +2,7 @@
 
 _Automatisch erzeugt mit `node studio/anim/katalog.cjs > studio/anim/KATALOG.md` (oder `npm run katalog` in `studio/anim`). Nicht von Hand bearbeiten – neue Orte, Requisiten, Effekte, Aktionen usw. erscheinen hier, sobald ihre Datei registriert ist. Wie man sie benutzt: `DREHBUCH.md`._
 
-Stand: Ort: 324 · Requisit: 671 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 280 · Übergang: 5
+Stand: Ort: 327 · Requisit: 673 · Effekt: 75 · Aktion: 161 · Ausdruck: 71 · Frisur: 29 · Accessoire: 173 · Motiv: 25 · Körper: 82 · Kamera-Preset: 9 · Kamera-Bewegung: 17 · Lichtstimmung: 281 · Übergang: 5
 
 Inhalt: [Orte](#orte) · [Requisiten](#requisiten) · [Effekte](#effekte) · [Aktionen](#aktionen) · [Ausdrücke](#ausdrücke) · [Figuren](#figuren) · [Kamera-Presets](#kamera-presets) · [Kamera-Bewegungen](#kamera-bewegungen) · [Lichtstimmungen](#lichtstimmungen) · [Übergänge](#übergänge) · [Ziele und Körperteile](#ziele-und-körperteile) · [Farben](#farben)
 
@@ -1069,6 +1069,92 @@ Art: **außen** · Standardlicht: `goldene_stunde` · Aliase: `haltestelle`, `bu
 |---|---|
 | `fahrplan` | Fahrplan am Haltestellenschild (0.5 × 0.7 m) |
 | `werbung` | Werbeplakat an der Seitenwand des Häuschens (0.9 × 1.4 m) |
+
+### `capykopf`
+
+Oben auf dem Riesen: Boden aus braunem Fell mit Büscheln, hinten die zwei Ohren mit Stöpseln und das rosa Handtuch, darunter Himmel. himmel: tag \| abend.
+
+Art: **außen** · Standardlicht: `capytag` · Aliase: `calm_giant_head` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+| `stopfen` | true/false | `true` | Stöpsel in den Ohren |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `capystadt`
+
+Dschungelstadt am Fluss: hellgrüne Wiese, hinten blauer Fluss, Dschungelwand, Häuser, Palmen, große Blumen. himmel: tag \| abend \| nacht \| pelz (alles oben ist Fell). wasser 0 bis 3: Wasserstand. tief = true: unter Wasser mit Seegras, Fischen und Lichtstrahlen.
+
+Art: **außen** · Standardlicht: `capytag` · Aliase: `calm_giant_town` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `himmel` | `tag` \\| `abend` \\| `nacht` | `tag` | Himmel |
+| `wasser` | Zahl (≥ 0, ≤ 3) | `0` | Wasserstand |
+| `tief` | true/false | `false` | unter Wasser |
+| `leer` | true/false | `false` | ohne Häuser |
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
+
+### `capyunten`
+
+Unter dem Po des Riesen: Fell-Decke hängt tief (ab y 5), Fell-Wände, plattgedrückte Häuser, eine Glühbirne an einem Haar. Mitte frei.
+
+Art: **innen** · Standardlicht: `capytag` · Aliase: `under_calm_giant` · Kamera bleibt im Raum: x -25…25, y 0.1…40, z -20…45
+
+**Parameter**
+
+_keine Parameter_
+
+**Spots**
+
+| Spot | Position [x, y, z] | Richtung | Art | Sitz-/Liegehöhe | Beschreibung |
+|---|---|---|---|---|---|
+| `mitte` | `[0,0,3]` | 0° | stehen | – | Mitte |
+
+**Ansichten** (feste Kameras: `"kamera": "name"` oder `{"ansicht": "name"}`)
+
+| Ansicht | Beschreibung |
+|---|---|
+| `totale` | von vorn |
+
+**Textflächen** (für `"texte": [{"flaeche": "name", "text": "…"}]`)
+
+_keine_
 
 ### `chamaeleonast`
 
@@ -10531,6 +10617,31 @@ Gelber Stadtbus mit leuchtender Zielanzeige (Text) und Türen rechts. · Größe
 |---|---|---|---|
 | `farbe` | Farbe | `#f7c600` |  |
 | `ziel` | Text (≤ 24 Zeichen) | `Linie 3  Schule` | Zielanzeige vorn |
+
+### `capykram`
+
+Kram zum ruhigen Riesen: trompeten (Wand aus Trompeten bläst) \| vogel \| affe \| kroko (Riesenkrokodil, offen 0 bis 1 Maul auf, miene) \| krokosatt (kaut orange Stöpsel) \| kartoffel (Kartoffel mit demselben Gesicht) \| flut (Welle, offen 0 bis 1 steigt) \| ohr (Riesenohr mit Fellwand, offen 0 bis 1 zieht den Stöpsel heraus; text="LEER" ohne Stöpsel, Öffnung y 3.4 bis 9, Sitz y 3.6) \| stopfen (zwei Stöpsel) \| haus (fliegt weg, offen 0 bis 1) \| popo (Riese von hinten rennt, Stadt klebt am Po) \| bruch (Gebäude mit text platzt, offen 0 bis 1) \| palmen (Palmen fallen, offen 0 bis 1) \| torte (Hochzeitstorte und Bogen, offen 0 bis 1 fliegt) \| mamapo (Riesenpo kommt von oben, offen 0 bis 1) \| mamaohr (Ohr der Mama mit Stöpsel) \| uhr (Anzeige mit text). · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `calm_giant_stuff`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `art` | `trompeten` \\| `vogel` \\| `affe` \\| `kroko` \\| `krokosatt` \\| `kartoffel` \\| `flut` \\| `ohr` \\| `stopfen` \\| `haus` \\| `popo` \\| `bruch` \\| `palmen` \\| `torte` \\| `mamapo` \\| `mamaohr` \\| `uhr` | `trompeten` | was |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `text` | Text | `SCHOOL` | großer Text |
+
+### `capyriese`
+
+Der ruhigste Riese: ein Wasserschwein mit rosa Handtuch-Turban, schaut zur Kamera (Kopfmitte y 7.8, 12 hoch, 12 breit). tut: sitzt \| kaut \| redet \| schreit (hüpft, Maul weit auf) \| bellt (Ringe aus dem Maul) \| rennt \| schlaeft (Schnarchblase) \| taucht (Backen, Blasen). wer: er \| mama (Lockenwickler). stopfen: orange Ohrstöpsel. gaeste 0 bis 3: Vögel, dazu Affen, dazu Krokodil oben auf dem Turban. stadt: plattgesessene Häuser und TOWN HALL unter ihm. · Größe ≈ 0.4 m · Halten: mit einer Hand · Aliase: `calm_giant`
+
+| Parameter | Typ / Werte | Standard | Bedeutung |
+|---|---|---|---|
+| `offen` | Zahl (≥ 0, ≤ 1) | `0` | Grundstellung |
+| `tut` | `sitzt` \\| `kaut` \\| `redet` \\| `schreit` \\| `bellt` \\| `rennt` \\| `schlaeft` \\| `taucht` | `sitzt` | was er tut |
+| `miene` | `wach` \\| `froh` \\| `zu` \\| `schock` \\| `verliebt` \\| `muede` \\| `genervt` \\| `stolz` \\| `traurig` | `wach` | Augen |
+| `wer` | `er` \\| `mama` | `er` | wer |
+| `stopfen` | true/false | `true` | Ohrstöpsel |
+| `gaeste` | ganze Zahl (≥ 0, ≤ 3) | `0` | wer auf ihm sitzt |
+| `stadt` | true/false | `false` | platte Häuser |
 
 ### `chefkalender`
 
@@ -21858,6 +21969,7 @@ Eigener Gott: etwa 4 m großer, freundlicher Riese aus Würfeln mit leuchtendem 
 | `beutellicht` | Im Beutel: warmes Rosa mit Lampenschein, dunkle Ecken. | – |
 | `blattabend` | Partyabend im Baum: Orange und Violett. | – |
 | `blatttag` | Heller Sommertag im Baum: Himmelblau, warme Sonne. | – |
+| `capytag` | Heller Dschungeltag, Gesichter klar. | – |
 | `daemmerung` | Blaue Stunde: lila-blauer Himmel, Lampen gehen an. | `dusk`, `blaue_stunde` |
 | `dorntag` | Klarer Wüstentag, blauer Himmel, klare Gesichter. | – |
 | `drachenregen` | Erster Regen: kühles, helles Blaugrün, alles frisch und satt. | – |
