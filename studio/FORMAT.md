@@ -9,13 +9,13 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
-## ★★★★★★★ WIE EIN FILM: EIGENE STIMME JE FIGUR – NUR BEI DER ALIEN-UHR (548)
+## ★★★★★★★ ERZÄHLERSTIMME BLEIBT – AUCH BEI DER ALIEN-UHR (28.12.)
 
-Wünsche vom 27./28.12.: „Mach es wirklich jeder karakter und monster hat eine eigene stimme es soll wie in einem film sein nicht mehr als erzàhlstory“ und danach „Das mit den stimmen isg nur bei dieser story alle anderen erst machen wenn ich sage hier würde es passen“.
+Der Besitzer hat die Hörprobe mit eigenen Stimmen je Figur gehört und entschieden: „Mach es als erzählerstimme lieber wieder“.
 
-- **Gilt NUR für 548 (Alien-Uhr, beide Teile und mögliche Fortsetzungen).** Alle anderen Storys (544, 546 und neue) bleiben mit Erzähler, bis der Besitzer ausdrücklich sagt: hier würde es passen. Nie von selbst umstellen.
-- 548: kein Erzähler. Jede Figur und jedes Monster spricht selbst mit eigener, gleichbleibender Stimme; wer spricht, ist im Bild und bewegt den Mund. Kein Hall, Englisch, höchstens 1 Minute je Teil, keine Musik.
-- Werkzeug: `studio/filmstimmen.py` (Drehbuch `studio/stories/film/NR-TEIL.json`, Besetzung `figuren-NR.json`), Mundbewegung `studio/film3d/mund.py` (nur aktiv, wenn `mund.json` neben `zeiten.json` liegt).
+- **Alle Storys haben die feste Erzählerstimme (englisch: Oktopus-Stimme).** Eigene Stimmen je Figur nur, wenn der Besitzer es für eine bestimmte Story ausdrücklich verlangt („hier würde es passen“). Nie von selbst vorschlagen und umbauen.
+- Monster brüllen weiter tief und gruselig (Geräusch, keine Sprechstimme).
+- Das Werkzeug für später liegt bereit: `studio/filmstimmen.py`, `studio/film3d/mund.py`, `studio/stories/film/548-*.json`, `filme/uhr1.py`, `filme/uhr2.py`.
 
 ## 1. Die 10 wichtigsten Regeln
 
