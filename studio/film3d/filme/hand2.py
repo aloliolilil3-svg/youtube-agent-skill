@@ -6,7 +6,7 @@ def dauer(a, b): return (Z(b) if isinstance(b, str) else b) - (Z(a) if isinstanc
 GK = 2.7; BLICK = {'kopf': (.12, 0, -.60)}
 def ruest(D, q=0.0): helm_an(D['held'], D['helm'], q)
 def knie(D, T, ziel=(0, -3.8), hebe=0.0, k=0.0, zit=0.0, kiefer=.06, dr=.80):
-    w = misch({**KNIET, 'kiefer': (kiefer, 0, 0), 'handR': (.10 + zit * math.sin(T * 31), zit * math.sin(T * 27), 0), 'unterarmR': (-1.15 + .5 * zit * math.sin(T * 23) - hebe, 0, 0)}, BLICK, 1); return spitze_an(D, ziel, GK, T, w, k=k, dreh_=dr)
+    w = misch({**KNIET, 'kiefer': (kiefer, 0, 0), 'handR': (.10 + zit * math.sin(T * 31), zit * math.sin(T * 27), 0), 'unterarmR': (-1.15 + .5 * zit * math.sin(T * 23) - hebe, 0, 0)}, BLICK, 1); spitze_an(D, ziel, GK, T, misch(KNIET, BLICK, 1), k=k, dreh_=dr); o = tuple(D['riese'].w.location); s = riese(D, o[0], o[1], GK, T, w, dreh_=dr, z=-2.35 * GK, k=k); return np.array(s.ort('fingerR', SPITZE))
 def redet(T): return .10 + .16 * abs(math.sin(T * 6.5))
 # ------------------------------------------------ Die Hand
 @shot('a', 0.0, 'riese', 'wim', 'br_', 'sr_')
@@ -62,7 +62,7 @@ def ausholen(D, T, q, au='schrei', x=1.7, y=-2.2, h=1.12):
     F = D['held']; steh(F, x, y, -PI / 2 + .75, T, 1, au, (0, -.4), aR=(2.6 * q + .3, .28), aL=(2.3 * q + .3, -.1), kopf=(.30, 0, 0), rumpf=(-.12 * q, 0, 0), blinz=False); gross(F, h); ruest(D); hand_an(F, D['hammer'], -1, (0, -.1, -1.0), (PI - .05, .25, 0))
 @shot('a', 'S16', 'held', 'helm', 'hammer', 'wim')
 def s16(D, t, T):
-    q = ein(t, .1, .8); ausholen(D, T, q); steh(D['wim'], -1.9, -4.0, PI / 2 - .3, T, 0, 'schock', (.3, .6), kopf=(-.45, 0, 0), aL=(.2, .25), aR=(.2, .25), blinz=False); ges(D, (-6, -12, 5), (1.4, -2.2, 6), 1500, (1, .72, .5)); d = dauer('S16', 'S17'); fk(t, d, ((-1.6, -13.4, 1.4), (.4, -2, 5.0)), ((-1.2, -15.2, 1.2), (.4, -2, 7.2)), 70, .06, None, None, .7, 0, .08)
+    q = ein(t, .1, .8); ausholen(D, T, q); steh(D['wim'], -1.9, -4.0, PI / 2 - .3, T, 0, 'schock', (.3, .6), kopf=(-.45, 0, 0), aL=(.2, .25), aR=(.2, .25), blinz=False); ges(D, (-6, -12, 5), (1.4, -2.2, 6), 1500, (1, .72, .5)); d = dauer('S16', 'S17'); fk(t, d, ((-1.6, -13.4, 1.4), (.4, -2, 5.0)), ((-1.2, -14.3, 1.2), (.4, -2, 7.2)), 73, .06, None, None, .7, 0, .08)
 @shot('a', 'S17', 'wim', 'held', 'helm', 'hammer')
 def s17(D, t, T): ausholen(D, T, 1, 'wut', 1.9, 1.2); steh(D['wim'], -.3, -5.0, .15, T, 0, 'ernst', (.2, .3), kopf=(-.10, 0, 0), blinz=False); D['sonne'].data.energy *= .5; ges(D, (-3.4, -10.5, 5), (-.3, -5, 3.7), 620); fk(t, 1.1, ((-.9, -10.8, 3.0), (0, -4, 4.2)), ((-.6, -9.6, 3.0), (0, -4, 4.2)), 54, -.03, None, None, .3)
 @shot('a', 'S18', 'wim', 'held', 'helm', 'hammer', 'sr_')
@@ -80,10 +80,10 @@ def s21(D, t, T):
 # ------------------------------------------------ Zurückgeben
 @shot('a', 'S22', 'riese', 'wim', 'strom_', 'sr_')
 def s22(D, t, T):
-    a = .45; q = ein(t, a, a + 1.6); p = knie(D, T, (1.3, -4.6), k=.7 * q); steh(D['wim'], -1.0, -5.0, PI / 2 - .15, T, 0, 'laecheln', (.3, .5), kopf=(-.25, .1, 0), aR=(1.55, -.1), aL=(1.55, 0), blinz=False); c = D['riese'].ort('brust', (0, -1.2, 7.1)); D['strom'].pose((-.6, -5.2, 3.5), tuple(c), t - a + .2, 1.8, 2.2, 3200); D['sr'].pose((.9, -4.9, 3.35), t - a, 9, (PI / 2, 0, .1)); riesengesicht(D, -12, -14, 2, 9000); ges(D, (-3, -12, 6), (-1, -5, 3.6), 800, GOLD); d = dauer('S22', 'S23'); fk(t, d, ((-1.4, -15.0, 2.4), (.3, 0, 6.4)), ((-1.0, -13.8, 2.2), (.2, 0, 6.8)), 72, .04, None, None, .5, a, .16)
+    a = .45; q = ein(t, a, a + 1.6); p = knie(D, T, (1.3, -4.6), k=.7 * q); steh(D['wim'], -1.0, -5.0, PI / 2 - .15, T, 0, 'laecheln', (.3, .5), kopf=(-.25, .1, 0), aR=(1.55, -.1), aL=(1.55, 0), blinz=False); c = D['riese'].ort('brust', (0, -1.2, 7.1)); D['strom'].pose((-.6, -5.2, 3.5), tuple(c), t - a + .2, 1.8, 2.2, 3200); D['sr'].pose((.9, -4.9, 3.35), t - a, 9, (PI / 2, 0, .1)); riesengesicht(D, -12, -14, 2, 9000); ges(D, (-3, -12, 6), (-1, -5, 3.6), 800, GOLD); d = dauer('S22', 'S23'); fk(t, d, ((-1.4, -14.3, 2.4), (.3, 0, 6.4)), ((-1.0, -13.8, 2.2), (.2, 0, 6.8)), 72, .04, None, None, .5, a, .16)
 @shot('a', 'S23', 'riese', 'wim', 'br_', 'sr_')
 def s23(D, t, T):
-    q = ein(t, 0, .8); s = riese(D, 0, 14, 3.0, T, misch(STEHT, BRUELLT, q), z=-2.0 * (1 - q), k=.6 + .4 * q); c = s.ort('brust', (0, -1.6, 7.1)); D['rauge'].location = tuple(c + np.array([0, -4, 0])); D['rauge'].data.energy = 15000 * q; D['sr'].pose(tuple(c), t - .25, 26, (PI / 2, 0, 0)); D['br'].pose((0, 13, .2), t - .1, 1.8); steh(D['wim'], -1.0, -5.5, PI - .2, T, 0, 'schock', kopf=(-.4, 0, 0), aL=(.4, .5), aR=(.4, .5)); riesengesicht(D, -14, -18, 0, 15000, GOLD); d = dauer('S23', 'S24'); fk(t, d, ((1.4, -14.5, 1.6), (0, 8, 11)), ((1.8, -15.5, 1.4), (0, 8, 14)), 74, -.05, None, None, .8, .1, .34, .5)
+    q = ein(t, 0, .8); s = riese(D, 0, 14, 3.0, T, misch(STEHT, BRUELLT, q), z=-2.0 * (1 - q), k=.6 + .4 * q); c = s.ort('brust', (0, -1.6, 7.1)); D['rauge'].location = tuple(c + np.array([0, -4, 0])); D['rauge'].data.energy = 15000 * q; D['sr'].pose(tuple(c), t - .25, 26, (PI / 2, 0, 0)); D['br'].pose((0, 13, .2), t - .1, 1.8); steh(D['wim'], -1.0, -5.5, PI - .2, T, 0, 'schock', kopf=(-.4, 0, 0), aL=(.4, .5), aR=(.4, .5)); riesengesicht(D, -14, -18, 0, 15000, GOLD); d = dauer('S23', 'S24'); fk(t, d, ((1.4, -14.5, 1.6), (0, 8, 11)), ((1.8, -14.3, 1.4), (0, 8, 14)), 77, -.05, None, None, .8, .1, .34, .5)
 @shot('a', 'S24', 'wim')
 def s24(D, t, T): w = .10 * math.sin(T * 3.2); steh(D['wim'], 0, -4.5, .05, T, 0, 'zu', (0, 0), aL=(.3, .55), aR=(.3, .55), kopf=(.10, 0, w), blinz=False); D['wim'].w.rotation_euler[1] = w * .8; ges(D, (-3, -10, 5.4), (0, -4.5, 3.6), 620); fk(t, 1.6, ((.7, -11.0, 3.2), (0, -4.5, 3.3)), ((.4, -9.4, 3.3), (0, -4.5, 3.5)), 48, .05, None, None, .3)
 @shot('a', 'S25', 'wim')
@@ -97,11 +97,11 @@ def s27(D, t, T):
 # ------------------------------------------------ Warum jetzt?
 @shot('a', 'S28', 'riese', 'wim')
 def s28(D, t, T):
-    p = knie(D, T, (2.6, -3.2), k=1.0); steh(D['wim'], -2.4, -5.6, PI - .75, T, 0, 'redet', (.3, .5), kopf=(-.38, 0, 0), aR=(.9, .3), aL=(.2, .2)); riesengesicht(D, -12, -14, 2, 9000); fuell(D, (-4, -10, 6), 800); fk(t, 2.0, ((-3.0, -14.6, 3.0), (-.3, 2, 8.0)), ((-2.6, -13.4, 2.8), (-.2, 2, 8.2)), 70, .03, None, None, .4)
+    p = knie(D, T, (2.6, -3.2), k=1.0); steh(D['wim'], -2.4, -5.6, PI - .75, T, 0, 'redet', (.3, .5), kopf=(-.38, 0, 0), aR=(.9, .3), aL=(.2, .2)); riesengesicht(D, -12, -14, 2, 9000); fuell(D, (-4, -10, 6), 800); fk(t, 2.0, ((-3.0, -14.1, 3.0), (-.3, 2, 8.0)), ((-2.6, -13.4, 2.8), (-.2, 2, 8.2)), 70, .03, None, None, .4)
 @shot('a', 'S29', 'riese')
 def s29(D, t, T):
     a = .55; q = ein(t, 1.35, 1.75); c = antlitz(D, T, w={'kiefer': (redet(T) * 1.3 if a < t < 1.6 else .12, 0, 0), 'kopf': (.24 - .14 * q, 0, -.10 + .75 * q)}, k=1.0, watt=12000); d = dauer('S29', 'S30'); fk(t, d, (c + Vector((-2.4, -14.5, -4.6)), c + Vector((0, 0, -.5))), (c + Vector((-1.0, -11.0, -3.6)), c + Vector((0, 0, -.4))), 50, -.04, None, None, .4, 0, .04)
 @shot('a', 'S30', 'riese', 'wim', 'berg', 'br_')
 def s30(D, t, T):
-    d = dauer('S30', 'S30.ende') + 2.0; a = dauer('S30', 'S30~opened') - .05; q = ein(t, a, a + .55); z = 1 if t < a + 1.5 or t > a + 1.68 else .04; D['berg'].location = (1.5, 92, -18 + 13 * ein(t, 0, a + .4)); D['bergauge'].scale = (1.3, 1, max(.02, 1.5 * q * z)); D['sonne'].data.energy *= lerp(1, .35, q); welt(D, lerp(1, .5, q)); riese(D, -8.6, 14, 1.7, T, misch(STEHT, {'kopf': (-.10, 0, 0), 'oberarmL': (-.3, -.5, 0), 'oberarmR': (-.3, .5, 0)}, q), dreh_=PI, k=1.0); steh(D['wim'], .9, -4.5, PI, T, 0, 'schock', kopf=(-.25, 0, 0), aL=(.15, .15), aR=(.15, .15), blinz=False); D['rauge'].data.color = (1, .10, .03); D['rauge'].location = (2, 18, 24); D['rauge'].data.energy = 30000 * q; fuell(D, (-3, -10, 6), 500 * (1 - .5 * q), (1, .6, .5)); D['br'].pose((0, 22, 8), t - a - .1, 3.0); fk(t, d, ((.6, -14.5, 1.8), (.0, 20, 13)), ((.4, -13.4, 1.8), (.6, 20, 20.5)), 74, .03, None, None, .5, 0, .06 + .22 * float(a < t < a + .9))
+    d = dauer('S30', 'S30.ende') + 2.0; a = dauer('S30', 'S30~opened') - .05; q = ein(t, a, a + .55); z = 1 if t < a + 1.5 or t > a + 1.68 else .04; D['berg'].location = (1.5, 92, -18 + 13 * ein(t, 0, a + .4)); D['bergauge'].scale = (1.3, 1, max(.02, 1.5 * q * z)); D['sonne'].data.energy *= lerp(1, .35, q); welt(D, lerp(1, .5, q)); riese(D, -8.6, 14, 1.7, T, misch(STEHT, {'kopf': (-.10, 0, 0), 'oberarmL': (-.3, -.5, 0), 'oberarmR': (-.3, .5, 0)}, q), dreh_=PI, k=1.0); steh(D['wim'], .9, -4.5, PI, T, 0, 'schock', kopf=(-.25, 0, 0), aL=(.15, .15), aR=(.15, .15), blinz=False); D['rauge'].data.color = (1, .10, .03); D['rauge'].location = (2, 18, 24); D['rauge'].data.energy = 30000 * q; fuell(D, (-3, -10, 6), 500 * (1 - .5 * q), (1, .6, .5)); D['br'].pose((0, 22, 8), t - a - .1, 3.0); fk(t, d, ((.6, -14.2, 1.8), (.0, 20, 13)), ((.4, -13.4, 1.8), (.6, 20, 20.5)), 74, .03, None, None, .5, 0, .06 + .22 * float(a < t < a + .9))
 start(2.4)
