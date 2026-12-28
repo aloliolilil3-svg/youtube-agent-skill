@@ -81,7 +81,7 @@
   ],
   "ex": 0.8,
   "cfg": 0.4,
-  "fx": "asplit=3[a][b][c];[a]rubberband=pitch=0.8409[d];[b]rubberband=pitch=0.5612[e];[c]rubberband=pitch=0.63,adelay=22[f];[d][e][f]amix=3:normalize=0"
+  "fx": "asplit=2[a][b];[a]rubberband=pitch=0.7937[d];[b]rubberband=pitch=0.5297,volume=0.6[e];[d][e]amix=2:normalize=0,treble=g=3"
  },
  "tuerw": {
   "kokoro": "bf_emma",
@@ -120,6 +120,6 @@
   "ex": 0.7,
   "cfg": 0.4,
   "tempo": 0.9,
-  "fx": "asplit=3[a][b][c];[a]rubberband=pitch=0.6674[d];[b]rubberband=pitch=0.4719[e];[c]rubberband=pitch=0.6541,adelay=35,volume=0.6[f];[d][e][f]amix=3:normalize=0,asubboost=boost=4,treble=g=4"
+  "fx": "asplit=3[a][b][c];[a]rubberband=pitch=0.687[d];[b]rubberband=pitch=0.4719,volume=0.7[e];[c]rubberband=pitch=0.6713,adelay=16,volume=0.4[f];[d][e][f]amix=3:normalize=0,asubboost=boost=3,treble=g=6:f=2500"
  }
 }
