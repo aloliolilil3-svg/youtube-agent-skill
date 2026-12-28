@@ -14,12 +14,12 @@ def ff(x, fx):
     a = ['-filter_complex', '[0:a]' + fx + '[z]', '-map', '[z]'] if ';' in fx else ['-af', fx]; y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(R), '-ac', '1', '-i', '-', *a, '-ac', '1', '-ar', str(R), '-f', 'f32le', '-'], input=np.concatenate([x, np.zeros(R // 2, 'f4')]).astype('<f4').tobytes(), stdout=subprocess.PIPE, check=True).stdout, dtype='<f4').copy(); return y
 def schneide(x, schwelle=.012):
     h = R // 100; e = np.array([np.abs(x[i:i + h]).max() for i in range(0, len(x) - h, h)]); L = np.where(e > schwelle * max(1e-6, e.max()) * 2)[0]; return x if not len(L) else x[max(0, L[0] * h - h * 3):min(len(x), (L[-1] + 6) * h)]
-def laut(x, ziel=.115):
+def laut(x, ziel=.215):
     e = x[np.abs(x) > .02 * np.abs(x).max()]; r = float(np.sqrt((e ** 2).mean())) + 1e-9; y = x * ziel / r; m = np.abs(y).max(); return np.tanh(y / .95) * .95 if m > .95 else y
 def figuren(D, basis):
     f = D['figuren']; return json.load(open(os.path.join(basis, f))) if isinstance(f, str) else f
 def grundstimme(name, F, ordner):
-    p = f'{ordner}/{name}.wav'
+    p = f"{ordner}/{F.get('ref', name)}.wav"
     if os.path.exists(p): return p
     t = f'{ordner}/_{name}'; os.makedirs(t, exist_ok=True); r = subprocess.run([C + '/kokoro-venv/bin/python', '-I', H + '/kokoro_sprechen.py', '--saetze', '--modell', C + '/kokoro/kokoro-v1.0.onnx', '--stimmen', C + '/kokoro/voices-v1.0.bin', '--stimme', F['kokoro'], '--tempo', str(F.get('ref_tempo', 1.0)), '--ordner', t], input=json.dumps(F['probe']).encode(), stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     if r.returncode: raise SystemExit(r.stderr.decode()[-600:])
@@ -44,7 +44,7 @@ def sprechen(D, F, Z, nur):
 def mischen(D, F, Z):
     A, B, S, M, t = [], [], [], {}, 0.0
     for k, z in enumerate(D['zeilen'], 1):
-        f = F[z[0]]; o = z[3] if len(z) > 3 else {}; x = schneide(lies(f'{Z}/zeilen/{k:03d}.wav')); te = o.get('tempo', f.get('tempo', 1.0)); x = laut(x); x = schneide(ff(x, f'rubberband=tempo={te}')) if te != 1 else x; y = ff(x, o.get('fx', f.get('fx', ''))); v = o.get('laut', f.get('laut', 1.0)); n = int(z[2] * R); m = max(len(x), min(len(y), len(x) + int(.35 * R))); m = min(m, len(x) + int(.18 * R)); y = np.pad(y, (0, max(0, m - len(y))))[:m]; y[-int(.04 * R):] *= np.linspace(1, 0, int(.04 * R)); y = laut(y) * v; x = np.pad(x, (0, m - len(x)))
+        f = F[z[0]]; o = z[3] if len(z) > 3 else {}; x = schneide(lies(f'{Z}/zeilen/{k:03d}.wav')); te = o.get('tempo', f.get('tempo', 1.0)); x = laut(x); x = schneide(ff(x, f'rubberband=tempo={te}')) if te != 1 else x; y = ff(x, o.get('fx', f.get('fx', ''))); v = o.get('laut', f.get('laut', 1.0)); z = [z[0], z[1], max(.02, o['bei'] - t) if 'bei' in o else z[2]] + list(z[3:]); n = int(z[2] * R); m = max(len(x), min(len(y), len(x) + int(.35 * R))); m = min(m, len(x) + int(.18 * R)); y = np.pad(y, (0, max(0, m - len(y))))[:m]; y[-int(.04 * R):] *= np.linspace(1, 0, int(.04 * R)); y = laut(y) * v; x = np.pad(x, (0, m - len(x)))
         A += [np.zeros(n, 'f4'), y]; B += [np.zeros(n, 'f4'), x]; t += z[2]; S.append(dict(nr=k, text=z[1], start=round(t, 3), ende=round(t + (m - .10 * R) / R, 3), wer=z[0])); t += m / R
     y, x = np.concatenate(A), np.concatenate(B); schreib = lambda q, p: subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(R), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '192k', p], input=q.astype('<f4').tobytes(), check=True); schreib(y, Z + '/stimme.mp3'); schreib(x, Z + '/klar.mp3'); json.dump(dict(saetze=S, dauer=round(t, 3)), open(Z + '/zeiten.json', 'w'), ensure_ascii=False, indent=1)
     h = R // 30; e = np.array([np.sqrt((x[i:i + h] ** 2).mean()) for i in range(0, len(x), h)]); mx = np.percentile(e[e > .01], 92) if (e > .01).any() else 1; e = np.clip(e / mx, 0, 1); json.dump(dict(fps=30, laut=[round(float(q), 2) for q in e], wer=[next((s['wer'] for s in S if s['start'] - .05 <= i / 30 <= s['ende'] + .12), '') for i in range(len(e))]), open(Z + '/mund.json', 'w')); print(f'{t:.2f} s', len(S), 'Zeilen')

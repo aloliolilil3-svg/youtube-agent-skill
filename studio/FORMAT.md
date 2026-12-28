@@ -9,16 +9,13 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
-## ★★★★★★★ WIE EIN FILM: JEDE FIGUR HAT IHRE EIGENE STIMME (Wunsch 27.12., 23:55 Uhr UTC)
+## ★★★★★★★ WIE EIN FILM: EIGENE STIMME JE FIGUR – NUR BEI DER ALIEN-UHR (548)
 
-Wörtlich: „Mach es wirklich jeder karakter und monster hat eine eigene stimme es soll wie in einem film sein nicht mehr als erzàhlstory“
+Wünsche vom 27./28.12.: „Mach es wirklich jeder karakter und monster hat eine eigene stimme es soll wie in einem film sein nicht mehr als erzàhlstory“ und danach „Das mit den stimmen isg nur bei dieser story alle anderen erst machen wenn ich sage hier würde es passen“.
 
-- Neue Blockfilme (ab 548 Alien-Uhr und 546 Vier Schläge) haben **keinen Erzähler** mehr. Die Figuren reden selbst, miteinander, in der Szene.
-- Jede Figur UND jedes Monster hat eine eigene, sofort erkennbare Stimme (Held jung, kleiner Bruder/Schwester hoch, Vater tief, Alte rau, Monster sehr tief und unheimlich). Dieselbe Figur klingt in allen Teilen gleich.
-- Wer spricht, ist im Bild, und der **Mund bewegt sich zum Wort**. Monster bewegen den Kiefer.
-- Was früher der Erzähler erklärte, zeigt jetzt das Bild oder sagt jemand in einem kurzen, natürlichen Satz. Keine Erklär-Reden.
-- Weiter gültig: Englisch, höchstens 1 Minute je Teil, erste Sekunde = Gefahr, Monster schreien tief, kein Hall auf den Stimmen der Menschen, keine Musik.
-- 544 (Leere Kette) war schon im Rechnen und bleibt mit Erzähler.
+- **Gilt NUR für 548 (Alien-Uhr, beide Teile und mögliche Fortsetzungen).** Alle anderen Storys (544, 546 und neue) bleiben mit Erzähler, bis der Besitzer ausdrücklich sagt: hier würde es passen. Nie von selbst umstellen.
+- 548: kein Erzähler. Jede Figur und jedes Monster spricht selbst mit eigener, gleichbleibender Stimme; wer spricht, ist im Bild und bewegt den Mund. Kein Hall, Englisch, höchstens 1 Minute je Teil, keine Musik.
+- Werkzeug: `studio/filmstimmen.py` (Drehbuch `studio/stories/film/NR-TEIL.json`, Besetzung `figuren-NR.json`), Mundbewegung `studio/film3d/mund.py` (nur aktiv, wenn `mund.json` neben `zeiten.json` liegt).
 
 ## 1. Die 10 wichtigsten Regeln
 

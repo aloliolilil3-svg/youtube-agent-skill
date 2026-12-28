@@ -6,7 +6,7 @@ from mathutils import Matrix
 class S_: E = []; Z = None; shot = None
 ORTE = {}
 def los(zeiten):
-    S_.Z = Z = Zeit(zeiten); S_.E.clear(); import mund; mund.lade(zeiten)
+    S_.Z = Z = Zeit(zeiten); S_.E.clear(); import mund; mund.lade(zeiten); mund.MUND.wer = mund.MUND.wer or dict(kael=['kael', 'kaeln'], nacht=['nacht', 'kaeln'])
     def shot(ort, von, *an, start=None):
         def w(f):
             def st(D): nur(D['dinge'], *[y for a in an for y in (D[a] if isinstance(D[a], list) else [D[a]])]); D['reset'](); [zeig(o, True) for o in D.get('basis', [])]; (start(D) if start else None)

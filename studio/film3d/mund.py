@@ -24,6 +24,9 @@ def stand(T):
     return MUND.d['wer'][min(i, len(L) - 1)], max(L[j:j + 2])
 def sprich(D, T):
     w, l = stand(T)
+    if MUND.d:  # wer nicht dran ist, hält den Mund still
+        for F in D.values():
+            if hasattr(F, '_ges') and 'redet' in F._ges[0] and not F.w.hide_render: au, bl, zu = F._ges; F.gesichtsbild(au.split('~')[0] + '~0', bl, zu); F._ges = (au, bl, zu)
     if not w: return
     for k in (lambda q: q if isinstance(q, (list, tuple)) else [q])(MUND.wer.get(w, w)):
         F = D.get(k)
