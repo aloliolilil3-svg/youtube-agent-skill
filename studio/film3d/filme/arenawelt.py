@@ -45,6 +45,7 @@ def riese(D, x, y, gr, T, w=None, dreh_=0.0, z=0.0, k=0.0, watt=1.0):
     s = D['riese']; s.pose(x, y, z, dreh_, 0, w or STEHT); s.w.scale = (gr,) * 3; kern(s, k, T); return s
 def kniet(D, x, y, gr, T, w=None, k=0.0, q=0.0): return riese(D, x, y, gr, T, w or misch(KNIET, {'kiefer': (.06 + .04 * math.sin(T * 2), 0, 0)}, 1), z=-2.35 * gr, k=k)
 def riesengesicht(D, dx=-9, dy=-10, dz=4, watt=7000, c=(1, .84, .62)): p = D['riese'].ort('kopf', (0, -1.9, 8.8)); ges(D, tuple(p + np.array([dx, dy, dz])), tuple(p), watt, c); return Vector(p)
+def antlitz(D, T, x=0, y=14, gr=3.0, w=None, k=0.0, watt=9000, dr=0.0): s = riese(D, x, y, gr, T, {**STEHT, 'bauch': (.0, 0, 0), **(w or {})}, z=-3.6 * gr, k=k, dreh_=dr); return riesengesicht(D, -14, -16, 3, watt)
 def fuell(D, p, watt, c=(1, .80, .58)): D['fuell'].location = p; D['fuell'].data.energy = watt; D['fuell'].data.color = c
 # ------------------------------------------------ Ort a: die Arena
 def arena():
@@ -72,10 +73,17 @@ def arena():
         weg(F)
     F = D['wa'][0]; F.pose(0, 0, aL=(.1, .1), aR=(1.5, .1)); F.gesichtsbild('wut', (0, 0)); D['heer'] = punkt('heer'); D['sold0'] = None; D['soldaten'] = schar(F, [(-6.6 + (k % 6) * 2.6, (k // 6) * 2.9, 0) for k in range(24)], D['heer'], 4, .1); weg(F)
     D['reihe'] = punkt('reihe'); F.pose(0, 0, aL=(.1, .1), aR=(1.45, -.1)); schar(F, [(1.9 + .9 * (k % 2), k * 2.0, -1.2) for k in range(9)], D['reihe'], 8, .1); weg(F)
+    # goldene Risse im Boden, die Last (Kisten und Fässer), die Wim jahrelang trug
+    P = punkt('rissew'); N = Netz('risse'); g = leuchte('rissgold', '#ffb838', 9); q_ = _r.Random(9)
+    for i in range(11):
+        a_ = TAU * i / 11 + q_.uniform(-.2, .2); x, y = .3 * math.cos(a_), .3 * math.sin(a_)
+        for k in range(5): L_ = q_.uniform(.7, 1.3); a_ += q_.uniform(-.55, .55); nx, ny = x + L_ * math.cos(a_), y + L_ * math.sin(a_); N.k(g, L_ + .1, .20 * (1 - k * .17), .04, (x + nx) / 2, (y + ny) / 2, 0, .01, (0, 0, a_)); x, y = nx, ny
+    D['risse'] = N.fertig(P, winkel=30, gewicht=False); D['risse'].visible_shadow = False
+    P = punkt('last'); N = Netz('last'); hk = holz('#6a4626'); ek = eisenst('#3a3c44'); [N.k(hk, 1.9, 1.7, 1.4, x, y, z, .06, (0, 0, w_)) for x, y, z, w_ in ((-1.0, 0, .7, .1), (1.0, .1, .7, -.1), (.1, 0, 2.15, .25))]; [N.k(ek, 1.96, 1.76, .14, x, y, z, .03, (0, 0, w_)) for x, y, z, w_ in ((-1.0, 0, .35, .1), (1.0, .1, .35, -.1), (.1, 0, 1.85, .25), (-1.0, 0, 1.05, .1), (1.0, .1, 1.05, -.1), (.1, 0, 2.55, .25))]; N.add(dreh([(0, 0), (.55, .02), (.70, .7), (.55, 1.4), (0, 1.42)], 20), hk, (.1, 0, 2.9)); [N.add(dreh([(.68 + .02, z - .06), (.72, z), (.70, z + .06)], 20), ek, (.1, 0, 2.9)) for z in (.4, 1.0)]; N.fertig(P, winkel=40); D['last'] = P; D['V0'], D['V1'], D['V2'], D['V3'] = V
     # Was dahinter wartet: Berg aus Schwärze mit roten Augen
     B = punkt('berg'); N = Netz('berg'); bk = stoff('bergschwarz', '#050407', '#15121a', rau=.9, skala=.1, beule=1.0, bskala=.4); [N.add(kugel(rx, 16, rz, 30), bk, (x, 0, z)) for x, z, rx, rz in ((0, 20, 46, 44), (-34, 6, 30, 34), (36, 8, 32, 36), (0, 58, 24, 24))]; [N.add(rohr([(v * 14, 0, 72), (v * 30, -4, 88), (v * 38, -8, 106), (v * 30, -14, 124)], [7, 5.4, 3.2, .3], 14), bk) for v in (-1, 1)]; N.fertig(B, winkel=70); D['berg'] = B; A = punkt('bergauge', B, (0, -23, 58)); N = Netz('ba'); g = leuchte('rotauge', '#ff2408', 18); [N.add(kugel(4.6, 1.0, 2.5, 28), g, (v * 9.5, 0, 0), (0, v * .30, 0)) for v in (-1, 1)]; [N.add(kugel(.75, .8, 2.3, 14), stoff('pup', '#050304', rau=1), (v * 9.5, -.8, 0)) for v in (-1, 1)]; N.fertig(A); D['bergauge'] = A
-    def reset2(): [setattr(F.w, 'scale', (F.gr,) * 3) for F in [D['wim'], D['held'], D['wa'][0]] + V]; [(setattr(D[n], 'location', D[n + '0']), setattr(D[n], 'rotation_euler', (0, 0, 0))) for n in ('torL', 'torR')]; [(setattr(D[k], 'location', (0, 0, 0)), setattr(D[k], 'rotation_euler', (0, 0, 0)), setattr(D[k], 'scale', (1, 1, 1))) for k in ('heer', 'reihe', 'berg')]; wurf(D, -1, 0); kern(D['riese'], 0); D['bergauge'].scale = (1, 1, 1)
-    D['basis'] = D['fl'] + [D['torL'], D['torR'], D['raenge']]; D['dinge'] = [D[k] for k in ('wim', 'held', 'riese', 'helm', 'hammer', 'besen', 'loeffel', 'br_', 'br2_', 'sr_', 'strom_', 'heer', 'reihe', 'berg')] + V + D['wa']; lichter(D); r1 = D['reset']
+    def reset2(): [setattr(F.w, 'scale', (F.gr,) * 3) for F in [D['wim'], D['held'], D['wa'][0]] + V]; [(setattr(D[n], 'location', D[n + '0']), setattr(D[n], 'rotation_euler', (0, 0, 0))) for n in ('torL', 'torR')]; [(setattr(D[k], 'location', (0, 0, 0)), setattr(D[k], 'rotation_euler', (0, 0, 0)), setattr(D[k], 'scale', (1, 1, 1))) for k in ('heer', 'reihe', 'berg')]; wurf(D, -1, 0); kern(D['riese'], 0); D['bergauge'].scale = (1, 1, 1); D['rauge'].data.color = (1, .47, .05); D['rauge'].data.energy = 0
+    D['basis'] = D['fl'] + [D['torL'], D['torR'], D['raenge']]; D['dinge'] = [D[k] for k in ('wim', 'held', 'riese', 'helm', 'hammer', 'besen', 'loeffel', 'br_', 'br2_', 'sr_', 'strom_', 'heer', 'reihe', 'berg', 'risse', 'last')] + V + D['wa']; lichter(D); r1 = D['reset']
     def reset(): r1(); reset2()
     D['reset'] = reset; return D
 # ------------------------------------------------ Ort d: das Dorf (Haus heben; früher: Brand)
