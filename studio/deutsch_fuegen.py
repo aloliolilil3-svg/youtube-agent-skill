@@ -20,7 +20,7 @@ def kopfweg(x, satz):
         if e[k] and not e[:k].all():
             m = k
             while m < n and e[m]: m += 1
-            if m - k >= 14 and k <= 62 and (n - m) > 45: i = m
+            if m - k >= 14 and m >= 45 and k <= 62 and (n - m) > 45: i = m
     y = knapp(x[max(0, i - 2) * h:]) if i else x
     return (y, i / 100) if i and len(satz) / (len(y) / RATE) <= 25 else (x, 0)  # Rest zu kurz für den Satz → es waren echte Wörter
 def main():
