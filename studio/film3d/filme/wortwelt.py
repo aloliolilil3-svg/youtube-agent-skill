@@ -71,7 +71,7 @@ class Wort:
         for i in range(n): c = BUNT[i % 7]; N = Netz('wp'); N.add(kugel(1, 1, 1, 12), perle(c)); o = N.fertig(s.w, gewicht=False); o.visible_shadow = False; s.O.append((o, i % 7, R.uniform(.5, 1.5), R.uniform(0, 6)))
     def pose(s, a, b, t, d=1.0, gr=1.0, farben=range(7), watt=260, bogen_=.6):
         a, b = np.array(a, float), np.array(b, float); an = 0 <= t <= d + .75; s.l.location = tuple((a + b) / 2 + np.array([0, -1.0, .5])); s.l.data.energy = watt * gr * math.sin(PI * klemm(t / (d + .75))) if an else 0; F = list(farben); s.l.data.color = tuple(rgb(BUNT[F[int(max(t, 0) * 5) % len(F)]])[:3]); k = 0; M = [q for q in s.O if q[1] in F]; [setattr(q[0], 'hide_render', True) for q in s.O]
-        for j, (o, c, g, f) in enumerate(M): u = (t - d * j / len(M)) / .70; o.hide_render = bool(not an or u < 0 or u > 1); u = klemm(u); e = sanft(u); r = .34 * gr * math.sin(PI * u); o.location = tuple(a + (b - a) * e + np.array([r * math.cos(f + t * 6), r * .6 * math.sin(f + t * 6), bogen_ * gr * math.sin(PI * u) + r * math.sin(f + t * 5)])); o.scale = (.10 * gr * g * (.35 + .65 * math.sin(PI * klemm(.12 + .8 * u))),) * 3
+        for j, (o, c, g, f) in enumerate(M): u = (t - d * j / len(M)) / .70; o.hide_render = bool(not an or u < 0 or u > 1); u = klemm(u); e = sanft(u); r = .34 * gr * math.sin(PI * u); o.location = tuple(a + (b - a) * e + np.array([r * math.cos(f + t * 6), r * .6 * math.sin(f + t * 6), bogen_ * gr * math.sin(PI * u) + r * math.sin(f + t * 5)])); o.scale = (.10 * gr * g * (.22 + .78 * klemm(u * 2.6)) * (1 - .5 * klemm((u - .8) / .2)),) * 3
 class Schwarm:
     """viele Farbperlen: wirbeln um einen Punkt (Farben unterm Mantel) oder fliegen als Welle in die Stadt"""
     def __init__(s, n=150):
@@ -132,7 +132,7 @@ def platz():
     for i, F in enumerate(D['B']):
         F.pose(0, 0, aL=(.1, .1), aR=(.1, .1), kopf=(-.25, 0, 0)); F.gesichtsbild('redet', (0, .3)); P = [(-6.5 + 2.6 * (k % 6) + 1.0 * ((k // 6) % 2), 18.0 + 2.5 * (k // 6), PI) for k in range(i, 18, 6)] if i < 6 else []; P = [(-6.5 + 2.6 * ((k * 5) % 6) + 1.0 * ((k // 6) % 2), 17.5 + 2.6 * (k // 6), PI) for k in range(i, 18, 6)]; D['morgen'] += schar(F, P, D['menge'], i + 20, .12); F.w.location = (0, 0, -60)
     def halbgrau(): R2 = _r.Random(12); [setzgrau(c, float(R2.random() < .42)) for o in D['morgen'] for c in o.children_recursive if c.type == 'EMPTY']
-    D['halbgrau'] = halbgrau; halbgrau(); D['fuell'] = birne((0, 0, -90), 0, '#fff0e0', 2.0); D['wort'] = Wort(); D['wort_'] = D['wort'].w; D['wort2'] = Wort(35, 'wort2'); D['wort2_'] = D['wort2'].w; D['schwarm'] = Schwarm(); D['schwarm_'] = D['schwarm'].w; D['br'] = Brocken(60, 2, stoff('steinst', '#8a8a8e', '#3a3a3e', rau=.95, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; ringm = __import__('filme.namenwelt', fromlist=['ringst']).ringst; ringm('#aab4d0', .55); D['sr'] = Schall('#aab4d0', 3); D['sr_'] = D['sr'].w
+    D['halbgrau'] = halbgrau; halbgrau(); D['fuell'] = birne((0, 0, -90), 0, '#fff0e0', 2.0); D['wort'] = Wort(); D['wort_'] = D['wort'].w; D['wort2'] = Wort(35, 'wort2'); D['wort2_'] = D['wort2'].w; D['schwarm'] = Schwarm(); D['schwarm_'] = D['schwarm'].w; D['br'] = Brocken(60, 2, stoff('steinst', '#8a8a8e', '#3a3a3e', rau=.95, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; ringm = __import__('filme.namenwelt', fromlist=['ringst']).ringst; [setattr(k.inputs[0], 'default_value', .16) for k in ringm('#aab4d0', .8).node_tree.nodes if k.type == 'MIX_SHADER']; D['sr'] = Schall('#aab4d0', 3); D['sr_'] = D['sr'].w
     # Lichtrisse auf der steinernen Figur (Teil 2)
     P = punkt('risse', D['nilo'].rumpf); N = Netz('risse'); g = leuchte('rissweiss', '#fff0c8', 16); q_ = _r.Random(4); D['rissteile'] = []
     for i in range(9):
@@ -166,15 +166,24 @@ def kammer():
 def schacht():
     himmel('innen', .6); D = dict(sonne=sonne(1.2, '#ffd8b0', (3, -4, 12), 1.0), kalt=sonne(.4, '#8090c0', (-4, 5, 9), 2.0), vorn=flaechenlicht((0, -300, 5), (0, -290, 5), 2.0, 1, '#ffe4c4'), asche=Asche(60, .0), _ao=1); st = stoff('schachtst', '#5c5c62', '#1a1a1e', rau=.7, skala=1.2, menge=.9, insel=.22, beule=.9, bskala=5, lack=.3); N = Netz('schacht')
     for j in range(46): [N.k(st, 1.36, .9, .92, 4.4 * math.cos(a), 4.4 * math.sin(a), 1.5 - .95 * j, .08, (0, 0, a + PI / 2)) for a in np.linspace(0, TAU, 20)[:-1] + .08 * (j % 2)]
-    N.fertig(winkel=45); N = Netz('seil3'); N.add(rohr([(.4, .3, 14), (.5, .2, -10), (.3, .4, -44)], .11, 8), stoff('seil', '#8a8a86', '#3a3a38', rau=.95, skala=6, streck=(1, 1, 4), beule=.9, bskala=26)); N.fertig(); N = Netz('grund'); N.k(stoff('schwarzloch', '#010102', rau=1), 12, 12, .2, 0, 0, -46, .02); N.fertig()
+    N.fertig(winkel=45); N = Netz('seil3'); N.add(rohr([(3.0, 2.2, 14), (3.1, 2.0, -10), (2.9, 2.3, -44)], .11, 8), stoff('seil', '#8a8a86', '#3a3a38', rau=.95, skala=6, streck=(1, 1, 4), beule=.9, bskala=26)); N.fertig(); N = Netz('grund'); N.k(stoff('schwarzloch', '#010102', rau=1), 12, 12, .2, 0, 0, -46, .02); N.fertig()
     # zwei riesige Augen aus lauter gestohlenen Farben
-    A = punkt('augen', None, (0, 0, -43)); D['lider'] = []
+    A = punkt('augen', None, (0, 0, -43)); D['lider'] = []; T_ = ['#e01a1a', '#ff8a10', '#ffd020', '#18a048', '#1470e0', '#7a28d0', '#e02a90']; bl = stoff('blei', '#0a0a0e', rau=.4, lack=.5); flach = (-PI / 2, 0, 0)
     for v in (-1, 1):
-        P = punkt('auge', A, (v * 1.75, 0, 0)); N = Netz('iris'); n = 16
-        for i in range(n): w0, w1 = TAU * (i + .05) / n, TAU * (i + .95) / n; c = BUNT[(i * 3) % 7]; U = [(1.45 * math.cos(w), 1.45 * math.sin(w)) for w in (w0, (w0 + w1) / 2, w1)] + [(.55 * math.cos(w), .55 * math.sin(w)) for w in (w1, (w0 + w1) / 2, w0)]; N.add(prisma(U, .1), leuchte('iris' + c, c, 5), (0, 0, 0), (-PI / 2, 0, 0), glatt=False)
-        N.add(kugel(.62, .62, .2, 20), leuchte('irisw', '#fff4e0', 3), (0, 0, -.12)); N.add(kugel(.17, .62, .2, 14), stoff('pup', '#050304', rau=1), (0, 0, .08)); N.fertig(P, winkel=30, gewicht=False); D['lider'].append(P)
+        P = punkt('auge', A, (v * 1.62, .55, 0)); P.rotation_euler = (0, 0, v * .20); N = Netz('iris'); n = 18; N.add(walze(1.0, .10, 40), bl, (0, 0, -.12), sk=(1.55, .98, 1))
+        for i in range(n):
+            for k, (a0, a1, s_) in enumerate(((.62, .93, .85), (.34, .58, 1.7))): w0, w1 = TAU * (i + .07 + .5 * k) / n, TAU * (i + .93 + .5 * k) / n; U = [(1.42 * a1 * math.cos(w), .86 * a1 * math.sin(w)) for w in (w0, (w0 + w1) / 2, w1)] + [(1.42 * a0 * math.cos(w), .86 * a0 * math.sin(w)) for w in (w1, (w0 + w1) / 2, w0)]; c = T_[(i * 3 + 2 * k) % 7]; N.add(prisma(U, .1), leuchte(f'iris{c}{s_}', c, s_), (0, 0, 0), flach, glatt=False)
+        N.add(kugel(.42, .30, .12, 24), leuchte('irisw', '#ffe0a0', 2.4), (0, 0, -.06)); N.add(kugel(.12, .62, .16, 18), stoff('pup', '#050304', rau=1), (0, 0, .10)); N.fertig(P, winkel=30, gewicht=False); D['lider'].append(P)
+    # das Grinsen: Reißzähne aus buntem Glas
+    G = punkt('grinsen', A, (0, -1.25, 0)); R = _r.Random(6); N = Netz('zoben'); M_ = Netz('zunten'); n = 15
+    for i in range(n):
+        x = -2.35 + 4.7 * (i + .5) / n; y = .34 * (x / 2.35) ** 2 * 2.0; l = R.uniform(.55, .95) * (1 - .45 * abs(x / 2.35)); b = .15; c = T_[(i * 2) % 7]; c2 = T_[(i * 2 + 3) % 7]
+        N.add(prisma([(x - b, y + .05), (x + R.uniform(-.05, .05), y - l), (x + b, y + .05)], .12), leuchte(f'zahn{c}', c, 1.25), (0, 0, 0), flach, glatt=False); M_.add(prisma([(x - b, y - .08), (x + b, y - .08), (x + R.uniform(-.05, .05), y - .08 + l * .8)], .12), leuchte(f'zahn{c2}', c2, 1.0), (0, 0, .06), flach, glatt=False)
+    D['zo'] = N.fertig(G, winkel=30, gewicht=False); D['zu'] = M_.fertig(G, winkel=30, gewicht=False); D['grins'] = G
     D['augl'] = birne((0, 0, -38), 0, '#ffb0c0', 1.5); D['augen'] = A; D['wort'] = Wort(); D['wort_'] = D['wort'].w; D['mon'] = schreier(gr=1.0); D['fuell'] = birne((0, 0, -90), 0, '#c8d4ff', 2.0); D['schwarm'] = Schwarm(120); D['schwarm_'] = D['schwarm'].w; D['basis'] = []; D['dinge'] = [A, D['wort_'], D['mon'], D['schwarm_']]; return lichter(D)
-def oeffnen(D, q): [setattr(P, 'scale', (1, max(.001, q), 1)) for P in D['lider']]; [zeig(P, q > .01) for P in D['lider']]; D['augl'].data.energy = 1500 * q
+def oeffnen(D, q, mund_=0.0):
+    """q = Augen auf, mund_ = Grinsen auf"""
+    [setattr(P, 'scale', (1, max(.001, q), 1)) for P in D['lider']]; [zeig(P, q > .01) for P in D['lider']]; D['augl'].data.energy = 620 * q; zeig(D['grins'], q > .3); g = klemm((q - .3) / .7); D['grins'].scale = (max(.01, g), max(.01, g), 1); D['zo'].location = (0, .10 + .42 * mund_, 0); D['zu'].location = (0, -.60 - .75 * mund_, 0)
 ORTE.update(p=platz, k=kammer, b=schacht)
 
 def zuhalten(q=1.0): return dict(aL=(1.92 * q, 0), aR=(1.92 * q, 0), aLd=-1.08 * q, aRd=1.08 * q)  # beide Hände vor den Mund
