@@ -62,7 +62,7 @@ def s17(D, t, T): ruft(D, D['june'], t, T)
 def s18(D, t, T): ruft(D, D['V'][0], t, T, cam=-1)
 @shot('s', 'S19', 'menge', 'sr_', 'br_')
 def s19(D, t, T):
-    d = dauer('S19', 'S20'); D['menge'].location = (0, -3, 0); [setattr(o, 'rotation_euler', (0, 0, .05 * math.sin(T * 17 + i))) for i, o in enumerate(D['menge'].children)]; D['sr'].pose((0, 3, 5.0), (t - .1) % .7, 13.0); ges(D, (-4, -13, 10), (0, 0, 4), 2600, (1, .84, .62)); fk(t, d, ((-2.2, -11.0, 5.6), (0, 2, 4.0)), ((1.6, -13.0, 9.0), (0, 5, 4.0)), 60, -.05, None, None, 1.0, 0, .10)
+    d = dauer('S19', 'S20'); D['menge'].location = (0, -3, 0); [setattr(o, 'rotation_euler', (0, 0, .05 * math.sin(T * 17 + i))) for i, o in enumerate(D['menge'].children)]; D['sr'].pose((0, 2, 8.2), (t - .1) % .7, 7.0); ges(D, (-4, -13, 10), (0, 0, 4), 2600, (1, .84, .62)); fk(t, d, ((-2.2, -11.0, 5.6), (0, 2, 4.0)), ((1.6, -13.0, 9.0), (0, 5, 4.0)), 60, -.05, None, None, 1.0, 0, .10)
 @shot('s', 'S20', 'mon', 'sr_', 'br2_')
 def s20(D, t, T):
     d = dauer('S20', 'S21'); q = ein(t, .4, d); monster(D, 0, 16, MON, T, misch(KNIE, {**SCHREI, 'kopf': (-.7, 0, .15 * math.sin(T * 14)), 'kiefer': (1.0, 0, 0)}, q), .3 + .7 * q, watt=2600 + 9000 * q); D['ml'].data.color = (1, .85, .5); D['sr'].pose((0, 12, 1.0), t % .8, 16.0); D['br2'].pose((0, 13, 14), t - d + .5, 3.0); antlitz(D, -9, -13, 3, 6000, (1, .84, .60)); fk(t, d, ((2.0, -12, 2.0), (0, 14, 15.5)), ((1.0, -8.5, 2.6), (0, 14, 19)), 70, .05, None, None, 1.0, 0, .08 + .20 * q)
