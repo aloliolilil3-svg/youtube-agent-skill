@@ -34,7 +34,7 @@ def schreier(name='schreier', gr=1.0, h=.07):
 def maul(s, q=0.0, fleck=0.0, T=0.0, watt=320):
     """Hautfäden zwischen den Kiefern spannen (nach pose aufrufen); fleck 0…1 = roter Fleck"""
     from mathutils import Matrix
-    for i, o in enumerate(s.fd):
+    for i, o in enumerate(s.fd if hasattr(s, "G") else []):
         u = (i - 3) / 3; a = Vector((s.G['kopf'] @ np.array([.42 * u, Y - .50 + .24 * u * u, Z0 + .80, 1]))[:3]); b = Vector((s.G['kiefer'] @ np.array([.36 * u, Y - .52 + .22 * u * u, Z0 - .74 + .10 * abs(u), 1]))[:3]); d = b - a; L = max(d.length, .01); r = (.030 + .014 * (i % 3)) * min(1.3, (1.5 / L)); o.location = a; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); o.scale = (r, r, L); o.hide_render = bool(i in (2, 4) and L > 2.0)
     p = 1 + .12 * math.sin(T * 7); s.fleck.hide_render = bool(fleck <= .01); s.fleck.scale = (max(.001, 1.0 * .46 * fleck * p),) * 3; s.em.inputs[1].default_value = 9 * p; s.fl.data.energy = watt * fleck * p * s.gr ** 2
 S_RUHE = {k: (0, 0, 0) for k in ('huefte', 'bauch', 'brust', 'hals', 'kopf', 'kiefer', 'beinL', 'beinR', 'wadeL', 'wadeR', 'fussL', 'fussR', 'fingerL', 'fingerR')}
