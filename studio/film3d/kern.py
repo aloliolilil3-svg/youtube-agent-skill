@@ -224,6 +224,16 @@ def flaechenlicht(pos, ziel, gr, watt, farbe='#ffffff', gr2=None):
     l = bpy.data.lights.new('fl', 'AREA'); l.energy = watt; l.color = rgb(farbe)[:3]; l.size = gr; l.shape = 'RECTANGLE'; l.size_y = gr2 or gr; o = bpy.data.objects.new('fl', l); bpy.context.scene.collection.objects.link(o); o.location = pos; o.rotation_euler = (Vector(ziel) - Vector(pos)).to_track_quat('-Z', 'Y').to_euler(); o.visible_camera = False; return o
 def birne(pos, watt, farbe='#ffb866', r=0.15):
     l = bpy.data.lights.new('birne', 'POINT'); l.energy = watt; l.color = rgb(farbe)[:3]; l.shadow_soft_size = r; o = bpy.data.objects.new('birne', l); bpy.context.scene.collection.objects.link(o); o.location = pos; return o
+def _sicher_speichern():
+    """Bilder erst unter anderem Namen schreiben und dann umbenennen: sonst liest ein zweiter Rechner-Prozess ein halbes Bild (rosa Flecken)"""
+    import os; from PIL import Image
+    if getattr(Image.Image, '_sicher', 0): return
+    alt = Image.Image.save
+    def save(im, ziel, *a, **k):
+        if not isinstance(ziel, (str, os.PathLike)): return alt(im, ziel, *a, **k)
+        r, e = os.path.splitext(os.fspath(ziel)); t = f'{r}.{os.getpid()}{e}'; alt(im, t, *a, **k); os.replace(t, ziel)
+    Image.Image.save = save; Image.Image._sicher = 1
+_sicher_speichern()
 def kamera(pos, blick, fov=38, roll=0.0, scharf=None, blende=None):
     s = bpy.context.scene; o = s.camera
     if o is None: c = bpy.data.cameras.new('kam'); o = bpy.data.objects.new('kam', c); s.collection.objects.link(o); s.camera = o; o.rotation_mode = 'QUATERNION'
