@@ -9,8 +9,8 @@ for (const l of L) { l.aus = []; for (let i = 0; i < N; i++) { let f = -1; for (
 const zahl = (l, t) => { let a = 0, b = l.aus.length; while (a < b) { const m = (a + b) >> 1; if (l.aus[m] <= t) a = m + 1; else b = m; } return a; };
 const ROSA = '#ff3f7a', BLAU = '#19c8ff', GOLD = '#ffc83a', GELB = '#ffe04a', WEISS = '#ffffff', DU = '#0a0f2c', FR = [ROSA, '#ff7aa2', '#e0245e'], FB = [BLAU, '#7ae2ff', '#0a9fe0'];
 // Ablauf
-const D = 7, A = L[D], C = L[D + 10], VOR = 1.35, RUECK = 0.75, AB = VOR + RUECK + 1.15, V1 = 7.4, V = 1.3, simz = (s) => (s < V1 ? s : V1 + (s - V1) * V), filmz = (z) => (z < V1 ? z : V1 + (z - V1) / V);
-const DE = AB + filmz(C.ende) + 0.15, GL = DE + 2.4, GA = GL + 1.9, GV = 1.35, GE = GA + Math.max(...L.map((l) => l.ende)) / GV + 0.3, ZU = GE + 3.6; export const dauer = ZU + 0.7;
+const D = 7, A = L[D], C = L[D + 10], VOR = 1.35, RUECK = 0.75, AB = VOR + RUECK + 1.15, V1 = 7.4, V = 1.15, simz = (s) => (s < V1 ? s : V1 + (s - V1) * V), filmz = (z) => (z < V1 ? z : V1 + (z - V1) / V);
+const DE = AB + filmz(C.ende) + 0.15, GL = DE + 2.4, GA = GL + 1.9, GV = 1.1, GE = GA + Math.max(...L.map((l) => l.ende)) / GV + 0.3, ZU = GE + 4.0; export const dauer = ZU + 0.7;
 const SO = L.slice(0, 10).reduce((s, l) => s + l.aus.length, 0), SM = L.slice(10).reduce((s, l) => s + l.aus.length, 0), LO = L.slice(0, 10).filter((l) => l.leer).length, LM = L.slice(10).filter((l) => l.leer).length;
 // Der Bogen, der alles hält: kürzeste Kette berührender Bälle von der linken zur rechten Lochkante
 const BOGEN = (() => { const o = (A.n - 1) * N, Q = Array.from({ length: N }, (_, i) => [A.P[2 * (o + i)] / 20, A.P[2 * (o + i) + 1] / 20, A.r[i]]), k = Q.map((_, i) => i).filter((i) => Q[i][1] > -4 && Q[i][1] < 150 && Math.abs(Q[i][0]) < 150), an = (i, v) => Q[i][0] * v > 0 && Math.abs(Q[i][0]) > LOCH / 2 - 9 && Q[i][1] < Q[i][2] + 3.5, d = {}, vor = {}, off = new Set(); k.filter((i) => an(i, -1)).forEach((i) => { d[i] = Math.abs(Q[i][0]) * 0.05; off.add(i); });
