@@ -57,7 +57,7 @@ def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
     hh = lambda t: .885 if any(x <= t < y for x, y in tief) else hoehe
     o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\pos({br // 2},{int(ho * hh(a))})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
 FARBE = 'eq=contrast=1.10:saturation=1.26:gamma=1.02,colorbalance=rs=-.015:bs=.03:rh=.03:bh=-.035'
-DUNKEL = "eq=contrast=1.20:saturation=1.22:gamma=.97,colorbalance=rs=-.03:bs=.06:rh=.04:bh=-.04,vignette=PI/5.2"
+DUNKEL = "eq=contrast=1.09:saturation=1.19:gamma=1.0,colorbalance=rs=-.01:bs=.025:rh=.02:bh=-.02,vignette=angle=0.35"  # milder seit 28.12.: Schatten behalten Zeichnung (Handy)
 def schneiden(bilder, zeiten, ton, ziel, dauer, farbe=None):
     hell = not os.path.exists(bilder + '/00000.jpg'); en = 'png' if hell else 'jpg'; farbe = farbe or (FARBE if hell else DUNKEL); gl = '0.35' if hell else '0.22'; us = '0.7' if hell else '0.45'
     a = zeiten.replace('.json', '.ass'); untertitel(zeiten, a)
