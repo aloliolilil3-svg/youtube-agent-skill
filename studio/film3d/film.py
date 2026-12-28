@@ -27,11 +27,18 @@ def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder
         F = [f for f in F if not os.path.exists(f'{ziel}/{f:05d}.{en}')]
         if nur and e.name not in nur: continue
         if F: auftrag.append((i, e, a, b, F))
+    if os.environ.get('RUECK'): auftrag.reverse()
+    MERK = os.environ.get('MERK'); frei = lambda f: not MERK or not os.path.exists(f'{MERK}/{f:05d}')  # MERK=ordner: zwei Prozesse teilen sich die Bilder, jedes Bild nimmt sich genau einer
+    def nimm(f):
+        if not MERK: return True
+        try: os.close(os.open(f'{MERK}/{f:05d}', os.O_CREAT | os.O_EXCL)); return True
+        except FileExistsError: return False
     n = sum(len(q[4]) for q in auftrag); print(f'{n} Bilder, {len(auftrag)} Einstellungen', flush=True); fertig = 0; t0 = time.time()
     for ort in dict.fromkeys(q[1].ort for q in auftrag):
+        if not any(frei(f) for q in auftrag if q[1].ort == ort for f in q[4]): continue
         leer(); s = bpy.context.scene; D = orte[ort](); rechnen(br, ho, proben, not scharf); s.render.image_settings.file_format = 'JPEG' if en == 'jpg' else 'PNG'; s.render.image_settings.quality = 96; c = s.cycles; c.adaptive_threshold = .1; c.use_fast_gi = True; c.fast_gi_method = 'REPLACE'; c.ao_bounces_render = D.get('_ao', 1); c.denoising_prefilter = os.environ.get('VORFILTER', 'FAST'); c.samples = D.get('_proben', proben); c.use_adaptive_sampling = proben > 6; c.adaptive_min_samples = 4; c.denoising_quality = os.environ.get('RAUSCH', 'HIGH'); (scharf and not os.environ.get('LANGSAM')) and (setattr(c, 'use_light_tree', False), setattr(c, 'samples', int(os.environ.get('PROBEN', min(c.samples, 2))))); kamera((0, -10, 3), (0, 0, 3)); sicht = {o.name: o.hide_render for o in s.objects}
         for i, e, a, b, F in auftrag:
-            if e.ort != ort: continue
+            if e.ort != ort or not any(map(frei, F)): continue
             for o in s.objects: o.animation_data_clear(); o.hide_render = sicht.get(o.name, False)
             if e.start: e.start(D)
             basis = 10000 * (i % 90); O = alle_beweglich()
@@ -41,6 +48,7 @@ def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder
             K = s.camera; T_ = lambda x: bpy.app.driver_namespace.__setitem__('T', x); sw = None
             if scharf and not os.environ.get('OHNE_SCHWUNG'): import schwung as sw; sw.einbauen()
             for f in F:
+                if not nimm(f): continue
                 scharf or s.frame_set(basis + f - a + 5); T_(f / FPS); (sw.tu(D, e, f, a, b, FPS, T_) if sw else e.tu(D, f / FPS - e.von, f / FPS)); p = f'{ziel}/{f:05d}.{en}'; s.render.filepath = p + '.t.' + en; bpy.ops.render.render(write_still=True); os.replace(p + '.t.' + en, p); fertig += 1
                 if fertig % 10 == 0 or fertig < 4: print(f'BILD {fertig}/{n} {e.name} {f} {(time.time() - t0) / fertig:.1f}s/Bild', flush=True)
 def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
