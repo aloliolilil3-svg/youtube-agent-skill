@@ -498,6 +498,7 @@ Die YouTube-Regeln sind deshalb nur über Suchauszüge dieser Seiten und über P
 - Muster: 510 „The Inkman“ (Tintenmann, der nie jemanden unterbricht).
 
 ## ★★★★★★ DER NEUE LOOK: DUNKEL, SCHARF, GEFÄHRLICH (Wunsch des Besitzers, 27.12.2026, 22 Uhr UTC – gilt für ALLE Block-Filme ab jetzt)
+- **Dunkel heißt nicht schwarz:** Beine, Boden und Mauern müssen im fertigen Film noch Zeichnung haben (fertigen Film mit dem Rohbild vergleichen). Kameras nie in oder hinter Wänden: jede Szene an mehreren Zeitpunkten prüfen, nicht nur in der Mitte.
 
 Wörtlich: „Ich will coolere designs, coolere bilder … diese storys sehen aus wie kidsstorys, ich will storys die dich wirklich catchen“ · „die figur sieht aus als wäre sie in 360p, ich will es genauer, schärfer“ · „alle figuren ab jetzt so machen“ · „Ja genau das genau so!!“ · „Genau solche dunklen storys die dich catchen mit dieser art von Atmosphäre“ · „Schau dass das monster auch schreit, so ein gruseliger schrei mit sehr sehr tiefer stimme wie aus den movies“
 
