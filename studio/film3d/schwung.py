@@ -46,7 +46,10 @@ def _bestie(alt):
     def pose(s, x=0, y=0, z=0, dreh=0.0, kipp=0.0, w=None, versatz=None):
         if not ST.an: return alt(s, x, y, z, dreh, kipp, w, versatz)
         w = w or {}; key = _key(s); gr = s.w.scale[0]
-        if ST.lies: ST.buch[ST.f][key] = w; return
+        if ST.lies:
+            ST.buch[ST.f][key] = w
+            if not hasattr(s, 'G'): alt(s, x, y, z, dreh, kipp, w, versatz)  # .ort() braucht eine erste Haltung
+            return
         L, i = _reihe(key)
         if L is None or len(L) < 2: return alt(s, x, y, z, dreh, kipp, w, versatz)
         t = float(np.clip(max(gr, .5) ** -.16, .66, 1.1)); W = {}

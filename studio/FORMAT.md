@@ -11,6 +11,8 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
 ### ★★★★★★★★★ BEWEGUNGEN: SCHÄRFER, NATÜRLICHER, COOLER (Wunsch des Besitzers, 28.12.2026, gilt für JEDE Story ab jetzt; Look und Qualität bleiben)
 - **60 Bilder pro Sekunde:** Gerechnet wird mit 30, `studio/film3d/sechzig.py` errechnet scharfe Zwischenbilder (nie über einen Schnitt hinweg). `werkzeug/sechzig.sh NR TEIL FILM` baut daraus `roh-ohne-text.mp4`; daraus entstehen die englische UND die deutsche Ausgabe.
+  Modell: `rife49.onnx` (RIFE 4.9, Hugging Face „yuvraj108c/rife-onnx“), einmal mit `rife_halb.py` in die schnelle Fassung `rife49h.onnx` umbauen (dreimal schneller, gleich scharf; braucht das Paket onnx).
+- **Vorschau aller Szenen:** `werkzeug/schau.sh NR TEIL`.
 - **Größere Datei:** bis 8,6 Mbit/s statt 4,3. Die kleine Datei hat Bewegungen weich gemacht.
 - **Schwung und Gewicht:** `studio/film3d/schwung.py` läuft von allein in jedem scharfen Film: Körper zuerst, dann Kopf und Arme, kurzes Nachschwingen, leichtes Ausholen, Riesen träger. Schläge bleiben pünktlich. Ausschalten nur zum Vergleichen: `OHNE_SCHWUNG=1`.
 - **Keine Bewegungsunschärfe** in scharfen Filmen. Stehende Figuren atmen und verlagern ihr Gewicht, laufende federn und drehen die Schultern.

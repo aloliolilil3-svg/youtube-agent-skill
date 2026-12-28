@@ -3,13 +3,14 @@ python -I sechzig.py EIN(Ordner mit %05d.jpg oder film.mp4) AUS.mp4 SCHNITTE.jso
 import sys, json, subprocess, time, os
 import numpy as np, onnxruntime as o
 ein, aus, sch, modell = sys.argv[1:5]; von, bis = (int(x) for x in sys.argv[5:7]) if len(sys.argv) > 6 else (0, 10 ** 9); W, H = 1080, 1920
+if os.path.exists(modell.replace('.onnx', 'h.onnx')): modell = modell.replace('.onnx', 'h.onnx')  # schnelle Fassung aus rife_halb.py
 S = set(json.load(open(sch))); so = o.SessionOptions(); so.intra_op_num_threads = int(os.environ.get('FAEDEN', 4)); so.add_session_config_entry('session.intra_op.allow_spinning', '0'); s = o.InferenceSession(modell, so, providers=['CPUExecutionProvider']); n = [i.name for i in s.get_inputs()]; art = [i.type for i in s.get_inputs()]
 q = ['-framerate', '30', '-start_number', str(von), '-i', ein + '/%05d.jpg'] if os.path.isdir(ein) else ['-ss', f'{von / 30:.4f}', '-i', ein]
 r = subprocess.Popen(['ffmpeg', '-v', 'error', *q, '-vf', f'scale={W}:{H}:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
 w = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', '60', '-i', '-', '-c:v', 'libx264', '-preset', os.environ.get('STUFE', 'veryfast'), '-crf', '14', '-pix_fmt', 'yuv420p', aus], stdin=subprocess.PIPE)
 def lies():
     b = r.stdout.read(W * H * 3); return np.frombuffer(b, np.uint8).reshape(H, W, 3) if len(b) == W * H * 3 else None
-def netz(a): x = a.astype(np.float32).transpose(2, 0, 1)[None] / 255; return np.pad(x, ((0, 0), (0, 0), (0, -H % 64), (0, -W % 64)), 'edge')
+def netz(a): x = a.astype(np.float32).transpose(2, 0, 1)[None] / 255; return np.pad(x, ((0, 0), (0, 0), (0, -H % 128), (0, -W % 128)), 'edge')
 a = lies(); A = netz(a); f = von; t0 = time.time(); z = 0
 while a is not None:
     w.stdin.write(a.tobytes()); b = lies() if f + 1 < bis else None

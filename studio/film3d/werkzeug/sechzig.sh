@@ -9,4 +9,4 @@ eins(){ f=$(printf '%05d' $1); [ -s $F/s60/$f.mp4 ] || { FAEDEN=2 nice $P -I $S/
 export -f eins; export F P S; xargs -P 2 -L 1 bash -c 'eins $0 $1' < $F/s60/liste.txt
 while read a b; do f=$(printf '%05d' $a); [ -s $F/s60/$f.mp4 ] || { echo "FEHLT $f"; exit 1; }; echo "file '$F/s60/$f.mp4'"; done < $F/s60/liste.txt > $F/s60/alle.txt || exit 1
 ffmpeg -v error -y -f concat -safe 0 -i $F/s60/alle.txt -c copy -movflags +faststart $F/roh-neu.mp4 </dev/null || exit 1; G=$(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $F/roh-neu.mp4); echo "60er: $G Bilder, soll $((2*N))"; [ "$G" = "$((2*N))" ] || exit 1
-mv $F/roh-neu.mp4 $F/roh-ohne-text.mp4
+mv $F/roh-neu.mp4 $F/roh-ohne-text.mp4 && rm -f $F/s60/*.mp4
