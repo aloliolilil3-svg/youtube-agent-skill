@@ -1,0 +1,125 @@
+{
+ "leo": {
+  "kokoro": "am_puck",
+  "probe": [
+   "Get back! Everybody, get back, now!",
+   "I can do this. I have to do this.",
+   "You don't have to be scared. I am right here."
+  ],
+  "ref_fx": "rubberband=pitch=1.1355",
+  "ex": 0.85,
+  "cfg": 0.35,
+  "fx": ""
+ },
+ "tim": {
+  "kokoro": "af_sky",
+  "probe": [
+   "Hey, wait for me! That was so cool!",
+   "No way! Did you see that? Do it again, please, do it again!",
+   "I am not scared. Okay, maybe a little bit."
+  ],
+  "ref_fx": "rubberband=pitch=1.1892",
+  "ex": 0.85,
+  "cfg": 0.35,
+  "fx": "rubberband=pitch=1.0595"
+ },
+ "timm": {
+  "kokoro": "am_michael",
+  "probe": [
+   "Get back! Everybody, get back, now!",
+   "I can do this. I have to do this.",
+   "You don't have to be scared. I am right here."
+  ],
+  "ex": 0.7,
+  "cfg": 0.35,
+  "fx": ""
+ },
+ "alter": {
+  "kokoro": "bm_george",
+  "probe": [
+   "I have waited for you for a very long time, my boy.",
+   "Listen to me. Some doors should never be opened.",
+   "I am old now, and I am so very tired."
+  ],
+  "ref_tempo": 0.88,
+  "ref_fx": "rubberband=pitch=0.917",
+  "ex": 0.65,
+  "cfg": 0.35,
+  "tempo": 0.95,
+  "fx": "vibrato=f=5.2:d=0.10"
+ },
+ "fels": {
+  "kokoro": "am_onyx",
+  "probe": [
+   "You are nothing. I will crush you!",
+   "I have eaten kings. I have eaten mountains.",
+   "Come here, little one. Come to me."
+  ],
+  "ref_tempo": 0.9,
+  "ex": 0.7,
+  "cfg": 0.4,
+  "tempo": 0.96,
+  "fx": "rubberband=pitch=0.7071,acrusher=bits=9:mix=0.30:mode=log,asubboost=boost=3,treble=g=3"
+ },
+ "glut": {
+  "kokoro": "af_nicole",
+  "probe": [
+   "You are nothing. I will crush you!",
+   "I have eaten kings. I have eaten mountains.",
+   "Come here, little one. Come to me."
+  ],
+  "ex": 0.9,
+  "cfg": 0.35,
+  "fx": "asplit=2[a][b];[a]rubberband=pitch=0.8409[c];[b]rubberband=pitch=0.5612,tremolo=f=30:d=0.6[d];[c][d]amix=2:normalize=0,acrusher=bits=8:mix=0.25:mode=log"
+ },
+ "stern": {
+  "kokoro": "bm_lewis",
+  "probe": [
+   "You are nothing. I will crush you!",
+   "I have eaten kings. I have eaten mountains.",
+   "Come here, little one. Come to me."
+  ],
+  "ex": 0.8,
+  "cfg": 0.4,
+  "fx": "asplit=2[a][b];[a]rubberband=pitch=0.7937[d];[b]rubberband=pitch=0.5297,volume=0.6[e];[d][e]amix=2:normalize=0,treble=g=3"
+ },
+ "tuerw": {
+  "kokoro": "bf_emma",
+  "probe": [
+   "Do not be afraid. There is always another door.",
+   "I have seen a thousand worlds, and every one of them has a sunrise.",
+   "Come. It is time to go."
+  ],
+  "ref_tempo": 0.9,
+  "ex": 0.45,
+  "cfg": 0.45,
+  "tempo": 0.96,
+  "fx": "asplit=2[a][b];[a]anull[c];[b]rubberband=pitch=0.7492,adelay=30,volume=0.55[d];[c][d]amix=2:normalize=0,chorus=0.7:0.8:40|55:0.35|0.3:0.4|0.6:1.6|1.1"
+ },
+ "schg": {
+  "kokoro": "am_fenrir",
+  "probe": [
+   "You are nothing. I will crush you!",
+   "I have eaten kings. I have eaten mountains.",
+   "Come here, little one. Come to me."
+  ],
+  "ex": 0.95,
+  "cfg": 0.35,
+  "tempo": 0.92,
+  "fx": "asplit=2[a][b];[a]rubberband=pitch=0.63,tremolo=f=24:d=0.55[c];[b]rubberband=pitch=0.4454[d];[c][d]amix=2:normalize=0,acrusher=bits=8:mix=0.35:mode=log,asubboost=boost=3"
+ },
+ "sf": {
+  "kokoro": "am_onyx",
+  "probe": [
+   "You are nothing. I will crush you!",
+   "I have eaten kings. I have eaten mountains.",
+   "Come here, little one. Come to me."
+  ],
+  "ref_tempo": 0.85,
+  "ref_fx": "rubberband=pitch=0.9439",
+  "ex": 0.7,
+  "cfg": 0.4,
+  "tempo": 0.9,
+  "fx": "asplit=3[a][b][c];[a]rubberband=pitch=0.687[d];[b]rubberband=pitch=0.4719,volume=0.7[e];[c]rubberband=pitch=0.6713,adelay=16,volume=0.4[f];[d][e][f]amix=3:normalize=0,asubboost=boost=3,treble=g=6:f=2500"
+ }
+}
