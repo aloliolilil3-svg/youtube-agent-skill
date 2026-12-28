@@ -38,9 +38,10 @@ def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder
             for f in [] if scharf else sorted({g for x in F for g in (x - 1, x, x + 1)}):
                 bpy.app.driver_namespace.__setitem__('T', f / FPS); e.tu(D, f / FPS - e.von, f / FPS)
                 for o in O: o.keyframe_insert('location', frame=basis + f - a + 5); o.keyframe_insert('rotation_quaternion' if o.rotation_mode == 'QUATERNION' else 'rotation_euler', frame=basis + f - a + 5); o.keyframe_insert('scale', frame=basis + f - a + 5) if o.type == 'EMPTY' else None
-            K = s.camera
+            K = s.camera; T_ = lambda x: bpy.app.driver_namespace.__setitem__('T', x); sw = None
+            if scharf and not os.environ.get('OHNE_SCHWUNG'): import schwung as sw; sw.einbauen()
             for f in F:
-                scharf or s.frame_set(basis + f - a + 5); bpy.app.driver_namespace.__setitem__('T', f / FPS); e.tu(D, f / FPS - e.von, f / FPS); p = f'{ziel}/{f:05d}.{en}'; s.render.filepath = p + '.t.' + en; bpy.ops.render.render(write_still=True); os.replace(p + '.t.' + en, p); fertig += 1
+                scharf or s.frame_set(basis + f - a + 5); T_(f / FPS); (sw.tu(D, e, f, a, b, FPS, T_) if sw else e.tu(D, f / FPS - e.von, f / FPS)); p = f'{ziel}/{f:05d}.{en}'; s.render.filepath = p + '.t.' + en; bpy.ops.render.render(write_still=True); os.replace(p + '.t.' + en, p); fertig += 1
                 if fertig % 10 == 0 or fertig < 4: print(f'BILD {fertig}/{n} {e.name} {f} {(time.time() - t0) / fertig:.1f}s/Bild', flush=True)
 def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
     """Zwei bis drei Wörter, weiß, fett, dicker schwarzer Rand"""
