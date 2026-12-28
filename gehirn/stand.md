@@ -2,7 +2,9 @@
 
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
-**★★★★★★★★ NEUSTE REGEL (28.12.): Alle Storys wieder mit ERZÄHLERSTIMME, auch 548 Alien-Uhr** („Mach es als erzählerstimme lieber wieder“). Eigene Stimmen je Figur nur auf ausdrücklichen Wunsch. Reihenfolge beim Rechnen: 544, 548 (`watch1/2.py`), 550 Silvester (vor dem 31.12.), 546.
+**★★★★★★★★★ NEUSTER WUNSCH (28.12., 01:20 UTC): kreative Storys mit EINER verrückten Regel pro Welt**, Qualität bleibt wie besprochen (FORMAT.md „EINE VERRÜCKTE REGEL PRO WELT“). 552 „So groß wie dein Name“ (2 Teile, `name1/2.py`, Welt `namenwelt.py`, Monster `namenlos.py`) gebaut und geprüft, rechnet nach 550. Als Nächstes 554 „Ein Händedruck“ (2 Teile).
+
+**★★★★★★★★ NEUSTE REGEL (28.12.): Alle Storys wieder mit ERZÄHLERSTIMME, auch 548 Alien-Uhr** („Mach es als erzählerstimme lieber wieder“). Eigene Stimmen je Figur nur auf ausdrücklichen Wunsch. Reihenfolge beim Rechnen: 544, 548 (`watch1/2.py`), 550 Silvester (vor dem 31.12.), 552, 546.
 
 **★★★★★★★ WUNSCH (27.12., 23 Uhr UTC): Alien-Uhr-Story** – blaue Uhr mit Dreieck, Held wird zu verschiedenen eigenen Aliens (siehe `studio/FORMAT.md` „ALIEN-UHR“). Nummer 548. **Reihenfolge (Besitzer: „mache diese story erst nach diesem projekt“): erst 544 und 546 „Four Rings“ fertig, DANN 548.**
 

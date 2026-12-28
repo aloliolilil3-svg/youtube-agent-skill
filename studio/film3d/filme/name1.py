@@ -7,13 +7,13 @@ TIEF = misch(KRABBEL, {'huefte': (.75, 0, 0), 'bauch': (.45, 0, 0), 'brust': (.4
 def dauer(a, b): return (Z(b) if isinstance(b, str) else b) - (Z(a) if isinstance(a, str) else a)
 def klein(D, x, y, d, T, au='neutral', k=.09, saat=0, **kw): steh(D['pip'], x, y, d, T, saat, au, **kw); gross(D['pip'], k); return D['pip']
 # ------------------------------------------------ Die Regel
-@shot('s', 0.0, 'koenig', 'menge', 'br_', 'pip')
+@shot('s', 0.0, 'koenig', 'pip', 'br_')
 def s01(D, t, T):
-    q = klemm(t / .16); K = D['koenig']; h = 1.4 * (1 - q); K.pose(-1.5, 27, dreh=.05, bL=.42 * (1 - q) + .10, bR=-.12, aL=(.2, .25), aR=(-.2, .25), kopf=(.42, 0, 0), rumpf=(.10, 0, 0)); K.gesichtsbild('wut', (0, .6)); gross(K, 7.2); D['br'].pose((3.2, 15, .3), t - .02, 2.4); D['menge'].location = (0, .5 - 2.0 * ein(t, .1, .8), 0); weg(D['pip']); fuell(D, (0, -7, 7), 700)
-    ges(D, (-9, 2, 30), (0, 24, 34), 11000, (.8, .88, 1)); welt(D, 1.3); fk(t, 1.5, ((2.6, -13.5, 1.0), (.2, 10, 13.5)), ((2.3, -12.6, 1.0), (.2, 10, 15.5)), 74, .05, None, None, 1.0, 2, .30, .15)
-@shot('s', 'S01~big', 'koenig', 'pip', 'br_')
+    a = .38; q = klemm(t / a) ** 1.6; K = D['koenig']; K.pose(3.7, 7, dreh=0, bR=lerp(.98, .28, q), bL=-.10, aL=(.3, .3), aR=(-.3, .3), kopf=(.55, 0, 0), rumpf=(.16, 0, 0)); K.gesichtsbild('wut', (0, .8)); gross(K, 7.2); lauf(D['pip'], .1 - .35 * t, -5.2 - 2.0 * t, .06, T, 13, 1.0, 'schrei' if t < .9 else 'schock', kopf=(.05, 0, 0)); gross(D['pip'], .36); D['br'].pose((.1, 1.2, .2), t - a, 1.5); D['sr'].w.location = (0, 0, -90)
+    fuell(D, (-3.0, -10.5, 4.2), 700); ges(D, (-9, -9, 20), (2, 4, 24), 9000, (.8, .88, 1)); fk(t, 1.4, ((.75, -9.9, .42), (.1, -2, 3.6)), ((.45, -10.6, .40), (.05, -2, 3.9)), 80, .06, None, None, .4, 0, .06 + .50 * float(a < t < a + .35))
+@shot('s', 1.38, 'koenig', 'menge')
 def s01b(D, t, T):
-    K = D['koenig']; K.pose(-1.5, 17, dreh=0, bL=.05, bR=-.05); K.gesichtsbild('kalt', (0, .6)); gross(K, 7.2); klein(D, 1.55, -4.6, PI - .5, T, 'schock', kopf=(-.45, 0, 0), aL=(.3, .4), aR=(.3, .4)); D['br'].pose((3, 12, .3), t + .3, 1.6); ges(D, (3.0, -6.6, 1.4), (1.5, -4.6, .3), 60); fk(t, 1.5, ((2.0, -5.95, .30), (.75, 0, 1.9)), ((1.92, -5.65, .26), (.85, 0, 2.3)), 66, -.04, None, None, .10, 0, .02)
+    q = klemm(t / .25); K = D['koenig']; steh(K, -1.5, 27, .05, T, 1, 'wut' if t < .9 else 'kalt', (0, .7), blinz=False, kopf=(.42, 0, 0), aL=(.2, .25), aR=(-.2, .25), rumpf=(.10, 0, 0)); gross(K, 7.2); D['menge'].location = (0, -1.2, 0); fuell(D, (0, -7, 7), 700); d = 3.4 - 1.38; ges(D, (-9, 2, 30), (0, 24, 34), 9000, (.8, .88, 1)); fk(t, d, ((3.4, -14.5, 1.0), (.2, 10, 8.5)), ((2.2, -12.2, 1.0), (.2, 10, 16.5)), 74, .05, None, None, 1.0, 2, .16)
 @shot('s', 'S02', 'held', 'menge')
 def s02(D, t, T):
     F = D['held']; q = plopp(t, .05, .5); k = lerp(1.0, 2.2, q); steh(F, 0, 13, 0, T, 0, 'laecheln', aR=(2.6, .5), aL=(.1, .5), kopf=(.2, 0, 0)); gross(F, k); D['menge'].location = (0, .5, 0); fuell(D, (0, -7, 7), 700); [setattr(o.rotation_euler, 'z', PI) for o in D['menge'].children]; ges(D, (-7, -4, 13), (0, 13, 9), 4200); d = dauer('S02', 'S03'); fk(t, d, ((3.4, -13.5, 2.0), (0, 6, 6.8)), ((2.4, -12.0, 2.0), (0, 6, 8.0)), 62, .04, None, None, .8)
