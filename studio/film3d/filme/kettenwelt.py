@@ -18,6 +18,7 @@ def start(nach=1.0):
     """python film.py ZEITEN ZIEL [--mitte ANTEIL] [--bogen t1,t2] [--br N] [--proben N] [--nur s01,s02] [--teil i/n]"""
     A = sys.argv; g = lambda n, d=None: A[A.index(n) + 1] if n in A else d; E = sorted(S_.E, key=lambda e: e.von); ende = S_.Z.ende + nach; nur_ = g('--nur'); nur_ = nur_.split(',') if nur_ else None; nur_ = [e.name for e in E if e.ort in g('--ort') and (not nur_ or e.name in nur_)] or ['-'] if '--ort' in A else nur_; B = None
     if '--mitte' in A: q = float(g('--mitte')); G = [e.von for e in E] + [ende]; B = [a + (b - a) * q for a, b in zip(G, G[1:])]
+    if '--raender' in A: G = [e.von for e in E] + [ende]; B = [x for a, b in zip(G, G[1:]) for x in (a + .05, a + min(.25, (b - a) * .45), b - .07)]  # Anfang und Ende jeder Szene: dort steckt oft eine Figur vor der Kamera
     if '--bogen' in A: B = (B or []) + [float(x) for x in g('--bogen').split(',')]
     br = int(g('--br', 1080 if B is None else 230)); rechne_film(ORTE, E, ende, A[2], br, br * 16 // 9, int(g('--proben', 3)), nur_, B, scharf=True)
 # ------------------------------------------------ Besetzung
