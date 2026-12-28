@@ -23,6 +23,9 @@ for v in glob.glob(S+'/filme/*/*/*-en.mp4')+glob.glob(S+'/filme/*/*/parts/*-en.m
     z=zettel(n)
     if not z: continue
     L.append((0 if n in ERSTE else 1,ERSTE.index(n) if n in ERSTE else os.path.getmtime(z),n,v,s))
+for v in glob.glob(S+'/filme/*/*/de/*-de-en.mp4')+glob.glob(S+'/filme/*/de/*-de-en.mp4'):   # deutsche Kiez-Ausgaben: erst mit der Datei „geschickt“ daneben
+    n=os.path.basename(v)[:-7]; m=os.path.dirname(v)+'/geschickt'
+    if os.path.exists(m): L.append((1,os.path.getmtime(m),n,v,f'{S}/gh-check/studio/stories/de/{n}.json'))
 L.sort(); out=[]
 for _,_,n,v,s in L:
     d=json.load(open(s))
