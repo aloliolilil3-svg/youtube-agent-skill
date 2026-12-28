@@ -9,6 +9,18 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
+### ★★★★★★★★ EINE VERRÜCKTE REGEL PRO WELT (Beispiele des Besitzers vom 28.12., „Solche kreativen storys will ich auch, qualität nach wie vor“)
+Gemessen: 99 s und 140 s, neue Einstellung im Schnitt alle 1,3–1,6 s, 1 Wort Untertitel, viel Staub/Funken/Druckwelle, Gesicht fast in jeder zweiten Einstellung.
+1. **Satz 1 = die Regel der Welt** („In this kingdom, …“) und das Bild zeigt sie GLEICHZEITIG in Aktion (Bild 0 = mitten im Vorgang, Treffer/Folge vor 2 s).
+2. Regel in 2–3 kurzen Stufen erklären, jede Stufe ein eigenes, größeres Bild (eins → zwei → sechs).
+3. Der Held ist der Übersehene und steckt mitten in der Regel. Ein warmer Mensch hält zu ihm.
+4. Genaue, kleine, etwas witzige Einzelheiten (Wochentag, Zahl, Schüssel Suppe) – aber keine Kinderstory.
+5. Früh ein **Beweis im Bild** (Zeichen, Band, Narbe), beiläufig gezeigt. Er löst später alles.
+6. Ein Mächtiger, der von der Regel profitiert. Öffentliche Probe vor der ganzen Stadt, dreimal gesteigert.
+7. Schnitt genau in dem Moment, in dem die Regel sich umdreht. Teil 2 löst auf + zweiter Twist + Frage, bei der der Zuschauer MITMACHT.
+Eigene Regeln, eigene Welten. Nicht nachmachen: Armreifen/Goldschmiede, Schwerter, die ihren Macher kennen, Tiermützen-Junge, Schneestadt mit Uhrturm.
+Vorrat: Größe = wie viele deinen Namen kennen (552) · Handschlag leiht Kraft (554) · Versprechen werden Fäden · jeder Ton kostet eine Farbe · wer im Spiegel zuerst blinzelt, bleibt drin.
+
 ## ★★★★★★★ ERZÄHLERSTIMME BLEIBT – AUCH BEI DER ALIEN-UHR (28.12.)
 
 Der Besitzer hat die Hörprobe mit eigenen Stimmen je Figur gehört und entschieden: „Mach es als erzählerstimme lieber wieder“.
