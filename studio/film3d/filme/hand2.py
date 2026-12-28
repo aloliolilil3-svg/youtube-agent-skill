@@ -19,9 +19,9 @@ def s01b(D, t, T):
 def s02(D, t, T):
     for i, F in enumerate(D['V']): steh(F, (-3.3, -1.0, 1.3, 3.5)[i], (-6.0, -4.9, -5.9, -4.8)[i], (.25, .1, -.1, -.3)[i], T + i, i, 'schrei' if (t * 3 + i) % 2 < 1.4 else 'schock', (0, .2), aL=(2.4 + .3 * math.sin(T * 9 + i), .3), aR=(1.6 + .4 * math.sin(T * 8 + 2 * i), .3), kopf=(-.05, .1 * math.sin(T * 5 + i), 0), blinz=False)
     riese(D, 6, 16, 2.7, T, STEHT); ges(D, (-5, -13, 7), (0, -5.5, 3.8), 1100); fk(t, 1.6, ((.4, -14.6, 2.6), (0, -4, 3.8)), ((.1, -12.6, 2.8), (0, -4, 3.9)), 60, .05, None, None, .6, 0, .10)
-@shot('a', 'S03', 'riese')
+@shot('a', 'S03', 'riese', 'wim')
 def s03(D, t, T):
-    p = knie(D, T, (0, -3.8), zit=.12, kiefer=.04); ges(D, (-4, -10, 7), tuple(p), 1100); d = dauer('S03', 'S04'); q = Vector(p); fk(t, d, (q + Vector((-3.0, -7.6, .6)), q + Vector((.3, .6, .5))), (q + Vector((-2.4, -6.4, .5)), q + Vector((.3, .6, .5))), 52, .03, None, None, .5)
+    p = knie(D, T, (1.3, -4.6), zit=.09, kiefer=.04); d = dauer('S03', 'S04'); steh(D['wim'], -2.0 - .25 * ein(t, .1, .6), -5.0, PI / 2 - .35, T, 0, 'angst', (.4, .3), kopf=(-.16, .1, 0), aL=(.35, .1), aR=(.35, .1), rumpf=(-.06, 0, 0), blinz=False); riesengesicht(D, 6, -16, 0, 9000); ges(D, (3, -12, 6), (0, -5, 3.6), 900); fk(t, d, ((2.6, -13.8, 2.0), (-.55, -3, 5.0)), ((1.9, -12.6, 1.8), (-.55, -3, 5.0)), 62, .05, None, None, .5, 0, .05)
 @shot('a', 'S04', 'riese', 'wim', 'sr_', 'strom_')
 def s04(D, t, T):
     p = knie(D, T, (1.3, -4.6), zit=.05 * (1 - ein(t, .5, .8))); q = ein(t, .1, .65); steh(D['wim'], -1.5 + .5 * q, -5.0, PI / 2 - .15, T, 0, 'ernst', (.3, .2), kopf=(-.12, .1, 0), aR=(.2 + 1.35 * q, -.1), aL=(.2 + 1.35 * q, .0), blinz=False); m = (float(p[0]) - .25, float(p[1]) - .3, 3.35); D['sr'].pose(m, t - .7, 7, (PI / 2, 0, .1)); D['strom'].pose((-1, -5.3, 3.5), tuple(p), t - .7, 1.0, 1.0, 900); riesengesicht(D, -12, -14, 2, 8000); ges(D, (-3, -12, 6), (-1, -5, 3.6), 800); d = dauer('S04', 'S05'); fk(t, d, ((-.6, -13.4, 3.2), (.3, -3, 4.4)), ((-.2, -12.0, 3.0), (.2, -3, 4.0)), 60, -.03, None, None, .5, .75, .10)
