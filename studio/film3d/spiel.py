@@ -16,11 +16,11 @@ def plopp(t, a, d=.28):
     """0 -> 1 mit Überschwingen"""
     x = klemm((t - a) / d); return 0.0 if x <= 0 else 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2
 def zu(T, saat=0): p = (T + saat * 1.37) % 3.1; return 1.0 if p < .10 else 0.0
-def atem(T, saat=0): return .018 * math.sin(T * 2.6 + saat * 2)
+def atem(T, saat=0): return .026 * math.sin(T * 2.6 + saat * 2)
 def steh(F, x, y, dreh=0.0, T=0.0, saat=0, au='neutral', blick=(0, 0), kopf=(0, 0, 0), blinz=True, **k):
-    a = atem(T, saat); w = .02 * math.sin(T * 1.1 + saat); k.setdefault('aL', (.04 + a, .06 + a)); k.setdefault('aR', (.04 - a, .06 + a)); F.pose(x, y, dreh=dreh, kopf=(kopf[0] + a * .8, kopf[1] + w, kopf[2] + w * .6), rumpf=k.pop('rumpf', (a * .4, 0, 0)), **k); F.gesichtsbild(au, blick, zu(T, saat) if blinz else 0.0)
+    a = atem(T, saat); w = .034 * math.sin(T * 1.1 + saat) + .012 * math.sin(T * 2.3 + 2 * saat); k.setdefault('kipp', (0, .010 * math.sin(T * .9 + saat))); k.setdefault('aL', (.04 + a, .06 + a)); k.setdefault('aR', (.04 - a, .06 + a)); F.pose(x, y, dreh=dreh, kopf=(kopf[0] + a * .8, kopf[1] + w, kopf[2] + w * .6), rumpf=k.pop('rumpf', (a * .5, -w * .7, w * .25)), **k); F.gesichtsbild(au, blick, zu(T, saat) if blinz else 0.0)
 def lauf(F, x, y, dreh, T, tempo=9.0, st=.75, au='neutral', kopf=(0, 0, 0), arme=None, blick=(0, 0), rumpf=.0, saat=0):
-    q = math.sin(T * tempo); F.pose(x, y, dreh=dreh, hoch=.16 * abs(math.cos(T * tempo)) * st, bL=q * st, bR=-q * st, aL=(arme[0] if arme else -q * st, .08), aR=(arme[1] if arme else q * st, .08), rumpf=(rumpf, .06 * q, .03 * q), kopf=kopf); F.gesichtsbild(au, blick, zu(T, saat))
+    q = math.sin(T * tempo); F.pose(x, y, dreh=dreh, hoch=.16 * abs(math.cos(T * tempo)) * st, bL=q * st, bR=-q * st, aL=(arme[0] if arme else -q * st, .08), aR=(arme[1] if arme else q * st, .08), rumpf=(rumpf + .05 * st, .12 * q * st, .035 * q), kopf=(kopf[0] - .03 * st + .03 * abs(q), kopf[1] - .09 * q * st, kopf[2] - .02 * q)); F.gesichtsbild(au, blick, zu(T, saat))
 def hocke(F, x, y, dreh, tief, au='neutral', kopf=(0, 0, 0), aL=(0, .1), aR=(0, .1), blick=(0, 0), rumpf=0.0, z=0.0):
     """tief 0..1: Beine nach vorn, Körper runter"""
     b = 1.35 * tief; F.pose(x, y, z=z, dreh=dreh, hoch=-(2 - 2 * math.cos(b)) - .0, bL=b, bR=b, rumpf=(rumpf, 0, 0), kopf=kopf, aL=aL, aR=aR); F.gesichtsbild(au, blick)

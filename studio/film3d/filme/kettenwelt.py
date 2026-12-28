@@ -6,17 +6,22 @@ from mathutils import Matrix
 class S_: E = []; Z = None; shot = None
 ORTE = {}
 def los(zeiten):
-    S_.Z = Z = Zeit(zeiten); S_.E.clear(); import mund; mund.lade(zeiten); mund.MUND.wer = mund.MUND.wer or dict(kael=['kael', 'kaeln'], nacht=['nacht', 'kaeln'])
+    S_.Z = Z = Zeit(zeiten); S_.E.clear(); import mund, schwung; mund.lade(zeiten); mund.MUND.wer = mund.MUND.wer or dict(kael=['kael', 'kaeln'], nacht=['nacht', 'kaeln'])
     def shot(ort, von, *an, start=None):
         def w(f):
             def st(D): nur(D['dinge'], *[y for a in an for y in (D[a] if isinstance(D[a], list) else [D[a]])]); D['reset'](); [zeig(o, True) for o in D.get('basis', [])]; (start(D) if start else None)
-            def tu(D, t, T): f(D, t, T); mund.sprich(D, T); k = bpy.context.scene.camera; k.location.z = .22 if -2 < k.location.z < .22 else k.location.z; b = k.rotation_quaternion @ Vector((0, 0, -1)); D['asche'].pose(T, k.location + b * 9)
+            def tu(D, t, T):
+                f(D, t, T)
+                if schwung.ST.lies: return
+                mund.sprich(D, T); k = bpy.context.scene.camera; k.location.z = .22 if -2 < k.location.z < .22 else k.location.z; b = k.rotation_quaternion @ Vector((0, 0, -1)); D['asche'].pose(T, k.location + b * 9)
             S_.E.append(Einst(f.__name__, Z(von) if isinstance(von, str) else von, ort, tu, st)); return f
         return w
     S_.shot = shot
 def start(nach=1.0):
     """python film.py ZEITEN ZIEL [--mitte ANTEIL] [--bogen t1,t2] [--br N] [--proben N] [--nur s01,s02] [--teil i/n]"""
-    A = sys.argv; g = lambda n, d=None: A[A.index(n) + 1] if n in A else d; E = sorted(S_.E, key=lambda e: e.von); ende = S_.Z.ende + nach; nur_ = g('--nur'); nur_ = nur_.split(',') if nur_ else None; nur_ = [e.name for e in E if e.ort in g('--ort') and (not nur_ or e.name in nur_)] or ['-'] if '--ort' in A else nur_; B = None
+    A = sys.argv; g = lambda n, d=None: A[A.index(n) + 1] if n in A else d; E = sorted(S_.E, key=lambda e: e.von); ende = S_.Z.ende + nach
+    if '--schnitte' in A: import json; json.dump([round(e.von * 30) for e in E], open(A[2], 'w')); print(len(E), 'Schnitte'); return
+    nur_ = g('--nur'); nur_ = nur_.split(',') if nur_ else None; nur_ = [e.name for e in E if e.ort in g('--ort') and (not nur_ or e.name in nur_)] or ['-'] if '--ort' in A else nur_; B = None
     if '--mitte' in A: q = float(g('--mitte')); G = [e.von for e in E] + [ende]; B = [a + (b - a) * q for a, b in zip(G, G[1:])]
     if '--raender' in A: G = [e.von for e in E] + [ende]; B = [x for a, b in zip(G, G[1:]) for x in (a + .05, a + min(.25, (b - a) * .45), b - .07)]  # Anfang und Ende jeder Szene: dort steckt oft eine Figur vor der Kamera
     if '--bogen' in A: B = (B or []) + [float(x) for x in g('--bogen').split(',')]
@@ -55,7 +60,7 @@ def liegen_(K): return misch(VIER, {'huefte': (1.45, 0, 0), 'hals': (-.25, 0, 0)
 def geh(M, x, y, d, T, tempo=2.2, st=.42, A=None, wild=0.0, z=0.0):
     """schwerer Gang: Beine, Arme, Kopf nickt, Wucht im Körper"""
     q = math.sin(T * tempo); c = math.cos(T * tempo); W = dict(A or RUHE); a = lambda k, v: W.__setitem__(k, tuple(p + r for p, r in zip(W.get(k, (0, 0, 0)), v)))
-    a('beinL', (-st * q, 0, 0)); a('beinR', (st * q, 0, 0)); a('wadeL', (st * 1.1 * max(0, c) + .1, 0, 0)); a('wadeR', (st * 1.1 * max(0, -c) + .1, 0, 0)); a('oberarmL', (st * .8 * q, 0, 0)); a('oberarmR', (-st * .8 * q, 0, 0)); a('brust', (.10 + .03 * abs(q), .05 * q, .08 * q)); a('kopf', (.06 * abs(q), 0, -.05 * q)); a('kiefer', (.10 * abs(q), 0, 0)); M.pose(x, y, z - .10 * M.gr * abs(q), d, 0, W)
+    a('beinL', (-st * q, 0, 0)); a('beinR', (st * q, 0, 0)); a('wadeL', (st * 1.1 * max(0, c) + .1, 0, 0)); a('wadeR', (st * 1.1 * max(0, -c) + .1, 0, 0)); a('oberarmL', (st * .8 * q, 0, 0)); a('oberarmR', (-st * .8 * q, 0, 0)); a('brust', (.10 + .03 * abs(q), .05 * q, .08 * q)); a('bauch', (0, -.05 * q, -.05 * q)); a('kopf', (.06 * abs(q), 0, -.05 * q)); a('kiefer', (.10 * abs(q), 0, 0)); M.pose(x, y, z - .10 * M.gr * abs(q), d, 0, W)
 def zitter(T, st=1.0): return np.array([math.sin(T * 47), math.sin(T * 53 + 1), math.sin(T * 61 + 2)]) * st
 def hand_ort(F, v=1, p=(0, -.05, -1.0)): bpy.context.view_layer.update(); return np.array((F.armL if v > 0 else F.armR).matrix_world @ Vector(p))
 def bogen(a, b, durch=0.0, T=0.0, w=0.0):
