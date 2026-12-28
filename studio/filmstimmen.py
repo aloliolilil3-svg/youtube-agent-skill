@@ -28,7 +28,7 @@ norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
 def sprechen(D, F, Z, nur):
     import difflib; from faster_whisper import WhisperModel; import glob
     ref = os.path.expanduser('~/.cache/rryum/filmstimmen'); os.makedirs(ref, exist_ok=True); os.makedirs(Z + '/zeilen', exist_ok=True); V = {n: grundstimme(n, F[n], ref) for n in dict.fromkeys(z[0] for z in D['zeilen'])}; print('Grundstimmen:', ', '.join(V), flush=True)
-    cb = cs.Chatterbox(C + '/chatterbox-onnx', DEC, threads=int(os.environ.get('FADEN', 2))); ohr = WhisperModel(glob.glob(C + '/whisper-small.en/*')[0], device='cpu', compute_type='int8', cpu_threads=2, local_files_only=True); p_ = Z + '/zeilen/gehoert.json'; G = json.load(open(p_)) if os.path.exists(p_) else {}
+    cb = cs.Chatterbox(os.path.dirname(os.path.dirname(glob.glob(C + '/chatterbox-onnx/**/speech_encoder.onnx', recursive=True)[0])), DEC, threads=int(os.environ.get('FADEN', 2))); ohr = WhisperModel(glob.glob(C + '/whisper-small.en/*')[0], device='cpu', compute_type='int8', cpu_threads=2, local_files_only=True); p_ = Z + '/zeilen/gehoert.json'; G = json.load(open(p_)) if os.path.exists(p_) else {}
     for n in V:
         L = [(k, z) for k, z in enumerate(D['zeilen'], 1) if z[0] == n and (not nur or k in nur) and (nur or not os.path.exists(f'{Z}/zeilen/{k:03d}.wav'))]
         if not L: continue
