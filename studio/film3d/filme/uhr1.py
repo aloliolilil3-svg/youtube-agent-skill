@@ -13,14 +13,14 @@ def s01b(D, t, T):
     q = klemm(t / .5); M = D['fels_']; riesig(M, 1.25); M.pose(.3, lerp(1.0, -2.6, q), 0, .1, .1, misch(FAUST, SCHREI, klemm((t - .35) / .4))); D['br'].pose((0, -3.4, 0), t - .18, 1.5, .5); ges(D, (-5, -13, 7), (0, -1, 8), 3000); D['blitz'].location = (0, -7, 9); D['blitz'].data.energy = 2500; fk(t, 1.6, ((1.8, -11.5, 1.6), (.2, 0, 9.4)), ((1.4, -10.4, 2.0), (.1, 0, 10.6)), 68, -.07, None, None, 1, 2, .35, 2.2)
 @shot('p', Z('S02') - .30, 'fels_', 'schl')
 def s02(D, t, T):
-    M, A = D['fels_'], D['schl']; riesig(M, 1.3); riesig(A, 1.0); M.pose(-.6, 0, 0, .10, .08 * klemm(t / .5), misch(misch(RUHE, BEUGEN, .35), FAUST, .25)); A.pose(5.5, -7.5, 0, PI + .5, 0, misch(RUHE, SCHREI, .3)); monsterlicht(D, M, 700, (.8, .9, 1)); kopf_nah(D, M, t, 2.6, (1.0, -8.2, -2.6), (.6, -6.4, -1.8), 50, .05)
+    M, A = D['fels_'], D['schl']; riesig(M, 1.3); riesig(A, 1.0); M.pose(-.6, 0, 0, .10, .08 * klemm(t / .5), misch(misch(RUHE, BEUGEN, .35), FAUST, .25)); A.pose(7.5, 9.5, 0, -.5, 0, misch(BEUGEN, SCHREI, .6)); monsterlicht(D, M, 700, (.8, .9, 1)); kopf_nah(D, M, t, 2.6, (1.0, -8.2, -2.6), (.6, -6.4, -1.8), 50, .05)
 @shot('p', Z('S02.ende') + .05, 'schl', 'fels_', 'br_')
 def s03(D, t, T):
     z = .42; q = klemm(t / z); A, B = D['schl'], D['fels_']; riesig(A, .55); riesig(B, .58); u = max(0, t - z - .10); B.pose(-2.7, lerp(-3.0, -2.2, klemm((t - z) / .15)), 0, PI / 2 + .25, 0, misch(RUHE, FAUST, klemm((t - z) / .12))); A.pose(lerp(6.5, 2.0, q) + 11 * u, -2.4, .9 * math.sin(PI * q) + 7 * u - 8 * u * u, -PI / 2 + .1 - 4 * u, 0, misch(FLUG, FALL, klemm(u * 6))); D['br'].pose((.6, -2.6, 2.0), t - z - .1, .8, .25); ges(D, (-1, -13, 7), (0, -2, 3), 1900); fk(t, 1.6, ((-.6, -13.8, 1.2), (.2, 0, 3.6)), ((-.2, -12.6, 1.2), (.4, 0, 3.7)), 48, .04, None, None, .9, 0, .16 * (t > z + .08), 1.5)
 # ---- Brüder
 @shot('p', Z('S03') - .25, 'tim', 'br_')
 def s04(D, t, T):
-    h = abs(math.sin(t * 6.5)); steh(D['tim'], 0, -4.5, .05, T, 1, 'laecheln' if t < .15 else 'grinst', blinz=False, kopf=(-.15, 0, .08 * math.sin(t * 6)), aL=(2.6 + .2 * math.sin(t * 9), .3), aR=(2.7 - .2 * math.sin(t * 9), .28)); laufz_(D['tim'], .9 * h); ges(D, (-3, -11, 6), (0, -4, 4), 800); D['wellel'].location = (5, 2, 9); D['wellel'].data.color = (1, .55, .2); D['wellel'].data.energy = 2600; fk(t, 1.6, ((.7, -10.4, 1.7), (0, -4, 4.1)), ((.5, -9.4, 1.9), (0, -4, 4.3)), 48, .06, None, None, .9)
+    h = abs(math.sin(t * 6.5)); steh(D['tim'], 0, -4.5, .05, T, 1, 'laecheln', blinz=False, kopf=(-.15, 0, .08 * math.sin(t * 6)), aL=(2.6 + .2 * math.sin(t * 9), .3), aR=(2.7 - .2 * math.sin(t * 9), .28)); laufz_(D['tim'], .9 * h); ges(D, (-3, -11, 6), (0, -4, 4), 800); D['wellel'].location = (5, 2, 9); D['wellel'].data.color = (1, .55, .2); D['wellel'].data.energy = 2600; fk(t, 1.6, ((.7, -10.4, 1.7), (0, -4, 4.1)), ((.5, -9.4, 1.9), (0, -4, 4.3)), 48, .06, None, None, .9)
 @shot('p', Z('S04') - .08, 'leo', 'tim')
 def s05(D, t, T):
     q = plopp(t, .1, .3); zwei(D, T, 'neutral', 'laecheln', kL=(.12, 0, .15 + .10 * math.sin(T * 5) * klemm(t / .3)), aL=(1.35 * q, -.1), aR=(.2, .2)); drehe(D['leo'].dr, .2); auf_leo(D, t, 2.4, weit=1.2)
@@ -29,7 +29,7 @@ def s05b(D, t, T):
     macro(D, t, T, klack(t, [.12, .62], [.2, .4, .6]), 1.6)
 @shot('p', Z('S05') - .08, 'leo', 'tim')
 def s06(D, t, T):
-    q = plopp(t, .1, .25); zwei(D, T, 'neutral', 'grinst', bt=(-.35, .1), aL=(1.15, .05), tR=(1.55 * q, .25)); auf_tim(D, t, 2.0)
+    q = plopp(t, .1, .25); zwei(D, T, 'neutral', 'laecheln', bt=(-.35, .1), aL=(1.15, .05), tR=(1.55 * q, .25)); auf_tim(D, t, 2.0)
 @shot('p', Z('S05~at') - .06, 'leo')
 def s06b(D, t, T):
     q = lerp(.8, .955, sanft(klemm(t / 1.0))) + .006 * math.sin(T * 40) * klemm(t / 1.0); macro(D, t, T, q, 1.6, (.3, 2.3, .3), (.05, 1.35, .28), 38, .05); D['blitz'].location = tuple(D['leo'].uhr.matrix_world @ Vector((0, -1.6, .8))); D['blitz'].data.energy = 14 * (1 + math.sin(T * 9))
@@ -72,7 +72,7 @@ def s16(D, t, T):
 # ---- Gewonnen? Die Sonne geht aus
 @shot('p', Z('S13') - .30, 'tim', 'br_')
 def s17(D, t, T):
-    h = abs(math.sin(t * 6.5)); steh(D['tim'], 0, -4.5, .05, T, 1, 'laecheln' if t < .15 else 'grinst', blinz=False, kopf=(-.15, 0, .08 * math.sin(t * 6)), aL=(2.6 + .2 * math.sin(t * 9), .3), aR=(2.7 - .2 * math.sin(t * 9), .28)); laufz_(D['tim'], .9 * h); ges(D, (-3, -11, 6), (0, -4, 4), 800); D['wellel'].location = (5, 2, 9); D['wellel'].data.color = (1, .55, .2); D['wellel'].data.energy = 2600; fk(t, 1.6, ((.7, -10.4, 1.7), (0, -4, 4.1)), ((.5, -9.4, 1.9), (0, -4, 4.3)), 48, .06, None, None, .9)
+    h = abs(math.sin(t * 6.5)); steh(D['tim'], 0, -4.5, .05, T, 1, 'laecheln', blinz=False, kopf=(-.15, 0, .08 * math.sin(t * 6)), aL=(2.6 + .2 * math.sin(t * 9), .3), aR=(2.7 - .2 * math.sin(t * 9), .28)); laufz_(D['tim'], .9 * h); ges(D, (-3, -11, 6), (0, -4, 4), 800); D['wellel'].location = (5, 2, 9); D['wellel'].data.color = (1, .55, .2); D['wellel'].data.energy = 2600; fk(t, 1.6, ((.7, -10.4, 1.7), (0, -4, 4.1)), ((.5, -9.4, 1.9), (0, -4, 4.3)), 48, .06, None, None, .9)
 @shot('p', Z('S13.ende') + .12, 'sonneo', 'biss', 'leo', 'tim')
 def s18(D, t, T):
     a = .55; q = sanft(klemm((t - .1) / (a + .9))); welt(D, lerp(1.1, .22, q)); D['sonne'].data.energy = lerp(6, .3, q); D['kalt'].data.energy = lerp(2.6, 1.3, q); [setattr(D[k], 'location', v) for k, v in (('sonneo', SO), ('biss', (lerp(SO[0] - 26, SO[0] - 2.4, q), SO[1] - 4, lerp(SO[2] + 12, SO[2] + 1.0, q))))]; steh(D['leo'], -1.6, -4.3, PI - .3, T, 0, 'schock', kopf=(-.35 * klemm((t - .5) / .3), 0, 0), aL=(.2, .1)); steh(D['tim'], .7, -4.7, PI - .1, T, 1, 'angst', kopf=(-.35 * klemm((t - .7) / .3), 0, 0)); ges(D, (0, -16, 8), (0, 0, 5), lerp(900, 260, q), (.7, .85, 1)); fk(t, 2.3, ((.3, -13.6, 1.4), (4.0, 40, 17)), ((.2, -12.6, 1.4), (4.4, 40, 20)), 60, .03, None, None, .6)
@@ -88,7 +88,7 @@ def s20b(D, t, T):
 # ---- Die stärkste Gestalt
 @shot('p', Z('S16') - .10, 'leo', 'sf')
 def s21(D, t, T):
-    dunkel(D, .5); sonnenriese(D, 8, 80, -.1, T, 6.0, RUHE, 0, 900000); L = D['leo']; steh(L, -.6, -4.4, .10, T, 0, 'wut_redet', (0, .2), blinz=False, kopf=(.05, 0, -.08), aL=(1.70, -.50), aR=(1.0, .4)); drehe(L.dr, .6); ges(D, (-4, -10, 7), (-.5, -4, 4.6), 560, (1, .8, .6)); fk(t, 1.6, ((.5, -10.8, 2.4), (.2, -2, 5.0)), ((.3, -9.6, 2.6), (.1, -2, 5.0)), 50, .05, None, None, .7)
+    dunkel(D, .5); sonnenriese(D, 8, 80, -.1, T, 6.0, RUHE, 0, 900000); L = D['leo']; steh(L, -.6, -4.4, .10, T, 0, 'wut_redet', (0, .2), blinz=False, kopf=(.05, 0, -.08), aL=(.95, -.42), aR=(1.0, .50)); drehe(L.dr, .6); ges(D, (-4, -10, 7), (-.5, -4, 4.6), 560, (1, .8, .6)); fk(t, 1.6, ((.5, -10.8, 2.4), (.2, -2, 5.0)), ((.3, -9.6, 2.6), (.1, -2, 5.0)), 50, .05, None, None, .7)
 @shot('p', Z('S16.ende') - .30, 'leo')
 def s22(D, t, T):
     dunkel(D, .4); Q = [.06, .22, .38, .54]; macro(D, t, T, klack(t, Q, [.2, .4, .6, .8, .92], .10), .9, (.6, 2.8, -.7), (.1, 1.5, .1), 38, .07 * math.sin(t * 2), c=(1, .6, .35)); D['blitz'].location = tuple(D['leo'].uhr.matrix_world @ Vector((.5, -2, 0))); D['blitz'].data.energy = 30
@@ -106,7 +106,7 @@ def s26(D, t, T):
     z = .16; u = t - z; dunkel(D, .5); M = D['stern']; riesig(M, 2.6); q = klemm(t / z); M.pose(0, lerp(40, 15, q), lerp(26, 1.6, q), 0, 1.45, misch(FALL, {'oberarmL': (-2.4, -.6, 0), 'oberarmR': (-2.2, .6, 0)}, 1)); D['br'].pose((0, 6, 0), u, 4.0, .45); D['br2'].pose((0, -2, 0), u - .08, 2.6, .30); D['menge'].location = (0, -30, 0); D['blitz'].location = (0, -2, 9); D['blitz'].data.energy = 60000 * math.exp(-5 * max(0, u)) * (u > 0); ges(D, (-6, -13, 9), (0, 5, 4), 5200, (1, .7, .45)); fk(t, 1.1, ((.8, -15.0, 1.6), (0, 0, 5.4)), ((.7, -14.2, 1.6), (0, 0, 5.6)), 62, .08, None, None, 1, 0, 1.0 * (u > 0), 2.4)
 @shot('p', Z('S19') - .42, 'leo', 'krater', 'schb_')
 def s27(D, t, T):
-    dunkel(D, .7); D['krater'].location = (0, -3, 0); L = D['leo']; hocke(L, 0, -3.0, .1, 1.0, 'angst', kopf=(.35 - .35 * klemm((t - .5) / .5), 0, .1), aL=(.75, .25), aR=(.55, .35), blick=(0, .4)); D['schb'].pose((0, -3, 0), t + .1, .8); ges(D, (3, -9, 8), (0, -3, 2), 700, (1, .75, .5)); D['sflicht'].location = (0, 40, 40); D['sflicht'].data.energy = 160000; fk(t, 2.4, ((.6, -10.6, 9.4), (0, -3, 1.4)), ((.4, -9.6, 7.0), (0, -3, 2.0)), 54, .06, None, None, .7)
+    dunkel(D, .7); D['krater'].location = (0, -3, 0); L = D['leo']; hocke(L, 0, -3.0, .1, 1.0, 'angst', kopf=(.30 - .45 * klemm((t - .15) / .4), 0, .1), aL=(.75, .25), aR=(.55, .35), blick=(0, .4)); D['schb'].pose((0, -3, 0), t + .1, .8); ges(D, (3, -9, 8), (0, -3, 2), 700, (1, .75, .5)); D['sflicht'].location = (0, 40, 40); D['sflicht'].data.energy = 160000; fk(t, 2.4, ((.7, -10.8, 6.4), (0, -3, 1.9)), ((.5, -9.6, 3.2), (0, -3, 2.3)), 50, .06, None, None, .7)
 @shot('p', Z('S19~they') - .06, 'leo')
 def s28(D, t, T):
     dunkel(D, .4); n = int(klemm((t - .10) / .9) * 4.99); [zeig(m, i > n or i == 0) for i, m in enumerate(D['leo'].mk)]; macro(D, t, T, .92, 1.6, (.35, 2.4, -.2), (.05, 1.25, .3), 38, -.05, c=(1, .6, .35))
