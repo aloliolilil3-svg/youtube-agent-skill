@@ -2,7 +2,7 @@
 
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
-**★★★★★★★★★ NEUSTER WUNSCH (28.12., 01:20 UTC): kreative Storys mit EINER verrückten Regel pro Welt**, Qualität bleibt wie besprochen (FORMAT.md „EINE VERRÜCKTE REGEL PRO WELT“). 552 „So groß wie dein Name“ (2 Teile, `name1/2.py`, Welt `namenwelt.py`, Monster `namenlos.py`) gebaut und geprüft, rechnet nach 550. Als Nächstes 554 „Ein Händedruck“ (2 Teile).
+**★★★★★★★★★ NEUSTER WUNSCH (28.12., 01:20 UTC): kreative Storys mit EINER verrückten Regel pro Welt**, Qualität bleibt wie besprochen (FORMAT.md „EINE VERRÜCKTE REGEL PRO WELT“). 552 „So groß wie dein Name“ (2 Teile, `name1/2.py`, Welt `namenwelt.py`, Monster `namenlos.py`) gebaut und geprüft, rechnet nach 550. 554 „Ein Händedruck“ (2 Teile, `hand1.py`/`hand2.py`, Welt `arenawelt.py`, Riese `riese.py`): gebaut, geprüft, wartet auf das Rechnen.
 
 **★★★★★★★★ NEUSTE REGEL (28.12.): Alle Storys wieder mit ERZÄHLERSTIMME, auch 548 Alien-Uhr** („Mach es als erzählerstimme lieber wieder“). Eigene Stimmen je Figur nur auf ausdrücklichen Wunsch. Reihenfolge beim Rechnen: 544, 548 (`watch1/2.py`), 550 Silvester (vor dem 31.12.), 552, 546.
 
