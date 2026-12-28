@@ -4,7 +4,7 @@ from filme.kettenwelt import *; from bauten import haus, holz; from lichtsammler
 import random as _r
 ORTE.clear(); KX, KY = 0.0, 12.0; HOCH = 15.0
 # ------------------------------------------------ Besetzung
-def ash(): return Held('ash', '#d6a886', ('wild', '#1c1a22', '#4a4652'), dict(iris='#9fb0bc', ringe=1, narben=[(16, 64, 30, 78, 'schmutz'), (70, 30, 82, 40, 'schmutz')]), dict(art='held', c='#4a4238', c2='#8f877c', hose='#2e2c34', arm='binde', extra=['kragen', 'schoss', ('schal', '#a83a1e')]), saat=51)
+def ash(): return Held('ash', '#d6a886', ('wild', '#1c1a22', '#4a4652'), dict(iris='#9fb0bc', ringe=1, narben=[(16, 64, 30, 78, 'schmutz'), (70, 30, 82, 40, 'schmutz')]), dict(art='held', c='#4a4238', c2='#8f877c', hose='#2e2c34', arm='binde', extra=['kragen', 'schoss', ('schal', '#a83a1e', .30)]), saat=51)
 def lily(): return Held('lily', '#f0c8a8', ('lang', '#b8521e', '#e08a3a'), dict(iris='#4aa06a', wimpern=1, gross=1.2), dict(art='rin', c='#c8921e', c2='#d8ccb0', arm='aermel', ca='#d8ccb0', hose='#4a3a3a'), gr=.74, saat=53)
 def vater(): return Held('vater', '#c89672', ('zurueck', '#6a2e14', None), dict(iris='#4a3a2a', brauen=1.4, stoppel=1), dict(art='held', c='#2c2430', c2='#7a7068', hose='#24222a', arm='aermel', ca='#7a7068', extra=['kragen', ('fell', '#5a4c40')]), gr=1.12, saat=55)
 # ------------------------------------------------ Bausteine
@@ -31,7 +31,7 @@ class Rauch:
         for i, o in enumerate(s.O): u = (t * .9 - i * .07); o.hide_render = bool(u < 0 or t < 0); u = max(u, 0); o.location = (.5 * math.sin(u * 3 + i), .3 * math.cos(i), u * 4.5); o.scale = ((.22 + .55 * u) * (1 + .2 * (i % 3)),) * 3
 def welle_st():
     if 'wellest' in STOFFE: return STOFFE['wellest']
-    m = bpy.data.materials.new('wellest'); m.use_nodes = True; K = Knoten(m); K.n.clear(); aus = K.neu('ShaderNodeOutputMaterial'); mi = K.neu('ShaderNodeMixShader'); d = K.neu('ShaderNodeEmission', {'Color': rgb('#6ac8ff'), 'Strength': 3.2}); tr = K.neu('ShaderNodeBsdfTransparent'); f = K.neu('ShaderNodeLayerWeight', {'Blend': .5}).outputs['Facing']; n = K.neu('ShaderNodeTexNoise', {'Vector': K.neu('ShaderNodeTexCoord').outputs['Object'], 'Scale': 7.0, 'Detail': 5.0, 'Distortion': 1.5}).outputs[0]; K.l.new(K.rechne('ADD', K.rechne('MULTIPLY', K.rechne('POWER', f, 3.0), .9), K.neu('ShaderNodeMapRange', {0: n, 1: .55, 2: .75, 3: .04, 4: .5}).outputs[0]), mi.inputs[0]); K.l.new(tr.outputs[0], mi.inputs[1]); K.l.new(d.outputs[0], mi.inputs[2]); K.l.new(mi.outputs[0], aus.inputs[0]); STOFFE['wellest'] = m; return m
+    m = bpy.data.materials.new('wellest'); m.use_nodes = True; K = Knoten(m); K.n.clear(); aus = K.neu('ShaderNodeOutputMaterial'); mi = K.neu('ShaderNodeMixShader'); d = K.neu('ShaderNodeEmission', {'Color': rgb('#6ac8ff'), 'Strength': 3.2}); tr = K.neu('ShaderNodeBsdfTransparent'); f = K.neu('ShaderNodeLayerWeight', {'Blend': .5}).outputs['Facing']; n = K.neu('ShaderNodeTexNoise', {'Vector': K.neu('ShaderNodeTexCoord').outputs['Object'], 'Scale': 7.0, 'Detail': 5.0, 'Distortion': 1.5}).outputs[0]; K.l.new(K.rechne('ADD', K.rechne('MULTIPLY', K.rechne('POWER', f, 3.0), .9), K.neu('ShaderNodeMapRange', {0: n, 1: .55, 2: .75, 3: .03, 4: .30}).outputs[0]), mi.inputs[0]); K.l.new(tr.outputs[0], mi.inputs[1]); K.l.new(d.outputs[0], mi.inputs[2]); K.l.new(mi.outputs[0], aus.inputs[0]); STOFFE['wellest'] = m; return m
 FEST = dict(aL=(.12, .92), aR=(.12, .92))  # Arme breit: Hand in Hand
 def reigen(D, T, dreh_=0.0, huepf=0.0):
     """der Kreis um die Kerze dreht sich; huepf = Tanz"""
