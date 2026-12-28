@@ -10,7 +10,7 @@ def los(zeiten):
     def shot(ort, von, *an, start=None):
         def w(f):
             def st(D): nur(D['dinge'], *[y for a in an for y in (D[a] if isinstance(D[a], list) else [D[a]])]); D['reset'](); [zeig(o, True) for o in D.get('basis', [])]; (start(D) if start else None)
-            def tu(D, t, T): f(D, t, T); mund.sprich(D, T); k = bpy.context.scene.camera; b = k.rotation_quaternion @ Vector((0, 0, -1)); D['asche'].pose(T, k.location + b * 9)
+            def tu(D, t, T): f(D, t, T); mund.sprich(D, T); k = bpy.context.scene.camera; k.location.z = .22 if -2 < k.location.z < .22 else k.location.z; b = k.rotation_quaternion @ Vector((0, 0, -1)); D['asche'].pose(T, k.location + b * 9)
             S_.E.append(Einst(f.__name__, Z(von) if isinstance(von, str) else von, ort, tu, st)); return f
         return w
     S_.shot = shot
