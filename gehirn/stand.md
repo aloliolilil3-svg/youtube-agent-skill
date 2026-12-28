@@ -2,7 +2,7 @@
 
 *Zuletzt aktualisiert: 25.12.2026, 16:50 UTC*
 
-**★★★★★★★★ NEUSTE REGEL (28.12., 00:45 UTC): Eigene Stimmen je Figur (echter Film, kein Erzähler) gibt es NUR bei 548 Alien-Uhr.** Alle anderen Storys bleiben mit Erzähler, bis der Besitzer sagt „hier würde es passen“. Reihenfolge: 544 (Erzähler), dann 548, dann 546 (Erzähler). Genaues: `studio/FORMAT.md` „WIE EIN FILM“.
+**★★★★★★★★ NEUSTE REGEL (28.12.): Alle Storys wieder mit ERZÄHLERSTIMME, auch 548 Alien-Uhr** („Mach es als erzählerstimme lieber wieder“). Eigene Stimmen je Figur nur auf ausdrücklichen Wunsch. Reihenfolge beim Rechnen: 544, 548 (`watch1/2.py`), 550 Silvester (vor dem 31.12.), 546.
 
 **★★★★★★★ WUNSCH (27.12., 23 Uhr UTC): Alien-Uhr-Story** – blaue Uhr mit Dreieck, Held wird zu verschiedenen eigenen Aliens (siehe `studio/FORMAT.md` „ALIEN-UHR“). Nummer 548. **Reihenfolge (Besitzer: „mache diese story erst nach diesem projekt“): erst 544 und 546 „Four Rings“ fertig, DANN 548.**
 
