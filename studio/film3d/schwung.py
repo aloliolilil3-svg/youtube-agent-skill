@@ -3,7 +3,7 @@ holen vor großen Bewegungen leicht aus, und wer losläuft, lehnt sich hinein. R
 Ablauf: rechne_film fragt die Haltungen der Nachbarbilder nur ab (LIES, es wird nichts verformt) und rechnet daraus die Haltung für das echte Bild. Aus: OHNE_SCHWUNG=1"""
 import math, numpy as np, figur, bestie, held
 class ST: lies = False; an = False; n = {}; buch = {}; f = 0; a = 0; b = 0
-ZURUECK, VOR = 13, 5
+ZURUECK, VOR, VORLAUF = 13, 7, 9  # VORLAUF in Sechstelbildern: Federn laufen .05 s voraus, damit Schlag und Aufprall pünktlich bleiben
 NAMEN = ('x', 'y', 'z', 'dreh', 'kopf', 'rumpf', 'aL', 'aR', 'bL', 'bR', 'hoch', 'kipp', 'aLd', 'aRd'); GRUND = dict(x=0, y=0, z=0, dreh=0., kopf=(0, 0, 0), rumpf=(0, 0, 0), aL=(0, 0), aR=(0, 0), bL=0., bR=0., hoch=0., kipp=(0, 0), aLd=0., aRd=0.)
 #            Eigenkreisfrequenz, Dämpfung, Ausholen
 HF = dict(dreh=(26, .82, 0), kopf=(17, .56, .10), rumpf=(20, .62, .14), aL=(21, .50, .16), aR=(21, .50, .16), bL=(36, .9, 0), bR=(36, .9, 0), aLd=(21, .55, 0), aRd=(21, .55, 0))
@@ -11,10 +11,11 @@ BF = (('huefte', 19, .75, .10), ('bauch', 19, .72, .10), ('brust', 17, .64, .14)
 def feder(U, i, w, ze, aus):
     """U = Zielwerte je Bild (30/s), i = Stelle des echten Bildes. Gibt den Federwert dort zurück"""
     k = 6; h = 1 / 30 / k; x = U[0].copy(); v = (U[1] - U[0]) * 30 if len(U) > 1 else U[0] * 0; v = np.where(abs(v) > 12, 0, v); x = x - v * 2 * ze / w
-    for j in range(i):
+    for j in range(min(len(U) - 1, i + 2)):
         d = U[j + 1] - U[j]; sp = abs(d) > 2.6
-        for m in range(k): u = U[j] + d * (m + 1) / k; v = v + h * (w * w * (u - x) - 2 * ze * w * v); x = x + h * v
-        x = np.where(sp, U[j + 1], x); v = np.where(sp, 0, v)
+        if j >= i and np.any(sp): break
+        for m in range(k if j < i else max(0, min(k, VORLAUF - k * (j - i)))): u = U[j] + d * (m + 1) / k; v = v + h * (w * w * (u - x) - 2 * ze * w * v); x = x + h * v
+        x = np.where(sp, U[j + 1], x); v = np.where(sp, 0, v)  # Sprung (Schnitt innerhalb der Szene): sofort dort
     if aus and i + 1 < len(U): z = U[-1] - U[i]; ruhig = 1 / (1 + (abs(U[i] - U[max(0, i - 3)]) / .05) ** 2); x = x - np.clip(aus * np.where(abs(z) > .25, z, 0), -.22, .22) * ruhig
     return x
 def _reihe(key):

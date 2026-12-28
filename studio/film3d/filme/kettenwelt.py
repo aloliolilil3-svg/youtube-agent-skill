@@ -60,7 +60,7 @@ def liegen_(K): return misch(VIER, {'huefte': (1.45, 0, 0), 'hals': (-.25, 0, 0)
 def geh(M, x, y, d, T, tempo=2.2, st=.42, A=None, wild=0.0, z=0.0):
     """schwerer Gang: Beine, Arme, Kopf nickt, Wucht im Körper"""
     q = math.sin(T * tempo); c = math.cos(T * tempo); W = dict(A or RUHE); a = lambda k, v: W.__setitem__(k, tuple(p + r for p, r in zip(W.get(k, (0, 0, 0)), v)))
-    a('beinL', (-st * q, 0, 0)); a('beinR', (st * q, 0, 0)); a('wadeL', (st * 1.1 * max(0, c) + .1, 0, 0)); a('wadeR', (st * 1.1 * max(0, -c) + .1, 0, 0)); a('oberarmL', (st * .8 * q, 0, 0)); a('oberarmR', (-st * .8 * q, 0, 0)); a('brust', (.10 + .03 * abs(q), .05 * q, .08 * q)); a('kopf', (.06 * abs(q), 0, -.05 * q)); a('kiefer', (.10 * abs(q), 0, 0)); M.pose(x, y, z - .10 * M.gr * abs(q), d, 0, W)
+    a('beinL', (-st * q, 0, 0)); a('beinR', (st * q, 0, 0)); a('wadeL', (st * 1.1 * max(0, c) + .1, 0, 0)); a('wadeR', (st * 1.1 * max(0, -c) + .1, 0, 0)); a('oberarmL', (st * .8 * q, 0, 0)); a('oberarmR', (-st * .8 * q, 0, 0)); a('brust', (.10 + .03 * abs(q), .05 * q, .08 * q)); a('bauch', (0, -.05 * q, -.05 * q)); a('kopf', (.06 * abs(q), 0, -.05 * q)); a('kiefer', (.10 * abs(q), 0, 0)); M.pose(x, y, z - .10 * M.gr * abs(q), d, 0, W)
 def zitter(T, st=1.0): return np.array([math.sin(T * 47), math.sin(T * 53 + 1), math.sin(T * 61 + 2)]) * st
 def hand_ort(F, v=1, p=(0, -.05, -1.0)): bpy.context.view_layer.update(); return np.array((F.armL if v > 0 else F.armR).matrix_world @ Vector(p))
 def bogen(a, b, durch=0.0, T=0.0, w=0.0):

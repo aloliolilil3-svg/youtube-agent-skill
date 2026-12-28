@@ -18,5 +18,5 @@ ffmpeg -v error -y -f lavfi -i color=c=gray:s=1080x1920:r=30 -t $D -c:v libx264 
 python3 studio/make_video.py --story "$ST" --voice "$G/stimme.mp3" --zeiten "$G/zeiten.json" --film "$G/leer.mp4" --out "$G/tonfilm.mp4" --captions wort --ton-plan "$G/ton.json" --nachlauf $NL > "$G/schnitt.log" 2>&1 || { tail -5 "$G/schnitt.log"; exit 1; }
 cd studio/film3d; "${PY3D:-python3}" -c "
 import film; film.schneiden('$Q','$G/zeiten.json','$G/tonfilm.mp4','$G/gross.mp4',$D)"
-nice ffmpeg -v error -y -i "$G/gross.mp4" -c:v libx264 -preset medium -crf 21 -maxrate 4.3M -bufsize 8M -pix_fmt yuv420p -c:a copy -movflags +faststart "$G/tmp.mp4" </dev/null && mv "$G/tmp.mp4" "$G/$N-klein.mp4" && rm "$G/gross.mp4"
+nice ffmpeg -v error -y -i "$G/gross.mp4" -c:v libx264 -preset medium -crf 19 -maxrate 8.6M -bufsize 16M -pix_fmt yuv420p -c:a copy -movflags +faststart "$G/tmp.mp4" </dev/null && mv "$G/tmp.mp4" "$G/$N-klein.mp4" && rm "$G/gross.mp4"
 ffmpeg -hide_banner -i "$G/$N-klein.mp4" -af ebur128=peak=true -vn -f null - </dev/null 2>&1 | tail -12 | grep -E "I:|Peak"; ffprobe -v error -show_entries format=duration,size -of csv=p=0 "$G/$N-klein.mp4"; echo "DEUTSCH FERTIG"

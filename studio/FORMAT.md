@@ -9,6 +9,13 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
+### ★★★★★★★★★ BEWEGUNGEN: SCHÄRFER, NATÜRLICHER, COOLER (Wunsch des Besitzers, 28.12.2026, gilt für JEDE Story ab jetzt; Look und Qualität bleiben)
+- **60 Bilder pro Sekunde:** Gerechnet wird mit 30, `studio/film3d/sechzig.py` errechnet scharfe Zwischenbilder (nie über einen Schnitt hinweg). `werkzeug/sechzig.sh NR TEIL FILM` baut daraus `roh-ohne-text.mp4`; daraus entstehen die englische UND die deutsche Ausgabe.
+- **Größere Datei:** bis 8,6 Mbit/s statt 4,3. Die kleine Datei hat Bewegungen weich gemacht.
+- **Schwung und Gewicht:** `studio/film3d/schwung.py` läuft von allein in jedem scharfen Film: Körper zuerst, dann Kopf und Arme, kurzes Nachschwingen, leichtes Ausholen, Riesen träger. Schläge bleiben pünktlich. Ausschalten nur zum Vergleichen: `OHNE_SCHWUNG=1`.
+- **Keine Bewegungsunschärfe** in scharfen Filmen. Stehende Figuren atmen und verlagern ihr Gewicht, laufende federn und drehen die Schultern.
+- **Vor jedem Rechnen:** Vorschau aller Szenen mit Schwung ansehen (Hände noch am Gegenstand? nichts im Boden?).
+
 ### ★★★★★★★★ EINE VERRÜCKTE REGEL PRO WELT (Beispiele des Besitzers vom 28.12., „Solche kreativen storys will ich auch, qualität nach wie vor“)
 Gemessen: 99 s und 140 s, neue Einstellung im Schnitt alle 1,3–1,6 s, 1 Wort Untertitel, viel Staub/Funken/Druckwelle, Gesicht fast in jeder zweiten Einstellung.
 1. **Satz 1 = die Regel der Welt** („In this kingdom, …“) und das Bild zeigt sie GLEICHZEITIG in Aktion (Bild 0 = mitten im Vorgang, Treffer/Folge vor 2 s).
