@@ -52,7 +52,7 @@ class Regen:
         p = R.random((n, 3)) * box - np.array([box[0] / 2, box[1] / 2, 0]); l = R.uniform(.55, 1.5, n); b = R.uniform(.004, .0095, n); V, F = [], []
         for lage in (0, 1):
             for q, L, w in zip(p, l, b):
-                o = len(V); z = q[2] + lage * box[2]; r = np.hypot(q[0], q[1]); w = w * (1 + r * .06); a = R.random() * PI; dx, dy = w * math.cos(a), w * math.sin(a); V += [(q[0] - dx, q[1] - dy, z), (q[0] + dx, q[1] + dy, z), (q[0] + .10 * L, q[1], z + L)]; F.append((o, o + 1, o + 2))
+                o = len(V); z = q[2] + lage * box[2]; r = np.hypot(q[0], q[1]); w = w * (1 + r * .06); a = R.random() * PI; q = q + (np.array([3.0, 0, 0]) if r < 3 else 0); dx, dy = w * math.cos(a), w * math.sin(a); V += [(q[0] - dx, q[1] - dy, z), (q[0] + dx, q[1] + dy, z), (q[0] + .10 * L, q[1], z + L)]; F.append((o, o + 1, o + 2))
         me = bpy.data.meshes.new('regen'); me.from_pydata(V, [], F); me.materials.append(m); s.o = bpy.data.objects.new('regen', me); bpy.context.scene.collection.objects.link(s.o); s.o.visible_shadow = False; s.o.visible_diffuse = False; s.o.visible_glossy = False; s.o['beweglich'] = 1
     def pose(s, T, an=1.0, tempo=21.0):
         zeig_(s.o, an > 0); k = bpy.context.scene.camera; b = k.rotation_quaternion @ Vector((0, 0, -1)); c = k.location + Vector((b.x, b.y, 0)) * 11.5; s.o.location = (c.x, c.y, max(-3, k.location.z - 9) - (T * tempo) % s.box[2])
@@ -64,11 +64,11 @@ def nass_zeit(T, regen=1.0):
         if q is not None: q.outputs[0].default_value = T; m.node_tree.nodes['staerke'].outputs[0].default_value = regen
 def tropfen(F, n=26, saat=4):
     """Regentropfen auf dem Gesicht"""
-    R = _r.Random(saat); st = stoff('tropfenst', '#c9d6e6', rau=.03, glanz=1.0, lack=1.0); N = Netz('tropfen')
+    R = _r.Random(saat); st = stoff('tropfenst', '#b9aca2', rau=.03, glanz=1.0, lack=1.0); N = Netz('tropfen')
     for i in range(n):
         x, z = R.uniform(-.55, .55), R.uniform(-.48, .30)
         if abs(abs(x) - .28) < .17 and -.12 < z < .22: continue
-        g = R.uniform(.010, .021); N.add(kugel(g, g * .7, g * R.uniform(1.1, 1.9), 8), st, (x, -.603, .60 + z))
+        g = R.uniform(.006, .012); N.add(kugel(g, g * .7, g * R.uniform(1.2, 2.4), 8), st, (x, -.603, .60 + z))
     return N.fertig(F.kopf, gewicht=False, winkel=80)
 # ------------------------------------------------------------ Treffer: Stern, Funken, Klingenbogen, Wasserkrone
 class Stern:
@@ -83,12 +83,12 @@ class Stern:
         an = [(t - z, p, q) for z, p, q in treffer if 0 <= t - z < .115][-len(s.L):]; s.l.data.energy = 0
         for i, P in enumerate(s.L):
             for o in P.children: zeig_(o, i < len(an))
-            if i < len(an): u, p, q = an[i]; k = (1.0 if u < .04 else .72 if u < .075 else .34) * q * gr; P.location = p; P.scale = (k,) * 3; r = bpy.context.scene.camera.rotation_quaternion @ Euler((-PIH, 0, 0)).to_quaternion(); P.rotation_mode = 'QUATERNION'; P.rotation_quaternion = r @ Euler((0, 1.3 * i + p[0], 0)).to_quaternion(); s.l.location = Vector(p) + (r @ Vector((0, 0, 0))) ; s.l.data.energy = 2600 * k
+            if i < len(an): u, p, q = an[i]; k = (1.0 if u < .04 else .72 if u < .075 else .34) * q * gr; P.location = p; P.scale = (k * .52,) * 3; r = bpy.context.scene.camera.rotation_quaternion @ Euler((-PIH, 0, 0)).to_quaternion(); P.rotation_mode = 'QUATERNION'; P.rotation_quaternion = r @ Euler((0, 1.3 * i + p[0], 0)).to_quaternion(); s.l.location = Vector(p) + (r @ Vector((0, 0, 0))) ; s.l.data.energy = 900 * k; s.l.location = Vector(p) + (bpy.context.scene.camera.location - Vector(p)).normalized() * .8
 class Funken:
     """glühende Splitter fliegen vom Treffer weg und fallen"""
     def __init__(s, n=30, k=3, saat=2, c='#ffb24a'):
         R = np.random.default_rng(saat); s.n = n; s.k = k; s.v = np.stack([R.normal(0, 1, (k, n)), R.normal(0, .7, (k, n)), R.uniform(-.2, 1.4, (k, n))], -1); st = leuchte('funkst' + c, c, 16); s.O = []
-        for i in range(k * n): N = Netz('fu'); g = R.uniform(.012, .026); N.add(kugel(g, g, g * 7, 6), st); o = N.fertig(gewicht=False); o.visible_shadow = False; o['beweglich'] = 1; s.O.append(o)
+        for i in range(k * n): N = Netz('fu'); g = R.uniform(.009, .019); N.add(kugel(g, g, g * 7, 6), st); o = N.fertig(gewicht=False); o.visible_shadow = False; o['beweglich'] = 1; s.O.append(o)
     def pose(s, t, treffer, st=1.0):
         an = [(t - z, p, q) for z, p, q in treffer if 0 <= t - z < .55][-s.k:]
         for j in range(s.k):
@@ -99,13 +99,13 @@ class Funken:
 def bogenst(c='#dfe9ff'):
     k = 'bogenst' + c
     if k in STOFFE: return STOFFE[k]
-    m = bpy.data.materials.new(k); m.use_nodes = True; K = Knoten(m); K.n.clear(); aus = K.neu('ShaderNodeOutputMaterial'); a = K.neu('ShaderNodeAttribute', attribute_name='spur').outputs[1]; x = K.neu('ShaderNodeSeparateXYZ', {0: a}); al = K.rechne('MULTIPLY', K.rechne('POWER', x.outputs[0], 1.5), K.rechne('POWER', x.outputs[1], 1.7)); mi = K.neu('ShaderNodeMixShader', {0: K.rechne('MULTIPLY', al, .85, klemm=True)}); K.l.new(K.neu('ShaderNodeBsdfTransparent').outputs[0], mi.inputs[1]); K.l.new(K.neu('ShaderNodeEmission', {0: rgb(c), 1: 2.4}).outputs[0], mi.inputs[2]); K.l.new(mi.outputs[0], aus.inputs[0]); STOFFE[k] = m; return m
+    m = bpy.data.materials.new(k); m.use_nodes = True; K = Knoten(m); K.n.clear(); aus = K.neu('ShaderNodeOutputMaterial'); a = K.neu('ShaderNodeAttribute', attribute_name='spur').outputs[1]; x = K.neu('ShaderNodeSeparateXYZ', {0: a}); al = K.rechne('MULTIPLY', K.rechne('POWER', x.outputs[0], 1.8), K.rechne('POWER', x.outputs[1], 1.3)); mi = K.neu('ShaderNodeMixShader', {0: K.rechne('MULTIPLY', al, .85, klemm=True)}); K.l.new(K.neu('ShaderNodeBsdfTransparent').outputs[0], mi.inputs[1]); K.l.new(K.neu('ShaderNodeEmission', {0: rgb(c), 1: 2.4}).outputs[0], mi.inputs[2]); K.l.new(mi.outputs[0], aus.inputs[0]); STOFFE[k] = m; return m
 class Spur:
     """heller Bogen hinter der Klinge aus der wirklichen Bewegung: punkte(t) -> (innen, spitze)"""
     N = 22
     def __init__(s, c='#dfe9ff'):
         n = s.N; me = bpy.data.meshes.new('spur'); me.from_pydata([(0, 0, 0)] * (2 * n), [], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(n - 1)]); me.materials.append(bogenst(c)); a = me.attributes.new('spur', 'FLOAT_VECTOR', 'POINT'); a.data.foreach_set('vector', np.array([(1 - i / (n - 1), q, 0) for i in range(n) for q in (0.0, 1.0)], np.float32).ravel()); s.o = bpy.data.objects.new('spur', me); bpy.context.scene.collection.objects.link(s.o); s.o.visible_shadow = False; s.o.visible_diffuse = False
-    def pose(s, t, punkte, dauer=.15, ab=2.6):
+    def pose(s, t, punkte, dauer=.12, ab=2.6):
         P = [punkte(t - dauer * i / (s.N - 1)) for i in range(s.N)]; weg = sum(float(np.linalg.norm(np.array(P[i][1]) - np.array(P[i + 1][1]))) for i in range(s.N - 1)); an = weg / dauer / 10 > ab; zeig_(s.o, an)
         if an: s.o.data.vertices.foreach_set('co', np.array([q for p in P for q in p], np.float32).ravel()); s.o.data.update()
 class Krone:
@@ -119,7 +119,7 @@ class Krone:
         u, p, q = an[0]; s.w.location = (p[0], p[1], .02)
         for o, (a, r, h) in zip(s.O, s.v): z = h * 5.4 * q * st * u - 11 * u * u; zeig_(o, z > 0); d = .25 + r * 5.2 * q * st * u; o.location = (d * math.cos(a), d * math.sin(a), max(z, 0)); o.rotation_euler = (0, 0, a)
 # ------------------------------------------------------------ Risse
-def rissst(c='#ffb020', st=5.0): return leuchte('riss' + c + str(st), c, st)
+def rissst(c='#ff8c12', st=5.0): return leuchte('riss' + c + str(st), c, st)
 class Risse:
     """Risse auf den Kästen einer Figur, wachsen mit setz(q). teile = {'kopf': n, 'rumpf': n, 'armL': n, …}"""
     MASS = dict(rumpf=(1.98, .98, 1.98, (0, 0, 1.0)), armL=(.94, .94, 2.04, (0, 0, -.62)), armR=(.94, .94, 2.04, (0, 0, -.62)), beinL=(.96, .96, 2.0, (0, 0, -.98)), beinR=(.96, .96, 2.0, (0, 0, -.98)), kopf=(1.25, 1.2, 1.12, (0, 0, .60)))
@@ -131,13 +131,13 @@ class Risse:
             for i in range(n):
                 if teil == 'kopf':
                     if i >= len(s.GES): break
-                    W = [[s._rund(x, z, w, d, h, m) for x, z in s._fein(s.GES[i])]]
+                    W = [[(s._rund(x, z, w, d, h, m), s._rund(x, z, w, d, h, m, vor=.030)) for x, z in s._fein(s.GES[i])]]
                 else: W = s._weg(R, w, d, h, m)
                 s.L.append((teil, s._kurven(W, E, dick, i), R.random()))
     def _fein(s, W): return [tuple(np.array(a) + (np.array(b) - a) * q) for a, b in zip(W, W[1:]) for q in (0, .34, .67)] + [W[-1]]
-    def _rund(s, x, z, w, d, h, m, r=.17):
+    def _rund(s, x, z, w, d, h, m, r=.17, vor=.0):
         """Punkt auf der abgerundeten Vorderseite des Kopfes"""
-        a, b = max(0, abs(x) - (w / 2 - r)), max(0, abs(z) - (h / 2 - r)); k = math.hypot(a, b); f = min(1, r * .97 / k) if k > 0 else 1; x -= math.copysign(a * (1 - f), x); z -= math.copysign(b * (1 - f), z); k = min(k * f, r); return (x, -(d / 2 - r + math.sqrt(max(0, r * r - k * k))) - .006, z + m[2])
+        a, b = max(0, abs(x) - (w / 2 - r)), max(0, abs(z) - (h / 2 - r)); k = math.hypot(a, b); f = min(1, r * .97 / k) if k > 0 else 1; x -= math.copysign(a * (1 - f), x); z -= math.copysign(b * (1 - f), z); k = min(k * f, r); return (x, -(d / 2 - r + math.sqrt(max(0, r * r - k * k))) - .002 - vor, z + m[2])
     def _weg(s, R, w, d, h, m):
         """zackiger Riss auf einer Seite (vorn bevorzugt), mit Ästen"""
         q = R.choice((0, 0, 0, 1, 3, 2)); B = w if q in (0, 2) else d; x, z = R.uniform(-B * .42, B * .42), R.uniform(-h * .40, h * .46); a = R.uniform(-2.6, -.5) if R.random() < .8 else R.uniform(0, TAU); L = [(x, z)]; aeste = []
@@ -146,13 +146,13 @@ class Risse:
             if abs(x) > B * .485 or abs(z) > h * .47: break
             L.append((x, z))
             if R.random() < .38: b = a + R.choice((-1, 1)) * R.uniform(.7, 1.2); X = [(x, z)]; [X.append((X[-1][0] + .12 * math.cos(b + R.uniform(-.4, .4)), X[-1][1] + .12 * math.sin(b + R.uniform(-.4, .4)))) for _ in range(R.randint(1, 3))]; aeste.append([p for p in X if abs(p[0]) < B * .485 and abs(p[1]) < h * .47])
-        f = lambda p: {0: (p[0], -d / 2 - .006, p[1]), 2: (-p[0], d / 2 + .006, p[1]), 1: (w / 2 + .006, p[0], p[1]), 3: (-w / 2 - .006, -p[0], p[1])}[q]; return [[tuple(np.array(f(p)) + m) for p in X] for X in [L] + aeste if len(X) > 1]
+        f = lambda p, e: {0: (p[0], -d / 2 - e, p[1]), 2: (-p[0], d / 2 + e, p[1]), 1: (w / 2 + e, p[0], p[1]), 3: (-w / 2 - e, -p[0], p[1])}[q]; return [[(tuple(np.array(f(p, .002)) + m), tuple(np.array(f(p, .034)) + m)) for p in X] for X in [L] + aeste if len(X) > 1]
     def _kurven(s, W, E, dick, i):
         O = []
-        for r, st, vor in ((.040 * dick, s.rand, 0), (.017 * dick, s.stoff, 1)):
+        for r, st, vor in ((.042 * dick, s.rand, 0), (.022 * dick, s.stoff, 1)):
             c = bpy.data.curves.new('riss', 'CURVE'); c.dimensions = '3D'; c.bevel_depth = r; c.bevel_resolution = 1; c.materials.append(st); c.bevel_factor_mapping_end = 'SPLINE'
             for X in W:
-                p = c.splines.new('POLY'); p.points.add(len(X) - 1); [setattr(p.points[k], 'co', (*q, 1)) for k, q in enumerate(X)]; [setattr(p.points[k], 'radius', (1.25 - .95 * k / (len(X) - 1))) for k in range(len(X))]
+                p = c.splines.new('POLY'); p.points.add(len(X) - 1); [setattr(p.points[k], 'co', (*q, 1)) for k, q in enumerate([q[vor] for q in X])]; [setattr(p.points[k], 'radius', (1.25 - .95 * k / (len(X) - 1))) for k in range(len(X))]
             o = bpy.data.objects.new('riss', c); bpy.context.scene.collection.objects.link(o); o.parent = E; o.visible_shadow = False; vor or None; O.append(o)
             if not vor: o.scale = (.9985,) * 3 if False else (1, 1, 1)
         return O
@@ -194,5 +194,5 @@ class Kampf:
         """Funktion t -> (innen, spitze) in der Welt, aus denselben Werten gerechnet"""
         F = s.F; g = F.gr; W0 = F.waffe.location.copy()
         def f(t):
-            P = s.werte(t); M = Matrix.Translation((P['x'], P['y'], P['z'] + P['hoch'] * g)) @ Euler((P['kipp'][0], P['kipp'][1], P['dreh'])).to_matrix().to_4x4() @ Matrix.Scale(g, 4) @ Matrix.Translation((0, 0, 2.0)) @ Euler((P['rumpf'][0], P['rumpf'][2], P['rumpf'][1])).to_matrix().to_4x4() @ Matrix.Translation((1.5 * seite, 0, 1.62)); a = P['aR'] if seite < 0 else P['aL']; M = M @ Euler((-a[0], a[1] if seite < 0 else -a[1], P['aRd'] if seite < 0 else P['aLd'])).to_matrix().to_4x4() @ Matrix.Translation(W0) @ Euler((P['w'], P['wd'], 0)).to_matrix().to_4x4(); return tuple(M @ Vector(innen)), tuple(M @ Vector(spitze))
+            P = s.werte(t); M = Matrix.Translation((P['x'], P['y'], P['z'] + P['hoch'] * g)) @ Euler((P['kipp'][0], P['kipp'][1], P['dreh'])).to_matrix().to_4x4() @ Matrix.Scale(g, 4) @ Matrix.Translation((0, 0, 2.0)) @ Euler((P['rumpf'][0], P['rumpf'][2], P['rumpf'][1])).to_matrix().to_4x4() @ Matrix.Translation((1.5 * seite, 0, 1.62)); a = P['aR'] if seite < 0 else P['aL']; M = M @ Euler((-a[0], a[1] if seite < 0 else -a[1], P['aRd'] if seite < 0 else P['aLd'])).to_matrix().to_4x4() @ Matrix.Translation(W0) @ Euler((P['w'], P['wd'], 0)).to_matrix().to_4x4(); q = F.waffe.scale[0]; return tuple(M @ (Vector(innen) * q)), tuple(M @ (Vector(spitze) * q))
         return f

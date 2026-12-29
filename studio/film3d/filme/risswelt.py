@@ -2,7 +2,7 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
 from filme.kettenwelt import *; from bauten import haus, holz; from held import tuch; from duell import *
 import random as _r, mund
-ORTE.clear(); GOLD = '#ffb020'; HP = PI / 2
+ORTE.clear(); GOLD = '#ff8c12'; HP = PI / 2
 mund.MUND.wer = dict(nilo='nilo', bram='bram', koenig='koenig', wache='w0')
 # ------------------------------------------------ Besetzung
 def glefe(F):
@@ -10,15 +10,15 @@ def glefe(F):
     W = punkt('glefe', F.armR, (0, -.05, -1.50)); W['beweglich'] = 1; N = Netz('glefe'); h = holz('#2a1c16'); e = eisenst('#c8a860', .3); k = stoff('klinge', '#e6edf6', '#9aa8ba', rau=.12, metall=.9, skala=2, menge=.35, lack=.6); t = tuch('#1f6a66')
     N.add(rohr([(0, 1.75, 0), (0, 0, 0), (0, -2.15, 0)], .075, 12), h); [N.add(rohr([(0, y, 0), (0, y - .16, 0)], .11, 12), e) for y in (1.8, .55, -.45, -2.0)]; N.add(kugel(.13, .16, .13, 12), e, (0, 1.88, 0))
     U = [(-2.1, -.14), (-2.35, -.30), (-3.0, -.34), (-3.7, -.18), (-4.35, .30), (-3.75, .22), (-3.0, .13), (-2.35, .10), (-2.1, .14)]; n = len(U); V = [(x, y, z) for x in (-.035, .035) for y, z in U]; m = [(0, y, z * .98) for y, z in U]; N.add((np.array([(0.0, y, z) for y, z in U] + [(v * .045, y * .985 - .02, (z - .02) * .72 + .0) for v in (-1, 1) for y, z in U], float), [(i, (i + 1) % n, (i + 1) % n + n, i + n) for i in range(n)] + [((i + 1) % n, i, i + 2 * n, (i + 1) % n + 2 * n) for i in range(n)] + [tuple(range(n, 2 * n)), tuple(range(3 * n - 1, 2 * n - 1, -1))]), k, glatt=False)
-    N.add(prisma([(0, 0), (.10, -.5), (.02, -1.0), (-.10, -.5)], .03), t, (0, -1.95, -.1)); N.fertig(W, gewicht=False); F.waffe = W; return W
+    N.add(prisma([(0, 0), (.10, -.5), (.02, -1.0), (-.10, -.5)], .03), t, (0, -1.95, -.1)); N.fertig(W, gewicht=False); W.scale = (.86,) * 3; F.waffe = W; return W
 def torschild(F):
     """Schild: rundes Stück eines alten Tores, Holzbohlen, Eisenring, Nägel; bleibt aufrecht (Kampf dreht es)"""
     W = punkt('torschild', F.armL, (-.25, 0, -1.25)); W['beweglich'] = 1; N = Netz('torschild'); h = holz('#4a3424'); h2 = holz('#3a281c'); e = eisenst('#3c4049', .42); r = 1.62
     for i in range(7): x = -r + (i + .5) * 2 * r / 7; l = 2 * math.sqrt(max(.05, r * r - x * x)); N.k(h if i % 2 else h2, 2 * r / 7 - .025, .22, l, x, -.80, 0, .03)
     N.add(rohr([(r * math.cos(a), -.80, r * math.sin(a)) for a in np.linspace(0, TAU, 41)[:-1]], .13, 10, False), e); [N.k(e, 2 * r - .1, .09, .30, 0, -.94, z, .03) for z in (.72, -.72)]; N.add(dreh([(0, .34), (.20, .30), (.40, .12), (.46, 0), (0, 0)], 24), e, (0, -.90, 0), (HP, 0, 0)); [N.add(kugel(.065, .05, .065, 10), e, (r * math.cos(a), -.95, r * math.sin(a))) for a in np.linspace(0, TAU, 17)[:-1]]
-    q = _r.Random(3); d = stoff('kerbe', '#120c08', rau=1); [N.k(d, .035, .04, q.uniform(.4, .9), q.uniform(-1, 1), -.915, q.uniform(-.9, .9), .01, (0, q.uniform(-1.2, 1.2), 0)) for _ in range(9)]; N.fertig(W, gewicht=False); F.schild = W; return W
+    q = _r.Random(3); d = stoff('kerbe', '#120c08', rau=1); [N.k(d, .035, .04, q.uniform(.4, .9), q.uniform(-1, 1), -.915, q.uniform(-.9, .9), .01, (0, q.uniform(-1.2, 1.2), 0)) for _ in range(9)]; N.fertig(W, gewicht=False); W.scale = (.86,) * 3; F.schild = W; return W
 def nilo(): return Held('nilo', '#ecdccb', ('wild', '#0d343a', '#4fc0b2'), dict(iris='#2fe0cc', braue='#12444a', ringe=.6, gross=1.08), dict(art='held', c='#d6cdb8', c2='#1c5c5a', hose='#28303a', arm='aermel', ca='#d6cdb8', schaerpe='#1c5c5a', metall='#c8a860', stiefel='#2a2420', extra=[('kragen', '#efe8d6'), ('schoss', '#cfc6b0'), ('umhang', '#1c5c5a')]), saat=61)
-def bram(): return Held('bram', '#a08a7c', ('lang', '#d6d2ca', '#8f8b86'), dict(iris='#ffb648', brauen=1.5, stoppel=1, ringe=1, braue='#c8c4bc'), dict(art='held', c='#28241f', c2='#4c4238', hose='#24211e', arm='binde', metall='#6a6258', stiefel='#1c1713', extra=['schoss', ('fell', '#6c635a'), ('umhang', '#211d1a')]), gr=1.36, saat=63)
+def bram(): return Held('bram', '#a08a7c', ('lang', '#d6d2ca', '#8f8b86'), dict(iris='#ffb648', brauen=1.5, stoppel=1, ringe=1, braue='#c8c4bc'), dict(art='held', c='#28241f', c2='#4c4238', hose='#24211e', arm='binde', metall='#6a6258', stiefel='#1c1713', extra=['schoss', ('kragen', '#3a322a'), ('umhang', '#211d1a')]), gr=1.36, saat=63)
 def koenig(): return Held('koenig', '#f4dccb', ('zurueck', '#f2e6c8', '#d8b04a'), dict(iris='#6ab4ff', brauen=.9, braue='#c8a040'), dict(art='general', c='#eceae4', wappen='#e6b23c', arm='platten', knie='platte', metall='#e6b23c', hose='#d8d4ca', stiefel='#c8c2b4', extra=[('schulter', '#f0eee8'), ('umhang', '#f6f2e8')]), gr=1.08, saat=65)
 def mila(): return Held('mila', '#ecdccb', ('bob', '#12464c', '#5fd0c2'), dict(iris='#2fe0cc', wimpern=1, gross=1.25, braue='#12444a'), dict(art='rin', c='#c86a3a', c2='#e8dcc0', arm='aermel', ca='#e8dcc0', hose='#4a3a30', extra=['schoss']), gr=.70, saat=67)
 WA = [('#d8a888', ('kurz', '#3a2418', None), dict(stoppel=1)), ('#8a5c44', ('kurz', '#17110f', None), dict(brauen=1.2)), ('#e6bfa0', ('zurueck', '#8a5a2a', None), dict(ringe=1)), ('#b8825f', ('glatze', '#2a2018', None), dict(brauen=1.3, stoppel=1))]
@@ -45,7 +45,7 @@ def platz(mond=False):
     RI = (.10, 1, .30)
     if mond: himmel2('#7f96c4', '#1a2850', .85, RI, .12, '#0a1c4c', '#3a5a9c')
     else: himmel2('#46587a', '#0c1424', .80, None, 1.0)
-    D = dict(sonne=sonne(5.2 if mond else 3.6, '#9fc0ff' if mond else '#8fb0ff', (5, 16, 9), 1.0), kalt=sonne(1.7 if mond else 1.35, '#6a86ff' if mond else '#5a74d8', (-9, -9, 9), 3.0), vorn=flaechenlicht((0, -300, 5), (0, -290, 5), 2.4, 1, '#ffd8a8'), _ao=1); D['blitz'] = sonne(0, '#dfe8ff', (-6, 6, 12), .6)
+    D = dict(sonne=sonne(5.6 if mond else 5.6, '#9fc0ff' if mond else '#8fb0ff', (5, 16, 9) if mond else (7, 10, 14), 1.0), kalt=sonne(1.9 if mond else 1.7, '#6a86ff' if mond else '#5a74d8', (-9, -9, 9), 3.0), vorn=flaechenlicht((0, -300, 5), (0, -290, 5), 2.4, 1, '#ffd8a8'), _ao=1); D['blitz'] = sonne(0, '#dfe8ff', (-6, 6, 12), .6)
     M = mauerst('#454a58', 'mauerr'); st = nassst(); N = Netz('boden')
     if mond: N.add(walze(27, 1.0, 64), st, (0, 0, -.5)); N.add(dreh([(27.2, 0), (26, -8), (17, -30), (0, -34)][::-1], 40), M, (0, 0, -.6))
     else: N.k(st, 160, 160, 1, 0, 0, -.5)
@@ -68,18 +68,19 @@ def platz(mond=False):
     [setattr(a, 'location', (0, 0, -80)) for a in A]
     N = Netz('laternen'); D['lat'] = [laterne2(x, y, N) for x, y in (((-8.6, 5), (8.6, 5), (-8.6, -9), (8.6, -9)) if not mond else ((-8.6, -9), (8.6, -9)))]; D['fl'] = [N.fertig(gewicht=False, winkel=50)]; not mond and D['lat'].append(birne((0, 13.0, 6.2), 700, '#ffa040', .5))
     n = nilo(); b = bram(); glefe(n); torschild(b); D.update(nilo=n, bram=b, rn=Risse(n, dict(kopf=7, rumpf=5, armR=4, armL=3, beinL=2, beinR=2), 5, GOLD, 1.0, 6.0), rb=Risse(b, dict(kopf=7, rumpf=8, armR=6, armL=5, beinL=4, beinR=4), 8, GOLD, 1.0, 5.0)); D['schild'] = b.schild; D['glefe'] = n.waffe
+    D['sst'] = klon(b.schild); D['sst'].location = (3.3, 8.7, 1.55); D['sst'].rotation_euler = (-.22, 0, .25); D['sst'].scale = (1.17,) * 3
     D['tn'] = tropfen(n, 30, 4) if not mond else None; D['tb'] = tropfen(b, 30, 9) if not mond else None
     W = [soldat(i) for i in range(4)]; D['W'] = W; D['rw'] = [Risse(F, dict(kopf=(3, 5, 2, 4)[i], rumpf=3, armL=2, armR=2), 20 + i, GOLD, 1.0, 5.0) for i, F in enumerate(W)]; [D.update({f'w{i}': F}) for i, F in enumerate(W)]
     if mond:
         k = koenig(); D.update(koenig=k, rk=Risse(k, dict(kopf=7, rumpf=9, armR=6, armL=5, beinL=4, beinR=4), 31, GOLD, 1.1, 7.0), mila=mila()); D['rm'] = Risse(D['mila'], dict(kopf=1), 3, GOLD, 1.0, 6.0); [speer(F) for F in W]; D['heer'] = punkt('heer')
         for i, F in enumerate(W): F.pose(0, 0, aR=(.5, .08), aL=(.1, .08)); F.waffe.rotation_euler = (-1.05, 0, 0); F.gesichtsbild(('ernst', 'wut', 'neutral', 'ernst')[i]); D['rw'][i].setz(1); schar(F, [(((q * 4 + i) % 6 - 2.5) * 3.2 + ((q * 4 + i) // 6 % 2) * 1.4, ((q * 4 + i) // 6) * 3.2, 0) for q in range(5)], D['heer'], i, .06); weg(F)
-    D['br'] = Brocken(60, 2, stoff('brockr', '#4a5264', '#1c2230', rau=.6, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; D['stern'] = Stern(); D['funken'] = Funken(); D['gold'] = Funken(26, 2, 7, GOLD); D['krone'] = Krone(); D['krone2'] = Krone(40, 8); D['spur'] = Spur(); D['kw'] = [D['krone'].w, D['krone2'].w]; D['rl'] = birne((0, 0, -50), 0, GOLD, .5); D['aa'] = D['asche'] = Wetter(0.0 if mond else 1.0)
-    D['basis'] = D['fl'] + D['kw']; D['dinge'] = [D[q] for q in ('nilo', 'bram', 'br_', 'schild', 'glefe')] + W + ([D['koenig'], D['mila'], D['heer']] if mond else []); lichter(D); r0 = D['reset']
+    D['br'] = Brocken(60, 2, stoff('brockr', '#4a5264', '#1c2230', rau=.6, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; D['stern'] = Stern(); D['funken'] = Funken(); D['gold'] = Funken(26, 2, 7, GOLD); D['krone'] = Krone(); D['krone2'] = Krone(40, 8); D['spur'] = Spur(); D['kw'] = [D['krone'].w, D['krone2'].w]; D['rl'] = birne((0, 0, -50), 0, '#ff9a38', .5); D['aa'] = D['asche'] = Wetter(0.0 if mond else 1.0)
+    D['basis'] = D['fl']; D['dinge'] = [D[q] for q in ('nilo', 'bram', 'br_', 'sst')] + W + ([D['koenig'], D['mila'], D['heer']] if mond else []); lichter(D); r0 = D['reset']
     def reset():
         r0(); [zeig_(o, False) for K in (D['krone'], D['krone2'], D['funken'], D['gold']) for o in K.O]; D['stern'].pose(-1, []); zeig_(D['spur'].o, False); D['asche'].an = 0.0 if mond else 1.0; bpy.context.scene.world  # alles Kurze aus
         D['rn'].setz(1 if mond else 0); D['rb'].setz(1); [q.setz(1) for q in D['rw']]
         if mond: D['rk'].setz(0); D['rm'].setz(0); D['heer'].location = (0, 0, 0); D['heer'].rotation_euler = (0, 0, 0)
-    D['reset'] = reset; return D
+    D['reset'] = lambda: (reset(), [setattr(F.w, 'scale', (F.gr,) * 3) for F in D['W']], setattr(D['schild'], 'location', (-.25, 0, -1.25)), setattr(D['glefe'], 'rotation_euler', (.3, 0, 0))); return D
 ORTE.update(r=lambda: platz(False), m=lambda: platz(True))
 # ------------------------------------------------ Kampf-Hilfen
 WACH = dict(rumpf=(.12, .25, 0), kopf=(.02, -.2, 0), aR=(.95, .15), aL=(.75, .05), w=.15, bL=.35, bR=-.40, hoch=-.12)
@@ -104,7 +105,7 @@ def einmal(D, name, bau):
 def treffer(K, L, q=.55): f = K.klinge(); return [(t, tuple(np.array(f(t)[0]) * (1 - q) + np.array(f(t)[1]) * q), 1.0) for t, _, _ in L]
 def zeige(D, t, H, B, L, spur=True, st=1.0):
     """ein Bild Kampf: beide stellen, Bogen, Sterne, Funken, Wasser"""
-    H.stell(t); B and B.stell(t); X = einmal(D, 'tr' + str(id(H)), lambda: treffer(H, L)); D['stern'].pose(t, X, st); D['funken'].pose(t, X, st); D['spur'].pose(t, H.klinge()); f = [(z, (H.werte(z)['x'], H.werte(z)['y'], 0), .55) for z, _, _ in L]; D['krone'].pose(t, f); return X
+    H.stell(t); B and B.stell(t); X = einmal(D, 'tr' + str(id(H)), lambda: treffer(H, L)); D['stern'].pose(t, X, st); D['funken'].pose(t, X, st); D['spur'].pose(t, H.klinge((0, -3.35, 0), (0, -4.36, 0))); f = [(z, (H.werte(z)['x'], H.werte(z)['y'], 0), .55) for z, _, _ in L]; D['krone'].pose(t, f); return X
 def ruck(t, X, st=.10): return max([st * math.exp(-16 * (t - z)) for z, _, _ in X if t >= z] or [0])
 def gewitter(D, t, zeiten, st=7.0): D['blitz'].data.energy = max([st * (1 if t - z < .07 else .25 if t - z < .10 else .8 if t - z < .17 else .8 * math.exp(-9 * (t - z - .17))) for z in zeiten if 0 <= t - z < .7] or [0])
-def gluehen(D, wo, watt): D['rl'].location = wo; D['rl'].data.energy = watt
+def gluehen(D, wo, watt): D['rl'].location = (wo[0], wo[1] - .4, wo[2] - .9); D['rl'].data.energy = watt * .36  # von unten, sonst werden die Haare gelb
