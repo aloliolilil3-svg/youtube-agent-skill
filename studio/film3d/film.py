@@ -51,20 +51,25 @@ def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder
                 if not nimm(f): continue
                 scharf or s.frame_set(basis + f - a + 5); T_(f / FPS); (sw.tu(D, e, f, a, b, FPS, T_) if sw else e.tu(D, f / FPS - e.von, f / FPS)); p = f'{ziel}/{f:05d}.{en}'; s.render.filepath = p + '.t.' + en; bpy.ops.render.render(write_still=True); os.replace(p + '.t.' + en, p); fertig += 1
                 if fertig % 10 == 0 or fertig < 4: print(f'BILD {fertig}/{n} {e.name} {f} {(time.time() - t0) / fertig:.1f}s/Bild', flush=True)
-def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.68):
-    """Zwei bis drei Wörter, weiß, fett, dicker schwarzer Rand"""
-    d = json.load(open(zeiten)); L = []
+def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.73):
+    """Seit 29.12. (Beispiel des Besitzers): breite fette weiße Schrift, dicker schwarzer Rand, Schatten, bei 73 % Höhe. Erzähler: 2–3 Wörter. Figuren (Feld wer, nicht erz): der ganze kurze Satz, höchstens zwei Zeilen"""
+    d = json.load(open(zeiten)); L = []; Z = 17
     for s in d['saetze']:
-        W = s['woerter']; i = 0
+        W = s['woerter']; i = 0; figur_ = s.get('wer', 'erz') != 'erz'; laenge = lambda V: len(' '.join(w['wort'] for w in V))
         while i < len(W):
             n = 1
-            while i + n < len(W) and n < 3 and len(' '.join(w['wort'] for w in W[i:i + n + 1])) <= 13 and not W[i + n - 1]['wort'].rstrip().endswith((',', '.', '!', '?')): n += 1
-            e = W[i + n]['start'] if i + n < len(W) else s['ende'] + .12; L.append((W[i]['start'], e, ' '.join(w['wort'] for w in W[i:i + n]).rstrip(',.'))); i += n
+            if figur_:  # bis zum Satzende oder bis zwei Zeilen voll sind
+                while i + n < len(W) and laenge(W[i:i + n + 1]) <= 2 * Z - 3 and not W[i + n - 1]['wort'].rstrip().endswith(('.', '!', '?')): n += 1
+            else:
+                while i + n < len(W) and n < 3 and laenge(W[i:i + n + 1]) <= 13 and not W[i + n - 1]['wort'].rstrip().endswith((',', '.', '!', '?')): n += 1
+            V = [w['wort'] for w in W[i:i + n]]; t = ' '.join(V)
+            if len(t) > Z: k = min(range(1, len(V)), key=lambda q: abs(len(' '.join(V[:q])) - len(' '.join(V[q:])))) if len(V) > 1 else 0; t = ' '.join(V[:k]) + '\\N' + ' '.join(V[k:]) if k else t
+            e = W[i + n]['start'] if i + n < len(W) else s['ende'] + .12; L.append((W[i]['start'], e, t.rstrip(',.') if not t.endswith('...') else t)); i += n
     f = lambda t: f'{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}'
-    o = f'[Script Info]\nPlayResX: {br}\nPlayResY: {ho}\nWrapStyle: 2\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: U,Noto Sans ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,12,0,5,20,20,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
+    o = f'[Script Info]\nPlayResX: {br}\nPlayResY: {ho}\nWrapStyle: 2\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: U,Noto Sans,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H60000000,0,0,0,0,114,100,1,0,1,11,5,5,20,20,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
     tief = [tuple(float(x) for x in q.split('-')) for q in os.environ.get('TIEF', '').split(',') if q]  # TIEF="39.2-43.9": dort stehen die Untertitel weiter unten (Schrift im Bild)
     hh = lambda t: .885 if any(x <= t < y for x, y in tief) else hoehe
-    o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\pos({br // 2},{int(ho * hh(a))})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
+    o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\b800\\pos({br // 2},{int(ho * hh(a))})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
 FARBE = 'eq=contrast=1.10:saturation=1.26:gamma=1.02,colorbalance=rs=-.015:bs=.03:rh=.03:bh=-.035'
 DUNKEL = "eq=contrast=1.09:saturation=1.19:gamma=1.0,colorbalance=rs=-.01:bs=.025:rh=.02:bh=-.02,vignette=angle=0.35"  # milder seit 28.12.: Schatten behalten Zeichnung (Handy)
 def schneiden(bilder, zeiten, ton, ziel, dauer, farbe=None):

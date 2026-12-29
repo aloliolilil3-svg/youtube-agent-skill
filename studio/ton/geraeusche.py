@@ -135,6 +135,8 @@ NAMEN = {
     "monster_knurren": "ganz tiefes, drohendes Knurren, 2,2 s",
     "monster_lachen": "tiefes, langsames Monster-Lachen, 2,0 s",
     "monster_jaulen": "Riese hat Angst: Schrei kippt nach oben und bricht ab, 1,6 s",
+    "klinge": "Klinge trifft auf Klinge oder Schild – harter Schlag, singender Stahl (Kino-Duell, 29.12.)",
+    "riss": "Porzellan reißt: knackender Riss läuft durch, dahinter ein warmes Glühen (Film 560)",
     "muenzregen": "viele Münzen prasseln – ein heller Schauer aus Klimpern",
     "muenze_dreht": "große Münze dreht sich – singendes Metall, die Umdrehungen werden immer langsamer",
     "kasse": "alte Ladenkasse – „Ka-ching!“ mit Klingel und klimpernder Schublade",
@@ -1572,6 +1574,52 @@ def _scheppern(k):
               rng.uniform(-0.7, 0.7), rng.uniform(0.04, 0.12))
     k.treff = 0.0
     return _hall(y, 0.5, 0.1, hell=0.35, samen=45)
+
+
+@_rezept("klinge")
+def _klinge(k):
+    # Schwertschlag (29.12.2026, Kino-Duell): harter Anschlag (Rauschen 2-9 kHz, 6 ms), dumpfer Körper (150 -> 70 Hz) und der
+    # singende Stahl: unharmonische Eigentöne einer Klinge, jeder doppelt mit kleiner Schwebung, die hohen klingen schnell ab.
+    rng = k.rng
+    d = 1.15
+    tt = _t(d)
+    y = np.zeros((len(tt), 2))
+    f1 = 640.0 * k.ton * rng.uniform(0.90, 1.12)
+    klang = np.zeros((len(tt), 2))
+    for r, s, tau in ((1.0, 0.35, 0.40), (1.71, 0.5, 0.42), (2.93, 0.8, 0.34), (4.37, 0.8, 0.26), (6.10, 0.6, 0.18), (8.45, 0.4, 0.11), (11.2, 0.25, 0.07)):
+        for q in (-1, 1):
+            f = f1 * r * rng.uniform(0.985, 1.015)
+            if f < 9500:
+                klang[:, (q + 1) // 2] += s * rng.uniform(0.6, 1.0) * np.sin(2 * np.pi * f * tt + rng.uniform(0, 6.28)) * (1 + 0.35 * np.sin(2 * np.pi * rng.uniform(5, 11) * tt)) * np.exp(-tt / tau)
+    klang *= _rampe(tt / 0.0006)[:, None]
+    schlag = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.006) * _rampe(tt / 0.0002), ("hp", 2000.0), ("tp", 9000.0), nachlauf=0.02)
+    schab = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.09) * _rampe(tt / 0.01), ("hp", 3500.0), ("tp", 8000.0), nachlauf=0.02)
+    koerper = np.sin(_phase(150.0 * (70.0 / 150.0) ** np.clip(tt / 0.09, 0, 1))) * _rampe(tt / 0.001) * np.exp(-tt / 0.07)
+    y += 0.62 * klang / np.max(np.abs(klang))
+    y += (0.85 * _norm(schlag) + 0.18 * _norm(schab) + 0.30 * koerper)[:, None]
+    y *= _aus(tt, d - 0.08, 0.08)[:, None]
+    k.treff = 0.0
+    return _hall(y, 0.6, 0.10, hell=0.5, samen=61)
+
+
+@_rezept("riss")
+def _riss(k):
+    # Porzellan reißt (29.12.2026, Film 560): erst ein Knack, dann viele immer kleinere Knackser, die sich fortpflanzen,
+    # darunter ein kurzes tiefes Ächzen und am Ende ein warmes, leises Glühen (330/495 Hz).
+    rng = k.rng
+    d = 1.0
+    tt = _t(d)
+    y = np.zeros((len(tt), 2))
+    t1, laut = 0.0, 1.0
+    while t1 < 0.62:
+        _lege(y, _klick(rng, 1200.0, 6500.0, tau=rng.uniform(0.0012, 0.0035)), t1, rng.uniform(-0.6, 0.6), laut * rng.uniform(0.5, 1.0))
+        t1 += rng.uniform(0.012, 0.055)
+        laut *= 0.93
+    aechz = np.sin(_phase(190.0 * (95.0 / 190.0) ** np.clip(tt / 0.25, 0, 1))) * _rampe(tt / 0.004) * np.exp(-tt / 0.09)
+    glueh = (np.sin(2 * np.pi * 330 * k.ton * tt) + 0.6 * np.sin(2 * np.pi * 495 * k.ton * tt + 1)) * _rampe(tt / 0.18) * _aus(tt, 0.45, 0.5)
+    y += (0.16 * aechz + 0.08 * glueh)[:, None]
+    k.treff = 0.0
+    return _hall(y, 0.5, 0.10, hell=0.4, samen=62)
 
 
 @_rezept("trippeln")
