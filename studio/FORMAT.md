@@ -9,6 +9,32 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
+### ★★★★★★★★★★ KINO-DUELL (Beispiel des Besitzers, 29.12.2026: „Analysiere jedes detail … mache unsere videos genau so in zukunft“) – FORM FÜR ALLE NEUEN BLOCKSTORYS
+Gemessen: 112 s, 56 harte Schnitte (im Schnitt alle 2,0 s; im Kampf und im Gespräch gleich), 30 Bilder/s, eine einzige Nacht an einem einzigen Ort.
+**Aufbau**
+1. 0–4,5 s: Erzähler sagt die Regel der Welt in EINEM Satz und dann die eine Ausnahme („but one man …“). Eine lange Kamerafahrt hinter dem Helden, die ganz um ihn herumgeht, bis man sein Gesicht sieht.
+2. 4,5–6 s: Der Erzähler fragt „So what happens when …“ und wird **mitten im Wort abgeschnitten** (Lichtblitz, Bild und Ton brechen ab).
+3. Danach spricht der Erzähler NICHT mehr. Nur noch die Figuren, jede mit eigener Stimme, sehr kurze Sätze (2–6 Wörter), dazwischen echte Stille. Letzter Satz des Films wieder wie eine Regel („The bigger …, the heavier …“).
+4. Gegner behauptet früh etwas Furchtbares. Alles, was er tut, zeigt aber das Gegenteil. Der Zuschauer kann es selbst merken.
+5. **Die Regel ist die Waffe UND der Beweis:** Sie wird im Kampf immer größer benutzt und verrät am Schluss die Wahrheit.
+6. Wende 1 bei ~65 %, Wende 2 bei ~88 %, letztes Bild (3 s) dreht alles noch einmal: ein neuer Mensch, riesig, Blitz, Schnitt auf Schwarz.
+**Kampf (40 % der Zeit)**
+- 3 Kampfblöcke, jeder an einem größeren Ort: Hof → durchs Tor/Dach/Mond → freier Fall/Trümmer in der Luft. Dazwischen immer 4–8 s Gespräch in Großaufnahme.
+- 3–4 Treffer pro Sekunde. Totale von der Seite, Kamera tief, beide Figuren ganz im Bild, Kamera fährt langsam mit. Auf jeden 5.–7. Treffer eine **gehaltene Kreuzung** (0,5–0,9 s fast Stillstand, langsames Heranfahren, ein kurzer Satz).
+- Jeder Hieb: heller, dünner Bogen hinter der Klinge (0,15 s), **weißer Stern** genau am Treffpunkt (2–3 Bilder), Funken fallen nach, Wasser/Staub am Boden, Bild wackelt kurz.
+- Im Beispiel verwischen nur schnelle Glieder und Waffen im Hieb. Bei uns bleibt alles scharf (Wunsch vom 28.12.); Tempo zeigen wir mit Bogen hinter der Klinge, Stern, Funken und Spritzern.
+- Körpersprache: ausholen, ganzer Körper dreht mit, Füße rutschen nach, Haare und Stoff schwingen hinterher.
+- Ein benannter Schlag pro Kämpfer, in Grossbuchstaben im Untertitel.
+**Bild**
+- Nacht. Zwei Lichtfarben: kaltes Blau überall, warmes Orange nur aus Fenstern/Laternen, dazu EINE Signalfarbe (dort Rot). Figuren haben immer eine helle Kante von hinten.
+- **Nasser dunkler Boden, in dem sich Fenster, Mond und Figuren spiegeln.** Regen als feine helle Striche, Tropfen auf dem Gesicht, Ringe im Wasser, Blätter treiben.
+- Teil 2 des Films hat ein anderes Wetter (Regen hört schlagartig auf → klarer blauer Himmel, riesiger Vollmond hinter den Kämpfern, Wolkenmeer unter dem Berg).
+- Haare aus vielen einzelnen glänzenden Strähnen, Stoff mit Naht und Stickmuster, Finger sichtbar, eigenes Zeichen auf Ärmel/Rücken je Figur.
+- Kamera steht nie: in Großaufnahmen langsames Heranfahren, leichtes Handwackeln, Reißschwenk als Übergang.
+**Untertitel:** fett, breit, weiß mit dickem schwarzem Rand und Schatten, auf 73 % der Höhe, höchstens 2 Zeilen; beim Erzähler 2–3 Wörter, bei Figuren der ganze kurze Satz.
+**Ton:** Regen durchgehend, bei der Wende plötzlich weg. Klingen, tiefe Schläge, Stoff. Keine Erklärstimme im Kampf.
+**Unser Rahmen bleibt:** eigene Welt, eigene Figuren, eigene Regel, kein Blut, 1080×1920, 60 Bilder/s, Teile ≤ 1 Minute. NICHT nachmachen: Lügen-Schwert, Lehrer/Schüler mit toter-Vater-Lüge, rote Schreintore, gelber Schal.
+
 ### ★★★★★★★★★ BEWEGUNGEN: SCHÄRFER, NATÜRLICHER, COOLER (Wunsch des Besitzers, 28.12.2026, gilt für JEDE Story ab jetzt; Look und Qualität bleiben)
 - **60 Bilder pro Sekunde:** Gerechnet wird mit 30, `studio/film3d/sechzig.py` errechnet scharfe Zwischenbilder (nie über einen Schnitt hinweg). `werkzeug/sechzig.sh NR TEIL FILM` baut daraus `roh-ohne-text.mp4`; daraus entstehen die englische UND die deutsche Ausgabe.
   Modell: `rife49.onnx` (RIFE 4.9, Hugging Face „yuvraj108c/rife-onnx“), einmal mit `rife_halb.py` in die schnelle Fassung `rife49h.onnx` umbauen (dreimal schneller, gleich scharf; braucht das Paket onnx).
