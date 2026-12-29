@@ -1578,7 +1578,7 @@ def _scheppern(k):
 
 @_rezept("klinge")
 def _klinge(k):
-    # Schwertschlag (29.12.2026, Kino-Duell): harter Anschlag (Rauschen 2-9 kHz, 6 ms), dumpfer Körper (150 -> 70 Hz) und der
+    # Schwertschlag (29.12.2026, Kino-Duell): harter Anschlag (Rauschen 1,5-5 kHz, 6 ms), dumpfer Körper (150 -> 70 Hz) und der
     # singende Stahl: unharmonische Eigentöne einer Klinge, jeder doppelt mit kleiner Schwebung, die hohen klingen schnell ab.
     rng = k.rng
     d = 1.15
@@ -1592,8 +1592,8 @@ def _klinge(k):
             if f < 9500:
                 klang[:, (q + 1) // 2] += s * rng.uniform(0.6, 1.0) * np.sin(2 * np.pi * f * tt + rng.uniform(0, 6.28)) * (1 + 0.35 * np.sin(2 * np.pi * rng.uniform(5, 11) * tt)) * np.exp(-tt / tau)
     klang *= _rampe(tt / 0.0006)[:, None]
-    schlag = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.006) * _rampe(tt / 0.0002), ("hp", 2000.0), ("tp", 9000.0), nachlauf=0.02)
-    schab = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.09) * _rampe(tt / 0.01), ("hp", 3500.0), ("tp", 8000.0), nachlauf=0.02)
+    schlag = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.006) * _rampe(tt / 0.0002), ("hp", 1500.0), ("tp", 5000.0), ("tp", 5000.0), nachlauf=0.02)
+    schab = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.09) * _rampe(tt / 0.01), ("hp", 2500.0), ("tp", 5500.0), ("tp", 5500.0), nachlauf=0.02)
     koerper = np.sin(_phase(150.0 * (70.0 / 150.0) ** np.clip(tt / 0.09, 0, 1))) * _rampe(tt / 0.001) * np.exp(-tt / 0.07)
     y += 0.62 * klang / np.max(np.abs(klang))
     y += (0.85 * _norm(schlag) + 0.18 * _norm(schab) + 0.30 * koerper)[:, None]

@@ -52,10 +52,10 @@ class Regen:
         p = R.random((n, 3)) * box - np.array([box[0] / 2, box[1] / 2, 0]); l = R.uniform(.55, 1.5, n); b = R.uniform(.004, .0095, n); V, F = [], []
         for lage in (0, 1):
             for q, L, w in zip(p, l, b):
-                o = len(V); z = q[2] + lage * box[2]; r = np.hypot(q[0], q[1]); w = w * (1 + r * .06); a = R.random() * PI; q = q + (np.array([3.0, 0, 0]) if r < 3 else 0); dx, dy = w * math.cos(a), w * math.sin(a); V += [(q[0] - dx, q[1] - dy, z), (q[0] + dx, q[1] + dy, z), (q[0] + .10 * L, q[1], z + L)]; F.append((o, o + 1, o + 2))
+                o = len(V); z = q[2] + lage * box[2]; r = np.hypot(q[0], q[1]); w = w * (1 + r * .06); a = R.random() * PI; q = q + (np.array([3.0, 0, 0]) if r < 3 else 0); q = q + (np.array([math.copysign(4.2, q[0]), 0, 0]) if math.hypot(q[0], q[1] + 11.5) < 4.2 else 0); dx, dy = w * math.cos(a), w * math.sin(a); V += [(q[0] - dx, q[1] - dy, z), (q[0] + dx, q[1] + dy, z), (q[0] + .10 * L, q[1], z + L)]; F.append((o, o + 1, o + 2))
         me = bpy.data.meshes.new('regen'); me.from_pydata(V, [], F); me.materials.append(m); s.o = bpy.data.objects.new('regen', me); bpy.context.scene.collection.objects.link(s.o); s.o.visible_shadow = False; s.o.visible_diffuse = False; s.o.visible_glossy = False; s.o['beweglich'] = 1
     def pose(s, T, an=1.0, tempo=21.0):
-        zeig_(s.o, an > 0); k = bpy.context.scene.camera; b = k.rotation_quaternion @ Vector((0, 0, -1)); c = k.location + Vector((b.x, b.y, 0)) * 11.5; s.o.location = (c.x, c.y, max(-3, k.location.z - 9) - (T * tempo) % s.box[2])
+        zeig_(s.o, an > 0); k = bpy.context.scene.camera; b = k.rotation_quaternion @ Vector((0, 0, -1)); c = k.location + Vector((b.x, b.y, 0)) * 11.5; s.o.rotation_euler = (0, 0, math.atan2(b.y, b.x) - PI / 2); s.o.location = (c.x, c.y, max(-3, k.location.z - 9) - (T * tempo) % s.box[2])
 def zeig_(o, an): o.hide_render = not bool(an)
 def nass_zeit(T, regen=1.0):
     for m in STOFFE.values():
