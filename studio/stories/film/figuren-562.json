@@ -1,0 +1,47 @@
+{
+ "erz": {
+  "ex": 0.6,
+  "cfg": 0.4,
+  "temp": 0.8,
+  "laut": 1.0
+ },
+ "korr": {
+  "kokoro": "am_fenrir",
+  "probe": [
+   "Stay behind me. Do not make a sound.",
+   "I do not remember the war. I only remember the cold.",
+   "Come on, then! I am still standing!"
+  ],
+  "ref_tempo": 0.9,
+  "ref_fx": "rubberband=pitch=0.86",
+  "ex": 0.75,
+  "cfg": 0.38,
+  "tempo": 0.96,
+  "fx": "asubboost=boost=2"
+ },
+ "wren": {
+  "kokoro": "af_sky",
+  "probe": [
+   "Wait for me! You walk way too fast!",
+   "I am not scared. I have the lantern.",
+   "You asked me that yesterday, you know."
+  ],
+  "ref_fx": "rubberband=pitch=1.12",
+  "ex": 0.8,
+  "cfg": 0.38
+ },
+ "salz": {
+  "kokoro": "bm_lewis",
+  "probe": [
+   "Come closer. I have waited for you.",
+   "I kept every one of them. Every single one.",
+   "You are so tired. Put it down."
+  ],
+  "ref_tempo": 0.84,
+  "ref_fx": "rubberband=pitch=0.76",
+  "ex": 0.6,
+  "cfg": 0.4,
+  "tempo": 0.92,
+  "fx": "asubboost=boost=3"
+ }
+}
