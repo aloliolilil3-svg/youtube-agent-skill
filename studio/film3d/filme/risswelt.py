@@ -67,12 +67,12 @@ def platz(mond=False):
         N = Netz('sterne'); s2 = leuchte('sternl', '#e8f0ff', 3.2); [N.add(kugel(g, g, g, 6), s2, (330 * math.cos(b) * math.sin(a), 330 * math.cos(b) * math.cos(a), 330 * math.sin(b))) for a, b, g in ((R.uniform(0, TAU), R.uniform(.30, 1.45), R.uniform(.18, .45)) for _ in range(170))]; N.fertig(gewicht=False).visible_shadow = False
     [setattr(a, 'location', (0, 0, -80)) for a in A]
     N = Netz('laternen'); D['lat'] = [laterne2(x, y, N) for x, y in (((-8.6, 5), (8.6, 5), (-8.6, -9), (8.6, -9)) if not mond else ((-8.6, -9), (8.6, -9)))]; D['fl'] = [N.fertig(gewicht=False, winkel=50)]; not mond and D['lat'].append(birne((0, 13.0, 6.2), 700, '#ffa040', .5))
-    n = nilo(); b = bram(); glefe(n); torschild(b); D.update(nilo=n, bram=b, rn=Risse(n, dict(kopf=7, rumpf=5, armR=4, armL=3, beinL=2, beinR=2), 5, GOLD, 1.0, 6.0), rb=Risse(b, dict(kopf=7, rumpf=8, armR=6, armL=5, beinL=4, beinR=4), 8, GOLD, 1.0, 5.0)); D['schild'] = b.schild; D['glefe'] = n.waffe
+    n = nilo(); b = bram(); glefe(n); torschild(b); D.update(nilo=n, bram=b, rn=Risse(n, dict(kopf=7, rumpf=5, armR=4, armL=3, beinL=2, beinR=2), 5, GOLD, 1.0, 2.6), rb=Risse(b, dict(kopf=7, rumpf=8, armR=6, armL=5, beinL=4, beinR=4), 8, GOLD, 1.0, 2.6)); D['schild'] = b.schild; D['glefe'] = n.waffe
     D['sst'] = klon(b.schild); D['sst'].location = (3.3, 8.7, 1.55); D['sst'].rotation_euler = (-.22, 0, .25); D['sst'].scale = (1.17,) * 3
-    D['tn'] = tropfen(n, 30, 4) if not mond else None; D['tb'] = tropfen(b, 30, 9) if not mond else None
-    W = [soldat(i) for i in range(4)]; D['W'] = W; D['rw'] = [Risse(F, dict(kopf=(3, 5, 2, 4)[i], rumpf=3, armL=2, armR=2), 20 + i, GOLD, 1.0, 5.0) for i, F in enumerate(W)]; [D.update({f'w{i}': F}) for i, F in enumerate(W)]
+    D['tn'] = tropfen(n, 17, 4) if not mond else None; D['tb'] = tropfen(b, 17, 9) if not mond else None
+    W = [soldat(i) for i in range(4)]; D['W'] = W; D['rw'] = [Risse(F, dict(kopf=(3, 5, 2, 4)[i], rumpf=3, armL=2, armR=2), 20 + i, GOLD, 1.0, 2.6) for i, F in enumerate(W)]; [D.update({f'w{i}': F}) for i, F in enumerate(W)]
     if mond:
-        k = koenig(); D.update(koenig=k, rk=Risse(k, dict(kopf=7, rumpf=9, armR=6, armL=5, beinL=4, beinR=4), 31, GOLD, 1.1, 7.0), mila=mila()); D['rm'] = Risse(D['mila'], dict(kopf=1), 3, GOLD, 1.0, 6.0); [speer(F) for F in W]; D['heer'] = punkt('heer')
+        k = koenig(); D.update(koenig=k, rk=Risse(k, dict(kopf=7, rumpf=9, armR=6, armL=5, beinL=4, beinR=4), 31, GOLD, 1.1, 2.8), mila=mila()); D['rm'] = Risse(D['mila'], dict(kopf=1), 3, GOLD, 1.0, 2.6); [speer(F) for F in W]; D['heer'] = punkt('heer')
         for i, F in enumerate(W): F.pose(0, 0, aR=(.5, .08), aL=(.1, .08)); F.waffe.rotation_euler = (-1.05, 0, 0); F.gesichtsbild(('ernst', 'wut', 'neutral', 'ernst')[i]); D['rw'][i].setz(1); schar(F, [(((q * 4 + i) % 6 - 2.5) * 3.2 + ((q * 4 + i) // 6 % 2) * 1.4, ((q * 4 + i) // 6) * 3.2, 0) for q in range(5)], D['heer'], i, .06); weg(F)
     D['br'] = Brocken(60, 2, stoff('brockr', '#4a5264', '#1c2230', rau=.6, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; D['stern'] = Stern(); D['funken'] = Funken(); D['gold'] = Funken(26, 2, 7, GOLD); D['krone'] = Krone(); D['krone2'] = Krone(40, 8); D['spur'] = Spur(); D['kw'] = [D['krone'].w, D['krone2'].w]; D['rl'] = birne((0, 0, -50), 0, '#ff9a38', .5); D['aa'] = D['asche'] = Wetter(0.0 if mond else 1.0)
     D['basis'] = D['fl']; D['dinge'] = [D[q] for q in ('nilo', 'bram', 'br_', 'sst')] + W + ([D['koenig'], D['mila'], D['heer']] if mond else []); lichter(D); r0 = D['reset']
@@ -80,7 +80,7 @@ def platz(mond=False):
         r0(); [zeig_(o, False) for K in (D['krone'], D['krone2'], D['funken'], D['gold']) for o in K.O]; D['stern'].pose(-1, []); zeig_(D['spur'].o, False); D['asche'].an = 0.0 if mond else 1.0; bpy.context.scene.world  # alles Kurze aus
         D['rn'].setz(1 if mond else 0); D['rb'].setz(1); [q.setz(1) for q in D['rw']]
         if mond: D['rk'].setz(0); D['rm'].setz(0); D['heer'].location = (0, 0, 0); D['heer'].rotation_euler = (0, 0, 0)
-    D['reset'] = lambda: (reset(), [setattr(F.w, 'scale', (F.gr,) * 3) for F in D['W']], setattr(D['schild'], 'location', (-.25, 0, -1.25)), setattr(D['glefe'], 'rotation_euler', (.3, 0, 0))); return D
+    D['reset'] = lambda: (reset(), [zeig_(D[f'fs{i}'], False) for i in range(9) if f'fs{i}' in D], [setattr(F.w, 'scale', (F.gr,) * 3) for F in D['W']], setattr(D['schild'], 'location', (-.25, 0, -1.25)), setattr(D['glefe'], 'rotation_euler', (.3, 0, 0))); return D
 ORTE.update(r=lambda: platz(False), m=lambda: platz(True))
 # ------------------------------------------------ Kampf-Hilfen
 WACH = dict(rumpf=(.12, .25, 0), kopf=(.02, -.2, 0), aR=(.95, .15), aL=(.75, .05), w=.15, bL=.35, bR=-.40, hoch=-.12)

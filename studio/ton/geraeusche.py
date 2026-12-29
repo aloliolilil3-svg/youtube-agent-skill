@@ -1596,7 +1596,7 @@ def _klinge(k):
     schab = _filter(rng.standard_normal(len(tt)) * np.exp(-tt / 0.09) * _rampe(tt / 0.01), ("hp", 3500.0), ("tp", 8000.0), nachlauf=0.02)
     koerper = np.sin(_phase(150.0 * (70.0 / 150.0) ** np.clip(tt / 0.09, 0, 1))) * _rampe(tt / 0.001) * np.exp(-tt / 0.07)
     y += 0.62 * klang / np.max(np.abs(klang))
-    y += (0.85 * _norm(schlag) + 0.16 * _norm(schab) + 0.75 * koerper)[:, None]
+    y += (0.85 * _norm(schlag) + 0.18 * _norm(schab) + 0.30 * koerper)[:, None]
     y *= _aus(tt, d - 0.08, 0.08)[:, None]
     k.treff = 0.0
     return _hall(y, 0.6, 0.10, hell=0.5, samen=61)
@@ -1617,7 +1617,7 @@ def _riss(k):
         laut *= 0.93
     aechz = np.sin(_phase(190.0 * (95.0 / 190.0) ** np.clip(tt / 0.25, 0, 1))) * _rampe(tt / 0.004) * np.exp(-tt / 0.09)
     glueh = (np.sin(2 * np.pi * 330 * k.ton * tt) + 0.6 * np.sin(2 * np.pi * 495 * k.ton * tt + 1)) * _rampe(tt / 0.18) * _aus(tt, 0.45, 0.5)
-    y += (0.5 * aechz + 0.07 * glueh)[:, None]
+    y += (0.16 * aechz + 0.08 * glueh)[:, None]
     k.treff = 0.0
     return _hall(y, 0.5, 0.10, hell=0.4, samen=62)
 

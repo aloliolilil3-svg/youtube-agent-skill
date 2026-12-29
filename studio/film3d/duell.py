@@ -64,7 +64,7 @@ def nass_zeit(T, regen=1.0):
         if q is not None: q.outputs[0].default_value = T; m.node_tree.nodes['staerke'].outputs[0].default_value = regen
 def tropfen(F, n=26, saat=4):
     """Regentropfen auf dem Gesicht"""
-    R = _r.Random(saat); st = stoff('tropfenst', '#b9aca2', rau=.03, glanz=1.0, lack=1.0); N = Netz('tropfen')
+    R = _r.Random(saat); st = stoff('tropfenst', '#e6dccf', rau=.03, glanz=1.0, lack=1.0); N = Netz('tropfen')
     for i in range(n):
         x, z = R.uniform(-.55, .55), R.uniform(-.48, .30)
         if abs(abs(x) - .28) < .17 and -.12 < z < .22: continue
@@ -87,7 +87,7 @@ class Stern:
 class Funken:
     """glühende Splitter fliegen vom Treffer weg und fallen"""
     def __init__(s, n=30, k=3, saat=2, c='#ffb24a'):
-        R = np.random.default_rng(saat); s.n = n; s.k = k; s.v = np.stack([R.normal(0, 1, (k, n)), R.normal(0, .7, (k, n)), R.uniform(-.2, 1.4, (k, n))], -1); st = leuchte('funkst' + c, c, 16); s.O = []
+        R = np.random.default_rng(saat); s.n = n; s.k = k; s.v = np.stack([R.normal(0, 1, (k, n)), R.normal(0, .7, (k, n)), R.uniform(-.2, 1.4, (k, n))], -1); st = leuchte('funkst' + c, c, 5); s.O = []
         for i in range(k * n): N = Netz('fu'); g = R.uniform(.009, .019); N.add(kugel(g, g, g * 7, 6), st); o = N.fertig(gewicht=False); o.visible_shadow = False; o['beweglich'] = 1; s.O.append(o)
     def pose(s, t, treffer, st=1.0):
         an = [(t - z, p, q) for z, p, q in treffer if 0 <= t - z < .55][-s.k:]
