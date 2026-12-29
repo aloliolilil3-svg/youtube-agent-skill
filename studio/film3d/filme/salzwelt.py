@@ -41,14 +41,17 @@ def laterne(F):
 def korr(): return Held('korr', '#b98a68', ('zurueck', '#5a2a1a', '#a8674a'), dict(iris='#9ac8a8', brauen=1.8, stoppel=1, ringe=1, braue='#5a2616'), dict(art='held', c='#3c5a50', c2='#a89468', hose='#2c3034', arm='aermel', ca='#3c5a50', metall='#9a7a48', stiefel='#241e1a', extra=['schoss', ('kragen', '#8a7a58'), ('schulter', '#5a4a34')]), gr=1.2, saat=81)
 def wren(): return Held('wren', '#d8a888', ('bob', '#7a3016', '#dd7a3c'), dict(iris='#9ac8a8', wimpern=1, gross=1.25, braue='#7a3016'), dict(art='rin', c='#c8962c', c2='#e8dcc0', arm='aermel', ca='#c8962c', hose='#3a3430', extra=['schoss']), gr=.72, saat=83)
 def kristall(N, st, p, l, r, rot): N.add(dreh([(0, 0), (r, l * .12), (r * .82, l * .72), (0, l)], 6), st, p, rot, glatt=False)
+def schnauze(N, k, saat=2):
+    """Salzkruste wächst über die Nase: ein scharfer Schnabel aus Kristall"""
+    Y, Z0 = -.95, 8.55; R = _r.Random(saat); N.add(kugel(.24, .17, .21, 14), k, (0, Y - 1.56, Z0 + .19)); [kristall(N, k, (x, y, z), l, r, (w, n, 0)) for x, y, z, l, r, w, n in ((0, Y - 1.34, Z0 + .42, .95, .20, 2.25, 0), (.15, Y - 1.30, Z0 + .34, .74, .15, 2.20, -.16), (-.15, Y - 1.30, Z0 + .34, .70, .15, 2.20, .16), (.07, Y - .95, Z0 + .66, .62, .13, 1.55, -.1), (-.08, Y - .80, Z0 + .80, .58, .12, 1.45, .12))]
 def salzhund(name='salzhund', gr=.62):
     """gebeugtes Wesen aus nassem Salz: bleich, Kristallkamm auf dem Rücken, blaues Licht in den Rissen"""
     b = BE._kopfform(BE.mensch(schulter=1.6, brust=1.0, arm=1.12, bauch=.55, mager=.5, hals=.6), -.95, 8.55); s = BE.Bestie(name, b, BE.hautmonster('salzhaut', '#2a353b', '#84959b', EIS, 5.0, risse=.42, rau=.42, rissgr=1.4, ohne=8.3), .08, gr); kn = BE.knochenst('#c4d0d0', 'salzkn'); BE._maske(s, kn, leuchte('salzauge', EIS, 24), -.95, 8.55, lambda y, z: [([(.42, y + .2, z + .8), (.9, y + .8, z + 1.2), (1.1, y + 1.4, z + 1.9)], .19)])
-    N = Netz('kamm'); k = stoff('salzkri', '#d8ecf0', '#8fb4c0', rau=.12, skala=2, menge=.5, lack=.8); R = _r.Random(3); [kristall(N, k, (R.uniform(-.5, .5), .75, 8.0 - .32 * i), R.uniform(.7, 1.4), .16, (-1.0 + R.uniform(-.2, .2), R.uniform(-.4, .4), 0)) for i in range(8)]; s.teil('brust', N, 30); return s
+    N = Netz('kamm'); k = stoff('salzkri', '#d8ecf0', '#8fb4c0', rau=.12, skala=2, menge=.5, lack=.8); R = _r.Random(3); [kristall(N, k, (R.uniform(-.5, .5), .75, 8.0 - .32 * i), R.uniform(.7, 1.4), .16, (-1.0 + R.uniform(-.2, .2), R.uniform(-.4, .4), 0)) for i in range(8)]; s.teil('brust', N, 30); N = Netz('schnauze'); schnauze(N, k); s.teil('kopf', N, 30); return s
 def salzkoenig(name='salzkoenig', gr=1.5):
     """das letzte Wesen: riesig, Krone aus Salzkristallen, in der Brust leuchten 999 Erinnerungen"""
     b = BE._kopfform(BE.mensch(schulter=2.35, brust=1.3, arm=1.2, bauch=.78, mager=.12, hals=.5), -.95, 8.55); s = BE.Bestie(name, b, BE.hautmonster('skhaut', '#1a242b', '#6f838c', EIS, 7.0, risse=.66, rau=.36, rissgr=1.5, ohne=8.3, kern_=(0, -.4, 7.0, 3.6)), .08, gr); kn = BE.knochenst('#cfdada', 'skkn'); BE._maske(s, kn, leuchte('skauge', '#a8f0ff', 40), -.95, 8.55, lambda y, z: [([(.60, y + .3, z + .3), (1.3, y + .5, z - .1), (1.5, y - .5, z - .5)], .20)])
-    k = stoff('salzkri', '#d8ecf0', '#8fb4c0', rau=.12, skala=2, menge=.5, lack=.8); N = Netz('krone'); [kristall(N, k, (.72 * math.sin(a), -.85 + .62 * math.cos(a), 9.35), 1.2 + .9 * abs(math.cos(a * 1.5)), .20, (-.45 * math.cos(a), .45 * math.sin(a), a)) for a in np.linspace(0, TAU, 12)[:-1]]; s.teil('kopf', N, 30); R = _r.Random(5)
+    k = stoff('salzkri', '#d8ecf0', '#8fb4c0', rau=.12, skala=2, menge=.5, lack=.8); N = Netz('krone'); [kristall(N, k, (.72 * math.sin(a), -.85 + .62 * math.cos(a), 9.35), 1.2 + .9 * abs(math.cos(a * 1.5)), .20, (-.45 * math.cos(a), .45 * math.sin(a), a)) for a in np.linspace(0, TAU, 12)[:-1]]; schnauze(N, k, 6); s.teil('kopf', N, 30); R = _r.Random(5)
     N = Netz('ruecken'); [kristall(N, k, (R.uniform(-1.5, 1.5), .8, R.uniform(6.6, 8.2)), R.uniform(1.0, 2.6), .26, (-1.1 + R.uniform(-.3, .3), R.uniform(-.5, .5), 0)) for _ in range(13)]; s.teil('brust', N, 30)
     for q, v in (('L', 1), ('R', -1)): N = Netz('schulterk'); [kristall(N, k, (v * R.uniform(2.2, 2.8), R.uniform(-.3, .4), 8.0), R.uniform(.8, 1.7), .22, (R.uniform(-.5, .3), v * R.uniform(.2, .8), 0)) for _ in range(5)]; s.teil('oberarm' + q, N, 30)
     return s
@@ -92,11 +95,11 @@ def kueste(morgen=False):
         g = R.uniform(.6, 1.0) * (1 + max(0, y) * .045); [kristall(N, k, (x + R.uniform(-.8, .8) * g, y + R.uniform(-.8, .8) * g, -.2), R.uniform(1.0, 3.4) * g, R.uniform(.22, .46) * g, (R.uniform(-.5, .5), R.uniform(-.5, .5), R.uniform(0, 6))) for _ in range(5)]
     N.fertig(winkel=25); N = Netz('schiff'); schiff(N, 13, 24, .5); schiff(N, -26, 44, -.4, 30, 5); N.fertig(winkel=50); M = mauerst('#5a666a', 'turmst'); da = stoff('turmdach', '#24343a', '#101a1e', rau=.5, skala=2, beule=.5, bskala=6)
     N = Netz('leuchtturm'); festung.turm(N, -15, 38, 3.4, 27, M, da, leuchte('turmlicht', '#ffb050' if morgen else '#1c2a2e', 4.0 if morgen else .2), saat=4); N.fertig(winkel=45); N = Netz('klippen'); bs = stoff('klippst', '#2c3c42', '#141e22', rau=.95, skala=.08, beule=.8, bskala=.5); [berg(N, x, y, h, bs, i) for i, (x, y, h) in enumerate(((-90, 120, 26), (-54, 150, 34), (70, 130, 30), (110, 160, 44), (-130, 100, 30), (28, 190, 20)))]; N.fertig(winkel=30, gewicht=False)
-    ko = korr(); vollbart(ko); harpune(ko); D['zettel'] = zettel(ko); w = wren(); laterne(w); harpune(w); w.waffe.scale = (1.35,) * 3; w.zet = zettel(w, 3, 11); D.update(korr=ko, wren=w, wl=birne((0, 0, -50), 0, '#ffa850', .3)); D['koenig'] = salzkoenig(); D['kl'] = birne((0, 0, -50), 0, EIS, 1.2)
+    ko = korr(); vollbart(ko); harpune(ko); D['zettel'] = zettel(ko); w = wren(); laterne(w); harpune(w); w.waffe.scale = (1.35,) * 3; w.zet = zettel(w, 3, 11); ko.name_ = 'korr'; w.name_ = 'wren'; D.update(korr=ko, wren=w, wl=birne((0, 0, -50), 0, '#ffa850', .3)); D['koenig'] = salzkoenig(); D['kl'] = birne((0, 0, -50), 0, EIS, 1.2)
     if not morgen: D['hund'] = salzhund(); D['hund2'] = salzhund('salzhund2', .58)
     D['br'] = Brocken(60, 2, stoff('brocks', '#a8b8bc', '#5a6a70', rau=.5, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; D['stern'] = Stern(); D['funken'] = Funken(30, 3, 2, '#bff0ff'); D['krone'] = Krone(); D['spur'] = Spur(); D['er'] = Licht(); D['er2'] = Licht(34, 9); D['asche'] = Flocken()
     D['basis'] = []; D['dinge'] = [D[q] for q in ('korr', 'wren', 'koenig', 'hund', 'hund2', 'br_') if q in D]; lichter(D); r0 = D['reset']
-    def reset(): r0(); [zeig_(o, False) for K in (D['krone'], D['funken']) for o in K.O]; D['stern'].pose(-1, []); zeig_(D['spur'].o, False); D['er'].aus(); D['er2'].aus(); D['korr'].waffe.rotation_euler = (.3, 0, 0); D['korr'].waffe.location = (0, -.05, -1.50); zeig(D['korr'].waffe, True); zeig(D['wren'].lat, True); zeig(D['wren'].waffe, False); zeig(D['wren'].zet, False); D['wren'].waffe.rotation_euler = (.3, 0, 0)
+    def reset(): r0(); [zeig_(o, False) for K in (D['krone'], D['funken']) for o in K.O]; D['stern'].pose(-1, []); zeig_(D['spur'].o, False); D['er'].aus(); D['er2'].aus(); D['korr'].waffe.rotation_euler = (.3, 0, 0); D['korr'].waffe.location = (0, -.05, -1.50); zeig(D['wren'].waffe, False); zeig(D['wren'].zet, False); D['wren'].waffe.rotation_euler = (.3, 0, 0)
     D['reset'] = reset; return D
 ORTE.update(k=lambda: kueste(False), d=lambda: kueste(True))
 # ------------------------------------------------ Helfer
@@ -107,6 +110,12 @@ def riese(D, x, y, T, w=None, dreh_=0.0, z=0.0, watt=1500, wild=.3):
     """Salzkönig atmet, Licht in der Brust pulst"""
     q = math.sin(T * 1.7); M = D['koenig']; M.pose(x, y, z, dreh_, 0, misch(w or RUHE, {'brust': ((w or RUHE).get('brust', (0, 0, 0))[0] + .05 * q, 0, .02 * math.sin(T * .9)), 'kiefer': ((w or RUHE).get('kiefer', (0, 0, 0))[0] + .05 * abs(q), 0, 0)}, 1.0)); p = M.ort('brust', (0, -2.6, 7.2)); D['kl'].location = tuple(p); D['kl'].data.energy = watt * (.8 + .2 * q); return M
 MAUL = lambda T, st=.35: {'kiefer': (.12 + st * abs(math.sin(T * 7.3)) * (.6 + .4 * math.sin(T * 3.1)), 0, 0)}
+_steh = steh
+def aufrecht(F, aR=(.04, .06)): F.waffe.location = (0, -.66, -1.62); F.waffe.rotation_euler = (-HP + aR[0], 0, 0)   # Harpune senkrecht wie ein Stab
+def steh(F, *a, **k):
+    _steh(F, *a, **k)
+    if F.name_ == 'korr': aufrecht(F, k.get('aR', (.04, .06)))
+KL = ((0, -4.20, 0), (0, -4.42, 0))   # nur die Spitze zieht den hellen Bogen
 def spricht(T, *nr):
     """Kiefer des Salzkönigs bewegt sich nur, solange er redet"""
     return MAUL(T) if any(S_.Z(n) - .05 <= T <= S_.Z(n + '.ende') + .05 for n in nr) else {}
@@ -115,7 +124,8 @@ def fg(F, t, L, au, blick=(0, 0), lid=0):
     K = Kampf(F, L); K.stell(t); F.gesichtsbild(au, blick, lid); return K
 def zerfall(D, M, t, p, st=1.0):
     """Salzwesen zerspringt in Brocken"""
-    if t >= 0: zeig(M.w, False); D['br'].pose(p, t, st, 0.0)
+    zeig(M.w, t < 0)   # immer ausdrücklich: die Feder-Rechnung ruft die Szene auch zu anderen Zeiten auf
+    if t >= 0: D['br'].pose(p, t, st, 0.0)
     else: D['br'].pose((0, 0, -30), -1)
 LEHN = {**RUHE, 'huefte': (.16, 0, 0), 'bauch': (.22, 0, 0), 'brust': (.30, 0, 0), 'hals': (.05, 0, 0), 'kopf': (-.05, 0, 0), 'oberarmL': (-.55, -.25, 0), 'oberarmR': (-.55, .25, 0), 'unterarmL': (-.7, 0, 0), 'unterarmR': (-.7, 0, 0), 'beinL': (-.30, 0, 0), 'beinR': (-.05, 0, 0), 'wadeL': (.30, 0, 0), 'wadeR': (.15, 0, 0)}
 HOLT = {**RUHE, 'brust': (-.15, .35, 0), 'oberarmR': (-2.7, .35, 0), 'unterarmR': (-.9, 0, 0), 'oberarmL': (.35, -.5, 0), 'kiefer': (.45, 0, 0), 'beinL': (-.35, 0, 0), 'wadeL': (.3, 0, 0), 'beinR': (.2, 0, 0)}
