@@ -1,0 +1,54 @@
+{
+ "erz": {
+  "ex": 0.6,
+  "cfg": 0.4,
+  "temp": 0.8,
+  "laut": 1.0
+ },
+ "nilo": {
+  "kokoro": "am_puck",
+  "probe": [
+   "Get back! Everybody, get back, now!",
+   "I walked three years to find you. Look at me!",
+   "You don't have to be scared. I am right here."
+  ],
+  "ref_fx": "rubberband=pitch=1.06",
+  "ex": 0.9,
+  "cfg": 0.35
+ },
+ "bram": {
+  "kokoro": "am_onyx",
+  "probe": [
+   "I have carried this for a very long time, boy.",
+   "Listen to me. Go home, while you still can.",
+   "I am old, and I am so very tired."
+  ],
+  "ref_tempo": 0.88,
+  "ref_fx": "rubberband=pitch=0.92",
+  "ex": 0.55,
+  "cfg": 0.4,
+  "tempo": 0.95,
+  "fx": "asubboost=boost=2"
+ },
+ "koenig": {
+  "kokoro": "bm_george",
+  "probe": [
+   "Bravo. Bravo, my dear boy. Wonderful.",
+   "I never hurt a soul. Not one. Look at me.",
+   "Bring him to me, would you? Gently."
+  ],
+  "ref_tempo": 0.95,
+  "ex": 0.75,
+  "cfg": 0.35
+ },
+ "wache": {
+  "kokoro": "am_fenrir",
+  "probe": [
+   "Get back! Everybody, get back, now!",
+   "Hold the line! Spears up!",
+   "He is coming. Do not move."
+  ],
+  "ex": 0.8,
+  "cfg": 0.4
+ }
+}
