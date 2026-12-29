@@ -2,8 +2,9 @@
 Eigene Figuren: Korr (Harpune, Zettel am Mantel), Wren (Laterne), Salzhunde, der Salzkönig (Kristallkrone, Erinnerungen leuchten in seiner Brust)."""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
 from filme.kettenwelt import *; from bauten import holz; from held import tuch; from duell import *; import bestie as BE, festung, mund, random as _r
+from filme.risswelt import WACH, AUS, HIEB, BLOCK, angriff, einmal, treffer, ruck, gewitter
 ORTE.clear(); HP = PI / 2; EIS = '#58d8ff'
-mund.MUND.wer = dict(korr='korr', wren='wren')
+mund.MUND.wer = dict(korr='korr', wren='wren')  # nach dem Import oben, sonst gelten Namen und Orte aus 560
 # ------------------------------------------------ Figuren
 def harpune(F):
     """lange Walfang-Harpune aus Bronze mit Widerhaken und Tau, in der rechten Hand"""
@@ -91,11 +92,11 @@ def kueste(morgen=False):
         g = R.uniform(.6, 1.0) * (1 + max(0, y) * .045); [kristall(N, k, (x + R.uniform(-.8, .8) * g, y + R.uniform(-.8, .8) * g, -.2), R.uniform(1.0, 3.4) * g, R.uniform(.22, .46) * g, (R.uniform(-.5, .5), R.uniform(-.5, .5), R.uniform(0, 6))) for _ in range(5)]
     N.fertig(winkel=25); N = Netz('schiff'); schiff(N, 13, 24, .5); schiff(N, -26, 44, -.4, 30, 5); N.fertig(winkel=50); M = mauerst('#5a666a', 'turmst'); da = stoff('turmdach', '#24343a', '#101a1e', rau=.5, skala=2, beule=.5, bskala=6)
     N = Netz('leuchtturm'); festung.turm(N, -15, 38, 3.4, 27, M, da, leuchte('turmlicht', '#ffb050' if morgen else '#1c2a2e', 4.0 if morgen else .2), saat=4); N.fertig(winkel=45); N = Netz('klippen'); bs = stoff('klippst', '#2c3c42', '#141e22', rau=.95, skala=.08, beule=.8, bskala=.5); [berg(N, x, y, h, bs, i) for i, (x, y, h) in enumerate(((-90, 120, 26), (-54, 150, 34), (70, 130, 30), (110, 160, 44), (-130, 100, 30), (28, 190, 20)))]; N.fertig(winkel=30, gewicht=False)
-    ko = korr(); vollbart(ko); harpune(ko); D['zettel'] = zettel(ko); w = wren(); laterne(w); D.update(korr=ko, wren=w, wl=birne((0, 0, -50), 0, '#ffa850', .3)); D['koenig'] = salzkoenig(); D['kl'] = birne((0, 0, -50), 0, EIS, 1.2)
+    ko = korr(); vollbart(ko); harpune(ko); D['zettel'] = zettel(ko); w = wren(); laterne(w); harpune(w); w.waffe.scale = (1.35,) * 3; w.zet = zettel(w, 3, 11); D.update(korr=ko, wren=w, wl=birne((0, 0, -50), 0, '#ffa850', .3)); D['koenig'] = salzkoenig(); D['kl'] = birne((0, 0, -50), 0, EIS, 1.2)
     if not morgen: D['hund'] = salzhund(); D['hund2'] = salzhund('salzhund2', .58)
     D['br'] = Brocken(60, 2, stoff('brocks', '#a8b8bc', '#5a6a70', rau=.5, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; D['stern'] = Stern(); D['funken'] = Funken(30, 3, 2, '#bff0ff'); D['krone'] = Krone(); D['spur'] = Spur(); D['er'] = Licht(); D['er2'] = Licht(34, 9); D['asche'] = Flocken()
     D['basis'] = []; D['dinge'] = [D[q] for q in ('korr', 'wren', 'koenig', 'hund', 'hund2', 'br_') if q in D]; lichter(D); r0 = D['reset']
-    def reset(): r0(); [zeig_(o, False) for K in (D['krone'], D['funken']) for o in K.O]; D['stern'].pose(-1, []); zeig_(D['spur'].o, False); D['er'].aus(); D['er2'].aus(); D['korr'].waffe.rotation_euler = (.3, 0, 0); D['korr'].waffe.location = (0, -.05, -1.50); zeig(D['korr'].waffe, True); zeig(D['wren'].lat, True)
+    def reset(): r0(); [zeig_(o, False) for K in (D['krone'], D['funken']) for o in K.O]; D['stern'].pose(-1, []); zeig_(D['spur'].o, False); D['er'].aus(); D['er2'].aus(); D['korr'].waffe.rotation_euler = (.3, 0, 0); D['korr'].waffe.location = (0, -.05, -1.50); zeig(D['korr'].waffe, True); zeig(D['wren'].lat, True); zeig(D['wren'].waffe, False); zeig(D['wren'].zet, False); D['wren'].waffe.rotation_euler = (.3, 0, 0)
     D['reset'] = reset; return D
 ORTE.update(k=lambda: kueste(False), d=lambda: kueste(True))
 # ------------------------------------------------ Helfer
@@ -106,3 +107,16 @@ def riese(D, x, y, T, w=None, dreh_=0.0, z=0.0, watt=1500, wild=.3):
     """Salzkönig atmet, Licht in der Brust pulst"""
     q = math.sin(T * 1.7); M = D['koenig']; M.pose(x, y, z, dreh_, 0, misch(w or RUHE, {'brust': ((w or RUHE).get('brust', (0, 0, 0))[0] + .05 * q, 0, .02 * math.sin(T * .9)), 'kiefer': ((w or RUHE).get('kiefer', (0, 0, 0))[0] + .05 * abs(q), 0, 0)}, 1.0)); p = M.ort('brust', (0, -2.6, 7.2)); D['kl'].location = tuple(p); D['kl'].data.energy = watt * (.8 + .2 * q); return M
 MAUL = lambda T, st=.35: {'kiefer': (.12 + st * abs(math.sin(T * 7.3)) * (.6 + .4 * math.sin(T * 3.1)), 0, 0)}
+def spricht(T, *nr):
+    """Kiefer des Salzkönigs bewegt sich nur, solange er redet"""
+    return MAUL(T) if any(S_.Z(n) - .05 <= T <= S_.Z(n + '.ende') + .05 for n in nr) else {}
+def fg(F, t, L, au, blick=(0, 0), lid=0):
+    """Figur aus Kampf-Haltungen stellen, mit Gesicht"""
+    K = Kampf(F, L); K.stell(t); F.gesichtsbild(au, blick, lid); return K
+def zerfall(D, M, t, p, st=1.0):
+    """Salzwesen zerspringt in Brocken"""
+    if t >= 0: zeig(M.w, False); D['br'].pose(p, t, st, 0.0)
+    else: D['br'].pose((0, 0, -30), -1)
+LEHN = {**RUHE, 'huefte': (.16, 0, 0), 'bauch': (.22, 0, 0), 'brust': (.30, 0, 0), 'hals': (.05, 0, 0), 'kopf': (-.05, 0, 0), 'oberarmL': (-.55, -.25, 0), 'oberarmR': (-.55, .25, 0), 'unterarmL': (-.7, 0, 0), 'unterarmR': (-.7, 0, 0), 'beinL': (-.30, 0, 0), 'beinR': (-.05, 0, 0), 'wadeL': (.30, 0, 0), 'wadeR': (.15, 0, 0)}
+HOLT = {**RUHE, 'brust': (-.15, .35, 0), 'oberarmR': (-2.7, .35, 0), 'unterarmR': (-.9, 0, 0), 'oberarmL': (.35, -.5, 0), 'kiefer': (.45, 0, 0), 'beinL': (-.35, 0, 0), 'wadeL': (.3, 0, 0), 'beinR': (.2, 0, 0)}
+SCHLAG = {**BEUGEN, 'brust': (.55, -.30, 0), 'oberarmR': (-1.35, .10, 0), 'unterarmR': (-.15, 0, 0), 'oberarmL': (.6, -.6, 0), 'unterarmL': (-.8, 0, 0), 'kiefer': (.5, 0, 0)}
