@@ -105,7 +105,7 @@ def einmal(D, name, bau):
 def treffer(K, L, q=.55): f = K.klinge(); return [(t, tuple(np.array(f(t)[0]) * (1 - q) + np.array(f(t)[1]) * q), 1.0) for t, _, _ in L]
 def zeige(D, t, H, B, L, spur=True, st=1.0):
     """ein Bild Kampf: beide stellen, Bogen, Sterne, Funken, Wasser"""
-    H.stell(t); B and B.stell(t); X = einmal(D, 'tr' + str(id(H)), lambda: treffer(H, L)); D['stern'].pose(t, X, st); D['funken'].pose(t, X, st); D['spur'].pose(t, H.klinge((0, -3.35, 0), (0, -4.36, 0))); f = [(z, (H.werte(z)['x'], H.werte(z)['y'], 0), .55) for z, _, _ in L]; D['krone'].pose(t, f); return X
+    H.stell(t); B and B.stell(t); X = einmal(D, 'tr' + str(id(H)), lambda: treffer(H, L)); D['stern'].pose(t, X, st); D['funken'].pose(t, X, st); D['spur'].pose(t, H.klinge((0, -3.92, 0), (0, -4.36, 0))); f = [(z, (H.werte(z)['x'], H.werte(z)['y'], 0), .55) for z, _, _ in L]; D['krone'].pose(t, f); return X
 def ruck(t, X, st=.10): return max([st * math.exp(-16 * (t - z)) for z, _, _ in X if t >= z] or [0])
 def gewitter(D, t, zeiten, st=7.0): D['blitz'].data.energy = max([st * (1 if t - z < .07 else .25 if t - z < .10 else .8 if t - z < .17 else .8 * math.exp(-9 * (t - z - .17))) for z in zeiten if 0 <= t - z < .7] or [0])
 def gluehen(D, wo, watt): D['rl'].location = (wo[0], wo[1] - .4, wo[2] - .9); D['rl'].data.energy = watt * .36  # von unten, sonst werden die Haare gelb

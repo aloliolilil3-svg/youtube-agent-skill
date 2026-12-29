@@ -31,3 +31,9 @@ Gelernt:
 - Gesichtslicht `ges(D, wo, ziel, watt)` in jeder Einstellung, sonst saufen Gesichter ab. Riese und kleine Figur zugleich im Bild: `zwischen(kamera, a, b)`.
 - Riesen sind viel höher als gedacht (Größe 3,4 = etwa 33 hoch): Kamera weit weg oder Blick steil nach oben. Für Szenen mit einem Menschen daneben den Riesen kleiner machen (`M.w.scale`).
 - Kamera nie in die Menge stellen (Köpfe verdecken alles).
+
+## Kino-Duell (duell.py, Muster: filme/risswelt.py, riss1.py, riss2.py – Film 560)
+- Figuren sprechen selbst (studio/filmstimmen.py), Erzähler nur Regel und letzter Satz. Geräusche `klinge` (Schwertschlag) und `riss` genau auf `TREFFER` (`--schnitte` druckt die Zeiten).
+- Kampf von der Seite: Kamera 11–13 weit weg, auf der Achse quer zu beiden. Nie hinter einer Figur, die näher als 6 steht. Der Schlagarm ist der von der Kamera entfernte, die Brust dreht sich zur Kamera.
+- Redende Verletzte knien zur Kamera gedreht, nie mit dem Rücken. Gold höchstens Stärke 2,6 (sonst gelb-weiß), Sternlicht 330 W.
+- Vor dem Rechnen: 0/0,1/0,3/0,6/0,9/1,2/1,6/2,0 s und ein Treffer in 6 Schritten ansehen; alte Probebilder vorher aus dem Ordner nehmen, `make_video.py` nie mit kurzer Zeitgrenze (abgeschnittener Ton).
