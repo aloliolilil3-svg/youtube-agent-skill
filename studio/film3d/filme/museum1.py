@@ -12,7 +12,7 @@ DX, DY, DD = 5.3, 5.5, -.55
 @shot('m', 0.0, *BUEHNE, 'leute', 'blitze', 'dino')
 def s01(D, t, T): blitzen(D, t); D['dino'].pose(-6.5, 9.5, .0, .35, T, blick=(.4, -.5)); D['tafel'].location = (0, 0, -90); sitz(D, T, 'high_staunt' if t > .5 else 'high', (0, 0), kopf=(.0, .25 * math.sin(t * 2.2), .10)); k(t, 1.5, ((.6, -5.4, 5.0), (0, 0, 4.2)), ((.4, -6.6, 5.0), (0, 0, 4.1)), 50)
 @shot('m', 'S01~forty', 'leute', 'blitze', *BUEHNE)
-def s01b(D, t, T): blitzen(D, t + .3); sitz(D, T, 'high_staunt'); ges(D, (2, 6, 11), (0, -9, 3), 5200, '#fff0d8'); k(t, 1.8, ((2.4, 5.0, 7.0), (-.6, -8, 4.0)), ((1.8, 4.4, 7.2), (-.6, -8, 4.2)), 60)
+def s01b(D, t, T): blitzen(D, t + .3); sitz(D, T, 'high_staunt'); ges(D, (2, 6, 11), (0, -9, 3), 5200, (1, .94, .85)); k(t, 1.8, ((2.4, 5.0, 7.0), (-.6, -8, 4.0)), ((1.8, 4.4, 7.2), (-.6, -8, 4.2)), 60)
 @shot('m', 'S02', *BUEHNE)
 def s02(D, t, T): q = ein(t, .6, 1.3); sitz(D, T, 'high_grinst', lid_(t), kopf=(.05 + .35 * q, 0, .10 + .22 * q)); k(t, 2.2, ((-1.2, -8.2, 4.6), (0, 0, 3.6)), ((-.9, -7.2, 4.4), (0, 0, 3.7)), 46)
 @shot('m', 'S03', *BUEHNE)

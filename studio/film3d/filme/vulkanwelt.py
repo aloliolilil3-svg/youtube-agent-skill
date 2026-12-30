@@ -73,7 +73,7 @@ def bus():
     D = hell('tag', .95, 4.4, 2.6); g = lack_('#f2b430'); w = lack_('#f4efe4'); N = Netz('bus'); N.k(stoff('busboden', '#5a6470', rau=.8), 9, 30, .3, 0, 0, -.15, .02); N.k(w, 9, 30, .3, 0, 0, 9.0, .05); m = metall_()
     for v in (-1, 1):
         N.k(g, .3, 30, 3.2, v * 4.5, 0, 1.6, .05); N.k(g, .3, 30, 1.6, v * 4.5, 0, 8.2, .05); [N.k(g, .3, .7, 4.4, v * 4.5, y, 5.3, .05) for y in np.arange(-15, 16, 5)]; N.add(walze(.09, 30, 10), m, (v * 1.6, 0, 7.6), (PI / 2, 0, 0)); [N.add(rohr([(v * 1.6 + .3 * math.cos(a), y, 6.7 + .3 * math.sin(a)) for a in np.linspace(0, TAU, 17)[:-1]], .06, 8, False), lack_('#e04a3a')) for y in np.arange(-6, 9, 3)]
-    N.k(g, 9, .3, 3.0, 0, 13, 1.5, .05); N.k(g, 9, .3, 1.4, 0, 13, 8.3, .05); N.fertig(winkel=50); t = tuchst('#2f6ad0'); r = tuchst('#e85a4a'); N = Netz('sitze')
+    N.k(g, 9, .3, 3.0, 0, 13, 1.5, .05); N.k(g, 9, .3, 1.4, 0, 13, 8.3, .05); N.fertig(winkel=50).visible_shadow = False; t = tuchst('#2f6ad0'); r = tuchst('#e85a4a'); N = Netz('sitze')
     for y in (-4.0, 1.0, 6.0):
         for x in (-3.1, 3.1): N.k(t, 2.5, 2.0, .6, x, y, 1.35, .18); N.k(t, 2.5, .55, 3.0, x, y + 1.1, 2.6, .20); N.k(r, 2.3, .6, .5, x, y + 1.08, 3.9, .12); N.k(m, .3, 1.2, 1.1, x, y, .55, .04)
     N.fertig(winkel=60); A = punkt('draussen'); N = Netz('draussen'); R = _r.Random(3); F = ('#e07a5a', '#5aa0c8', '#e8c060', '#8ac07a', '#c87ab0')
