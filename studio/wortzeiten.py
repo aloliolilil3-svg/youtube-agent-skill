@@ -154,6 +154,9 @@ def woerter_im_satz(satz: dict, erkannt: list[tuple[str, float]], db: list[float
         t = min(max(t, vorher), b)
         out.append(round(t, 3))
         vorher = t
+    # drei oder mehr Wörter auf einem Fleck: Messung misslungen (30.12.: „Wir packen das Seil“ war unsichtbar) → nach Länge verteilen
+    if any(out[i + 2] - out[i] < 0.03 for i in range(n - 2)):
+        return [round(t, 3) for t in schaetzung(satz)], treffer
     return out, treffer
 
 
