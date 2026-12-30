@@ -19,15 +19,18 @@ def handabdruck(N, st, x, y, z, g=1.0):
     N.k(st, 1.50 * g, .06, 1.55 * g, x, y, z, .28 * g)
     for i, (a, l) in enumerate(((-.34, 1.25), (-.12, 1.55), (.08, 1.62), (.28, 1.38))): N.k(st, .32 * g, .06, l * g, x + (-.56 + .37 * i) * g + math.sin(a) * l * .5 * g, y, z + (.86 + l * .48) * g, .12 * g, (0, a, 0))
     N.k(st, .36 * g, .06, 1.15 * g, x + 1.02 * g, y, z + .10 * g, .12 * g, (0, .85, 0))
-def schieber(name='schieber', gr=1.62):
+def schieber(name='schieber', gr=1.30):
     """der Schieber: Riese, an dem schwere Steinplatten gewachsen sind; Kopf unter einer stehenden Platte, breite flache Hände"""
     b = BE._kopfform(BE.mensch(schulter=2.55, brust=1.45, arm=1.22, bauch=1.0, mager=.0, hals=.35), -.95, 8.55); s = BE.Bestie(name, b, BE.hautmonster('steinhaut', '#22262e', '#767c86', '#ff5a3a', 3.0, risse=.20, rau=.72, rissgr=1.2, ohne=8.3), .08, gr); BE._maske(s, BE.knochenst('#8d929c', 'schkn'), leuchte('schauge', '#fff0d8', 30), -.95, 8.55, lambda y, z: [])
     m = festung.mauerst('#6c727e', 'plattst', 2.6); mo = stoff('moos', '#48523c', '#262c22', rau=1, skala=3, menge=.8, beule=.8, bskala=16); R = _r.Random(4)
-    N = Netz('kopfplatte'); N.k(m, 2.5, .75, 3.3, 0, -.35, 10.35, .10, (.10, 0, 0)); N.k(m, 1.9, .62, .55, 0, -1.55, 9.62, .08, (.30, 0, 0)); N.k(mo, 2.3, .70, .12, 0, -.20, 12.02, .05, (.10, 0, 0)); s.teil('kopf', N, 30)
+    N = Netz('kopfplatte'); N.k(m, 2.5, .75, 3.3, 0, -.35, 10.35, .10, (.10, 0, 0)); N.k(m, 2.1, .50, .42, 0, -1.30, 10.02, .08, (-.10, 0, 0)); N.k(mo, 2.3, .70, .12, 0, -.20, 12.02, .05, (.10, 0, 0)); s.teil('kopf', N, 30)
     N = Netz('rueckplatte'); N.k(m, 4.7, 1.0, 5.4, 0, 1.75, 6.9, .14, (-.06, 0, 0)); N.k(m, 1.5, .8, 3.6, -2.0, 1.9, 8.6, .12, (-.05, -.16, 0)); N.k(m, 1.4, .8, 3.0, 2.1, 1.9, 8.4, .12, (-.05, .20, 0)); N.k(mo, 4.4, .95, .14, 0, 1.55, 9.62, .06, (-.06, 0, 0)); handabdruck(N, stoff('druck', '#0c0d11', '#050507', rau=1), 0, 2.30, 5.75, 1.18); s.teil('brust', N, 30)
     for q, v in (('L', 1), ('R', -1)):
         N = Netz('schplatte'); [N.k(m, 1.15 - .2 * i, 1.7, 2.1 - .4 * i, v * (2.85 + .45 * i), .1, 7.9 + .75 * i, .10, (0, v * (.50 + .12 * i), 0)) for i in range(2)]; s.teil('oberarm' + q, N, 30)
+        N = Netz('beinplatte'); N.k(m, 1.15, .55, 1.7, v * .75, -.85, 3.35, .10, (-.06, 0, v * -.10)); s.teil('bein' + q, N, 30)
+        N = Netz('schienplatte'); N.k(m, 1.0, .55, 1.75, v * .85, -.75, 1.25, .10, (.05, 0, v * -.08)); N.k(m, 1.5, 1.7, .42, v * .85, -.35, .22, .08); s.teil('wade' + q, N, 30)
         N = Netz('armplatte'); N.k(m, .75, 1.25, 2.3, v * 3.75, .15, 4.7, .10, (0, v * -.05, 0)); s.teil('unterarm' + q, N, 30)
+    N = Netz('huefplatte'); [N.k(m, 1.0 - .12 * abs(i), .42, 2.3 - .45 * abs(i), i * .92, -.98 + .22 * abs(i), 4.55 + .12 * abs(i), .09, (-.05, 0, -.22 * i)) for i in (-1, 0, 1)]; [N.k(m, 1.0, .42, 2.0, i * .95, .95 - .15 * abs(i), 4.6, .09, (.05, 0, .2 * i)) for i in (-1, 0, 1)]; N.add(rohr([(1.62 * math.cos(a), 1.02 * math.sin(a), 5.72) for a in np.linspace(0, TAU, 29)[:-1]], .20, 8, False), eisenst('#4a4e58', .5)); s.teil('huefte', N, 30)
     return s
 # ------------------------------------------------ Menge
 def gebacken(F, eltern=None):
@@ -36,10 +39,15 @@ def gebacken(F, eltern=None):
     def geh_(o):
         if o.type == 'MESH' and not o.hide_render: L.append(o)
         [geh_(c) for c in o.children]
-    geh_(F.w); dg = bpy.context.evaluated_depsgraph_get(); inv = F.w.matrix_world.inverted(); K = []
+    geh_(F.w); dg = bpy.context.evaluated_depsgraph_get(); inv = F.w.matrix_world.inverted(); K = []; G = []
     for o in L:
-        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg); q = bpy.data.objects.new('b', me); bpy.context.scene.collection.objects.link(q); q.matrix_world = inv @ o.matrix_world; K.append(q)
-    bpy.ops.object.select_all(action='DESELECT'); [q.select_set(True) for q in K]; bpy.context.view_layer.objects.active = K[0]; bpy.ops.object.join(); o = bpy.context.view_layer.objects.active; me = o.data; me.transform(o.matrix_world); o.matrix_world = Matrix.Identity(4); o.scale = (F.gr,) * 3; me.name = 'volk_' + F.w.name; o.location = (0, 0, -90); return o
+        me = bpy.data.meshes.new_from_object(o.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg); q = bpy.data.objects.new('b', me); bpy.context.scene.collection.objects.link(q); q.matrix_world = inv @ o.matrix_world; mal = any(m and m.name.startswith('kopf_') for m in me.materials); (G if mal else K).append(q)   # Gesicht hängt an der Lage des Kopfes: eigenes Teil
+    bpy.ops.object.select_all(action='DESELECT'); [q.select_set(True) for q in K]; bpy.context.view_layer.objects.active = K[0]; bpy.ops.object.join(); o = bpy.context.view_layer.objects.active; me = o.data; me.transform(o.matrix_world); o.matrix_world = Matrix.Identity(4); o.scale = (F.gr,) * 3; me.name = 'volk_' + F.w.name; o.location = (0, 0, -90)
+    for q in G:
+        for i, m in enumerate(q.data.materials):
+            if m and m.name.startswith('kopf_'): q.data.materials[i] = m.copy()
+        M_ = q.matrix_world.copy(); q.parent = o; q.matrix_parent_inverse = Matrix.Identity(4); q.matrix_local = M_
+    return o
 def seilst(): return leuchte('seil', SEIL, 5.0)
 class Reihe:
     """Menschen hintereinander, mit Seil verbunden; fallen nacheinander wie Dominosteine nach hinten
@@ -48,14 +56,14 @@ class Reihe:
         R = _r.Random(saat); s.P = P; s.ordn = ordn or list(range(len(P))); s.O = []; s.dz = [R.uniform(-.06, .06) for _ in P]; s.w = punkt('reihe'); s.w['beweglich'] = 1; V = D['vorrat']; s.S = []; j = -1
         N = Netz('rseil'); n = 9; N.add(rohr([(0, .55 + abstand * i / n, 3.05 - .34 * math.sin(PI * i / n)) for i in range(n + 1)], .045, 6), seilst()); SO = N.fertig(gewicht=False); SO.location = (0, 0, -90)
         for x, y, d in P:
-            k = R.randrange(len(V)); k = (k + 1) % len(V) if k == j else k; j = k; q = V[k].copy(); bpy.context.scene.collection.objects.link(q); q.parent = s.w; q['beweglich'] = 1; s.O.append(q); u = SO.copy(); bpy.context.scene.collection.objects.link(u); u.parent = q; u.location = (0, 0, 0); u.scale = (1 / q.scale[0],) * 3; s.S.append(u)
-    def pose(s, t=-1.0, takt=.075, von=0, bis=None, st=1.0, dauer=.42, T=0.0, rueck=None):
+            k = R.randrange(len(V)); k = (k + 1) % len(V) if k == j else k; j = k; q = V[k].copy(); bpy.context.scene.collection.objects.link(q); q.parent = s.w; q['beweglich'] = 1; s.O.append(q); [klon(c, q) for c in V[k].children]; u = SO.copy(); bpy.context.scene.collection.objects.link(u); u.parent = q; u.location = (0, 0, 0); u.scale = (1 / q.scale[0],) * 3; s.S.append(u)
+    def pose(s, t=-1.0, takt=.075, von=0, bis=None, st=1.0, dauer=.42, T=0.0, rueck=None, lehn=0.0):
         """t = Sekunden seit dem Stoß; Person i kippt ab ordn*takt; bis = so viele fallen; st < 0 = nach vorn; rueck = von hinten gezählt (größte Ordnung zuerst)"""
         O_ = s.ordn if rueck is None else [rueck - q for q in s.ordn]
         for i, (o, (x, y, d)) in enumerate(zip(s.O, s.P)):
-            k = O_[i]; u = t - max(0, k - von) * takt; q = 0.0 if u <= 0 or k < von or (bis is not None and k >= bis) else min(1, u / dauer) ** 2; a = (1.36 + s.dz[i]) * q; a += .05 * math.sin(max(0, u - dauer) * 16) * math.exp(-7 * max(0, u - dauer)) if u > dauer else 0
+            k = O_[i]; u = t - max(0, k - von) * takt; q = 0.0 if u <= 0 or k < von or (bis is not None and k >= bis) else min(1, u / dauer) ** 2; q = lehn if bis is not None and k >= bis else q; a = (1.36 + s.dz[i]) * q; a += .05 * math.sin(max(0, u - dauer) * 16) * math.exp(-7 * max(0, u - dauer)) if u > dauer else 0
             z = .02 * math.sin(T * 2.2 + i * 1.7) if q == 0 else 0; o.location = (x, y, 0); o.rotation_euler = (-a * st - z * .4, 0, d + s.dz[i] * 1.5)
-    def kopf(s, i, h=6.35): o = s.O[i]; return o.location + o.rotation_euler.to_matrix() @ Vector((0, 0, h))
+    def kopf(s, i, h=6.75): o = s.O[i]; return o.location + o.rotation_euler.to_matrix() @ Vector((0, 0, h))
 class Zahl:
     """leuchtende Zahl über einem Kopf, schaut immer in die Kamera"""
     def __init__(s, text, c=SEIL, gr=1.15, st=6.0): s.w = punkt('zahl' + text); s.w['beweglich'] = 1; s.o = schrift(text, gr, leuchte('zahl' + c, c, st), dicke=.05, font='fett', eltern=s.w); s.o.visible_shadow = False
@@ -76,7 +84,7 @@ class Strahlen:
 class Spuren:
     """Ivos Stiefel pflügen Rillen in die Platten"""
     def __init__(s):
-        N = Netz('rillen'); st = stoff('rille', '#07080b', rau=1); [N.k(st, 1.0, .20, .03, .5, v * .42, .0, .01) for v in (-1, 1)]; [N.k(st, .05, .34, .05, .1 + .17 * i, v * .42 + .02 * (-1) ** i, .0, .01, (0, 0, .5 * (-1) ** i)) for i in range(5) for v in (-1, 1)]; s.o = N.fertig(gewicht=False); s.o['beweglich'] = 1
+        N = Netz('rillen'); st = stoff('rille', '#050608', rau=1); ra = stoff('rillrand', '#8d95a6', '#4a5060', rau=.8, skala=3, beule=.6, bskala=9); [N.k(st, 1.0, .20, .03, .5, v * .42, .0, .01) for v in (-1, 1)]; [N.k(ra, 1.0, .10, .14, .5, v * .42 + w * .17, .02, .02) for v in (-1, 1) for w in (-1, 1)]; s.o = N.fertig(gewicht=False); s.o['beweglich'] = 1
     def pose(s, x0, x1, y=0.0): zeig_(s.o, abs(x1 - x0) > .1); s.o.location = (x0, y, .02); s.o.scale = (x1 - x0 if abs(x1 - x0) > .01 else .01, 1, 1)
 # ------------------------------------------------ Stadt
 def plattenhaus(N, x, y, b, t, h, d, M, li, R):
@@ -122,13 +130,13 @@ def stadt(klar_=False):
     def reset():
         r0(); [zeig_(o, False) for K in (D['krone'], D['krone2'], D['funken']) for o in K.O]; D['stern'].pose(-1, []); D['asche'].an = 0.0 if klar_ else 1.0; D['z0'].aus(); D['z1'].aus(); [z.aus() for z in D['zz']]; D['rille'].pose(0, 0); D['strahl'].pose((0, 0, 0), 0, an=False)
         for q in ('reihe', 'faecher'): D[q].w.location = (0, 0, 0); D[q].w.rotation_euler = (0, 0, 0); D[q].pose()
-    D['reset'] = reset; return D
+    D['reset'] = lambda: (reset(), 'pranke' in D and setattr(D['pranke'], 'location', (0, 0, -300))); return D
 ORTE.update(r=lambda: stadt(False), m=lambda: stadt(True))
 # ------------------------------------------------ Helfer
 def redet(T, *nr): return {'kiefer': (.10 + .34 * abs(math.sin(T * 7.3)) * (.6 + .4 * math.sin(T * 3.1)), 0, 0)} if any(S_.Z(n) - .05 <= T <= S_.Z(n + '.ende') + .05 for n in nr) else {}
 def riese(D, x, y, T, w=None, dreh_=0.0, z=0.0, kipp=0.0):
     q = math.sin(T * 1.6); w = w or RUHE; M = D['riese']; M.pose(x, y, z, dreh_, kipp, {**w, 'brust': (w.get('brust', (0, 0, 0))[0] + .04 * q, w.get('brust', (0, 0, 0))[1], w.get('brust', (0, 0, 0))[2] + .015 * math.sin(T * .9))}); return M
-def null(D, T, h=6.7, gr=1.0, F=None, z='z0'):
+def null(D, T, h=6.95, gr=1.0, F=None, z='z0'):
     """Zahl über Ivos Kopf"""
     F = F or D['ivo']; Q = D[z[0]][z[1]] if isinstance(z, tuple) else D[z]; bpy.context.view_layer.update(); p = F.kopf.matrix_world @ Vector((0, 0, 0)); Q.pose((p.x, p.y, p.z + (h - 5.0) * F.gr), T, gr)
 STEMM = dict(rumpf=(.30, .0, 0), kopf=(-.22, 0, 0), aL=(1.45, -.12), aR=(1.45, -.12), w=.35, bL=.75, bR=-.70, hoch=-.42)   # beide Hände nach vorn, breit im Stand
@@ -136,18 +144,33 @@ RUECK = dict(rumpf=(-.22, 0, 0), kopf=(.25, 0, 0), aL=(-.35, .55), aR=(-.35, .55
 HOLT = {**RUHE, 'brust': (-.18, .55, 0), 'oberarmR': (.85, .35, 0), 'unterarmR': (-1.9, 0, 0), 'fingerR': (.2, 0, 0), 'oberarmL': (-.9, -.35, 0), 'unterarmL': (-.5, 0, 0), 'beinL': (-.35, 0, 0), 'wadeL': (.3, 0, 0), 'beinR': (.25, 0, 0)}
 STOSS = {**RUHE, 'huefte': (.15, 0, 0), 'brust': (.35, -.45, 0), 'oberarmR': (-1.35, .05, 0), 'unterarmR': (-.10, 0, 0), 'fingerR': (.35, 0, 0), 'oberarmL': (.5, -.45, 0), 'unterarmL': (-.9, 0, 0), 'kiefer': (.45, 0, 0), 'beinL': (-.55, 0, 0), 'wadeL': (.35, 0, 0), 'beinR': (.45, 0, 0)}
 def fg(F, t, L, au='ernst', blick=(0, 0), lid=0): Kampf(F, L).stell(t); F.gesichtsbild(au, blick, lid)
-IX = -4.0; RX = IX - 9.9; RY = 3.7   # Ivos Platz in der Straße; Riese so, dass seine rechte Hand genau vor Ivo landet
+IX = -4.0; RX = IX - 8.2; RY = 2.95   # Ivos Platz in der Straße; Riese so, dass seine rechte Hand genau vor Ivo landet
 def stoss(D, T, q, x=RX, y=RY, d=HP, zurueck=0.0):
     """q 0 = ausgeholt, 1 = Hand ist da"""
     return riese(D, x, y, T, misch(HOLT, STOSS, q), d)
 def prall(D, t, L, st=1.0, x=IX, y=0.0, z=4.1):
     """Stern, Funken, Wasserkrone für jeden Stoß L = [zeit]"""
     X = [(q, (x - .55, y - .5, z), 1.25 * st) for q in L]; D['stern'].pose(t, X); D['funken'].pose(t, X, 1.2 * st); D['krone'].pose(t, [(q, (x - .2, y, 0), 1.0 * st) for q in L]); return X
-def alle_an(D, w, x=IX):
+def alle_an(D, w, x=IX, seite=1, st=0.0, T=0.0):
     """die ganze Stadt hängt an Ivos Rücken: Fächer + Seile, w = 0..1"""
     D['faecher'].w.location = (x, 0, 0); D['strahl'].pose((0, 0, 0), 0, an=False)
     for i, (o, p) in enumerate(D['strahl'].O):
         q = klemm(w * 1.8 - .8 * i / 14); zeig_(o, q > 0)
         if q <= 0: continue
-        a = Vector((p[0] + x, p[1], p[2])); v = (Vector((x + .85, 0, 4.05)) - a) * q; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = v.to_track_quat('Z', 'Y'); o.scale = (.045, .045, max(.01, v.length))
+        a = Vector((p[0] + x, p[1], p[2])); a.z += st * math.sin(T * 47 + i * 2.1); v = (Vector((x + .85 * seite, 0, 4.05)) - a) * q; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = v.to_track_quat('Z', 'Y'); o.scale = (.045, .045, max(.01, v.length))
 LAUFR = {**RUHE, 'wadeL': (.35, 0, 0), 'wadeR': (.35, 0, 0), 'oberarmL': (-.5, -.35, 0), 'oberarmR': (.35, .35, 0)}
+def seil_(D, i, a, b, dick=.05):
+    """ein einzelnes leuchtendes Seilstück von a nach b"""
+    o = D['strahl'].O[i][0]; zeig_(o, True); a, b = Vector(a), Vector(b); v = b - a; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = v.to_track_quat('Z', 'Y'); o.scale = (dick, dick, max(.01, v.length))
+def flut(D, t, x=IX, takt=.11, lehn=0.0, bis=13, T=0.0):
+    """die Stadt fällt vom fernen Ende her auf Ivo zu"""
+    D['faecher'].w.location = (x, 0, 0); D['faecher'].pose(t, takt, 0, bis, -1.0, .40, T, 13, lehn)
+def pranke(gr=15.0):
+    """die Hand von dem, der ganz am Anfang geschoben hat: höher als alle Häuser"""
+    W = punkt('pranke'); W['beweglich'] = 1; N = Netz('prankn'); m = festung.mauerst('#4c5262', 'prst', 6.0); N.k(m, 1.5 * gr, .55 * gr, 1.6 * gr, 0, 0, 0, .10 * gr)
+    for i, (a, l) in enumerate(((-.20, 1.15), (-.07, 1.45), (.06, 1.50), (.20, 1.25))):
+        x = -.56 + .37 * i; [N.k(m, (.33 - .03 * j) * gr, (.46 - .05 * j) * gr, l / 3 * gr * .97, (x + math.sin(a) * l * (j + .5) / 3) * gr, (-.05 - .06 * j * j) * gr, (.80 + l * (j + .5) / 3) * gr, .05 * gr, (.10 * j, a, 0)) for j in range(3)]
+    N.k(m, .36 * gr, .44 * gr, .75 * gr, 1.0 * gr, -.05 * gr, -.05 * gr, .06 * gr, (0, .75, 0)); N.k(m, .33 * gr, .40 * gr, .6 * gr, 1.42 * gr, -.12 * gr, .38 * gr, .06 * gr, (0, .45, 0)); N.k(m, 1.1 * gr, .5 * gr, 3.0 * gr, 0, .1 * gr, -2.1 * gr, .08 * gr); N.fertig(W, winkel=40); return W
+KNIE = {**RUHE, 'huefte': (.10, 0, 0), 'brust': (.25, 0, 0), 'kopf': (.12, 0, 0), 'beinL': (-1.45, 0, 0), 'wadeL': (1.50, 0, 0), 'beinR': (.05, 0, 0), 'wadeR': (1.50, 0, 0), 'fussR': (.6, 0, 0), 'oberarmL': (-.45, -.20, 0), 'oberarmR': (-.10, .30, 0)}; KZ = -3.2
+def ko(F, dx=0.0, dy=0.0, dz=0.0): bpy.context.view_layer.update(); return F.kopf.matrix_world @ Vector((0, 0, 0)) + Vector((dx, dy, dz))
+def spot(D, x, watt=420, y=-3.2, z=5.8): D['kl'].location = (x, y, z); D['kl'].data.energy = watt; D['kl'].data.color = (.86, .92, 1.0)   # holt eine kleine Figur aus dem Dunkel
