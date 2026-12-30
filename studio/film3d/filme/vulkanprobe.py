@@ -11,5 +11,7 @@ def p4(D, t, T): bekifft(D['bo'], T, -2.4, 0, .2, 'high_ernst', (.4, -.4)); D['v
 @shot('s', 4, 'bo', 'vulk', 'schlange')
 def p5(D, t, T): bekifft(D['bo'], T, -2.5, .5, 0, 'high'); D['vulk'].pose(-5.5, .5, 0, .2, T); fk(t, 1, ((-4, -15, 4), (3, 3, 4.6)), ((-4, -15, 4), (3, 3, 4.6)), 58)
 @shot('s', 5, 'bo', 'vulk', 'mama', 'mond')
-def p6(D, t, T): bekifft(D['bo'], T, -2.0, -1, 0, 'high_staunt', (0, 1)); D['vulk'].pose(2, -1, 0, -.2, T, (0, 1)); D['mama'].pose(0, 34, 0, 0, T, (0, -.8)); D['mond'].location = (13, 50, 34); D['mond'].scale = (5,) * 3; fk(t, 1, ((0, -14, 1.6), (0, 10, 11)), ((0, -14, 1.6), (0, 10, 11)), 68)
+def p6(D, t, T): bekifft(D['bo'], T, -2.2, -3, PI, 'high_staunt', (0, 1)); D['vulk'].pose(1.6, -3, 0, PI, T, (0, 1)); D['mama'].pose(1, -46, 0, PI, T, (0, -.8), arme=(.2, .3)); D['mond'].location = (0, 0, -90); fk(t, 1, ((0, 5.0, 2.2), (.3, -20, 8.5)), ((0, 5.0, 2.2), (.3, -20, 8.5)), 66)
+@shot('s', 6, 'bo', 'vulk', 'mama')
+def p7(D, t, T): bekifft(D['bo'], T, -2.0, -36, .2, 'high_redet', (0, .6)); D['vulk'].pose(0, 0, -90); D['mama'].pose(1, -28, 0, 0, T, (-.3, -.9), lid=.2, arme=(.5, .4)); fk(t, 1, ((0, -62, 5), (0, -28, 13)), ((0, -62, 5), (0, -28, 13)), 52)
 start(1.0)
