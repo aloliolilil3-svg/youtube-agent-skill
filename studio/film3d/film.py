@@ -65,6 +65,7 @@ def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.73):
             V = [w['wort'] for w in W[i:i + n]]; t = ' '.join(V)
             if len(t) > Z: k = min(range(1, len(V)), key=lambda q: abs(len(' '.join(V[:q])) - len(' '.join(V[q:])))) if len(V) > 1 else 0; t = ' '.join(V[:k]) + '\\N' + ' '.join(V[k:]) if k else t
             e = W[i + n]['start'] if i + n < len(W) else s['ende'] + .12; L.append((W[i]['start'], e, t.rstrip(',.') if not t.endswith('...') else t)); i += n
+    L = [(a, min(b, L[k + 1][0]) if k + 1 < len(L) else b, t) for k, (a, b, t) in enumerate(L)]  # nie zwei Untertitel zugleich (dichte deutsche Sätze)
     f = lambda t: f'{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}'
     o = f'[Script Info]\nPlayResX: {br}\nPlayResY: {ho}\nWrapStyle: 2\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: U,Noto Sans,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H60000000,0,0,0,0,114,100,1,0,1,11,5,5,20,20,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
     tief = [tuple(float(x) for x in q.split('-')) for q in os.environ.get('TIEF', '').split(',') if q]  # TIEF="39.2-43.9": dort stehen die Untertitel weiter unten (Schrift im Bild)

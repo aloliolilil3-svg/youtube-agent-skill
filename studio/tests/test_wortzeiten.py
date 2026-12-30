@@ -74,6 +74,13 @@ class WortzeitenTest(unittest.TestCase):
         self.assertAlmostEqual(starts[1], 1.75)  # „I“ beginnt am Ende der Pause
         self.assertAlmostEqual(starts[2], 1.86)  # „didn't“ bleibt: zwischen Pause und ihm liegt „I“
 
+    def test_drei_woerter_auf_einem_fleck_werden_verteilt(self):
+        # Messung misslungen: alle Wörter am Satzanfang – dann nach Länge verteilen, jedes Wort bleibt sichtbar
+        erkannt = [("Honestly", 1.0), ("I", 1.0), ("didn't", 1.0), ("really", 1.0), ("care", 1.0)]
+        starts, _ = wz.woerter_im_satz(SATZ, erkannt, huelle(4.0))
+        self.assertEqual(starts[0], 1.0)
+        self.assertTrue(all(b - a > 0.1 for a, b in zip(starts, starts[1:])), starts)
+
     def test_fehlende_woerter_anteilig_zwischen_nachbarn(self):
         satz = {"nr": 2, "text": "Some kids – others drew unicorns.", "start": 4.0, "ende": 6.0}
         erkannt = [("Some", 4.0), ("kids", 4.2), ("others", 4.8), ("drew", 5.2), ("unicorns", 5.5)]
