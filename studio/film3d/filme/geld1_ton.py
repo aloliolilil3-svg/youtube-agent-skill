@@ -5,7 +5,7 @@ TON = [
     ('S02~miss', 'papier', .6), ('S02~payment', 'muenze', .5), ('S02~knocks', 'klopfen', 1.0), (('S02~knocks', .60), 'knarren', .7),
     ('S03~bites', 'knusper', .9), ('S03~small', 'trippeln', .7), (('S03.ende', -.15), 'boing', .4), ('S04~swallows', 'gebruell', .95), (('S04~swallows', .20), 'stein', 1.0), (('S04~house', .15), 'scheppern', .9), ('S04.ende', 'platsch', .5),
     ('S05', 'trippeln', .9), (('S05', .5), 'monster_knurren', .9), ('S05~debts', 'trippeln', .8), ('S06', 'wusch', .5), ('S06~buy', 'herzschlag', .8), ('S07~coin', 'muenze', 1.0), (('S07~coin', .05), 'pling', .5),
-    ('S08~debt', 'muenze', .9), (('S08', .1), 'monster_knurren', .5), ('S09~debt', 'muenze', .9), (('S09', .1), 'klirr', .6), ('S10~widow', 'trippeln', .9), ('S10~nine', 'monster_jaulen', .8), ('S10~debt', 'muenze', .7),
+    ('S08~debt', 'muenze', .9), (('S08', .1), 'monster_knurren', .5), ('S09~debt', 'muenze', .9), (('S09', .1), 'klirr', .6), ('S10~widows', 'trippeln', .9), ('S10~nine', 'monster_jaulen', .8), ('S10~debt', 'muenze', .7),
     ('S11~laughed', 'tuer', .3), (('S11~laughed', .1), 'klopfen', .4), ('S12~funeral', 'gong', .8), ('S13~winter', 'wind', .8), ('S13~three', 'schrecken', .5), (('S13~three', .1), 'muenze', .7),
     ('S14~eaten', 'monster_knurren', 1.0), (('S14', .15), 'bumm', .6), (('S14', .95), 'bumm', .7), ('S15~asked', 'licht_aus', .4), ('S15~nobody', 'herzschlag', .7), (('S16', .1), 'kaelte', .7), (('S16.ende', -.1), 'schimmer', .5),
     ('S17', 'bumm', .8), (('S17', .5), 'bumm', .8), (('S17', 1.0), 'bumm', .8), (('S17', 1.5), 'bumm', .8), ('S18~soldiers', 'klinge', .9), (('S18', .1), 'schockwelle', .6), ('S19~girl', 'wind', .6), ('S20', 'schnauben', .4), ('S20~stop', 'wusch', .5),
