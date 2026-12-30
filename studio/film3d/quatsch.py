@@ -37,6 +37,7 @@ def bo(name='bo', gr=1.0):
         if n == 'latsch': t = stoff('pluesch', '#e86a8a', '#b03a5c', rau=1, skala=6, menge=.7, beule=1.4, bskala=26); N.k(t, 1.16, 1.50, .46, 0, -.24, -1.66, .20, seg=5); N.k(stoff('latschsohle', '#3a2a30', rau=.9), 1.18, 1.54, .12, 0, -.24, -1.90, .05)
         else: t = tuch('#f2c23a', 'glatt'); N.k(t, 1.04, .62, .44, 0, -.52, -1.68, .16, seg=5); N.k(tuch('#d6463c', 'glatt'), 1.06, .20, .30, 0, -.80, -1.72, .09, seg=4)
         N.fertig(P, winkel=60)
+    h = stoff('handflaeche', haut, klar(haut, .86), rau=.65, skala=4, menge=.4, beule=.2, bskala=18); [((lambda N: (N.k(h, .90, .90, .10, 0, 0, -1.615, .04), N.fertig(P, winkel=60)))(Netz('handfl'))) for P in (F.armL, F.armR)]  # glatte Handflaeche
     # hochgeschobene Schlafmaske mit aufgemalten wachen Augen
     N = Netz('maske'); m = stoff('maskenstoff', '#1f7a80', '#0f4a52', rau=.6, skala=5, menge=.5, beule=.3, bskala=30); [N.add(kugel(.36, .10, .20, 26), m, (v * .30, -.70, 1.10), (-.30, 0, 0)) for v in (-1, 1)]; N.k(m, .5, .12, .22, 0, -.70, 1.10, .05, (-.30, 0, 0))
     we = stoff('mweiss', '#f6f2e6', rau=.6); sw = stoff('mschwarz', '#17131a', rau=.5); [(N.add(kugel(.19, .04, .13, 20), we, (v * .30, -.785, 1.085), (-.30, 0, 0)), N.add(kugel(.075, .04, .085, 16), sw, (v * .30 + .02, -.815, 1.075), (-.30, 0, 0))) for v in (-1, 1)]
