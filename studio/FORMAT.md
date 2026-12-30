@@ -9,6 +9,21 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
+### ★★★★★★★★★★★ AUFSTIEG (Beispiel des Besitzers, 30.12.2026: „diese story ist auch sehr spannend, analysiere sie von der story her und baue mir solche“)
+Warum es fesselt (gemessen: 130 s, rund 80 Schnitte, im Schnitt alle 1,6 s ein neues Bild):
+1. **Satz 1 = falsche Wahl + Zahl + Spott.** Der Held nimmt freiwillig, was keiner will. Bild 0 zeigt schon den Sieg.
+2. **Die Welt in 15 s als Liste:** drei starke Wege mit großer Zahl, dann der verachtete Weg mit der Zahl 0.
+3. **Der Makel ist in Wahrheit der Vorteil.** Der Grund, warum alle lachen, ist genau der Grund, warum er gewinnt.
+4. **Demütigung mit wörtlicher Rede**, dann ein stiller Satz des Meisters, der neugierig macht.
+5. **Geheimer Ort + klare Regel**, danach Training in 4 Zahlen-Schritten (jeder Schritt 2–3 s, erst Niederlage, dann kleiner Sieg).
+6. **Kampf:** Gegner prahlt → Held tut fast nichts → falsche Niederlage → ein Schlag → Stille im Publikum.
+7. **Nachschlag:** der Mächtige steht auf, „unmöglich“, und der Held sagt, das sei erst der kleinste gewesen.
+8. **Schluss offen:** stärkerer Gegner, verbotene Hilfe, Schnitt.
+Bild: jede Gruppe eine Farbe, Zahlentafeln und Stempel oben, Gesicht in jedem zweiten Bild, ein Riese gegen eine kleine Figur, Schlüsselwort im Untertitel gelb und größer.
+**Unsere Umsetzung:** Erzählerstimme, eigene Welt mit EINER verrückten Regel, dunkler scharfer Look, 1080×1920, 60 Bilder, Teile bis 1 min, Monster schreien, Teil 2 löst auf und dreht noch einmal.
+**NICHT übernehmen:** Akademie mit Meistern zur Wahl, Knochen-/Grabmeister, Turnier in der Arena, Säbelzahntier, Namen und Sätze des Beispiels.
+Eigene Filme: 568 „Schulden mit Zähnen“, 570 „Nur ein Radiergummi“ (je 2 Teile).
+
 ### ★★★★★★★★★★ KINO-DUELL (Beispiel des Besitzers, 29.12.2026: „Analysiere jedes detail … mache unsere videos genau so in zukunft“) – FORM FÜR ALLE NEUEN BLOCKSTORYS
 Gemessen: 112 s, 56 harte Schnitte (im Schnitt alle 2,0 s; im Kampf und im Gespräch gleich), 30 Bilder/s, eine einzige Nacht an einem einzigen Ort.
 **Aufbau**
