@@ -1,9 +1,10 @@
 """Welt für „You Bought a VOLCANO by Accident“ (572, Quatsch-Story): Auktion (a), Bus (b), Wohnzimmer/Sauna (h), Straße (s). Held Bo, der kleine Vulkan und seine Mutter."""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
-from filme.kettenwelt import *; from quatsch import bo, bekifft; from bauten import holz, putz, dielen, haus, fenster, gold, tuchst, laterne; import random as _r
+from filme.kettenwelt import *; from quatsch import bo, bekifft, handflaechen; from bauten import holz, putz, dielen, haus, fenster, gold, tuchst, laterne; import random as _r
 ORTE.clear()
 def lack_(c, rau=.35): return stoff('lk' + c, c, klar(c, .8), rau=rau, skala=2, menge=.3, lack=.3)
-def figur(name, haut, haar, ges, c, c2, hose, gr=1.0, saat=5, extra=()): return Held(name, haut, haar, ges, dict(art='volk', c=c, c2=c2, arm='aermel', ca=c, hose=hose, armband=0, beingurt=0, knie='ohne_', dreck=.1, extra=list(extra)), gr=gr, saat=saat)
+def figur(name, haut, haar, ges, c, c2, hose, gr=1.0, saat=5, extra=()):
+    F = Held(name, haut, haar, ges, dict(art='volk', c=c, c2=c2, arm='aermel', ca=c, hose=hose, armband=0, beingurt=0, knie='ohne_', dreck=.1, extra=list(extra)), gr=gr, saat=saat); handflaechen(F, haut); return F
 def aukt(): return figur('aukt', '#d8a27c', ('zurueck', '#3a2a22', None), dict(iris='#5a4a8a', brauen=1.5), '#8a1f3a', '#f2e8d4', '#2a2430', 1.04, 31, ['kragen'])
 def fahrer(): return figur('fahrer', '#8a5a3e', ('kurz', '#1a1412', None), dict(iris='#4a3020', brauen=1.8, stoppel=1), '#2f5aa8', '#e8e4da', '#22304a', 1.05, 32)
 def gast(i):
