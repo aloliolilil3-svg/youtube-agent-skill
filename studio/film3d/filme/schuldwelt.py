@@ -1,7 +1,7 @@
 """Welt für „I Buy Monsters for ONE Coin“ (568): In dieser Stadt wachsen offene Schulden zu Monstern.
 Eigene Wesen: Leib aus Tinte, Augen aus Münzen mit eckigem Loch, überall alte Schuldscheine mit rotem Siegel. Signalfarbe: Münzgold."""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
-from filme.kettenwelt import *; from bauten import haus, holz, dielen, stein, tuchst; from kern import bildstoff; import bestie as BE, mund, random as _r
+from filme.kettenwelt import *; from bauten import haus, holz, dielen, stein, tuchst, laterne, pflaster; from kern import bildstoff; import bestie as BE, mund, random as _r
 from filme.dominowelt import gebacken, ko; from filme.risswelt import einmal
 ORTE.clear(); HP = PI / 2; GOLD = '#ffc23a'
 mund.MUND.wer = dict(niemand='niemand')
@@ -38,6 +38,12 @@ def behaengt(s, L):
     for o in s.zettel: o['zettel'] = 1
 def brustzettel(y=-1.0, n=3, gr=1.0, saat=1):
     R = _r.Random(saat); return [('brust', ((i - (n - 1) / 2) * 1.0 + R.uniform(-.1, .1), y + .16 * abs(i - (n - 1) / 2), 7.2 - .35 * (i % 2)), (R.uniform(-.16, -.02), R.uniform(-.25, .25), .30 * (i - (n - 1) / 2)), gr) for i in range(n)]
+def schurz(r=(1.15, .95), z=4.75, n=11, gr=1.15, saat=1, reihen=2):
+    """Rock aus Schuldscheinen rund um die Hüfte"""
+    R = _r.Random(saat); L = []
+    for k in range(reihen):
+        for i in range(n): a = TAU * (i + .5 * k) / n + R.uniform(-.08, .08); L.append(('huefte', ((r[0] + .10 * k) * math.sin(a), -(r[1] + .10 * k) * math.cos(a), z + .72 * k + R.uniform(-.08, .08)), (-.12, R.uniform(-.10, .10), a), gr * R.uniform(.9, 1.05)))
+    return L
 def knirps(name='knirps', gr=.30, h=.08):
     """die kleinste Schuld: fast nur Kopf, ein einziger Zahn, ein Zettel als Umhang"""
     K = dict(huefte=((0, 0, 2.0), None), bauch=((0, 0, 2.4), 'huefte'), brust=((0, 0, 3.0), 'bauch'), hals=((0, 0, 3.7), 'brust'), kopf=((0, 0, 4.0), 'hals'), kiefer=((0, -.2, 4.6), 'kopf'), oberarmL=((1.05, 0, 3.6), 'brust'), unterarmL=((1.75, -.05, 2.8), 'oberarmL'), handL=((2.05, -.2, 2.1), 'unterarmL'), fingerL=((2.1, -.25, 1.9), 'handL'), beinL=((.60, 0, 1.9), 'huefte'), wadeL=((.68, 0, 1.1), 'beinL'), fussL=((.70, 0, .35), 'wadeL'))
@@ -47,13 +53,13 @@ def knirps(name='knirps', gr=.30, h=.08):
 def baecker(name='baecker', gr=.62, h=.08):
     """Schuld des Bäckers: teigig und breit, Kruste auf dem Rücken, Ofenglut im Maul"""
     Y, Z = -.85, 8.35; b = maulkopf(BE.mensch(schulter=2.35, brust=1.45, arm=.92, bauch=1.7, mager=-.25, hals=.45), Y, Z, 1.12); b['form'] += [('bauch', (0, -.45, 5.9), (0, -.35, 6.5), 1.25, 1.15), ('huefte', (0, -.2, 5.1), (.5, -.1, 5.2), 1.05, .95)]
-    s = BE.Bestie(name, b, BE.hautmonster('teig', '#5a3418', '#c08a52', None, rau=.7, lack=.1, beule=.6), h, gr); maulteil(s, Y, Z, 1.12, 9, .32, .30); kr = stoff('kruste', '#a85a1e', '#4a2208', rau=.8, skala=1.6, menge=1, beule=1.0, bskala=5); N = Netz('kruste'); [N.add(kugel(1.0 - .1 * abs(i), .55, .42, 16), kr, (0, 1.25 + .05 * abs(i), 7.0 + i * .72), (.2 * i, 0, 0)) for i in (-2, -1, 0, 1)]; [N.add(kugel(.62, .5, .40, 14), kr, (v * 2.35, .1, 8.05), (0, v * .5, 0)) for v in (-1, 1)]; s.teil('brust', N, 60); N = Netz('haube'); N.add(kugel(.95, .85, .50, 18), kr, (0, Y + .25, Z + 1.32)); [N.k(stoff('schnitt', '#e8c088', rau=.9), .10, 1.0, .10, x, Y + .15, Z + 1.75 - .25 * abs(x), .04, (0, 0, .5)) for x in (-.4, 0, .4)]; s.teil('kopf', N, 60); behaengt(s, brustzettel(-1.25, 2, 1.1, 2) + [('bauch', (.2, -1.70, 6.0), (-.1, .1, 0), 1.3)]); return s
+    s = BE.Bestie(name, b, BE.hautmonster('teig', '#3a1c0c', '#8e5628', None, rau=.75, lack=.1, beule=.9), h, gr); maulteil(s, Y, Z, 1.12, 9, .32, .30); kr = stoff('kruste', '#a85a1e', '#4a2208', rau=.8, skala=1.6, menge=1, beule=1.0, bskala=5); N = Netz('kruste'); [N.add(kugel(1.0 - .1 * abs(i), .55, .42, 16), kr, (0, 1.25 + .05 * abs(i), 7.0 + i * .72), (.2 * i, 0, 0)) for i in (-2, -1, 0, 1)]; [N.add(kugel(.62, .5, .40, 14), kr, (v * 2.35, .1, 8.05), (0, v * .5, 0)) for v in (-1, 1)]; s.teil('brust', N, 60); N = Netz('haube'); N.add(kugel(.95, .85, .50, 18), kr, (0, Y + .25, Z + 1.32)); [N.k(stoff('schnitt', '#e8c088', rau=.9), .10, 1.0, .10, x, Y + .15, Z + 1.75 - .25 * abs(x), .04, (0, 0, .5)) for x in (-.4, 0, .4)]; s.teil('kopf', N, 60); behaengt(s, brustzettel(-1.25, 2, 1.1, 2) + [('bauch', (.2, -1.70, 6.0), (-.1, .1, 0), 1.3)] + schurz((1.60, 1.45), 4.9, 13, 1.2, 3)); return s
 def schmied(name='schmied', gr=.66, h=.08):
     """Schuld des Schmieds: Eisenschultern, Amboss auf dem Kopf, glühende Risse"""
     Y, Z = -.85, 8.45; b = maulkopf(BE.mensch(schulter=2.6, brust=1.35, arm=1.18, bauch=.8, mager=0, hals=.45), Y, Z, 1.0); s = BE.Bestie(name, b, BE.hautmonster('eisenhaut', '#14161c', '#4e545f', '#ff6a1a', 9.0, risse=.6, rau=.35, rissgr=1.2, ohne=8.2), h, gr); maulteil(s, Y, Z, 1.0, 11, .28, .36); e = BE.eisen('#565c68')
     N = Netz('amboss'); N.k(e, 1.5, 1.3, .30, 0, Y + .15, Z + 1.20, .06); N.k(e, 1.0, .9, .35, 0, Y + .15, Z + 1.5, .06); N.k(e, 2.3, 1.2, .55, .1, Y + .15, Z + 1.92, .07); BE.horn([(1.2, Y + .15, Z + 1.95), (1.8, Y + .15, Z + 2.0), (2.5, Y + .15, Z + 2.15)], .30, e, N, False); s.teil('kopf', N, 40)
     for q, v in (('L', 1), ('R', -1)): N = Netz('schulter'); [N.k(e, 1.5 - .25 * i, 1.7 - .2 * i, .32, v * (2.55 + .15 * i), .1, 7.75 + .34 * i, .07, (0, v * .45, 0)) for i in range(3)]; s.teil('oberarm' + q, N, 40); N = Netz('faust'); N.k(e, 1.15, 1.15, 1.35, v * 3.15, -.15, 3.1, .10); s.teil('hand' + q, N, 40)
-    behaengt(s, brustzettel(-1.15, 3, 1.0, 5)); return s
+    behaengt(s, brustzettel(-1.15, 3, 1.0, 5) + schurz((1.20, 1.0), 4.75, 11, 1.1, 4)); return s
 NB = 9
 class Witwe:
     """Schuld der Witwe: neun dünne Beine, schwarzer Schleier, viele Münzaugen"""
@@ -74,7 +80,7 @@ class Witwe:
 def hausfresser(name='fresser', gr=1.6, h=.09):
     """große Schuld: riesiger Bauch, Maul so breit wie eine Haustür"""
     Y, Z = -1.0, 8.35; b = maulkopf(BE.mensch(schulter=2.7, brust=1.5, arm=1.2, bauch=1.5, mager=-.1, hals=.6), Y, Z, 1.45); b['form'] += [('bauch', (0, -.35, 5.8), (0, -.25, 6.6), 1.35, 1.25), ('brust', (0, .85, 8.1), (0, 1.5, 8.7), .4, .05)]
-    s = BE.Bestie(name, b, leib('gross', '#0c0a12', '#3c3450', .55), h, gr); maulteil(s, Y, Z, 1.45, 13, .34, .50, ((.36, .80, 1.0), (.66, 1.06, .5))); behaengt(s, brustzettel(-1.45, 4, 1.05, 7) + [('bauch', (-.5, -1.72, 5.9), (-.08, -.12, -.2), 1.2), ('bauch', (.7, -1.62, 5.6), (-.08, .16, .25), 1.1), ('oberarmL', (2.75, -.62, 6.7), (0, .1, .3), .8), ('oberarmR', (-2.75, -.62, 6.7), (0, -.1, -.3), .8)]); return s
+    s = BE.Bestie(name, b, leib('gross', '#0c0a12', '#3c3450', .55), h, gr); maulteil(s, Y, Z, 1.45, 13, .34, .50, ((.36, .80, 1.0), (.66, 1.06, .5))); behaengt(s, [(b, (x, y + .05, z - .75), r_, g) for b, (x, y, z), r_, g in brustzettel(-1.45, 4, .95, 7)] + [('bauch', (-.5, -1.72, 5.9), (-.08, -.12, -.2), 1.2), ('bauch', (.7, -1.62, 5.6), (-.08, .16, .25), 1.1), ('oberarmL', (2.75, -.62, 6.7), (0, .1, .3), .8), ('oberarmR', (-2.75, -.62, 6.7), (0, -.1, -.3), .8)] + schurz((1.35, 1.15), 4.85, 12, 1.15, 5)); return s
 def stadtschuld(name='riese', gr=7.0, h=.075):
     """die Schuld des Verleihers: so groß wie die Stadt, auf Schultern und Rücken stehen Häuser, an ihm hängen tausend Schlüssel"""
     Y, Z = -.95, 8.45; b = maulkopf(BE.mensch(schulter=2.8, brust=1.4, arm=1.25, bauch=.95, mager=.12, hals=.5), Y, Z, 1.2); b['form'] += [('brust', (0, .9, 8.1 - .5 * i), (0, 1.8, 8.8 - .5 * i), .30, .04) for i in range(4)]
@@ -88,7 +94,7 @@ def stadtschuld(name='riese', gr=7.0, h=.075):
     N = Netz('schl'); [sk(N, x + R.uniform(-.05, .05), -1.02 + .22 * abs(x) ** 1.6 * .5 - .1, 7.55 - .62 * k + .18 * abs(x), R.uniform(.8, 1.15)) for k in range(2) for x in np.linspace(-1.5, 1.5, 11)]; s.teil('brust', N, 30); N = Netz('schl2'); [sk(N, x, -.98 + .12 * abs(x), 5.75 - .1 * (i % 2), 1.0) for i, x in enumerate(np.linspace(-.95, .95, 9))]; s.teil('bauch', N, 30); behaengt(s, brustzettel(-1.22, 3, .8, 9)); return s
 # ------------------------------------------------ Menschen
 def nela(name='nela', gr=.94): return Held(name, '#c98f68', ('bob', '#14121a', '#4a3a66'), dict(iris='#ffb02a', wimpern=1, gross=1.12, narben=[(18, 66, 30, 76, 'schmutz')]), dict(art='rin', c='#7a5418', c2='#d8c49a', arm='aermel', ca='#7a5418', hose='#262230', extra=[('schal', '#2c4a56'), 'schoss']), gr=gr, saat=171)
-def verleiher(name='verl', jung=False): return Held(name, '#e4c6ac', ('zurueck', '#1e1a20' if jung else '#cfcad2', None), dict(iris='#8a2a2a', brauen=1.3, ringe=0 if jung else 1), dict(art='general', c='#3a1026', wappen='#e6b23c', arm='platten', knie='platte', metall='#e0a83a', hose='#1c1620', extra=['schulter', ('kragen', '#e0a83a'), ('umhang', '#57122e')]), gr=1.14, saat=173)
+def verleiher(name='verl', jung=False): return Held(name, '#d6b090', ('zurueck', '#1e1a20' if jung else '#cfcad2', None), dict(iris='#8a2a2a', brauen=1.4, ringe=0 if jung else 1, stoppel=0 if jung else 1), dict(art='general', c='#3a1026', wappen='#e6b23c', arm='platten', knie='platte', metall='#e0a83a', hose='#1c1620', extra=['schulter', ('kragen', '#e0a83a'), ('umhang', '#57122e')]), gr=1.14, saat=173)
 def soldat5(): return Held('soldg', '#c89a78', ('glatze', '#2a2018', None), dict(iris='#6a5a4a'), dict(art='wache', c='#3a2432', wappen='#e6b23c', arm='platten', knie='platte', metall='#c8963a', hose='#1e1a22', extra=['helm', 'schulter', ('umhang', '#3a1424')]), gr=1.04, saat=175)
 def alt(i): return Held(f'alt{i}', ('#e0b896', '#c89878')[i], (('zurueck', '#dcd6d0', None), ('glatze', '#c8c4be', None))[i], dict(iris='#7a8a6a', ringe=1), dict(art='volk', c=('#5a4a6a', '#4a5a4a')[i], c2='#c4b494', arm='aermel', ca='#c4b494', hose='#2c2832', armband=0), gr=(.90, .96)[i], saat=177 + i)
 def kind(): return Held('kind', '#b87a52', ('kurz', '#2a1a12', None), dict(iris='#6a4a2a', gross=1.22, ringe=1, narben=[(16, 66, 28, 76, 'schmutz'), (66, 60, 76, 70, 'schmutz')]), dict(art='volk', c='#6a5a48', c2='#8a7a60', arm='aermel', ca='#8a7a60', hose='#3a3238', armband=0), gr=.66, saat=181)
@@ -109,19 +115,19 @@ class Buch:
 class Augenfeld:
     """312 Augenpaare im Dunkeln; auf(q) öffnet sie nacheinander"""
     def __init__(s, n, ort, saat=3):
-        R = _r.Random(saat); s.w = punkt('augenfeld'); s.O = []; N = Netz('paar'); g = muenzst(4); dk = stoff('hoehle', '#030203', rau=1); [(N.add(walze(.26, .06, 18), g, (v * .34, 0, 0), (HP, 0, 0)), N.k(dk, .17, .06, .17, v * .34, -.03, 0, .01)) for v in (-1, 1)]; o = N.fertig(gewicht=False); o.location = (0, 0, -90); s.P = []
+        R = _r.Random(saat); s.w = punkt('augenfeld'); s.O = []; N = Netz('paar'); g = muenzst(3); dk = stoff('hoehle', '#030203', rau=1); [(N.add(walze(.26, .06, 18), g, (v * .34, 0, 0), (HP, 0, 0)), N.k(dk, .13, .06, .13, v * .34, -.03, 0, .01)) for v in (-1, 1)]; o = N.fertig(gewicht=False); o.location = (0, 0, -90); s.P = []
         for i in range(n):
             for _ in range(60):
                 p = ort(R, i); 
-                if all((p[0] - q[0]) ** 2 + (p[2] - q[2]) ** 2 > .62 for q in s.P): break
+                if all((p[0] - q[0]) ** 2 + (p[2] - q[2]) ** 2 > .95 for q in s.P): break
             s.P.append(p); q = o.copy(); bpy.context.scene.collection.objects.link(q); q.parent = s.w; q.location = p; q.rotation_euler = (0, R.uniform(-.25, .25), 0); s.O.append(q)
-        s.z = [R.random() for _ in s.O]; s.g = [R.choice((.6, .8, 1.0, 1.25, 1.6)) for _ in s.O]
+        s.z = [R.random() for _ in s.O]; s.g = [R.choice((.55, .7, .85, 1.0, 1.35)) for _ in s.O]
     def auf(s, q, T=0.0):
         for o, z, g in zip(s.O, s.z, s.g): a = klemm((q - z * .8) / .2); bl = 0 if ((T + z * 37) % 3.7) < .12 else 1; o.hide_render = bool(a <= 0); o.scale = (g, g, max(.02, g * a * bl))
 class Bodenriss:
     """goldener Riss im Pflaster: wächst von der Mitte nach außen"""
     def __init__(s, name='riss', arme=7, r=9.0, saat=2, br=.42):
-        R = _r.Random(saat); s.w = punkt(name); gl = leuchte('rissgold', '#ffa81e', 7); dk = stoff('rissrand', '#0c0908', rau=1)
+        R = _r.Random(saat); s.w = punkt(name); gl = leuchte('rissgold', '#ff8a12', 4); dk = stoff('rissrand', '#0c0908', rau=1)
         for m, k, z in ((dk, 1.0, .05), (gl, .52, .08)):
             R = _r.Random(saat); V = []; Q = []
             for a in range(arme):
@@ -141,7 +147,7 @@ def zahl(D, text, p, gr=1.0, rot=0.0):
     P = D['zahl'][text]; zeig(P, True); P.location = p; P.rotation_euler = (0, 0, rot); P.scale = (max(.001, gr),) * 3
 def zahlen(D, L):
     D['zahl'] = {}; g = leuchte('zahlgold', '#ffcf4a', 2.4); dk = stoff('zahlrand', '#1a0f08', rau=1); D['zahlen'] = []
-    for t in L: P = punkt('zahl' + t); schrift(t, 1.5, g, (0, 0, 0), eltern=P, dicke=.08, font='fett'); schrift(t, 1.56, dk, (.05, .16, -.05), eltern=P, dicke=.10, font='fett'); D['zahl'][t] = P; D['zahlen'].append(P)
+    for t in L: P = punkt('zahl' + t); schrift(t, 1.5, g, (0, 0, 0), eltern=P, dicke=.08, font='fett'); schrift(t, 1.56, dk, (.05, .16, -.05), eltern=P, dicke=.10, font='fett'); D['zahl'][t] = P; D['zahl' + t] = P; D['zahlen'].append(P)
 def marktstand(x, y, d, c, ware, saat=1):
     W = punkt('stand', None, (x, y, 0)); W.rotation_euler = (0, 0, d); N = Netz('stand'); h = holz('#4a2f1a'); hx = holz('#4a2f1a', 'x'); [N.k(h, .24, .24, 6.0, v * 2.6, w * 1.3, 3.0, .03) for v in (-1, 1) for w in (-1, 1)]; N.k(hx, 5.6, 2.8, .22, 0, 0, 2.3, .03); [N.k(hx, 1.1, .14, 2.0, -2.2 + 1.1 * i, -1.35, 1.2, .03) for i in range(5)]; a, b = tuchst(c), tuchst('#a89878'); [N.add(kasten(.60, 3.8, .07, .01), a if i % 2 else b, (-2.7 + .6 * i, -.2, 6.2), (.22, 0, 0)) for i in range(10)]; R = _r.Random(saat)
     for i in range(12): p = (-2.2 + .85 * (i % 6) + R.uniform(-.1, .1), -.6 + .9 * (i // 6), 2.62); (N.add(kugel(.42, .30, .26, 12), stoff('brotw', '#a8662a', '#5a2c0c', rau=.8, beule=.5, bskala=6), p) if ware == 'brot' else N.k(BE.eisen('#565c68'), .22, .9, .22, *p, .04, (0, 0, R.uniform(-.5, .5))) if ware == 'eisen' else N.add(dreh([(0, 0), (.24, 0), (.30, .4), (.16, .62), (.18, .75), (0, .75)], 12), stoff('krugw', ('#6a3a22', '#3a4a5a')[i % 2], rau=.5), (p[0], p[1], 2.42)))
@@ -163,7 +169,7 @@ def markt():
     [laterne(x, y, 6.4, True, 420) for x, y in ((-12.5, -8), (12.5, -8), (-12.5, 9), (12.5, 9), (-12.5, 23), (12.5, 23), (-12.5, -25), (12.5, -25))]
     D['staende'] = punkt('staende'); [setattr(marktstand(x, y, d, c, w, i), 'parent', D['staende']) for i, (x, y, d, c, w) in enumerate(((-11.5, 1.5, .55, '#8a2a2a', 'brot'), (11.5, 1.5, -.55, '#2a4a6a', 'eisen'), (-10.5, 15, .35, '#5a3a6a', 'krug'), (10.5, 15, -.35, '#3a5a3a', 'brot')))]
     D.update(nela=nela(), verl=verleiher(), knirps=knirps(), baecker=baecker(), schmied=schmied(), witwe=Witwe(), fresser=hausfresser(), alt0=alt(0), alt1=alt(1), kind=kind(), fremd=fremder(), nelak=nela('nelak', .64)); D['witwe_'] = D['witwe'].w; V = [volk(i) for i in range(4)]; D['V'] = V
-    D['buch'] = Buch(); D['buch_'] = D['buch'].w; D['muenze'] = muenze(); D['riss'] = Bodenriss(); D['riss_'] = D['riss'].w; D['riss2'] = Bodenriss('riss2', 11, 26, 7, .9); D['riss2_'] = D['riss2'].w; D['glut'] = birne((0, 0, -50), 0, '#ffa82a', 1.5); D['br'] = Brocken(70, 2); D['br_'] = D['br'].w; D['fuell'] = birne((0, -60, 5), 0, '#ffcf9a', .8); D['wirbel'] = Zettelwirbel(44); D['wirbel_'] = D['wirbel'].w; zahlen(D, ('1', '2', '3', '10', '300', '312'))
+    D['buch'] = Buch(); D['buch_'] = D['buch'].w; D['muenze'] = muenze(); D['riss'] = Bodenriss(); D['riss_'] = D['riss'].w; D['riss2'] = Bodenriss('riss2', 12, 26, 7, .58); D['riss2_'] = D['riss2'].w; D['glut'] = birne((0, 0, -50), 0, '#ffa82a', 1.5); D['br'] = Brocken(70, 2); D['br_'] = D['br'].w; D['jung'] = verleiher('jung', True); D['sch'] = Brocken(60, 9, stoff('glas', '#bfe0ff', '#6a90c0', rau=.08, lack=1, licht=.5)); D['sch_'] = D['sch'].w; D['fuell'] = birne((0, -60, 5), 0, '#ffcf9a', .8); D['wirbel'] = Zettelwirbel(44); D['wirbel_'] = D['wirbel'].w; zahlen(D, ('1', '2', '3', '10', '200', '300', '312'))
     S5 = soldat5(); s_ = schwert(S5.armR, (0, -.30, -1.45), (HP * .95, 0, 0)); S5.pose(0, 0, aL=(.1, .12), aR=(.55, .10)); B1 = gebacken(S5); zeig(s_, False); S5.pose(0, 0, aL=(.9, .5), aR=(.9, .5), kopf=(-.10, 0, 0)); B2 = gebacken(S5); D['heer'] = punkt('heer'); D['heer2'] = punkt('heer2'); D['sold'] = S5; bpy.data.objects.remove(s_.children[0]); D['schwerter'] = [schwert() for _ in range(9)]; D['schw_'] = punkt('schwg'); [setattr(o, 'parent', D['schw_']) for o in D['schwerter']]
     for B, P in ((B1, D['heer']), (B2, D['heer2'])):
         for j in range(10):
@@ -177,12 +183,12 @@ def markt():
         k = (0, 1, 3, 0, 1, 3, 2, 3)[i % 8]; rei = i // 9; x = ((i % 9) - 4) * 3.1 + R.uniform(-.7, .7); y = 8.5 + 4.2 * rei + R.uniform(-.8, .8) + (4.5 if k == 2 else 0) - (2.0 if k == 3 else 0); q = klon(ST[k], D['schar']); q.location = (x, y, 0); g = R.uniform(.80, 1.10); q.scale = tuple(a * g for a in q.scale); q.rotation_euler = (0, 0, R.uniform(-.25, .25)); D['scharL'].append(q)
     D['scharg'] = [tuple(q.scale) for q in D['scharL']]
     N = Netz('dunkelheit'); N.k(stoff('finster', '#020104', rau=1), 60, .4, 40, 0, 26.0, 20, .0); D['finster'] = N.fertig(gewicht=False); D['finster'].visible_shadow = False
-    D['augen'] = Augenfeld(312, lambda R, i: (R.uniform(-13.5, 13.5), 25.5 - R.uniform(0, 1.5), 1.0 + 15.5 * R.random() ** 1.25)); D['augen_'] = D['augen'].w; D['riese'] = stadtschuld()
+    D['augen'] = Augenfeld(312, lambda R, i: (R.uniform(-17, 17), 25.5 - R.uniform(0, 1.5), 1.0 + 24.0 * R.random() ** 1.1)); D['augen_'] = D['augen'].w; D['riese'] = stadtschuld()
     D['bodenauge'] = punkt('bodenauge'); N = Netz('bodenauge'); N.add(walze(4.4, .10, 48), stoff('finster', '#020104', rau=1), (0, 0, .10)); N.add(walze(3.5, .12, 48), muenzst(3), (0, 0, .16)); N.k(stoff('hoehle', '#030203', rau=1), 2.1, 2.1, .12, 0, 0, .24, .1); [N.add(rohr([(r * math.cos(a), r * math.sin(a), .20) for a in np.linspace(0, TAU, 49)[:-1]], .16, 8, False), stoff('muenzrand', '#7a4a10', rau=.35, metall=.9)) for r in (3.5, 2.7)]; N.fertig(D['bodenauge'], winkel=50)
     D['schl'] = [schluessel(f'sl{i}') for i in range(12)]; D['schl_'] = punkt('schlg'); [setattr(o, 'parent', D['schl_']) for o in D['schl']]
     # Schuldschein, dem Zähne wachsen
     Z_ = D['zahnz'] = punkt('zahnz'); zettel(Z_, (0, 0, .06), (-HP, 0, 0), 3.0, 0); D['zz'] = punkt('zz', Z_); N = Netz('zz'); [BE.gebiss(N, BE.knochenst('#e6dcc0', 'schuldzahn'), .2, 0, 1.0, 1.5, 13, .9, -1)]; N.fertig(D['zz'], winkel=60); D['za'] = punkt('za', Z_); N = Netz('za'); dk = stoff('hoehle', '#030203', rau=1); [auge(N, v * .55, 0, .55, .36, muenzst(4), dk) for v in (-1, 1)]; N.fertig(D['za'], winkel=60)
-    D['basis'] = [D['nord'], D['sued'], D['staende'], H]; D['dinge'] = [D[k] for k in ('nela', 'verl', 'knirps', 'baecker', 'schmied', 'witwe_', 'fresser', 'alt0', 'alt1', 'kind', 'fremd', 'nelak', 'buch_', 'muenze', 'riss_', 'riss2_', 'br_', 'wirbel_', 'heer', 'heer2', 'sold', 'schw_', 'schar', 'finster', 'augen_', 'riese', 'bodenauge', 'schl_', 'zahnz', 'muster', 'nord', 'sued', 'staende')] + V + D['zahlen']; return fertig_(D)
+    D['basis'] = [D['nord'], D['sued'], D['staende'], H]; D['dinge'] = [D[k] for k in ('nela', 'verl', 'knirps', 'baecker', 'schmied', 'witwe_', 'fresser', 'alt0', 'alt1', 'kind', 'fremd', 'jung', 'sch_', 'nelak', 'buch_', 'muenze', 'riss_', 'riss2_', 'br_', 'wirbel_', 'heer', 'heer2', 'sold', 'schw_', 'schar', 'finster', 'augen_', 'riese', 'bodenauge', 'schl_', 'zahnz', 'muster', 'nord', 'sued', 'staende')] + V + D['zahlen']; return fertig_(D)
 def fertig_(D):
     lichter(D); alt_ = D['reset']; W = [(o, o.location.copy(), o.rotation_euler.copy(), o.scale.copy()) for k in ('haeuser', 'nord', 'sued', 'staende', 'schar') for o in ([D[k]] if k in D else [])]
     def reset():
@@ -195,10 +201,12 @@ def keller():
     N = Netz('tisch'); hy = holz('#4a2f1a', 'x'); N.k(hy, 4.6, 2.4, .24, 0, 0, 2.3, .04); [N.k(hy, .3, .3, 2.2, v * 2.0, w * .9, 1.1, .03) for v in (-1, 1) for w in (-1, 1)]; D['tisch'] = N.fertig(); L = punkt('lampe', None, (1.7, .2, 2.45)); N = Netz('lampe'); e = eisenst('#3a2c1c'); N.k(e, .62, .62, .12, 0, 0, .06, .03); N.k(e, .66, .66, .10, 0, 0, .98, .03); [N.k(e, .06, .06, .8, v * .26, w * .26, .5, .01) for v in (-1, 1) for w in (-1, 1)]; N.add(kugel(.15, .15, .28, 12), leuchte('lampenlicht', '#ffb648', 16), (0, 0, .46)); N.fertig(L); D['ll'] = birne((0, 0, .5), 420, '#ffb050', .3); D['ll'].parent = L; D['lampe'] = L
     N = Netz('stroh'); st = stoff('stroh', '#a8843a', '#5a4418', rau=1); R = _r.Random(3); [N.add(rohr([(x, y, .05), (x + R.uniform(-.5, .5), y + R.uniform(-.5, .5), R.uniform(.12, .45))], [.03, .02], 5), st) for x, y in ((R.uniform(-2.6, 2.6), R.uniform(-1.5, 1.5)) for _ in range(420))]; D['stroh'] = N.fertig(gewicht=False); D['stroh'].location = (0, 4, 0)
     D.update(nela=nela(), knirps=knirps(), baecker=baecker(), schmied=schmied(), witwe=Witwe(), fresser=hausfresser(gr=1.05)); D['witwe_'] = D['witwe'].w; D['buch'] = Buch(); D['buch_'] = D['buch'].w; D['muenze'] = muenze(); zahlen(D, ('312', '0')); D['wirbel'] = Zettelwirbel(30); D['wirbel_'] = D['wirbel'].w
-    D['augen'] = Augenfeld(150, lambda R, i: (R.uniform(-8.6, 8.6), 13.2 - R.uniform(0, 1.2), .8 + 10.8 * R.random() ** 1.15)); D['augen_'] = D['augen'].w; N = Netz('dunkelk'); N.k(stoff('finster', '#020104', rau=1), 20, .3, 13, 0, 13.35, 6.5, 0); D['finster'] = N.fertig(gewicht=False)
+    D['augen'] = Augenfeld(96, lambda R, i: (R.uniform(-8.6, 8.6), 13.2 - R.uniform(0, 1.2), .8 + 10.8 * R.random() ** 1.1)); D['augen_'] = D['augen'].w; N = Netz('dunkelk'); N.k(stoff('finster', '#020104', rau=1), 20, .3, 13, 0, 13.35, 6.5, 0); D['finster'] = N.fertig(gewicht=False)
     P = D['tuch'] = punkt('tuch'); N = Netz('tuch'); t = stoff('decke_w', '#8a3a3a', '#5a2226', rau=1, skala=4, bart='gewebe', beule=.6, bskala=40); N.add(dreh([(1.75, .1), (1.62, .9), (1.42, 1.8), (1.10, 2.6), (.80, 2.95)], 30), t); N.fertig(P, winkel=80); D['basis'] = []; D['dinge'] = [D[k] for k in ('nela', 'knirps', 'baecker', 'schmied', 'witwe_', 'fresser', 'buch_', 'muenze', 'wirbel_', 'augen_', 'finster', 'tuch', 'tisch', 'lampe', 'stroh')] + D['zahlen']; return fertig_(D)
 ORTE.update(m=markt, k=keller)
 # ------------------------------------------------ Hilfen für die Einstellungen
+GIERIG = misch(SCHREI, dict(brust=(.35, 0, 0), kopf=(-.25, 0, 0), kiefer=(.7, 0, 0), oberarmL=(-1.9, -.4, 0), oberarmR=(-1.9, .4, 0), unterarmL=(-.4, 0, 0), unterarmR=(-.4, 0, 0), beinL=(.5, -.2, 0), beinR=(.5, .2, 0), wadeL=(.7, 0, 0), wadeR=(.7, 0, 0)), 1)
+KAUERN_ = {**NULL, 'huefte': (.55, 0, 0), 'bauch': (.25, 0, 0), 'brust': (.35, 0, 0), 'hals': (-.2, 0, 0), 'oberarmL': (-1.5, -.1, 0), 'oberarmR': (-1.5, .1, 0), 'unterarmL': (-1.5, 0, 0), 'unterarmR': (-1.5, 0, 0), 'beinL': (-2.0, -.25, 0), 'beinR': (-2.0, .25, 0), 'wadeL': (2.0, 0, 0), 'wadeR': (2.0, 0, 0)}
 def dauer(a, b): Z = S_.Z; return (Z(b) if isinstance(b, str) else b) - (Z(a) if isinstance(a, str) else a)
 def fuell(D, p, watt, c=(1, .80, .58)): D['fuell'].location = p; D['fuell'].data.energy = watt; D['fuell'].data.color = c
 def glut(D, p, watt, c=(1, .62, .16)): D['glut'].location = p; D['glut'].data.energy = watt; D['glut'].data.color = c
