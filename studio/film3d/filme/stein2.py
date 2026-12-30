@@ -8,7 +8,7 @@ def rn(D, watt=900): k = mon(D['riese']); ges(D, (k.x - 4.5, k.y - 9, k.z + 3), 
 HALT = {**STEMM, 'aL': (1.45, .10), 'aR': (1.45, .10)}
 # ------------------------------------------------ Alle Seile enden bei ihm
 @shot('r', 0.0, 'ivo', 'riese', 'faecher')
-def s01(D, t, T): D['faecher'].pose(-1, T=T); alle_an(D, 1, st=.05, T=T, hoehe=3.0); steh(D['ivo'], IX, 0, HP, T, 0, 'schock', (0, 0), kopf=(-.04, .25 * math.sin(t * 2.2), 0), aL=(.4, .5), aR=(.4, .5), blinz=False); null(D, T, 6.95, 1.3); riese(D, IX - 7.5, 1.2, T, {**RUHE, 'brust': (.30, 0, 0), **redet(T, 'S01')}, HP); ges(D, (IX + 7, -6, 9), (IX, 0, 6), 1500); fk(t, 1.7, ((IX + 7.0, -1.9, 5.0), (IX - 2.0, .2, 6.9)), ((IX + 5.6, -1.6, 5.0), (IX - 2.0, .2, 6.6)), 58, .05, None, None, 1, 0, .03, 0)
+def s01(D, t, T): D['faecher'].pose(-1, T=T); alle_an(D, 1, st=.05, T=T, hoehe=3.0); steh(D['ivo'], IX, 0, HP, T, 0, 'schock', (0, 0), kopf=(-.04, .25 * math.sin(t * 2.2), 0), aL=(.4, .5), aR=(.4, .5), blinz=False); null(D, T, 6.95, 1.3); riese(D, IX - 7.5, 1.2, T, {**RUHE, 'brust': (.30, 0, 0), **redet(T, 'S01')}, HP); ges(D, (IX + 7, -6, 9), (IX, 0, 6), 1500); fk(t, 1.7, ((IX + 5.5, -1.5, 5.0), (IX - 2.0, .2, 6.8)), ((IX + 4.8, -1.3, 5.0), (IX - 2.0, .2, 6.6)), 64, .05, None, None, 1, 0, .03, 0)
 @shot('r', Z('S01~ends') - .30, 'ivo', 'faecher')
 def s01b(D, t, T): D['faecher'].pose(-1, T=T); alle_an(D, 1, st=.05, T=T); steh(D['ivo'], IX, 0, HP, T, 0, 'schock', aL=(.4, .5), aR=(.4, .5)); null(D, T, 6.95, 1.6); ges(D, (IX - 6, -10, 14), (IX + 6, 0, 3), 3600); fk(t, 1.6, ((IX - 12, -4, 15.0), (IX + 9, -1, 1.5)), ((IX - 8.5, -3, 11.0), (IX + 7, -.6, 2.5)), 58, -.04)
 @shot('r', Z('S02') - .16, 'ivo')
@@ -48,7 +48,7 @@ def k10(D, t, T):
     ges(D, (-6, -15, 9), (-3, 0, 5), 4600); fk(t, 1.7, ((-6.2, -15.5, 1.1), (-2.8, 0, 4.0)), ((-7.4, -13.5, 1.5), (-4.0, 0, 4.1)), 55, .05, None, None, 1, 0, .32 * ab + .03)
 @shot('r', Z('S10') - .14, 'riese')
 def s10(D, t, T): riese(D, 0, 0, T, {**BEUGEN, 'kopf': (-.3, 0, .1), 'kiefer': (.6, 0, 0), **redet(T, 'S10')}, .1); k = rn(D, 950); fk(t, 1.2, ((k.x - 1.6, k.y - 12.0, k.z - 2.4), k), ((k.x - .8, k.y - 9.6, k.z - 1.6), k), 46, -.05, None, None, 1, 0, .03, 0)
-def kopf0(D): ORT0 = einmal(D, 'kopf0', lambda: tuple(ko(D['ivo'], 0, 0, .05))); return Vector(ORT0)   # einmal gemessen: die Kamera zittert nicht mit
+def kopf0(D): return Vector((0, -.80, 4.80))   # Ivos Gesicht in der Halte-Stellung
 def gross(D, t, T, au, st=.05, watt=290, s=1): fg(D['ivo'], t, [(0, dict(x=0, y=0, dreh=.12 * s, rumpf=(.28 + .02 * math.sin(T * 41), 0, .02 * math.sin(T * 33)), kopf=(-.18, 0, .03 * math.sin(T * 27)), aL=(1.5, .30), aR=(1.5, .30), bL=.6, bR=-.6, hoch=-.3))], au, (0, 0)); null(D, T, 6.95, .9); kn(D, watt, s); [seil_(D, i, (.95 * v, -1.2, 4.1), (v * (3.2 + i), -7.5, 5.4 - .6 * i + .10 * math.sin(T * 45 + i))) for i, v in enumerate((-1, 1, -1, 1))]
 @shot('r', Z('S11') - .12, 'ivo')
 def s11(D, t, T): gross(D, t, T, 'schrei'); k = kopf0(D); fk(t, .8, ((k.x + .3, k.y - 4.6, k.z - .3), k), ((k.x + .1, k.y - 3.7, k.z - .1), k), 44, .06, None, None, 1, 0, .04, 0)

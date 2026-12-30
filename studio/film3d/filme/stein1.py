@@ -8,7 +8,7 @@ def welle(D, u, takt=.17, von=0): D['reihe'].pose(u, takt, von); return -1.0 + 2
 # ------------------------------------------------ Die Regel
 @shot('r', 0.0, 'reihe', 'br_')
 def s01(D, t, T):
-    x = welle(D, t + .62); [D['zz'][i].pose(D['reihe'].kopf(2 + 3 * i), T, 1.0) for i in range(8)]; D['krone'].pose(t, [(.17 * k - .20, (-1 + 2.1 * k + 4.2, 0, 0), .8) for k in range(14)]); ges(D, (x - 9, -11, 9), (x + 1, 0, 4), 2300); fk(t, 2.2, ((x - 9.5, -5.0, 2.6), (x + .6, 0, 3.5)), ((x - 9.0, -5.8, 3.4), (x + .8, 0, 3.7)), 54, .05, None, None, 1, 0, .035, 0)
+    x = welle(D, t + .62); [D['zz'][i].pose(D['reihe'].kopf(2 + 3 * i), T, 1.0) for i in range(8)]; D['krone'].pose(t, [(.17 * k - .20, (-1 + 2.1 * k + 4.2, 0, 0), .8) for k in range(14)]); ges(D, (x - 7, -13, 9), (x + 2, 0, 4), 3600); fk(t, 2.2, ((x - 8.6, -11.8, 4.4), (x - 1.0, 0, 3.3)), ((x - 8.0, -10.6, 3.8), (x - .4, 0, 3.5)), 52, .05, None, None, 1, 0, .035, 0)
 @shot('r', Z('S01~everyone') - .10, 'reihe')
 def s01b(D, t, T): x = welle(D, t * 1.6 + .9, .13); [D['zz'][i].pose(D['reihe'].kopf(4 + 4 * i), T, 1.5) for i in range(8)]; ges(D, (6, -18, 16), (22, 0, 4), 4200); fk(t, 2.0, ((-9, -7.5, 11.5), (16, 0, 1.5)), ((-3, -8.5, 13.5), (26, 0, 1.0)), 58, -.05)
 @shot('r', Z('S02') - .12, 'mann')
@@ -37,7 +37,7 @@ P0 = Z('S07.ende') + .05; T1 = P0 + .78
 @shot('r', P0, 'riese', 'ivo', 'reihe', 'br_')
 def k01(D, t, T):
     spot(D, IX - .5)
-    z = T1 - P0; u = t - z; stoss(D, T, kurve(klemm((t - .50) / (z - .50)), 'hieb') if t > .5 else 0); D['reihe'].pose(u - .05, .075, T=T); fg(D['ivo'], t, [(0, {**BEIDE, 'aL': (.5, .2), 'aR': (.5, .2)}), (z - .1, {**STEMM}), (z + .05, {'x': IX + .5, 'rumpf': (.05, 0, 0)}, 'halt'), (z + .6, {**STEMM}, 'sanft')], 'schock' if t < z - .1 else 'zu_wut', (0, -.4)); null(D, T); prall(D, t, [z], 1.5); D['krone2'].pose(t, [(z + .10, (0, 0, 0), 1.5)]); ges(D, (-6, -17, 10), (-6, 0, 6), 6200); fk(t, 1.2, ((-7.58, -19.38, 0.84), (-8.04, 0.0, 5.47)), ((-6.36, -18.24, 0.84), (-7.12, 0.0, 5.02)), 55, .04, None, None, 1, 0, .34 * math.exp(-7 * u) if u >= 0 else .01)
+    z = T1 - P0; u = t - z; stoss(D, T, kurve(klemm((t - .50) / (z - .50)), 'hieb') if t > .5 else 0); D['reihe'].pose(u - .05, .075, T=T); fg(D['ivo'], t, [(0, {**BEIDE, 'aL': (.5, .2), 'aR': (.5, .2)}), (z - .1, {**STEMM}), (z + .05, {'x': IX + .5, 'rumpf': (.05, 0, 0)}, 'halt'), (z + .6, {**STEMM}, 'sanft')], 'schock' if t < z - .1 else 'zu_wut', (0, -.4)); null(D, T); prall(D, t, [z], 1.5); D['krone2'].pose(t, [(z + .10, (0, 0, 0), 1.5)]); ges(D, (-6, -17, 10), (-6, 0, 6), 6200); fk(t, 1.2, ((-7.08, -19.38, 0.84), (-7.54, 0.0, 5.47)), ((-5.86, -18.24, 0.84), (-6.62, 0.0, 5.02)), 55, .04, None, None, 1, 0, .34 * math.exp(-7 * u) if u >= 0 else .01)
 @shot('r', T1 + .42, 'reihe', 'br_')
 def k02(D, t, T): x = welle(D, t + .50, .075); [D['zz'][i].pose(D['reihe'].kopf(5 + 4 * i), T, 1.2) for i in range(8)]; D['krone'].pose(t, [(.075 * k - .2, (-1 + 2.1 * k + 4.2, 0, 0), .9) for k in range(5, 24, 2)]); ges(D, (x, -14, 9), (x + 3, 0, 4), 2600); fk(t, 1.0, ((x - 7.5, -9.0, 2.0), (x - 1.0, 0, 3.2)), ((x - 8.5, -10, 3.2), (x - 1.0, 0, 3.2)), 56, -.06, None, None, 1, 0, .05, 0)
 @shot('r', T1 + 1.30, 'reihe', 'ivo')
@@ -64,7 +64,7 @@ def s13(D, t, T): steh(D['ivo'], 0, 0, 0, T, 0, 'schock', (0, .7 * klemm((t - .3
 def s14(D, t, T):  # Rillen hinter seinen Stiefeln: so weit hat es ihn geschoben, ohne dass er fiel
     steh(D['ivo'], 0, 0, -HP, T, 0, 'schock', (0, .7), kopf=(.35, -.35, 0)); D['rille'].pose(-6.2, -.2); ges(D, (-5, -7, 6), (-2, 0, .5), 1300); fk(t, 1.2, ((-8.0, -2.6, 2.6), (-3.6, 0, .2)), ((-6.6, -3.0, 2.2), (-1.2, 0, 1.0)), 50, .04)
 @shot('r', Z('S14~still') - .22, 'ivo', 'riese')
-def s14b(D, t, T): spot(D, IX - 1); steh(D['ivo'], IX, -.4, -HP + .35, T, 0, 'ernst', (-.2, -.2), kopf=(-.12, 0, 0), rumpf=(-.03, 0, 0)); null(D, T, 6.95, 1.3); D['rille'].pose(IX - 6.2, IX); riese(D, RX - 1.2, 2.0, T, {**RUHE, 'brust': (.25, 0, 0), **redet(T, 'S14')}, HP); gewitter(D, t, [.55], 6); ges(D, (-1, -15, 9), (-7, 0, 6), 3000); fk(t, 1.4, ((-1.06, -17.1, 0.76), (-8.2, 0.0, 5.62)), ((-1.82, -15.58, 0.76), (-7.9, 0.0, 5.62)), 56, -.03)
+def s14b(D, t, T): spot(D, IX - 1); steh(D['ivo'], IX, -.4, -HP + .35, T, 0, 'ernst', (-.2, -.2), kopf=(-.12, 0, 0), rumpf=(-.03, 0, 0)); null(D, T, 6.95, 1.3); D['rille'].pose(IX - 6.2, IX); riese(D, RX - 1.2, 2.0, T, {**RUHE, 'brust': (.25, 0, 0), **redet(T, 'S14')}, HP); gewitter(D, t, [.55], 6); ges(D, (-1, -15, 9), (-7, 0, 6), 3000); fk(t, 1.4, ((0.04, -17.1, 0.76), (-7.1, 0.0, 5.62)), ((-0.72, -15.58, 0.76), (-6.8, 0.0, 5.62)), 56, -.03)
 # ------------------------------------------------ „Again!“
 @shot('r', Z('S15') - .16, 'haupt', 'reihe')
 def s15(D, t, T): D['reihe'].pose(9, .02); D['reihe'].w.location = (-3, 2.4, 0); fg(D['haupt'], t, [(0, dict(x=0, y=0, dreh=.2, hoch=-1.0, bL=.9, bR=-1.3, rumpf=(.4, 0, 0), kopf=(-.3, .3, 0), aL=(.8, .3), aR=(.4, .3))), (.35, dict(rumpf=(.15, .2, 0), aR=(.3, 1.45), kopf=(-.2, -.2, 0)), 'aus')], 'schrei', (.2, 0)); ges(D, (-3.5, -8, 7), (0, 0, 4), 800); fk(t, 1.3, ((1.0, -10.4, 2.4), (.2, 0, 3.7)), ((.5, -9.2, 2.6), (.2, 0, 3.8)), 48, .04, None, None, 1, 0, .02, 0)
@@ -94,7 +94,7 @@ def k21(D, t, T):
     spot(D, IX - .5)
     i = sum(t > z + .10 for z in L3); z = L3[min(i, 2)]; v = L3[i - 1] + .10 if i else -.4; q = kurve(klemm((t - v - .12) / (z - v - .12)), 'hieb') if i < 3 else 1; s = sum(.8 * (1 - math.exp(-9 * (t - a))) for a in L3 if t > a); x = IX + s; ab = max([math.exp(-8 * (t - a)) for a in L3 if t >= a] or [0])
     riese(D, RX + s * .9, RY, T, {**misch(HOLT, STOSS, q), 'kiefer': (.2 + .5 * ab, 0, 0)}, HP); fg(D['ivo'], t, [(0, {**STEMM, 'x': x, 'y': 0, 'dreh': -HP, 'rumpf': (.30 - .36 * ab, 0, 0), 'kopf': (-.22 + .22 * ab, 0, 0), 'hoch': -.42 - .25 * ab})], 'zu_wut' if ab > .3 else 'schrei', (0, -.4)); null(D, T, 6.95, 1.2); D['rille'].pose(IX - 3, x + .2); X = [(a, (IX + .8 * j - .55, -.5, 4.1), 1.5 + .3 * j) for j, a in enumerate(L3)]; D['stern'].pose(t, X); D['funken'].pose(t, X, 1.5); D['krone'].pose(t, [(a, (IX + .8 * j, 0, 0), 1.4 + .4 * j) for j, a in enumerate(L3)]); u = t - L3[2]; D['br'].pose((x, 0, 0), u, .8, 0) if u > 0 else D['br'].pose((0, 0, -30), -1)
-    ges(D, (-4, -17, 10), (-6, 0, 6), 6200); fk(t, 2.6, ((-4.64, -16.34, 0.61), (-6.92, 0.0, 4.71)), ((-8.14, -17.48, 1.06), (-6.92, 0.0, 4.71)), 56, .05, None, None, 1, 0, .28 * ab)
+    ges(D, (-4, -17, 10), (-6, 0, 6), 6200); fk(t, 2.6, ((-3.74, -16.34, 0.61), (-6.02, 0.0, 4.71)), ((-7.24, -17.48, 1.06), (-6.02, 0.0, 4.71)), 56, .05, None, None, 1, 0, .28 * ab)
 HA = Z('S19.ende') + .22
 @shot('r', HA, 'ivo')
 def k22(D, t, T): fg(D['ivo'], t, [(0, dict(x=0, y=0, dreh=0, rumpf=(.42, 0, 0), kopf=(.15, 0, 0), aL=(1.2, .1), aR=(1.2, .1), bL=.6, bR=-.6, hoch=-.35)), (.35, {}), (.95, dict(kopf=(-.22, 0, 0), rumpf=(.25, 0, 0), aL=(.5, .4), aR=(.5, .4)), 'aus')], 'zu' if t < .5 else 'wut', (0, -.3)); null(D, T, 6.95, .9); D['krone'].pose(t, [(0, (0, -.4, 0), .8)]); kn(D, 300); fk(t, 1.3, ((.6, -6.6, 3.4), (0, -.3, 4.7)), ((.3, -5.4, 3.7), (0, -.3, 4.9)), 46, -.04)

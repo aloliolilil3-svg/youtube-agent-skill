@@ -63,7 +63,7 @@ class Reihe:
         for i, (o, (x, y, d)) in enumerate(zip(s.O, s.P)):
             k = O_[i]; u = t - max(0, k - von) * takt; q = 0.0 if u <= 0 or k < von or (bis is not None and k >= bis) else min(1, u / dauer) ** 2; q = lehn if bis is not None and k >= bis else q; a = (1.36 + s.dz[i]) * q; a += .05 * math.sin(max(0, u - dauer) * 16) * math.exp(-7 * max(0, u - dauer)) if u > dauer else 0
             z = .02 * math.sin(T * 2.2 + i * 1.7) if q == 0 else 0; o.location = (x, y, 0); o.rotation_euler = (-a * st - z * .4, 0, d + s.dz[i] * 1.5)
-    def kopf(s, i, h=6.75): o = s.O[i]; return o.location + o.rotation_euler.to_matrix() @ Vector((0, 0, h))
+    def kopf(s, i, h=7.25): o = s.O[i]; return o.location + o.rotation_euler.to_matrix() @ Vector((0, 0, h))
 class Zahl:
     """leuchtende Zahl über einem Kopf, schaut immer in die Kamera"""
     def __init__(s, text, c=SEIL, gr=1.15, st=6.0): s.w = punkt('zahl' + text); s.w['beweglich'] = 1; s.o = schrift(text, gr, leuchte('zahl' + c, c, st), dicke=.05, font='fett', eltern=s.w); s.o.visible_shadow = False
