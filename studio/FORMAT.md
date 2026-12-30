@@ -11,14 +11,14 @@ Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
 ### ★★★★★★★★★★★★ QUATSCH-STORY (Beispiel des Besitzers, 30.12.2026: „solche storys sind lustig … mache mir auch so geeked kontent“)
 Zusätzliche Reihe neben den dunklen Storys. Gemessen: 72 s, 63 Schnitte, im Schnitt alle 1,1 s ein neues Bild, jeder Satz 2–7 Wörter.
-1. **„Du“ bist der Held**, übermüdet und überdreht, Gesicht bleibt fast immer todernst. Der Witz: Alle nehmen den Unsinn ernst.
+1. **„Du“ bist der Held und sichtbar HIGH** (Wunsch des Besitzers, 30.12.: „er ist high, deswegen ist er so, also schau dass er high wirkt“): schwere Lider, gerötetes Augenweiß, langsames Blinzeln, schiefes Lächeln, reagiert 0,3–0,5 s zu spät, schwankt leicht, starrt Dinge zu lange an, immer hungrig. Sonst todernst. Der Witz: Alle nehmen den Unsinn ernst.
 2. **Kleines, alltägliches Missgeschick → riesige Folge** in den ersten 2 s.
 3. **Jeder Satz macht es schlimmer**, nie erklären. Satz stellt etwas fest, das Bild verrät den Quatsch (oder umgekehrt).
 4. **Ein stiller Mitspieler** (Tier oder Ding), der sich ganz normal benimmt; am Ende ist er ein Freund.
 5. **Kurze Frage – dumme Antwort – die Welt akzeptiert sie.** Alle 8–10 s ein großer Lacher, einmal kurz ganz still.
 6. **Schluss greift den ersten Satz wieder auf** und macht ihn noch größer.
 Bild: hell und bunt, warmes Licht, großer Kopf nah an der Kamera, lustige Schilder, schnelle Schnitte, Zoom auf das Gesicht nach jedem Quatsch.
-**Unsere Umsetzung:** fester Erzähler, eigener Held im Bademantel mit EINER Socke, Block-Figuren in unserer scharfen Qualität, höchstens 1 min, ein Teil. **Keine Schimpfwörter, keine Drogen** („geeked“ heißt bei uns: überdreht und zu wenig geschlafen), keine Markennamen auf Kleidung.
+**Unsere Umsetzung:** fester Erzähler, eigener Held im Bademantel mit EINER Socke, Block-Figuren in unserer scharfen Qualität, höchstens 1 min, ein Teil. Der Held ist klar ERWACHSEN (Bartstoppeln). **Keine Schimpfwörter. Man sieht nur die Wirkung:** nie Drogen, Rauchen oder Zubehör zeigen, nie dazu auffordern. Keine Markennamen auf Kleidung. Diese Reihe ist nicht für Kinder; beim Hochladen „Nicht speziell für Kinder“ wählen.
 **NICHT übernehmen:** Gericht, Gans mit Krawatte, Brot als Zeuge, Bankraub, Suche nach dem Klo, rote Augen, runde Knetköpfe, Sätze des Beispiels.
 Eigene Filme: 572 „Vulkan aus Versehen“, 574 „Eingeschlafen im Museum“.
 
