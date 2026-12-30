@@ -1,0 +1,55 @@
+{
+ "erz": {
+  "ex": 0.6,
+  "cfg": 0.4,
+  "temp": 0.8,
+  "laut": 1.0
+ },
+ "ivo": {
+  "kokoro": "am_liam",
+  "probe": [
+   "I am still here. You can try again.",
+   "Nobody ever waited for me. Not one time.",
+   "Get up! Please, get up, all of you!"
+  ],
+  "ref_fx": "rubberband=pitch=1.05",
+  "ex": 0.8,
+  "cfg": 0.38
+ },
+ "schub": {
+  "kokoro": "bm_fable",
+  "probe": [
+   "I walk, and the cities lie down behind me.",
+   "I have pushed a thousand walls. Not one of them stood.",
+   "Tell me, little one. Who is behind you?"
+  ],
+  "ref_tempo": 0.84,
+  "ref_fx": "rubberband=pitch=0.74",
+  "ex": 0.6,
+  "cfg": 0.4,
+  "tempo": 0.94,
+  "fx": "asubboost=boost=3"
+ },
+ "haupt": {
+  "kokoro": "am_michael",
+  "probe": [
+   "Form the line! Nobody takes a step back!",
+   "That is an order. I will not say it twice.",
+   "You there, with the empty number. Come here."
+  ],
+  "ref_tempo": 0.96,
+  "ref_fx": "rubberband=pitch=0.93",
+  "ex": 0.8,
+  "cfg": 0.4
+ },
+ "mann": {
+  "kokoro": "am_eric",
+  "probe": [
+   "We can not hold it! It is too heavy!",
+   "Captain, please, there are children in the row!",
+   "Look at him. He is still standing."
+  ],
+  "ex": 0.85,
+  "cfg": 0.38
+ }
+}
