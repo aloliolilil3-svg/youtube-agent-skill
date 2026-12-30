@@ -2,15 +2,11 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
 from filme.tintenwelt import *
 los(sys.argv[1]); shot, E, Z = S_.shot, S_.E, S_.Z
-def gum(D, F, v=-1, p=(0, -.35, -1.45), rot=(.3, .2, .4), gr=1.0): halte(D, F, 'gummi', v, p, rot, gr)
-def feder(D, was, F, v=-1, p=(0, -.45, -1.35), rot=(.35, .25, 0), gr=1.0, tief=1.4):
-    """Feder in der Hand: Hand greift den Schaft, Spitze nach unten"""
-    h = Vector(hand_ort(F, v, p)); from mathutils import Euler; o = D[was]; e = Euler(rot); o.rotation_euler = rot; o.location = h - e.to_matrix() @ Vector((0, 0, tief * gr)); o.scale = (gr * (2.2 if was == 'riesenstift' else 1),) * 3; zeig(o, True)
-def hell(D, st=1.0): D['sonne'].data.energy *= st; D['kalt'].data.energy *= st
+from filme.tinte1h import gum, feder, hell
 # ------------------------------------------------ Die Regel
 @shot('f', 0.0, 'tam', 'gummi', 'berg5_', 'kr_', 'boden', 'berge', 'wn_')
 def s01(D, t, T):
-    D['berg5_'].location = (4, 38, 0); D['berg5'].weg(.22 + .42 * ein(t, -.1, 1.7)); a = math.sin(T * 9); steh(D['tam'], -.6, -1.0, PI - .5, T, 0, 'ernst', aR=(1.7 + .25 * a, .55 + .45 * a), kopf=(-.20, 0, 0)); gum(D, D['tam'], -1, (0, -.35, -1.6), (0, .3, .2), 1.35); D['kr'].pose((8 - 9 * t, 26, 20 - 7 * t), .25 + t * .7, 3.0, 0); D['wn'].pose(0); ges(D, (6, -9, 7), (-.6, -1, 4), 1700); fuell(D, (-6, 8, 9), 900, (.8, .85, 1)); fk(t, 1.9, ((1.9, -11.4, 1.3), (.9, 10, 9.4)), ((1.6, -10.0, 1.5), (.8, 10, 8.8)), 66, .05, None, None, 1.0, 1, .05)
+    D['berg5_'].location = (4, 38, 0); D['berg5'].weg(.22 + .42 * ein(t, -.1, 1.7)); a = math.sin(T * 9); steh(D['tam'], -.6, -1.0, PI - .5, T, 0, 'ernst', aR=(1.7 + .25 * a, .55 + .45 * a), kopf=(-.20, 0, 0)); gum(D, D['tam'], -1, (0, -.35, -1.6), (0, .3, .2), 1.35); D['kr'].pose((8 - 9 * t, 26, 20 - 7 * t), .25 + t * .7, 3.0, 0); D['wn'].pose(0); ges(D, (6, -9, 7), (-.6, -1, 4), 1700); fuell(D, (-8, 14, 15), 9000, (.7, .8, 1)); fk(t, 1.9, ((1.9, -11.4, 1.3), (.9, 10, 9.4)), ((1.6, -10.0, 1.5), (.8, 10, 8.8)), 66, .05, None, None, 1.0, 1, .05)
 @shot('k', 'S02', 'koen', 'z0', 'z1', 'karte', 'stift', 'mauer5', 'ber_', 'fluss')
 def s02(D, t, T):
     d = dauer('S02', 'S03'); D['ber_'].location = (4.2, 1.2, .95); D['ber'].weg(1 - ein(t, .9, 2.4)); zeig(D['mauer5'], False); zeig(D['fluss'], False); steh(D['z0'], 5.2, 8.6, 0, T, 0, 'neutral', (0, -.6), kopf=(.25, 0, 0), aR=(1.0, -.2)); steh(D['z1'], -5.6, 8.4, .15, T, 1, 'staunt' if 0 else 'laecheln', (0, -.6), kopf=(.25, 0, 0)); steh(D['koen'], 0, 10.2, 0, T, 2, 'kalt', (0, -.4), kopf=(.18, 0, 0)); D['stift'].location = (4.2 + 1.2 * math.sin(T * 5) * (t < 1.4), 1.0 - .5 * math.cos(T * 5), 1.05 + 5.0 * ein(t, .7, 2.0)); D['stift'].rotation_euler = (.3, .3, 0); D['stift'].scale = (1.5,) * 3; ges(D, (-6, -12, 12), (0, 2, 2), 3600); fk(t, d, ((-2.5, -13.5, 13.0), (0, 1.0, .5)), ((2.2, -9.5, 7.2), (2.4, 2.0, 2.4)), 54, .02, None, None, .5)
@@ -85,5 +81,5 @@ def s24(D, t, T):
 def s25(D, t, T):
     a = Z('S25~light') - Z('S25'); q = plopp(t, a - .25, .3); hell(D, .55); ohne_asche(D); D['leere'].location = (0, 0, 0); steh(D['tam'], -.4, 5.4, .1, T, 0, 'neutral' if t < a else 'schock', (.1, -.7), kopf=(.24, 0, 0)); D['luke'].location = (.3, -1.0, .02); D['luke'].scale = (max(.001, q),) * 3; D['laterne5'].data.energy = 900 * q; ges(D, (-3, -4, 6), (0, 5, 4), 500 + 0 * t); fk(t, dauer('S25', 'S26'), ((.9, -8.8, 7.4), (0, 2.6, 1.6)), ((.7, -7.4, 7.0), (.1, 2.0, 1.4)), 54, -.03, None, None, .3)
 @shot('f', 'S26', 'leere', 'luke', 'tam')
-def s26(D, t, T): zeig(D['tam'].w, False); ohne_asche(D); hell(D, .5); D['luke'].location = (0, 0, .02); D['luke'].scale = (1, 1, 1); D['laterne5'].data.energy = 1100 + 160 * math.sin(T * 17); D['unten'].location = (0, 0, 0); fk(t, 3.0, ((.6, -5.4, 7.0), (0, .3, .3)), ((.2, -2.2, 3.6), (0, .5, .5)), 50, .05, None, None, .3)
+def s26(D, t, T): zeig(D['tam'].w, False); ohne_asche(D); hell(D, .5); D['luke'].location = (0, 0, .02); D['luke'].scale = (1, 1, 1); D['laterne5'].data.energy = 420 + 50 * math.sin(T * 17); D['gast'].location = (-1.4, -.16, 1.0 - .62 * (1 - ein(t, .7, 1.3))); D['gast'].scale = (1, 1, 1); fk(t, 3.0, ((.6, -5.4, 7.0), (0, .3, .3)), ((-.3, -2.6, 3.9), (-.35, .6, .6)), 50, .05, None, None, .3)
 start(1.6)
