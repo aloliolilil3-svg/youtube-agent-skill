@@ -31,7 +31,7 @@ def bein_malen(k, saat, v):
     B.dreck(.08); B.kanten(.034, .4); return B
 held.rumpf_malen, held.arm_malen, held.bein_malen = rumpf_malen, arm_malen, bein_malen
 def bo(name='bo', gr=1.0):
-    haut = '#e6b48e'; F = Held(name, haut, ('zurueck', '#c89a5a', '#8a6030'), dict(iris='#5f8f6a', braue='#7a5a2a', brauen=1.3, stoppel=1, gross=1.30, ringe=.55), dict(art='robe', v=1, haut=haut, c='#6a4a9a', c2='#efe6d2', arm='robe', hose='#4a8a86', stiefel='#f2c23a'), gr=gr, saat=11)
+    haut = '#e6b48e'; F = Held(name, haut, ('wild', '#c89a5a', '#8a6030'), dict(iris='#5f8f6a', braue='#7a5a2a', brauen=1.3, stoppel=1, gross=1.30, ringe=.55), dict(art='robe', v=1, haut=haut, c='#6a4a9a', c2='#efe6d2', arm='robe', hose='#4a8a86', stiefel='#f2c23a'), gr=gr, saat=11)
     for P, n in ((F.beinL, 'socke'), (F.beinR, 'latsch')):
         N = Netz(n)
         if n == 'latsch': t = stoff('pluesch', '#e86a8a', '#b03a5c', rau=1, skala=6, menge=.7, beule=1.4, bskala=26); N.k(t, 1.16, 1.50, .46, 0, -.24, -1.66, .20, seg=5); N.k(stoff('latschsohle', '#3a2a30', rau=.9), 1.18, 1.54, .12, 0, -.24, -1.90, .05)
