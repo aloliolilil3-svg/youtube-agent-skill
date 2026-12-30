@@ -1,7 +1,7 @@
 """Welt für „They Got Pens. I Got an ERASER“ (570): Was auf der Großen Karte gezeichnet wird, wird wahr. Unter der Farbe liegen ältere Linien.
 Tinte = schwarz glänzend mit blauem Schimmer. Signalfarbe: reines WEISS (wegradiert)."""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
-from filme.schuldwelt import *; from filme.kettenwelt import fk as fk_
+from filme.schuldwelt import *; import random as _r; from bauten import platten, pflaster, holz, haus, laterne; from festung import mauerst, turm, mauer, fackel
 ORTE.clear()
 def tinte(): return stoff('tinte', '#0a0c18', '#04050a', rau=.10, lack=1.0, glanz=.8, skala=1.4, beule=.35, bskala=5)
 def linie(): return leuchte('tintlinie', '#4a6cff', 2.2)
@@ -70,6 +70,7 @@ def gefaerbt(o, st):
     for q in [o] + list(o.children_recursive):
         for i in range(len(q.data.materials)): q.data.materials[i] = st
     return o
+def ohne_asche(D): [zeig(o, False) for o in D['asche'].O]
 def tintensoldat(name='tsold'): return Held(name, '#111111', ('glatze', '#111111', None), dict(iris='#000000'), dict(art='wache', c='#15151a', wappen='#22222a', arm='platten', knie='platte', metall='#222222', hose='#111111', extra=['helm', 'schulter']), gr=1.0, saat=191)
 def pfuetze(name='tpf', r=1.0, n=26, saat=2):
     R = _r.Random(saat); P = punkt(name); N = Netz(name); V = [(0, 0, .05)] + [((r * R.uniform(.7, 1.25)) * math.cos(a), (r * R.uniform(.7, 1.25)) * math.sin(a), .05) for a in np.linspace(0, TAU, n + 1)[:-1]]; N.add((V, [(0, i + 1, (i + 1) % n + 1) for i in range(n)]), tinte(), glatt=True); N.fertig(P, gewicht=False); return P
@@ -84,14 +85,14 @@ class Tropfregen:
 class Tintenbiest:
     def __init__(s, gr=2.6, arme=100):
         K = dict(huefte=((0, 0, 3.4), None), bauch=((0, 0, 4.2), 'huefte'), brust=((0, 0, 5.6), 'bauch'), hals=((0, -.3, 7.4), 'brust'), kopf=((0, -.6, 8.0), 'hals'), kiefer=((0, -.8, 7.9), 'kopf'))
-        F = [('huefte', (0, .3, 3.0), (0, 1.2, 1.6), 1.3, .5), ('bauch', (0, .1, 4.2), (0, 0, 5.0), 1.35, 1.55), ('brust', (0, 0, 5.8), (1.2, .1, 6.7), 1.7, 1.1), ('hals', (0, -.2, 7.2), (0, -.6, 7.9), 1.0, .85), ('kopf', (0, -.7, 8.9), (.55, -.7, 9.0), .95, .75), ('kopf', (.45, -.6, 9.6), (.95, .1, 11.0), .34, .04), ('kiefer', (.75, -.9, 7.95), (.45, -1.7, 7.65), .26, .24), ('kiefer', (0, -1.75, 7.6), (.45, -1.65, 7.6), .26, .24), ('kiefer', (0, -1.0, 7.7), (.4, -1.0, 7.7), .34, .30)]
-        s.b = BE.Bestie('tbiest', dict(kn=K, form=F, k=.45), tinte(), .08, gr); s.w = s.b.w; N = Netz('gesicht'); w = weiss(3); [N.add(kugel(.34, .10, .17, 18), w, (v * .52, -1.62, 9.0), (0, v * .45, v * .25)) for v in (-1, 1)]; [N.add(kugel(.13, .07, .10, 14), w, (v * .98, -1.35, 9.5), (0, 0, v * .5)) for v in (-1, 1)]; BE.gebiss(N, w, -.95, 8.35, .72, .85, 11, .42); s.b.teil('kopf', N, 60); N = Netz('unter'); BE.gebiss(N, w, -.95, 7.85, .62, .85, 10, .36, -1); s.b.teil('kiefer', N, 60)
+        F = [('huefte', (0, 0, 3.4), (0, 0, .5), 1.35, 2.3), ('huefte', (0, 0, .3), (1.6, -.5, .1), 1.3, .7), ('bauch', (0, .1, 4.2), (0, 0, 5.0), 1.35, 1.55), ('brust', (0, 0, 5.8), (1.2, .1, 6.7), 1.7, 1.1), ('hals', (0, -.2, 7.2), (0, -.6, 7.9), 1.0, .85), ('kopf', (0, -.7, 8.9), (.55, -.7, 9.0), .95, .75), ('kopf', (0, -1.0, 9.6), (0, -1.15, 11.3), .26, .03), ('kopf', (.45, -.8, 9.6), (.62, -.85, 11.0), .24, .03), ('kopf', (.75, -.4, 9.5), (1.15, -.35, 10.8), .24, .03), ('kopf', (0, 0, 9.6), (0, .2, 11.0), .26, .03), ('kiefer', (.75, -.9, 7.95), (.45, -1.7, 7.65), .26, .24), ('kiefer', (0, -1.75, 7.6), (.45, -1.65, 7.6), .26, .24), ('kiefer', (0, -1.0, 7.7), (.4, -1.0, 7.7), .34, .30)]
+        s.b = BE.Bestie('tbiest', dict(kn=K, form=F, k=.45), tinte(), .08, gr); s.w = s.b.w; N = Netz('gesicht'); w = weiss(3); [N.add(kugel(.34, .10, .17, 18), w, (v * .52, -1.62, 9.0), (0, v * .45, v * .25)) for v in (-1, 1)]; [N.add(kugel(.13, .07, .10, 14), w, (v * .86, -1.42, 9.42), (0, 0, v * .5)) for v in (-1, 1)]; BE.gebiss(N, w, -.95, 8.35, .72, .85, 11, .42); s.b.teil('kopf', N, 60); N = Netz('unter'); BE.gebiss(N, w, -.95, 7.85, .62, .85, 10, .36, -1); s.b.teil('kiefer', N, 60)
         N = Netz('tarm'); t = tinte(); N.add(rohr([(0, 0, 0), (.4, 0, 1.6), (1.6, 0, 2.6), (3.2, 0, 2.2), (4.2, 0, 1.0)], [.46, .40, .34, .28, .24], 12), t); N.add(kugel(.42, .34, .42, 14), t, (4.3, 0, .8)); [N.add(rohr([(4.3, y, .7), (4.75, y * 1.7, .1), (4.65, y * 1.9, -.75)], [.15, .11, .02], 8), t) for y in (-.28, 0, .28)]; o = N.fertig(gewicht=False, winkel=60); o.location = (0, 0, -90); s.A = []; R = _r.Random(4)
         for i in range(arme): q = o.copy(); bpy.context.scene.collection.objects.link(q); q.parent = s.b.g['brust'] if hasattr(s.b, 'g') else s.w; v = (-1, 1)[i % 2]; k = i // 2; ring = 0 if i < 12 else 1 + (i - 12) // 30; q['a'] = (v, (k % 6) / 6 if i < 12 else R.random(), ring, R.uniform(0, 6)); s.A.append(q)
     def pose(s, x, y, z, d, T, n=6.0, maul=.5, W=None):
         s.b.pose(x, y, z, d, 0, {'kiefer': (maul, 0, 0), 'kopf': (.06 * math.sin(T * 3), 0, .10 * math.sin(T * 1.9)), 'brust': (.05 * math.sin(T * 2), 0, .05 * math.sin(T * 1.4)), **(W or {})})
         for i, q in enumerate(s.A):
-            g = klemm((n - i) * 1.0); v, h, ring, ph = q['a']; el = (.95 - 2.0 * h) + .16 * math.sin(T * 3.2 + ph); vor = (.35 if ring == 0 else -.35 + .9 * math.sin(ph * 3)) + .16 * math.cos(T * 2.6 + ph); q.hide_render = bool(g <= .01); q.location = (v * (1.1 - .15 * ring), .15 + .35 * ring, .1 + 1.6 * (.5 - h)); q.rotation_euler = (0, -v * el * 1.0, (PI if v < 0 else 0) + v * vor * -1); L = (1.0, 1.15, 1.35, 1.6)[min(3, int(ring))]; q.scale = (L * g + .001, (v if 0 else 1) * L * g + .001, L * g + .001)
+            g = klemm((n - i) * 1.0); v, h, ring, ph = q['a']; el = (1.25 - 1.9 * h) + .16 * math.sin(T * 3.2 + ph); vor = (.35 if ring == 0 else -.35 + .9 * math.sin(ph * 3)) + .16 * math.cos(T * 2.6 + ph); q.hide_render = bool(g <= .01); q.location = (v * (1.1 - .15 * ring), .15 + .35 * ring, 6.1 + 1.6 * (.5 - h)); q.rotation_euler = (0, -v * el * 1.0, (PI if v < 0 else 0) + v * vor * -1); L = (1.0, 1.15, 1.35, 1.6)[min(3, int(ring))]; q.scale = (L * g + .001, (v if 0 else 1) * L * g + .001, L * g + .001)
 # ------------------------------------------------ Menschen
 def tam(name='tam', gr=.94, klein=False): return Held(name, '#d8a684', ('wild', '#e6e2da', '#8c94a8'), dict(iris='#2f86ff', gross=1.25 if klein else 1.15, narben=[(16, 64, 30, 76, 'schmutz')]), dict(art='rin', c='#5c6c84', c2='#efe9dc', arm='aermel', ca='#5c6c84', hose='#2a2c3a', extra=[('schal', '#e9e4d8'), 'schoss']), gr=gr, saat=201)
 def koenig(): F = Held('koenig5', '#d9c2ae', ('lang', '#0c0c14', '#2a2c44'), dict(iris='#3a62ff', brauen=1.5, ringe=1, stoppel=1), dict(art='general', c='#15172a', wappen='#e6b23c', arm='platten', knie='platte', metall='#e0a83a', hose='#101018', extra=['schulter', ('kragen', '#f0ece4'), ('umhang', '#1c2450')]), gr=1.16, saat=203); krone(F); return F
@@ -99,7 +100,7 @@ def zeichner(i): return Held(f'zei{i}', ('#e8c4a4', '#a87048', '#d8a884')[i], ((
 def mama(): return Held('mama', '#d8a684', ('pony_lang', '#e6e2da', '#b0a898'), dict(iris='#2f86ff', wimpern=1, ringe=1), dict(art='volk', c='#8a4a3a', c2='#efe9dc', arm='aermel', ca='#efe9dc', hose='#3a3440', armband=0), gr=.98, saat=211)
 def fertig5(D, fest=()):
     lichter(D); alt_ = D['reset']; W = [(o, o.location.copy(), o.rotation_euler.copy(), o.scale.copy()) for o in fest]
-    def reset(): alt_(); [(setattr(o, 'location', a), setattr(o, 'rotation_euler', b), setattr(o, 'scale', c)) for o, a, b, c in W]
+    def reset(): alt_(); [zeig(o, True) for o in D['asche'].O]; [(setattr(o, 'location', a), setattr(o, 'rotation_euler', b), setattr(o, 'scale', c)) for o, a, b, c in W]
     D['reset'] = reset; return D
 def personen(D): D.update(tam=tam(), koen=koenig(), z0=zeichner(0), z1=zeichner(1), z2=zeichner(2)); D['stift'] = stift(); D['stift1'] = stift('stift1'); D['stift2'] = stift('stift2'); D['riesenstift'] = stift('riesenstift', 2.2); D['gummi'] = gummi(); D['halb1'] = gummi('halb1', 1, 1); D['halb2'] = gummi('halb2', 1, 2); D['fuell'] = birne((0, -60, 5), 0, '#ffcf9a', .8); D['glut'] = birne((0, 0, -50), 0, '#8ab0ff', 1.5); return ['tam', 'koen', 'z0', 'z1', 'z2', 'stift', 'stift1', 'stift2', 'riesenstift', 'gummi', 'halb1', 'halb2']
 # ------------------------------------------------ Ort k: der Kartensaal
@@ -140,7 +141,7 @@ def feld():
             for i in range(15): q = klon(B, D[key]); q.location = ((i - 7) * 2.7 + R.uniform(-.15, .15), 6 + 2.9 * j + R.uniform(-.15, .15), 0); q.rotation_euler = (0, 0, R.uniform(-.06, .06)); q['x0'] = tuple(q.location); q['s'] = R.random(); L.append(q)
         D['H'][key] = L
     zeig(S5.w, False); D['s5'] = S5; N = Netz('fernheer'); t = tinte(); R = _r.Random(9); [N.k(t, 1.5, .9, 4.6, x + R.uniform(-.3, .3), y, 2.3, .0) for y in np.arange(47, 74, 3.0) for x in np.arange(-46, 47, 2.8)]; D['fern'] = N.fertig(gewicht=False); D['fern'] and None
-    D['wf'] = Weiss(zickzack(-20, 20, 4, 46, 9, 2.4), 4.6, 'wf', 1.6, .05); D['wf_'] = D['wf'].w; D['wn'] = Weiss([(x, -1.6 - .35 * math.sin(x)) for x in np.linspace(-2.4, 2.4, 14)], .85, 'wn', 1.4, .06); D['wn_'] = D['wn'].w; N = Netz('leere'); N.k(weiss(1.1), 260, 200, .1, 0, 0, 0, 0); D['leere'] = N.fertig(gewicht=False); D['kr'] = Brocken(60, 5, weiss(1.2)); D['kr_'] = D['kr'].w; D['br'] = Brocken(60, 3, tinte()); D['br_'] = D['br'].w
+    D['wf'] = Weiss(zickzack(-20, 20, 4, 46, 9, 2.4), 4.6, 'wf', 1.6, .05); D['wf_'] = D['wf'].w; D['wn'] = Weiss([(x, -1.6 - .35 * math.sin(x)) for x in np.linspace(-2.4, 2.4, 14)], .85, 'wn', 1.4, .06); D['wn_'] = D['wn'].w; N = Netz('leere'); N.k(weiss(.72), 260, 200, .1, 0, 0, 0, 0); D['leere'] = N.fertig(gewicht=False); D['kr'] = Brocken(60, 5, weiss(1.2)); D['kr_'] = D['kr'].w; D['br'] = Brocken(60, 3, tinte()); D['br_'] = D['br'].w
     D['biest'] = Tintenbiest(); D['biest_'] = D['biest'].w; D['regen5'] = Tropfregen(); D['regen_'] = D['regen5'].w; D['pf'] = [pfuetze(f'tpf{i}', 1, 26, i) for i in range(9)]; D['pf_'] = punkt('pfg'); [setattr(o, 'parent', D['pf_']) for o in D['pf']]
     N = Netz('strich'); N.add(rohr([(0, 0, 0), (0, 0, .5), (0, 0, 1)], 1.0, 12), t); o = N.fertig(gewicht=False); D['strich'] = punkt('strichg'); D['st'] = []; o.location = (0, 0, -90)
     for i in range(24): q = o.copy(); bpy.context.scene.collection.objects.link(q); q.parent = D['strich']; q.rotation_mode = 'QUATERNION'; D['st'].append(q)
