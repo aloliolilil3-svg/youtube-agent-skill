@@ -30,7 +30,7 @@ def schieber(name='schieber', gr=1.30):
         N = Netz('beinplatte'); N.k(m, 1.15, .55, 1.7, v * .75, -.85, 3.35, .10, (-.06, 0, v * -.10)); s.teil('bein' + q, N, 30)
         N = Netz('schienplatte'); N.k(m, 1.0, .55, 1.75, v * .85, -.75, 1.25, .10, (.05, 0, v * -.08)); N.k(m, 1.5, 1.7, .42, v * .85, -.35, .22, .08); s.teil('wade' + q, N, 30)
         N = Netz('armplatte'); N.k(m, .75, 1.25, 2.3, v * 3.75, .15, 4.7, .10, (0, v * -.05, 0)); s.teil('unterarm' + q, N, 30)
-    N = Netz('huefplatte'); [N.k(m, 1.0 - .12 * abs(i), .42, 2.3 - .45 * abs(i), i * .92, -.98 + .22 * abs(i), 4.55 + .12 * abs(i), .09, (-.05, 0, -.22 * i)) for i in (-1, 0, 1)]; [N.k(m, 1.0, .42, 2.0, i * .95, .95 - .15 * abs(i), 4.6, .09, (.05, 0, .2 * i)) for i in (-1, 0, 1)]; N.add(rohr([(1.62 * math.cos(a), 1.02 * math.sin(a), 5.72) for a in np.linspace(0, TAU, 29)[:-1]], .20, 8, False), eisenst('#4a4e58', .5)); s.teil('huefte', N, 30)
+    N = Netz('huefplatte'); [N.k(m, 1.0 - .12 * abs(i), .42, 2.3 - .45 * abs(i), i * .92, -.98 + .22 * abs(i), 4.55 + .12 * abs(i), .09, (-.05, 0, -.22 * i)) for i in (-1, 0, 1)]; [N.k(m, 1.0, .42, 2.0, i * .95, .95 - .15 * abs(i), 4.6, .09, (.05, 0, .2 * i)) for i in (-1, 0, 1)]; s.teil('huefte', N, 30)
     return s
 # ------------------------------------------------ Menge
 def gebacken(F, eltern=None):
@@ -84,7 +84,7 @@ class Strahlen:
 class Spuren:
     """Ivos Stiefel pflügen Rillen in die Platten"""
     def __init__(s):
-        N = Netz('rillen'); st = stoff('rille', '#050608', rau=1); ra = stoff('rillrand', '#8d95a6', '#4a5060', rau=.8, skala=3, beule=.6, bskala=9); [N.k(st, 1.0, .20, .03, .5, v * .42, .0, .01) for v in (-1, 1)]; [N.k(ra, 1.0, .10, .14, .5, v * .42 + w * .17, .02, .02) for v in (-1, 1) for w in (-1, 1)]; s.o = N.fertig(gewicht=False); s.o['beweglich'] = 1
+        N = Netz('rillen'); st = stoff('rille', '#050608', rau=1); ra = stoff('rillrand', '#4c5362', '#23272f', rau=.8, skala=3, beule=.6, bskala=9); [N.k(st, 1.0, .20, .03, .5, v * .42, .0, .01) for v in (-1, 1)]; [N.k(ra, 1.0, .09, .07, .5, v * .42 + w * .17, .0, .02) for v in (-1, 1) for w in (-1, 1)]; s.o = N.fertig(gewicht=False); s.o['beweglich'] = 1
     def pose(s, x0, x1, y=0.0): zeig_(s.o, abs(x1 - x0) > .1); s.o.location = (x0, y, .02); s.o.scale = (x1 - x0 if abs(x1 - x0) > .01 else .01, 1, 1)
 # ------------------------------------------------ Stadt
 def plattenhaus(N, x, y, b, t, h, d, M, li, R):
@@ -151,13 +151,13 @@ def stoss(D, T, q, x=RX, y=RY, d=HP, zurueck=0.0):
 def prall(D, t, L, st=1.0, x=IX, y=0.0, z=4.1):
     """Stern, Funken, Wasserkrone für jeden Stoß L = [zeit]"""
     X = [(q, (x - .55, y - .5, z), 1.25 * st) for q in L]; D['stern'].pose(t, X); D['funken'].pose(t, X, 1.2 * st); D['krone'].pose(t, [(q, (x - .2, y, 0), 1.0 * st) for q in L]); return X
-def alle_an(D, w, x=IX, seite=1, st=0.0, T=0.0):
+def alle_an(D, w, x=IX, seite=1, st=0.0, T=0.0, hoehe=4.05):
     """die ganze Stadt hängt an Ivos Rücken: Fächer + Seile, w = 0..1"""
     D['faecher'].w.location = (x, 0, 0); D['strahl'].pose((0, 0, 0), 0, an=False)
     for i, (o, p) in enumerate(D['strahl'].O):
         q = klemm(w * 1.8 - .8 * i / 14); zeig_(o, q > 0)
         if q <= 0: continue
-        a = Vector((p[0] + x, p[1], p[2])); a.z += st * math.sin(T * 47 + i * 2.1); v = (Vector((x + .85 * seite, 0, 4.05)) - a) * q; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = v.to_track_quat('Z', 'Y'); o.scale = (.045, .045, max(.01, v.length))
+        a = Vector((p[0] + x, p[1], p[2])); a.z += st * math.sin(T * 47 + i * 2.1); v = (Vector((x + .85 * seite, 0, hoehe)) - a) * q; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = v.to_track_quat('Z', 'Y'); o.scale = (.045, .045, max(.01, v.length))
 LAUFR = {**RUHE, 'wadeL': (.35, 0, 0), 'wadeR': (.35, 0, 0), 'oberarmL': (-.5, -.35, 0), 'oberarmR': (.35, .35, 0)}
 def seil_(D, i, a, b, dick=.05):
     """ein einzelnes leuchtendes Seilstück von a nach b"""
@@ -173,4 +173,4 @@ def pranke(gr=15.0):
     N.k(m, .36 * gr, .44 * gr, .75 * gr, 1.0 * gr, -.05 * gr, -.05 * gr, .06 * gr, (0, .75, 0)); N.k(m, .33 * gr, .40 * gr, .6 * gr, 1.42 * gr, -.12 * gr, .38 * gr, .06 * gr, (0, .45, 0)); N.k(m, 1.1 * gr, .5 * gr, 3.0 * gr, 0, .1 * gr, -2.1 * gr, .08 * gr); N.fertig(W, winkel=40); return W
 KNIE = {**RUHE, 'huefte': (.10, 0, 0), 'brust': (.25, 0, 0), 'kopf': (.12, 0, 0), 'beinL': (-1.45, 0, 0), 'wadeL': (1.50, 0, 0), 'beinR': (.05, 0, 0), 'wadeR': (1.50, 0, 0), 'fussR': (.6, 0, 0), 'oberarmL': (-.45, -.20, 0), 'oberarmR': (-.10, .30, 0)}; KZ = -3.2
 def ko(F, dx=0.0, dy=0.0, dz=0.0): bpy.context.view_layer.update(); return F.kopf.matrix_world @ Vector((0, 0, 0)) + Vector((dx, dy, dz))
-def spot(D, x, watt=420, y=-3.2, z=5.8): D['kl'].location = (x, y, z); D['kl'].data.energy = watt; D['kl'].data.color = (.86, .92, 1.0)   # holt eine kleine Figur aus dem Dunkel
+def spot(D, x, watt=760, y=-3.2, z=5.8): D['kl'].location = (x, y, z); D['kl'].data.energy = watt; D['kl'].data.color = (.86, .92, 1.0)   # holt eine kleine Figur aus dem Dunkel
