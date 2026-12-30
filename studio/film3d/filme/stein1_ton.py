@@ -16,4 +16,4 @@ TON = [
     (('S20', -.15), 'knarren', .5), (('S21', -.1), 'herzschlag', .5), (('S22', -.1), 'tiefdroehn', .5), (('S23', .1), 'tropfen', .5), (('S24', -.40), 'knarren', .5),
     (('S24.ende', .10), 'wusch', .6), *[(('S24.ende', .55 + .05 * i), 'blitz_zing', .35 + .04 * i) for i in range(10)], (('S24.ende', 1.15), 'schrecken', .9), (('S24.ende', 1.2), 'bumm', 1.0), (('S24.ende', 1.9), 'herzschlag', 1.0),
 ]
-TEPPICH = [(0.0, ('S11.ende', .05), 'regen_teppich', .34), (('S11.ende', 1.45), ('S24.ende', .05), 'regen_teppich', .34), (('S24.ende', .05), 'ENDE', 'wind_teppich', .30), (('S06', -.1), 'ENDE', 'grusel_teppich', .22)]
+TEPPICH = [(0.0, ('S11.ende', .05), 'regen_teppich', .34), (('S11.ende', 1.45), ('S24.ende', .05), 'regen_teppich', .34), (('S24.ende', .05), ('S24.ende', 2.25), 'wind_teppich', .30), (('S06', -.1), ('S24.ende', 2.25), 'grusel_teppich', .22)]
