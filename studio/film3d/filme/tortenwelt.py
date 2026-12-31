@@ -36,7 +36,7 @@ def laternenkerze(c, i):
     N.add(walze(1.25, .22, 6), e, (0, 0, 8.75)); [N.k(e, .12, .12, 2.7, 1.05 * math.cos(a), 1.05 * math.sin(a), 10.1, .02) for a in np.linspace(0, TAU, 7)[:-1]]; N.add(dreh([(1.55, 11.4), (1.45, 11.6), (.35, 12.7), (.22, 13.1), (0, 13.3)], 6), e, glatt=False); return N.fertig(gewicht=False, winkel=40)
 def flammenform(name='flamme', gr=1.0):
     N = Netz(name); N.add(dreh([(0, 0), (.26, .10), (.40, .42), (.36, .80), (.20, 1.25), (.07, 1.65), (0, 1.95)], 14), flst()); o = N.fertig(gewicht=False, winkel=80); o.visible_shadow = False; return o
-def nell(name='nell', gr=.94): return Held(name, '#e8b894', ('bob', '#a8401c', '#e07a3a'), dict(iris='#3aa07a', wimpern=1, gross=1.16, narben=[(16, 66, 28, 76, 'schmutz')]), dict(art='rin', c='#22365a', c2='#d8cdb8', arm='aermel', ca='#22365a', schaerpe='#8a2430', hose='#2c2a34', extra=['kragen', ('schal', '#a82a34'), 'schoss']), gr=gr, saat=282)
+def nell(name='nell', gr=.94): return Held(name, '#e8b894', ('bob', '#a8401c', '#e07a3a'), dict(iris='#3aa07a', wimpern=1, gross=1.16, narben=[(16, 66, 28, 76, 'schmutz')]), dict(art='rin', c='#22365a', c2='#d8cdb8', arm='aermel', ca='#22365a', schaerpe='#8a2430', hose='#2c2a34', extra=['kragen', ('schal', '#a82a34', 1), 'schoss']), gr=gr, saat=282)
 def mutter(): return Held('mutter', '#e4b08c', ('lang', '#a8401c', '#d8743a'), dict(iris='#3aa07a', wimpern=1, ringe=.6), dict(art='volk', c='#5a3a5a', c2='#e8dcc8', arm='aermel', ca='#e8dcc8', hose='#3a3440', armband=0), gr=1.0, saat=283)
 def streifen(N, prof, c1, c2, n=6): pass
 def junge(gr=150):
@@ -176,7 +176,7 @@ def stube5():
         for i in range(n): a = TAU * i / n; l = R.uniform(.06, .22); N.add(rohr([(r * math.cos(a), r * math.sin(a), z + .47), ((r + .015) * math.cos(a), (r + .015) * math.sin(a), z + .42), ((r + .01) * math.cos(a), (r + .01) * math.sin(a), z + .42 - l)], [.045, .055, .04], 7), rosa()); N.add(dreh([(.05, 0), (.045, .02), (.02, .05), (0, .065)], 8), guss(name='gussz'), ((r - .05) * math.cos(a), (r - .05) * math.sin(a), z + .46))
     N.add(walze(1.65, .05, 60), stoff('porz', '#e8ecf4', '#c8d0e0', rau=.15, lack=.8), (0, 0, -.03)); streusel_ = [(R.uniform(-.8, .8), R.uniform(-.8, .8)) for _ in range(1)]; N.fertig(P, gewicht=False, winkel=60); D['fz'] = []; ff = flammenform('fz'); ff.location = (0, 0, -300); PL = [(0, 0, 1.38, .52)] + [(.36 * math.cos(a), .36 * math.sin(a), 1.38, .40) for a in (-1.2, .9, 2.9)] + [(.74 * math.cos(a), .74 * math.sin(a), .92, .40) for a in (-1.95, -.75, .5, 1.9)] + [(1.12 * math.cos(a), 1.12 * math.sin(a), .46, .40) for a in (-1.35, -.2, 1.3)] + [(1.12 * math.cos(-2.05), 1.12 * math.sin(-2.05), .46, .24)]
     w = stoff('wachs', '#f4ead8', '#dccfb8', rau=.45, lack=.2)
-    for i, (x, y, z, h) in enumerate(PL): N = Netz('kz'); c = ('#b8303a', '#3458b0', '#3a8a5a', '#8a4aa8', '#c89030')[i % 5]; N.add(walze(.045, h, 14), w, (x, y, z + h / 2)); N.add(rohr([(x + .047 * math.cos(q), y + .047 * math.sin(q), z + h * q / 12) for q in np.linspace(0, 12, 50)], .011, 5), stoff('streif' + c, c, rau=.45, lack=.25)); N.fertig(P, gewicht=False); f = klon(ff, P); f.location = (x, y, z + h + .01); f['g'] = .085 if i < 11 else .07; D['fz'].append(f)
+    for i, (x, y, z, h) in enumerate(PL): N = Netz('kz'); c = ('#b8303a', '#3458b0', '#3a8a5a', '#8a4aa8', '#c89030')[i % 5]; rk = .045 if i < 11 else .115; N.add(walze(rk, h, 20), w, (x, y, z + h / 2)); N.add(rohr([(x + (rk + .002) * math.cos(q), y + (rk + .002) * math.sin(q), z + h * q / 12) for q in np.linspace(0, 12, 60)], .011 if i < 11 else .015, 5), stoff('streif' + c, c, rau=.45, lack=.25)); N.fertig(P, gewicht=False); f = klon(ff, P); f.location = (x, y, z + h + .01) if i < 11 else (x + .055, y + .045, z + h + .005); f['g'] = .085 if i < 11 else .055; D['fz'].append(f)
     D['kerzpos'] = PL[-1]; D['klein'] = punkt('klein', P); A = [haus(200 + 20 * i, 0, 8, 7, h, 4.8, c, da, '#2a1a12', '#d8ccb8', 0, [(-2.3, 3.0, 1.4, 1.9), (2.3, 3.0, 1.4, 1.9)], 0, tc, licht='#ffb040') for i, (h, c, da, tc) in enumerate(((7.6, '#a07a62', '#5a2a3a', '#3a2a5a'), (6.6, '#6a7098', '#343860', '#5a2a24')))]
     for i, a in enumerate((-2.55, -2.32, -1.80, -1.58, -1.08, -.62)): q = klon(A[i % 2], D['klein']); g = .0205; q.scale = (g,) * 3; q.location = (1.02 * math.cos(a), 1.02 * math.sin(a), .462); q.rotation_euler = (0, 0, a + HP)
     [setattr(a, 'location', (0, 0, -300)) for a in A]; D['nell'] = nell(); D['mutter'] = mutter(); D['wz'] = Held('wz', '#d8a684', ('kurz', '#3a2418', None), dict(iris='#5a4632', gross=1.2), dict(art='volk', c='#b83a3a', c2='#e8dcc8', arm='aermel', ca='#e8dcc8', hose='#2c3a5a', armband=0), gr=.030, saat=290); D['lat5'], D['latfl'], D['latl'] = handlaterne5()
@@ -190,7 +190,12 @@ def kerzchen(D, T, an=1.0, lehn=(0, 0)):
 ORTE.update(t=torte, z=stube5)
 def kam(t, p, l, fov, roll=0.0, st=.5, beben=0.0, blende=None, scharf=None): fk(t, 1e9, (p, l), (p, l), fov, roll, blende, scharf, st, 0, beben)
 def rand(a, r=39.8, z=0.0): return Vector((r * math.cos(a), r * math.sin(a), z))   # Punkt am Rand der obersten Stufe
-def gesicht5(D, auf, T, mund=1.0, offen=1.0, y=250, z=120, blick=(0, .12), watt=2.2e5):
-    """Augen und Mund im dunklen Himmel"""
-    for k, x in (('al', -54), ('ar', 54)): D[k].location = (x, y, z + 52); zeig(D[k], True)
-    [a.pose(auf, blick, T) for a in D['aug5']]; D['mund5'].location = (0, y - 6, z - 34); D['mund5'].scale = (mund, 1, mund * offen); glut(D, (0, y - 130, z - 40), watt, (1, .60, .28))
+def gesicht5(D, T, au='zu', y=400, watt=4.0e5, blick=(0, -.6), z=-590, kopf=(.10, 0, 0), farbe=(1, .56, .24)):
+    """das riesige Gesicht im Nachthimmel, nur von unten von den hundert Flammen beleuchtet"""
+    riese5(D, T, au, 0, y, z, 0, blick, kopf); glut(D, (0, y - 250, 26), watt, farbe)
+RP = (7.4, -20.5, 14.35)   # Dachfirst, auf dem Nell steht
+KP = (1.12 * math.cos(-2.05), 1.12 * math.sin(-2.05), .70)   # Oberkante der kleinsten Kerze (in der kleinen Torte)
+TZ = (0, -.2, 2.50)
+def dachnell(D, T, au='ernst', dreh=0.0, an=1.0, hoch=True, watt=900, knie=0.0, **k):
+    """Nell auf dem First, Laterne hoch über dem Kopf (oder fest an der Brust)"""
+    F = D['nell']; x, y, z = RP; d = dict(bL=.10, bR=-.10, kopf=(-.10, 0, .04)); d.update(dict(aR=(2.75, .10), aL=(.5, .5)) if hoch else dict(aR=(1.35, -.42), aL=(1.35, -.42))); d.update(k); F.pose(x, y, dreh=dreh, z=z, hoch=-.9 * knie, **d); F.gesichtsbild(au, k.get('blick', (0, .2)) if 0 else (0, .2), zu(T, 0)); lat(D, F, -1, (0, -.15, -1.45) if hoch else (.75, -.45, -1.30), 1.0, an, watt, T, 1.1 if hoch else .55); return F
