@@ -234,10 +234,11 @@ def _sicher_speichern():
         r, e = os.path.splitext(os.fspath(ziel)); t = f'{r}.{os.getpid()}{e}'; alt(im, t, *a, **k); os.replace(t, ziel)
     Image.Image.save = save; Image.Image._sicher = 1
 _sicher_speichern()
+WEIT = [500]   # Sichtweite; Riesenwelten setzen sie höher
 def kamera(pos, blick, fov=38, roll=0.0, scharf=None, blende=None):
     s = bpy.context.scene; o = s.camera
     if o is None: c = bpy.data.cameras.new('kam'); o = bpy.data.objects.new('kam', c); s.collection.objects.link(o); s.camera = o; o.rotation_mode = 'QUATERNION'
-    c = o.data; c.sensor_fit = 'VERTICAL'; c.angle_y = math.radians(fov); o.location = pos; q = (Vector(blick) - Vector(pos)).to_track_quat('-Z', 'Y'); o.rotation_quaternion = q @ Euler((0, 0, roll)).to_quaternion(); c.clip_end = 500
+    c = o.data; c.sensor_fit = 'VERTICAL'; c.angle_y = math.radians(fov); o.location = pos; q = (Vector(blick) - Vector(pos)).to_track_quat('-Z', 'Y'); o.rotation_quaternion = q @ Euler((0, 0, roll)).to_quaternion(); c.clip_end = WEIT[0]
     c.dof.use_dof = blende is not None
     if blende is not None: c.dof.aperture_fstop = blende; c.dof.focus_distance = scharf if scharf is not None else (Vector(blick) - Vector(pos)).length
     return o
