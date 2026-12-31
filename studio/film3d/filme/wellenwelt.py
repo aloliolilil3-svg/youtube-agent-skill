@@ -3,7 +3,7 @@ Die Welle steht im Norden (+Y) und kippt nach Süden über die Dächer; Gasse in
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/..')
 import kern
 from filme.schuldwelt import *; from bauten import haus
-from bauten import holz, dielen, laterne; from filme.salzwelt import schiff; import random as _r
+from figur import tuch; from bauten import holz, dielen, laterne; from filme.salzwelt import schiff; import random as _r
 kern.WEIT[0] = 1500; ORTE.clear()
 BLAU = (.30, .72, 1.0)
 def wasserst():
@@ -89,6 +89,23 @@ def hand5():
     P = punkt('hand5'); N = Netz('hand5'); m = stoff('tiefhand', '#0a2a36', '#04121a', rau=.5, skala=.1, beule=.6, bskala=.6, licht=.10); r = leuchte('handrand', '#7fe8ff', 1.1); N.k(m, 15, 4, 15, 0, 0, 0, 1.8)
     for i, (x, l, a) in enumerate(((-6, 13, .16), (-2.1, 16, .04), (2.1, 15.4, -.05), (6, 12, -.18))): N.k(m, 3.4, 3.6, l, x + math.sin(-a) * -l * .5 * -1, -.3, 7 + l / 2, 1.2, (0, -a, 0)); N.k(r, 2.2, .1, l * .8, x + math.sin(a) * -l * .5, -2.15, 7 + l / 2, .04, (0, -a, 0))
     N.k(m, 3.8, 3.8, 12, -10.5, 0, 1.5, 1.3, (0, -.85, 0)); N.k(m, 11, 5, 40, 0, 2, -26, 2); N.k(r, 9, .1, 9, 0, -2.05, 0, .04); N.fertig(P, gewicht=False, winkel=50); return P
+class Grossfaust:
+    """Tams linke Hand ganz groß (Handfläche nach −Y, Finger nach oben); pose(ort, auf=[4 Finger 0…1], …)"""
+    def __init__(s):
+        s.w = punkt('gfaust'); h = stoff('tamhaut', '#d8a27c', '#c08a64', rau=.6, skala=1.2, menge=.5, haut=.12, beule=.15, bskala=6); n = stoff('tamfuge', '#8a5a40', rau=.8); N = Netz('gf'); N.k(h, 2.5, 1.0, 2.3, 0, 0, 0, .28); N.k(h, .72, .8, 1.5, 1.45, -.25, -.1, .24, (0, .45, 0)); [N.k(n, .9, .02, .05, x, -.51, z, .01, (0, a, 0)) for x, z, a in ((-.4, .35, .2), (.3, -.2, -.35), (-.2, -.6, .1))]; b = stoff('bandage', '#cfc6b2', '#a89c84', rau=.95, skala=3, beule=.5, bskala=20); [N.k(b, 2.2 + .06 * (i % 2), 1.2, .42, 0, 0, -1.35 - .36 * i, .14, (0, .08 * (-1) ** i, 0)) for i in range(5)]; N.k(tuch('#8a98a4'), 2.7, 1.7, 3.4, 0, 0, -4.4, .3); N.fertig(s.w, winkel=50); s.F = []; g = leuchte('faustl', '#8fe8ff', 7)
+        for i in range(4):
+            A = punkt('fa', s.w, (-.93 + .62 * i, .0, 1.05)); N = Netz('f1'); N.k(h, .57, .72, 1.15, 0, 0, .5, .2); N.fertig(A, winkel=50); B = punkt('fb', A, (0, 0, 1.0)); N = Netz('f2'); N.k(h, .54, .66, 1.05 - .1 * abs(i - 1.5), 0, 0, .45, .2); N.fertig(B, winkel=50); s.F.append((A, B))
+        N = Netz('gl'); [N.k(g, .06, .5, .8, -.62 + .62 * i, -.75, .75, .02) for i in range(3)]; s.g = N.fertig(s.w, gewicht=False); N = Netz('kugelw'); N.add(kugel(.62, .62, .62, 26), leuchte('wasserkern', '#7fe8ff', 5)); s.k = N.fertig(s.w, (0, -.75, .55), gewicht=False, winkel=85)
+    def pose(s, ort, auf=(0, 0, 0, 0), gr=1.0, rot=(0, 0, 0), T=0.0):
+        s.w.location = ort; s.w.rotation_euler = rot; s.w.scale = (gr,) * 3
+        for i, (A, B) in enumerate(s.F): q = 1 - auf[i]; z = .02 * math.sin(T * 27 + i) * q; A.rotation_euler = (1.62 * q + z, 0, 0); B.rotation_euler = (1.55 * q, 0, 0)
+        s.g.hide_render = bool(sum(auf) > 3.4); k = .55 + .45 * sum(auf) / 4 + .04 * math.sin(T * 13); s.k.scale = (k,) * 3
+class Faeden:
+    """leuchtende Fäden von der Faust hinauf zur Kante der Welle"""
+    def __init__(s, n=17): s.w = punkt('faeden'); N = Netz('fad'); N.add(rohr([(0, 0, 0), (0, 0, 1)], .05, 6), leuchte('faden5', '#8fe8ff', 3.2)); o = N.fertig(gewicht=False); o.location = (0, 0, -900); o.visible_shadow = False; s.O = [klon(o, s.w) for _ in range(n)]; s.n = n
+    def pose(s, a, T=0.0, an=1.0, breit=62, W=None):
+        a = Vector(a)
+        for i, o in enumerate(s.O): x = -breit + 2 * breit * i / (s.n - 1); y, z = innen(.93 if i % 2 else .80); b = Vector((x, y, z)); b = (W.w.matrix_basis @ b) if W else b; d = b - a; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); k = 1 + .35 * math.sin(T * 7 + i * 1.7); o.scale = (k, k, d.length); o.hide_render = bool(i / s.n >= an)
 def faust(D, F, st=1.0, T=0.0):
     """blaues Licht zwischen den Fingern der linken Hand"""
     p = hand_ort(F, 1, (0, -.1, -.1)); D['faustl'].location = p + np.array([0, -.9, 0]); D['faustl'].data.energy = 130 * st * (1 + .15 * math.sin(T * 9)); D['faust5'].location = p; D['faust5'].rotation_euler = (0, 0, F.w.rotation_euler[2]); zeig(D['faust5'], st > .02); D['faust5'].scale = (.9 + .1 * st,) * 3
@@ -96,6 +113,7 @@ def faust(D, F, st=1.0, T=0.0):
 def stadt5():
     from duell import himmel2, mondscheibe, nassst, Regen; himmel2('#27405a', '#050b16', .85, None, .55, '#0a1a36', '#1a3a56'); D = dict(sonne=sonne(1.7, '#a8c8ff', (-10, -9, 9), .7), kalt=sonne(1.2, '#3f86c8', (9, 8, 6), 1.5), asche=Asche(1, .01), _ao=1); D['vorn'] = flaechenlicht((0, -300, 5), (0, -290, 5), 2.4, 1, '#ffe4cc'); D['fuell'] = birne((0, -60, 5), 0, '#ffcf9a', .6); D['glut'] = birne((0, 0, -50), 0, '#4fc0ff', 2.0); [setattr(D[k], 'visible_camera', False) for k in ('fuell', 'glut', 'vorn')]
     D['w5'] = Welle5(); D['welle_'] = D['w5'].w; N = Netz('boden5'); N.k(nassst('gasse5', '#2c3440', '#10151e', pfuetze=.47), 160, 150, .4, 0, -40, -.2, .01); N.fertig()
+    N = Netz('meer5'); N.k(stoff('meer5', '#0a2c3a', '#04121c', rau=.10, skala=.05, menge=.7, beule=.8, bskala=.35, bstreck=(1, 2.2, 1), lack=.7), 1600, 1600, .4, 0, 0, -1.6, .01); N.fertig()
     A = [haus(300 + 20 * i, 0, w, 7, h, g, c, da, '#1e1612', '#c8c0b0', 0, [(-2.3, 3.0, 1.4, 1.9), (2.3, 3.0, 1.4, 1.9), (-2.1, h - 1.7, 1.3, 1.5), (2.1, h - 1.7, 1.3, 1.5)], 0, tc, licht='#ffb040') for i, (w, h, g, c, da, tc) in enumerate(((8.2, 8.0, 4.6, '#6a7480', '#26303e', '#3a2a5a'), (7.4, 9.8, 5.0, '#8a6a52', '#3a2a28', '#24445a'), (8.6, 7.0, 5.2, '#54707a', '#1e2c38', '#5a2a24'), (7.0, 9.0, 4.2, '#8a8478', '#30343e', '#2a4a3a')))]; k = 0
     for v in (-1, 1):
         for i in range(7): q = klon(A[(k * 3 + (v > 0)) % 4]); q.location = (v * (11.5 + .5 * (i % 2)), -26 + 9.0 * i, 0); q.rotation_euler = (0, 0, -v * HP); k += 1
@@ -110,7 +128,7 @@ def stadt5():
     P = D['faust5'] = punkt('faust5'); N = Netz('faust5'); m = leuchte('faustl', '#8fe8ff', 7); [N.k(m, .05, .05, .44, x, -.30, 0, .02) for x in (-.16, 0, .16)]; N.add(rohr([(.30 * math.cos(a), .30 * math.sin(a), -.26) for a in np.linspace(0, TAU, 20)[:-1]], .035, 6, False), m); N.fertig(P, gewicht=False); D['faustl'] = birne((0, 0, -60), 0, '#6fdcff', .15); D['faustl'].visible_camera = False
     A5 = D['anker5'] = punkt('ank'); a = anker5(D['kapt']); a.parent = A5; D['schiffe'] = [boot5()]; [D['schiffe'].append(klon(D['schiffe'][0])) for _ in range(4)] if False else None; D['s0'] = D['schiffe'][0]
     for i in (1, 2, 3, 4): P = punkt(f's{i}'); [setattr(klon(c, P), 'location', (0, 0, 0)) for c in D['s0'].children]; D[f's{i}'] = P
-    D['strahl'] = Strahl5(); D['strahl_'] = D['strahl'].w; D['tr'] = Tropfen5(); D['tr_'] = D['tr'].w; D['ri'] = Ringe5(); D['ri_'] = D['ri'].w; D['hand5'] = hand5(); D['regen'] = Regen(1100); D['regen_'] = D['regen'].o; D['br'] = Brocken(60, 3, holz('#4a3424', 'x')); D['br_'] = D['br'].w; D['bg'] = Brocken(70, 5, schaumst()); D['bg_'] = D['bg'].w
+    D['strahl'] = Strahl5(); D['strahl_'] = D['strahl'].w; D['tr'] = Tropfen5(); D['tr_'] = D['tr'].w; D['ri'] = Ringe5(); D['ri_'] = D['ri'].w; D['hand5'] = hand5(); D['gf'] = Grossfaust(); D['gf_'] = D['gf'].w; D['fad'] = Faeden(); D['fad_'] = D['fad'].w; D['regen'] = Regen(1100); D['regen_'] = D['regen'].o; D['br'] = Brocken(60, 3, holz('#4a3424', 'x')); D['br_'] = D['br'].w; D['bg'] = Brocken(70, 5, schaumst()); D['bg_'] = D['bg'].w
     # Mannschaft des Kapitäns: gebackene Figuren
     BA = []; 
     for i in range(3): F = Held(f'pirat{i}', ('#b88a68', '#8a5c40', '#d0a080')[i], (('kurz', '#2a2018', None), ('wild', '#3a2a24', '#6a4a3a'), ('zurueck', '#4a4448', None))[i], dict(iris='#5a4a3a', stoppel=1), dict(art='wache', c='#26242c', arm='platten', knie='platte', hose='#1c1a20', extra=['schulter', ('umhang', '#3a1418')]), gr=1.05, saat=590 + i); F.pose(0, 0, aL=(.5, .3), aR=(1.9, .3), kopf=(-.1, 0, 0)); F.gesichtsbild(('wut', 'kalt', 'falsch1')[i], (0, 0)); BA.append(gebacken(F))
@@ -119,8 +137,13 @@ def stadt5():
     # Tisch mit Suppe
     D['tisch5'] = punkt('tisch5'); N = Netz('tisch5'); hy = holz('#5a4028', 'x'); N.k(hy, 3.6, 2.2, .22, 0, 0, 2.5, .05); [N.k(hy, .26, .26, 2.4, v * 1.5, w * .8, 1.2, .03) for v in (-1, 1) for w in (-1, 1)]; N.add(dreh([(0, 0), (.42, 0), (.62, .22), (.70, .42), (.64, .42), (.56, .26), (0, .22)], 26), stoff('napf', '#c8b090', rau=.5, lack=.4), (0, -.3, 2.62)); N.add(dreh([(0, .34), (.61, .34)], 26), stoff('suppe', '#c86a24', rau=.2, lack=.6), (0, -.3, 2.62)); N.fertig(D['tisch5'])
     D['loeffel'] = punkt('loeffel'); N = Netz('loeffel'); N.add(rohr([(0, 0, 0), (0, -.9, .12)], .04, 8), holz('#8a6a44', 'y')); N.add(kugel(.16, .22, .07, 12), holz('#8a6a44', 'y'), (0, -1.05, .12)); N.fertig(D['loeffel'])
-    D['basis'] = [D['kram'], D['welle_']]; D['dinge'] = [D[k] for k in ('tam', 'ida', 'kapt', 'mutter', 'alt0', 'v0', 'v1', 'v2', 'v3', 'v4', 'faust5', 'anker5', 's0', 's1', 's2', 's3', 's4', 'strahl_', 'tr_', 'ri_', 'hand5', 'regen_', 'br_', 'bg_', 'mann5', 'tisch5', 'loeffel')]
+    D['basis'] = [D['kram'], D['welle_']]; D['dinge'] = [D[k] for k in ('tam', 'ida', 'kapt', 'mutter', 'alt0', 'v0', 'v1', 'v2', 'v3', 'v4', 'faust5', 'anker5', 's0', 's1', 's2', 's3', 's4', 'strahl_', 'tr_', 'ri_', 'hand5', 'gf_', 'fad_', 'regen_', 'br_', 'bg_', 'mann5', 'tisch5', 'loeffel')]
     lichter(D); alt_ = D['reset']; W = [(o, o.location.copy(), o.rotation_euler.copy(), o.scale.copy()) for o in D['dinge'] if not isinstance(o, Held)]; HE = [F for F in D.values() if isinstance(F, Held)]; MA = [(o, o.location.copy()) for o in D['mann5'].children]
     def reset(): alt_(); [(setattr(o, 'location', a), setattr(o, 'rotation_euler', b), setattr(o, 'scale', c)) for o, a, b, c in W]; [setattr(F.w, 'scale', (F.gr,) * 3) for F in HE]; [setattr(o, 'location', p) for o, p in MA]; D['faustl'].data.energy = 0; D['w5'].pose(0)
     D['reset'] = reset; return D
 ORTE.update(w=stadt5)
+def stadtlicht(D, st=1.0, kalt=1.0): welt(D, st); D['kalt'].data.energy = 1.2 * kalt
+def anker(D, F, v=-1, rot=(0, 0, 0), p=(0, -.1, -.4)): A = D['anker5']; zeig(A, True); A.location = hand_ort(F, v, p); A.rotation_euler = (rot[0], rot[1], rot[2] + F.w.rotation_euler[2]); A.scale = (2.5,) * 3
+def rede(T, a='redet', b='redet2'): return a if math.sin(T * 13) + .4 * math.sin(T * 7.3) > 0 else b
+def rennt(D, T, L, au='schock', tempo=13):
+    for i, (k, x, y, d, v) in enumerate(L): lauf(D[k], x + v * T * math.sin(d), y - v * T * math.cos(d), d, T + i * .13, tempo, .9, au, kopf=(-.05, 0, 0), rumpf=.16)
