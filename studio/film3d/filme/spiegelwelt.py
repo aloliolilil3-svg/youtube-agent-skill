@@ -20,14 +20,14 @@ def schwert2(F, c='#dfeaf2'):
 def _marn(name): return Held(name, '#efd0b6', ('bob', '#7a2414', '#e0703a'), dict(iris='#f0b040', wimpern=1, gross=1.12, braue='#5a1a10', narben=[(66, 28, 79, 73, 'narbe')]), dict(art='rin', c='#26344e', c2='#d8d0c0', schaerpe='#d8cfb8', metall='#aab4c0', arm='aermel', ca='#26344e', hose='#1d2230', extra=['schoss', ('kragen', '#c9c0ac')]), saat=131)
 def _platte(F):
     """eine einzige Schulterplatte (auf der Schwertseite): daran sieht man, wer gespiegelt ist"""
-    N = Netz('platte5'); e = eisenst('#8b95a4', .34); [N.k(e, 1.14 - .06 * i, 1.16, .44, -.04, 0, .42 - .36 * i, .12, (0, .14 + .05 * i, 0)) for i in range(3)]; N.k(leuchte('minzst', MINZ, 3.0), .10, .30, .30, -.62, 0, .30, .03); return N.fertig(F.armR, gewicht=False, winkel=50)
+    N = Netz('platte5'); e = eisenst('#566070', .50); [N.k(e, 1.14 - .06 * i, 1.16, .44, -.04, 0, .42 - .36 * i, .12, (0, .14 + .05 * i, 0)) for i in range(3)]; N.k(leuchte('minzst', MINZ, 3.0), .10, .30, .30, -.62, 0, .30, .03); return N.fertig(F.armR, gewicht=False, winkel=50)
 def marn(name='marn'): F = _marn(name); _platte(F); schwert2(F); return F
 def orlo(name='orlo'): return Held(name, '#efd0b6', ('kurz', '#7a2414', '#e0703a'), dict(iris='#f0b040', gross=1.22, braue='#5a1a10'), dict(art='volk', c='#4a5a48', c2='#c8bda4', arm='aermel', ca='#c8bda4', hose='#2a2c34', armband=0), gr=.80, saat=133)
 def mann(name='mann5'): return Held(name, '#d8a888', ('zurueck', '#4a3424', None), dict(iris='#6a5a4a', stoppel=1, brauen=1.2), dict(art='volk', c='#6a3a34', c2='#c0b8a4', arm='aermel', ca='#c0b8a4', hose='#2a2a32', armband=0), saat=135)
 def splitterkranz(F):
     """Kranz aus stehenden Spiegelscherben um den Kopf"""
     N = Netz('kranz'); k = stoff('scherbe5', '#cfe8ea', '#7fa8b0', rau=.05, metall=.95, lack=.6); R = _r.Random(3)
-    for i in range(11): a = (i - 5) * .33; h = 1.55 - .16 * abs(i - 5) + R.uniform(-.1, .1); x, y = .74 * math.sin(a), .10 + .62 * math.cos(a) * .55; N.add(prisma([(-.13, 0), (.13, 0), (.16, h * .55), (.02, h), (-.12, h * .7)], .05), k, (x, y, .82), (0, a * .42, -a * .6), glatt=False)
+    for i in range(11): a = (i - 5) * .33; h = 1.95 - .17 * abs(i - 5) + R.uniform(-.1, .1); x, y = .74 * math.sin(a), .10 + .62 * math.cos(a) * .55; N.add(prisma([(-.17, 0), (.17, 0), (.21, h * .55), (.02, h), (-.17, h * .7)], .05), k, (x, y, .82), (0, a * .42, -a * .6), glatt=False)
     N.k(eisenst('#1c2026', .4), 1.36, 1.30, .14, 0, .02, 1.02, .05); return N.fertig(F.kopf, gewicht=False, winkel=30)
 def waechter():
     F = Held('waechter', '#c4ccd0', ('zurueck', '#e4ecee', '#8fa4a8'), dict(iris=MINZ, brauen=.4, ringe=1, gross=1.20, braue='#8f9a9e'), dict(art='general', c='#14181f', wappen='#8fb8b4', arm='platten', knie='platte', metall='#8fb8b4', hose='#101318', stiefel='#0c0e12', extra=[('schulter', '#1c222b'), ('umhang', '#0f1319'), ('kragen', '#1c222b')]), gr=1.36, saat=137); splitterkranz(F); return F
@@ -64,7 +64,7 @@ class Wellen:
     """Ringe laufen über das Glas, wo etwas es berührt"""
     def __init__(s, n=5):
         s.O = []; m = leuchte('wellst', MINZ, 2.6)
-        for i in range(n): N = Netz('welle'); N.add(rohr([(math.cos(a), 0, math.sin(a)) for a in np.linspace(0, TAU, 49)[:-1]], .022, 6, False), m); o = N.fertig(gewicht=False, winkel=80); o['beweglich'] = 1; o.visible_shadow = False; s.O.append(o)
+        for i in range(n): N = Netz('welle'); N.add(rohr([(math.cos(a), 0, math.sin(a)) for a in np.linspace(0, TAU, 49)[:-1]], .013, 6, False), m); o = N.fertig(gewicht=False, winkel=80); o['beweglich'] = 1; o.visible_shadow = False; s.O.append(o)
     def pose(s, t, wo, L=(0.0,), gr=2.6, dreh=0.0):
         X = [(t - z - .16 * k) for z in L for k in range(3)]; X = [u for u in X if 0 <= u < .85][-len(s.O):]
         for i, o in enumerate(s.O):
@@ -115,10 +115,10 @@ def halle():
     for k, (y, n, dx) in enumerate(((13, 6, 7.0), (22, 9, 6.6), (32, 11, 7.0), (44, 13, 7.6), (60, 15, 9.0))): [stehspiegel((i - (n - 1) / 2) * dx + R.uniform(-.7, .7) + (3.5 if k % 2 else 0), y + R.uniform(-1.4, 1.4), R.uniform(-.22, .22), R.uniform(.95, 1.25), k < 4) for i in range(n)]
     [stehspiegel(v * (13.5 + 2.5 * (i % 2)), -12 + 7.5 * i, -v * (HP - .55), 1.0) for v in (-1, 1) for i in range(3)]; ro.location = so.location = (0, 0, -90); D['fl'] = []; D['lat'] = []; return gemeinsam(D, 0.0, True)
 def gemeinsam(D, regen, still):
-    D['tor'] = T_ = punkt('tor'); T_['beweglich'] = 1; N = Netz('rahmeng'); rahmen(N, 1, 1, None, leuchte('minzl2', MINZ, 2.4)); N.fertig(T_, gewicht=False, winkel=45); D['sp'] = scheibe(spiegelst(), 1, 1, T_); D['gl'] = scheibe(panest('pane5', .86), 1, 1, T_); D['mi'] = birne((0, 0, -50), 0, MINZ, 1.2)
+    D['tor'] = T_ = punkt('tor'); T_['beweglich'] = 1; N = Netz('rahmeng'); rahmen(N, 1, 1, None, leuchte('minzl2', MINZ, 2.4)); N.fertig(T_, gewicht=False, winkel=45); D['sp'] = scheibe(spiegelst(), 1, 1, T_); D['gl'] = scheibe(panest('pane5', .94, st=.07), 1, 1, T_); D['mi'] = birne((0, 0, -50), 0, MINZ, .9); D['mi'].visible_camera = False; D['mi'].visible_glossy = False; D['vorn'].visible_glossy = False
     D['marn'] = gespiegelt(marn('marn')); D['glas'] = marn('glas'); D['orlo'] = gespiegelt(orlo('orlo')); D['orlo2'] = orlo('orlo2'); D['mann'] = mann('mann5'); D['mann2'] = gespiegelt(mann('mann6')); D['waechter'] = W = waechter(); D['gkL'] = glasklinge(W, W.armL, 'gkL'); D['gkR'] = glasklinge(W, W.armR, 'gkR'); ohne_spiegelbild(W); D['biest'] = biest(); D['pult'] = [schild5(w) for w in WORT]
-    D['stern'] = Stern(); D['funken'] = Funken(34, 3, 2, '#ffe6b0'); D['krone'] = Krone(); D['krone2'] = Krone(40, 8); D['spur'] = Spur(); D['spur2'] = Spur('#c8fff0'); D['wellen'] = Wellen(); D['scherben'] = Scherben(); D['asche'] = Wetter(regen); D['br'] = Brocken(50, 2, stoff('brock5', '#4a565e', '#1a2026', rau=.6, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w
-    D['basis'] = D['fl']; D['dinge'] = [D[q] for q in ('marn', 'glas', 'orlo', 'orlo2', 'mann', 'mann2', 'waechter', 'biest', 'br_', 'tor')] + D['pult']; lichter(D); r0 = D['reset']
+    D['stern'] = Stern(); D['funken'] = Funken(34, 3, 2, '#ffe6b0'); D['krone'] = Krone(); D['krone2'] = Krone(40, 8); D['spur'] = Spur(); D['spur2'] = Spur('#c8fff0'); D['wellen'] = Wellen(); D['scherben'] = Scherben(); D['asche'] = Wetter(regen); D['br'] = Brocken(50, 2, stoff('brock5', '#4a565e', '#1a2026', rau=.6, skala=2, beule=.8, bskala=5)); D['br_'] = D['br'].w; D['sand'] = Brocken(110, 5, stoff('sand5', '#c8a870', '#8a6a3c', rau=1, skala=5, menge=.6)); D['sand_'] = D['sand'].w
+    D['basis'] = D['fl']; D['dinge'] = [D[q] for q in ('marn', 'glas', 'orlo', 'orlo2', 'mann', 'mann2', 'waechter', 'biest', 'br_', 'sand_', 'tor')] + D['pult']; lichter(D); r0 = D['reset']
     def reset():
         r0(); [zeig_(o, False) for K in (D['krone'], D['krone2'], D['funken'], D['wellen'], D['scherben']) for o in K.O]; D['stern'].pose(-1, []); [zeig_(D[q].o, False) for q in ('spur', 'spur2')]; D['asche'].an = regen; torlage(D); D['gl'].hide_render = True; [zeig(D[q], False) for q in ('gkL', 'gkR')]; setattr(D['gkL'], 'rotation_euler', (0, 0, 0)); setattr(D['gkR'], 'rotation_euler', (0, 0, 0))
         for i, q in enumerate(D['pult']): q.location = (0, 0, -90); q.scale = (1, 1, 1)
@@ -127,7 +127,7 @@ ORTE.update(s=lambda: platz5(False), h=halle, d=lambda: platz5(True))
 # ------------------------------------------------ Helfer
 def torlage(D, x=0.0, y=9.0, dreh=0.0, gr=1.0): D['tor'].location = (x, y, 0); D['tor'].rotation_euler = (0, 0, dreh); D['tor'].scale = (gr,) * 3
 def glas_auf(D, an=True): zeig_(D['gl'], an); zeig_(D['sp'], not an)   # an = man schaut hindurch, aus = echter Spiegel
-def minz(D, wo, watt): D['mi'].location = wo; D['mi'].data.energy = watt
+def minz(D, wo, watt): D['mi'].location = wo; D['mi'].data.energy = watt * .55
 def tafel(D, i, x, y, z=9.0, verkehrt=True, dreh=0.0, gr=1.0): q = D['pult'][i]; zeig(q, True); q.location = (x, y, z); q.rotation_euler = (0, 0, dreh); q.scale = (-gr if verkehrt else gr, gr, gr)
 ZH = dict(oben=5.1, quer=4.3, rueck=4.3, unten=3.0, stich=4.2)
 def paar(D, t, T, name, L, x0=2.75, y=0.0, st=1.0, au=('wut', 'kalt'), mitte=0.0, anfang=0.0):
@@ -135,7 +135,7 @@ def paar(D, t, T, name, L, x0=2.75, y=0.0, st=1.0, au=('wut', 'kalt'), mitte=0.0
     K = einmal(D, name, lambda: angriff(D['glas'], [(z, a, s) for z, a, s in L], x0, y, -HP, (-1, 0), anfang)); K.stell(t)
     F = K.F; K.F = D['marn']; K.stell(t); K.F = F; D['glas'].gesichtsbild(au[1], (0, 0), 0); D['marn'].gesichtsbild(au[0], (0, 0), 0); D['glas'].w.location.x += mitte; D['marn'].w.location.x -= mitte
     X = [(z, (mitte, y - .5, ZH[a]), 1.0) for z, a, s in L]; D['stern'].pose(t, X, st); D['funken'].pose(t, X, st); D['krone'].pose(t, [(z, (mitte + 1.6 * (-1) ** i, y, 0), .6) for i, (z, _, _) in enumerate(L)])
-    if mitte == 0: f = K.klinge((0, -3.6, 0), (0, -4.3, 0)); D['spur'].pose(t, f); D['spur2'].pose(t, lambda q: tuple((-p[0], p[1], p[2]) for p in f(q)))
+    if mitte == 0: f = K.klinge((0, -4.08, 0), (0, -4.42, 0)); D['spur'].pose(t, f, .10); D['spur2'].pose(t, lambda q: tuple((-p[0], p[1], p[2]) for p in f(q)), .10)
     return ruck(t, X, .12 * st)
 def beide(D, H, au=('ernst', 'ernst'), blick=(0, 0), t=0.0, name=None):
     """beide in derselben Haltung (spiegelgleich): H = Liste für Kampf"""
