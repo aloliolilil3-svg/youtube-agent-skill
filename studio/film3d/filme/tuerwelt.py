@@ -46,11 +46,11 @@ def allee():
         for v in (-1, 1): x = v * (9.5 + .4 * R.random()); N.add(walze(.45, 4, 12), st, (x, y, 2)); [N.add(kugel(2.2 * q, 2.2 * q, 2.0 * q, 16 if i < 6 else 10), la, (x + a, y + b, 5.0 + c)) for a, b, c, q in ((0, 0, 1.2, 1), (1.2, .3, 0, .8), (-1.2, -.2, .1, .85))]
     N.fertig(winkel=60); N = Netz('later'); m = metall_(); lg = leuchte('latg', '#ffe0a0', 3.5)
     for i in range(9):
-        for v in (-1, 1): N.add(walze(.12, 6, 12), m, (v * 5.4, -6 - 22 * i, 3)); N.add(kugel(.42, .42, .46, 18), lg, (v * 5.4, -6 - 22 * i, 6.3)); N.add(dreh([(.5, 0), (0, .3)], 16), m, (v * 5.4, -6 - 22 * i, 6.65))
+        for v in (-1, 1): N.add(walze(.12, 6, 12), m, (v * 5.4, -17 - 22 * i, 3)); N.add(kugel(.42, .42, .46, 18), lg, (v * 5.4, -17 - 22 * i, 6.3)); N.add(dreh([(.5, 0), (0, .3)], 16), m, (v * 5.4, -17 - 22 * i, 6.65))
     N.fertig(winkel=60); N = Netz('huegel'); [N.add(kugel(q, 30, h, 24), stoff('huegelst', '#8ab8a0', '#6a9a8a', rau=1), (x, -300, -4)) for x, q, h in ((-90, 70, 11), (10, 80, 8), (100, 70, 12))]; N.fertig(winkel=70)
     # das Hochhaus: dreht sich um seine hintere Unterkante (y = 17)
     H = punkt('hoch', None, (0, 17, 0)); wa = putz('#ef8a5a'); we = lack_('#fff4e2', .6); fe = leuchte('hhfen', '#ffe2a0', .85); fb = lack_('#6ab0dc', .1); N = Netz('hoch'); q = lambda *a: N.k(a[0], a[1], a[2], a[3], a[4], a[5] - 17, a[6], .04)
-    q(wa, 8.6, .8, 7.4, -6.3, 4.4, 3.7); q(wa, 8.6, .8, 7.4, 6.3, 4.4, 3.7); q(wa, 21.2, .8, 32.6, 0, 4.4, 23.7); [q(wa, .8, 13, 40, v * 10.2, 10.5, 20) for v in (-1, 1)]; q(wa, 21.2, .8, 40, 0, 16.6, 20); q(we, 22, 13.8, .8, 0, 10.5, 40.2); q(we, 21.8, 1.3, .7, 0, 4.3, 8.6); q(we, 21.8, 1.2, .5, 0, 4.3, 24)
+    q(wa, 8.6, .8, 7.4, -6.3, 4.4, 3.7); q(wa, 8.6, .8, 7.4, 6.3, 4.4, 3.7); q(wa, 21.2, .8, 32.6, 0, 4.4, 23.7); [q(wa, .8, 11.4, 40, v * 10.2, 10.5, 20) for v in (-1, 1)]; q(wa, 21.2, .8, 40, 0, 16.6, 20); q(we, 22, 13.8, .8, 0, 10.5, 40.2); q(we, 21.8, 1.3, .7, 0, 4.3, 8.6); q(we, 21.8, 1.2, .5, 0, 4.3, 24)
     for z in (11.6, 15.6, 19.6, 27, 31, 35):
         for i in range(5): x = -8 + 4 * i; q(we, 2.6, .3, 2.9, x, 3.95, z); q(fe if (i * 7 + int(z)) % 3 else fb, 2.1, .2, 2.4, x, 3.80, z)
     [(q(we, 4.6, .3, 5.0, v * 6.6, 3.95, 3.7), q(fb, 4.0, .2, 4.4, v * 6.6, 3.80, 3.7)) for v in (-1, 1)]; N.fertig(H, winkel=50); schild('OFFICE', (0, 3.6 - 17, 9.6), gr=1.0, ca='#2a5a9a', eltern=H); D['haus'] = H
