@@ -87,8 +87,8 @@ class Tropfen5:
 class Ringe5:
     """Ringe auf dem Wasser, wo etwas von der anderen Seite klopft"""
     def __init__(s, n=9):
-        s.w = punkt('ringe5'); s.O = []; m = leuchte('ring5', '#a8f0ff', 2.4)
-        for i in range(n): N = Netz('r5'); N.add(rohr([(math.cos(a), 0, math.sin(a)) for a in np.linspace(0, TAU, 73)[:-1]], .022, 6, False), m); o = N.fertig(s.w, gewicht=False, winkel=80); o.visible_shadow = False; s.O.append(o)
+        s.w = punkt('ringe5'); s.O = []; m = leuchte('ring5', '#6fdcf0', .9)
+        for i in range(n): N = Netz('r5'); N.add(rohr([(math.cos(a), 0, math.sin(a)) for a in np.linspace(0, TAU, 73)[:-1]], .009, 6, False), m); o = N.fertig(s.w, gewicht=False, winkel=80); o.visible_shadow = False; s.O.append(o)
     def pose(s, t, L, gr=14.0, d=1.1):
         X = [(t - z - .20 * k) for z in L for k in range(3)]; X = [u for u in X if 0 <= u < d][-len(s.O):]
         for i, o in enumerate(s.O):
