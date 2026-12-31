@@ -73,8 +73,8 @@ def boot5(name='schiff5', l=34):
 class Strahl5:
     """ein Arm aus Wasser: vom Ort a zum Ort b, u = 0…1 wie weit er schon reicht"""
     def __init__(s, n=26):
-        s.w = punkt('strahl5'); s.O = []; w = wasserst(); sc = schaumst(); R = _r.Random(8)
-        for i in range(n): N = Netz('sw'); N.add(kugel(1, 1, 1.25, 18), w); [N.add(kugel(.22, .22, .2, 7), sc, (1.0 * math.cos(a) * c, 1.0 * math.sin(a) * c, 1.1 * k)) for a, c, k in ((R.uniform(0, TAU), 1, R.uniform(-.5, .5)) for _ in range(7))]; s.O.append(N.fertig(s.w, gewicht=False, winkel=85))
+        s.w = punkt('strahl5'); s.O = []; w = stoff('strahlw', '#0b3c50', '#8fd4e2', rau=.12, skala=.8, streck=(3.2, 3.2, .5), menge=.38, beule=.5, bskala=2.2, lack=1, licht=.06); sc = schaumst(); R = _r.Random(8)
+        for i in range(n): N = Netz('sw'); N.add(kugel(1, 1, 1.25, 18), w); [N.add(kugel(g, g, g * 1.6, 6), sc, (math.cos(a) * math.sqrt(1 - .6 * k * k) * h, math.sin(a) * math.sqrt(1 - .6 * k * k) * h, 1.25 * k)) for a, k, g, h in ((R.uniform(0, TAU), R.uniform(-.9, .9), R.choice((.03, .04, .05, .06, .11)), R.uniform(.96, 1.12)) for _ in range(34))]; s.O.append(N.fertig(s.w, gewicht=False, winkel=85))
     def pose(s, a, b, u, T=0.0, dick=3.0, bogen_=10.0):
         a, b = Vector(a), Vector(b); n = len(s.O)
         for i, o in enumerate(s.O):
@@ -95,10 +95,16 @@ class Ringe5:
             an = i < len(X); o.hide_render = not an
             if an: u = X[i] / d; r = gr * (1 - (1 - u) ** 2) + .1; o.scale = (r, .4 + 2 * (1 - u), r)
 def hand5():
-    """riesige dunkle Hand, die von der anderen Seite gegen das Wasser drückt (Fläche nach −Y)"""
-    P = punkt('hand5'); N = Netz('hand5'); m = stoff('tiefhand', '#0a2a36', '#04121a', rau=.5, skala=.1, beule=.6, bskala=.6, licht=.10); r = leuchte('handrand', '#7fe8ff', 1.1); N.k(m, 15, 4, 15, 0, 0, 0, 1.8)
-    for i, (x, l, a) in enumerate(((-6, 13, .16), (-2.1, 16, .04), (2.1, 15.4, -.05), (6, 12, -.18))): N.k(m, 3.4, 3.6, l, x + math.sin(-a) * -l * .5 * -1, -.3, 7 + l / 2, 1.2, (0, -a, 0)); N.k(r, 2.2, .1, l * .8, x + math.sin(a) * -l * .5, -2.15, 7 + l / 2, .04, (0, -a, 0))
-    N.k(m, 3.8, 3.8, 12, -10.5, 0, 1.5, 1.3, (0, -.85, 0)); N.k(m, 11, 5, 40, 0, 2, -26, 2); N.k(r, 9, .1, 9, 0, -2.05, 0, .04); N.fertig(P, gewicht=False, winkel=50); return P
+    """riesige dunkle Hand, die von der anderen Seite gegen das Wasser drückt (Fläche nach −Y): lange knochige Finger, Risse aus kaltem Licht"""
+    P = punkt('hand5'); N = Netz('hand5'); s = stoff('nachthaut', '#0d1a24', '#1f3a48', rau=.38, skala=.35, menge=.8, beule=.9, bskala=1.6, lack=.6, licht=.03); g = leuchte('handriss', '#7fe4f4', 1.6); k = stoff('kralle5', '#0a0e12', rau=.25, lack=.8)
+    N.add(kugel(5.0, 1.9, 5.6, 40), s, (0, 0, 0)); N.add(kugel(3.4, 1.7, 3.2, 30), s, (-1.6, -.5, -3.2)); N.add(kugel(2.6, 1.6, 4.0, 30), s, (3.0, -.3, -1.4)); N.add(rohr([(0, .6, -4.0), (.2, 1.4, -8.5), (.6, 2.6, -17), (1.0, 5, -34)], [3.6, 2.7, 3.1, 4.4], 26), s)
+    for x, x2, l, w in ((-3.7, -6.6, 8.6, .92), (-1.35, -2.2, 10.6, 1.0), (1.1, 1.6, 10.0, .98), (3.4, 5.4, 7.8, .84)):
+        Q = [(lerp(x, x2, f), -.2 - .9 * math.sin(PI * f) + .7 * f, 4.2 + l * f) for f in (0, .16, .36, .46, .56, .72, .80, .90, 1.0)]; N.add(rohr(Q, [1.25 * w, 1.02 * w, .86 * w, 1.04 * w, .86 * w, .76 * w, .90 * w, .72 * w, .40 * w], 18), s); e = Q[-1]; N.add(rohr([e, (e[0] + .06 * x, e[1] - .25, e[2] + 1.0), (e[0] + .10 * x, e[1] - .9, e[2] + 1.9)], [.42 * w, .28 * w, .03], 10), k)
+        N.add(rohr([(q[0] + .10 * math.sin(i * 2.3), q[1] - r - .02, q[2]) for i, (q, r) in enumerate(zip(Q[1:8], [1.02 * w, .86 * w, 1.04 * w, .86 * w, .76 * w, .90 * w, .72 * w]))], .055, 6), g)
+    D_ = [(-4.0, -.2, -2.2), (-6.4, -.9, .2), (-8.0, -1.0, 2.6), (-8.9, -.6, 4.8)]; N.add(rohr(D_, [1.7, 1.25, 1.1, .5], 18), s); N.add(rohr([D_[-1], (-9.3, -.9, 5.8), (-9.4, -1.6, 6.7)], [.45, .28, .03], 10), k); R = _r.Random(8)
+    for a in (.5, 1.25, 2.0, 2.7, 3.9, 5.2):   # Risse in der Handfläche
+        X = [(r * 4.4 * math.cos(a + .25 * math.sin(r * 7)), 0, r * 4.8 * math.sin(a + .25 * math.sin(r * 7))) for r in np.linspace(.06, .92, 9)]; N.add(rohr([(x, -1.93 * math.sqrt(max(.02, 1 - (x / 5.0) ** 2 - (z / 5.6) ** 2)) - .03, z) for x, _, z in X], [.10, .09, .09, .08, .07, .06, .05, .04, .02], 6), g)
+    N.fertig(P, winkel=70); return P
 class Grossfaust:
     """Tams linke Hand ganz groß (Handfläche nach −Y, Finger nach oben); pose(ort, auf=[4 Finger 0…1], …)"""
     def __init__(s):
@@ -114,8 +120,8 @@ class Faeden:
     """leuchtende Fäden von der Faust hinauf zur Kante der Welle"""
     def __init__(s, n=17): s.w = punkt('faeden'); N = Netz('fad'); N.add(rohr([(0, 0, 0), (0, 0, 1)], .05, 6), leuchte('faden5', '#8fe8ff', 3.2)); o = N.fertig(gewicht=False); o.location = (0, 0, -900); o.visible_shadow = False; s.O = [klon(o, s.w) for _ in range(n)]; s.n = n
     def pose(s, a, T=0.0, an=1.0, breit=62, W=None, dick=1.0):
-        a = Vector(a)
-        for i, o in enumerate(s.O): x = -breit + 2 * breit * i / (s.n - 1); y, z = innen(.93 if i % 2 else .80); b = Vector((x, y, z)); b = (W.w.matrix_basis @ b) if W else b; d = b - a; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); k = dick * (1 + .35 * math.sin(T * 7 + i * 1.7)); o.scale = (k, k, d.length); o.hide_render = bool(i / s.n >= an)
+        H = [Vector(q) for q in a] if isinstance(a, list) else [Vector(a)]
+        for i, o in enumerate(s.O): a = H[i % len(H)] if len(H) == 1 else H[0 if i < s.n / 2 else 1]; x = -breit + 2 * breit * i / (s.n - 1); y, z = innen(.93 if i % 2 else .80); b = Vector((x, y, z)); b = (W.w.matrix_basis @ b) if W else b; d = b - a; o.location = a; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y'); k = dick * (1 + .35 * math.sin(T * 7 + i * 1.7)); o.scale = (k, k, d.length); o.hide_render = bool(i / s.n >= an)
 def faust(D, F, st=1.0, T=0.0):
     """blaues Licht zwischen den Fingern der linken Hand"""
     p = hand_ort(F, 1, (0, -.1, -.1)); D['faustl'].location = p + np.array([0, -.9, 0]); D['faustl'].data.energy = 130 * st * (1 + .15 * math.sin(T * 9)); D['faust5'].location = p; D['faust5'].rotation_euler = (0, 0, F.w.rotation_euler[2]); zeig(D['faust5'], st > .02); D['faust5'].scale = (.9 + .1 * st,) * 3

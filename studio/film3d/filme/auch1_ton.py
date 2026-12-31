@@ -1,0 +1,10 @@
+# Geräusche für „You Said YOU TOO to the Waiter“ (586)
+DAUER_NACH = 2.0
+TON = [
+    (0.0, 'pling', .8), (0.05, 'klirr', .3), ('S01~too', 'schrecken', .6), (('S01~too', .35), 'fehler', .5), ('S02~tray', 'klirr', .7), ('S02~tray', 'bonk', .4), ('S03~sat', 'stuhl_rueckt', .8), ('S03.ende', 'bonk', .4), ('S04', 'knusper', .7), ('S04~fries', 'knusper', .8), ('S05', 'papier', .6), ('S05~them', 'plumps', .5), ('S06~nobody', 'tropfen', .6), ('S06.ende', 'schnauben', .4),
+    ('S07', 'uhrschlag', .5), ('S07~work', 'pling', .4), ('S08~apron', 'plopp', .9), ('S08', 'wusch', .4), ('S09', 'klopfen', .3), ('S09~very', 'klopfen', .3), ('S09~slow', 'klopfen', .3), ('S10', 'ticken', .9), ('S10~hours', 'gong', .6), ('S11~fancy', 'glitzer', .5), ('S12', 'klirr', .5), ('S12~arrives', 'tropfen', .7), ('S12.ende', 'schnauben', .5),
+    ('S13', 'tada', .9), ('S13~golden', 'feuerwerk', .6), ('S13~spoon', 'glitzer', .6), ('S14', 'boing', .4), ('S15', 'tuer', .6), ('S16~couch', 'schrecken', .7), ('S16~couch', 'bumm', .4), ('S17~pajamas', 'plopp', .7), ('S18~pancakes', 'pling', .7), ('S18', 'wusch', .4), ('S19~calls', 'klingeln', .5), ('S19.ende', 'fehler', .5), ('S20~want', 'bumm', .6), ('S20', 'tiefdroehn', .4),
+    ('S21', 'klopfen', .4), ('S21~plate', 'klirr', .4), ('S21~enjoy', 'schweben', .4), ('S22', 'tiefdroehn', .6), ('S22~smiles', 'glitzer', .4), ('S23~thanks', 'gong', .7), ('S23.ende', 'plumps', .4), ('S24', 'plumps', .4), ('S25~vacation', 'wusch_lang', .7), ('S25', 'knusper', .4), ('S26', 'pling', .8), (('S26', .28), 'pling', .5),
+    ('S27~you', 'schockwelle', .7), ('S27~you', 'schrecken', .6), ('S28', 'tuer', .9), ('S28~opens', 'knarren', .7), ('S28.ende', 'tropfen', .4), ('S29~sat', 'plumps', .8), ('S29.ende', 'knusper', .8), (('S29.ende', .55), 'knusper', .6), (('S29.ende', .9), 'wusch_lang', .8), (('S29.ende', 1.2), 'fehler', .4), (('S29.ende', 1.5), 'boing', .5),
+]
+TEPPICH = [('S25', ('S29.ende', .8), 'wind_teppich', .16), (('S29.ende', .8), ('S29.ende', 1.9), 'wind_teppich', .55)]
