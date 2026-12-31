@@ -11,7 +11,7 @@ def _bart(F):
 def kellner(schlaf=False):
     F = figur('kellners' if schlaf else 'kellner', HAUTK, ('zurueck', '#2a1a14', None), dict(iris='#4a6a3a', brauen=1.5), '#8ab4e8' if schlaf else '#1e1c26', '#f4f8ff', '#8ab4e8' if schlaf else '#1e1c26', 1.04, 91); _bart(F); N = Netz('extra')
     if schlaf:
-        s = lack_('#ffffff', .8); [N.add(kugel(.13, .04, .13, 12), s, (x, -.53, z)) for x, z in ((-.78, .35), (.78, .35), (-.80, .95), (.80, .95), (-.78, 1.55), (.78, 1.55))]; N.fertig(F.rumpf); N = Netz('zipfel'); b = tuchst('#5a86d0'); N.add(rohr([(0, .05, .80), (.05, .10, 1.32), (.35, .15, 1.62), (.85, .15, 1.60), (1.15, .1, 1.15)], [1.06, .86, .50, .26, .10], 26), b); N.add(rohr([(1.02 * math.cos(a), .05 + 1.02 * math.sin(a), .84) for a in np.linspace(0, TAU, 40)[:-1]], .13, 10, False), tuchst('#ffffff')); N.add(kugel(.22, .22, .22, 16), tuchst('#ffffff'), (1.18, .1, 1.0)); N.fertig(F.kopf, winkel=60)
+        s = lack_('#ffffff', .8); [N.add(kugel(.13, .04, .13, 12), s, (x, -.53, z)) for x, z in ((-.78, .35), (.78, .35), (-.80, .95), (.80, .95), (-.78, 1.55), (.78, 1.55))]; N.fertig(F.rumpf); N = Netz('zipfel'); b = tuchst('#5a86d0'); N.add(rohr([(0, .05, .80), (.05, .10, 1.32), (.35, .15, 1.62), (.85, .15, 1.60), (1.15, .1, 1.15)], [1.13, .98, .62, .28, .10], 26), b); N.add(rohr([(1.08 * math.cos(a), .05 + 1.08 * math.sin(a), .84) for a in np.linspace(0, TAU, 40)[:-1]], .13, 10, False), tuchst('#ffffff')); N.add(kugel(.22, .22, .22, 16), tuchst('#ffffff'), (1.18, .1, 1.0)); N.fertig(F.kopf, winkel=60)
     else:
         r = lack_('#c0283a'); [N.add(kugel(.22, .08, .15, 16), r, (v * .20, -.58, 1.72)) for v in (-1, 1)]; N.add(kugel(.08, .09, .08, 12), r, (0, -.62, 1.72)); N.fertig(F.rumpf, winkel=60)
     return F
