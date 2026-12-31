@@ -25,7 +25,7 @@ function falle(n, sek, start, stifte = [], tor = null, saat = 7, quirl = null) {
   return { n, F, P, hits, tor, stifte };
 }
 // ------------------------------------------------ die drei Fälle
-const N1 = 3900, N2 = 2900, N3 = 2100, T1 = 9.6, T2 = 9.8, AUF = 4.9, T3 = 17.5;
+const N1 = 3900, N2 = 2900, N3 = 2100, T1 = 9.6, T2 = 7.0, AUF = 4.9, T3 = 17.5;
 const S2 = []; for (let r = 0; r < 6; r++) for (let i = 0; i < 9 - (r % 2); i++) S2.push([L + 60 + (r % 2 ? 52 : 0) + i * 105, 420 + r * 78, 15]);
 const TY = 1010, TOR = { y: TY, s: 0.25, b: 150, auf: AUF };
 // Runde 1: ein Rührkreuz aus geraden Balken dreht sich erst links, dann rechts herum und zieht sich dann zurück
