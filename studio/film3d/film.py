@@ -70,7 +70,8 @@ def untertitel(zeiten, pfad, br=1080, ho=1920, hoehe=.73):
     o = f'[Script Info]\nPlayResX: {br}\nPlayResY: {ho}\nWrapStyle: 2\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: U,Noto Sans,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H60000000,0,0,0,0,114,100,1,0,1,11,5,5,20,20,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
     tief = [tuple(float(x) for x in q.split('-')) for q in os.environ.get('TIEF', '').split(',') if q]  # TIEF="39.2-43.9": dort stehen die Untertitel weiter unten (Schrift im Bild)
     hh = lambda t: .885 if any(x <= t < y for x, y in tief) else hoehe
-    o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\b800\\pos({br // 2},{int(ho * hh(a))})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
+    eng = lambda t: (lambda n: f'\\fscx{114 * 18 / n:.0f}\\fscy{100 * 18 / n:.0f}' if n > 18 else '')(max(map(len, t.split('\\N'))))  # sehr lange Wörter kleiner, damit nichts aus dem Bild ragt
+    o += ''.join(f'Dialogue: 0,{f(a)},{f(b)},U,,0,0,0,,{{\\b800{eng(t)}\\pos({br // 2},{int(ho * hh(a))})}}{t}\n' for a, b, t in L); open(pfad, 'w').write(o); return L
 FARBE = 'eq=contrast=1.10:saturation=1.26:gamma=1.02,colorbalance=rs=-.015:bs=.03:rh=.03:bh=-.035'
 DUNKEL = "eq=contrast=1.09:saturation=1.19:gamma=1.0,colorbalance=rs=-.01:bs=.025:rh=.02:bh=-.02,vignette=angle=0.35"  # milder seit 28.12.: Schatten behalten Zeichnung (Handy)
 def schneiden(bilder, zeiten, ton, ziel, dauer, farbe=None):
