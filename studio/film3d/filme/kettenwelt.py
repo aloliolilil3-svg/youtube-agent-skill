@@ -9,8 +9,10 @@ def los(zeiten):
     S_.Z = Z = Zeit(zeiten); S_.E.clear(); import mund, schwung; mund.lade(zeiten); mund.MUND.wer = mund.MUND.wer or dict(kael=['kael', 'kaeln'], nacht=['nacht', 'kaeln'])
     def shot(ort, von, *an, start=None):
         def w(f):
-            def st(D): nur(D['dinge'], *[y for a in an for y in (D[a] if isinstance(D[a], list) else [D[a]])]); D['reset'](); [zeig(o, True) for o in D.get('basis', [])]; (start(D) if start else None)
+            def st(D): nur(D['dinge'], *[y for a in an for y in (D[a] if isinstance(D[a], list) else [D[a]])]); D['reset'](); [zeig(o, True) for o in D.get('basis', [])]; (start(D) if start else None); D['_sicht'] = [(o, o.hide_render) for o in bpy.context.scene.objects]
             def tu(D, t, T):
+                for o, h in D.get('_sicht', ()):   # jedes Bild beginnt mit der Sichtbarkeit vom Anfang der Einstellung (sonst bleibt einmal Verstecktes weg)
+                    if o.hide_render != h: o.hide_render = h
                 f(D, t, T)
                 if schwung.ST.lies: return
                 mund.sprich(D, T); k = bpy.context.scene.camera; k.location.z = .22 if -2 < k.location.z < .22 else k.location.z; b = k.rotation_quaternion @ Vector((0, 0, -1)); D['asche'].pose(T, k.location + b * 9)
