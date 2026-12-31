@@ -15,7 +15,7 @@ G4 = ('g0', 'g1', 'g2', 'g3')
 def abend(D, q): welt(D, lerp(1, .5, q)); s = D['sonne'].data; s.energy = lerp(4.6, 3.2, q); s.color = (1, lerp(.80, .52, q), lerp(.54, .26, q)); D['kalt'].data.energy = lerp(2.2, 1.6, q)
 # ------------------------------------------------ falsch gewinkt
 @shot('p', 0.0, 'bo', 'schiff')
-def s01(D, t, T): schiff(D, 0, 1.5 * (1 - klemm(t / 1.2))); bekifft(D['bo'], T, 0, -1.5, 0, 'high_grinst', (0, 0), aR=wink(t), aL=(.1, .12), kopf=(-.02, 0, .12)); k(t, 1.5, ((.4, -11.6, 4.0), (0, 0, 5.6)), ((.3, -10.6, 3.8), (0, 0, 5.8)), 62, beben=.12)
+def s01(D, t, T): schiff(D, 0, 1.8 * (1 - klemm(t / 1.2)), 12); bekifft(D['bo'], T, 0, -1.5, 0, 'high_grinst', (0, 0), aR=wink(t), aL=(.1, .12), kopf=(-.02, 0, .12)); k(t, 1.5, ((.4, -11.4, 3.6), (0, 0, 5.3)), ((.3, -10.4, 3.4), (0, 0, 5.5)), 60, beben=.12)
 @shot('p', 'S01~so', 'bo', 'winker')
 def s01b(D, t, T): steh(D['winker'], .9, -13, PI - .05, T, 1, 'laecheln', (0, .3), aL=wink(t + .4, 1.2, 11), aR=(.1, .1)); bekifft(D['bo'], T, 2.5, -2.2, 0, 'high', aR=wink(t), aL=(.1, .1)); ges(D, (-3, -3, 9), (.9, -13, 3.5), 1300); k(t, 1.4, ((-1.0, 5.2, 5.6), (.3, -13, 3.9)), ((-.8, 4.0, 5.4), (.4, -13, 4.0)), 44)
 @shot('p', 'S02', 'bo', 'schiff')
