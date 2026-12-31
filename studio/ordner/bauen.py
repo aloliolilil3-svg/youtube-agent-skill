@@ -26,9 +26,13 @@ for v in glob.glob(S+'/filme/*/*/*-en.mp4')+glob.glob(S+'/filme/*/*/parts/*-en.m
 for v in glob.glob(S+'/filme/*/*/de/*-de-en.mp4')+glob.glob(S+'/filme/*/de/*-de-en.mp4'):   # deutsche Kiez-Ausgaben: erst mit der Datei „geschickt“ daneben
     n=os.path.basename(v)[:-7]; m=os.path.dirname(v)+'/geschickt'
     if os.path.exists(m): L.append((1,os.path.getmtime(m),n,v,f'{S}/gh-check/studio/stories/de/{n}.json'))
+for e in glob.glob(D+'/*/eintrag.json'):   # Film auf dem Rechner gelöscht (Platz), aber schon hochgeladen: Eintrag behalten
+    n=e.split('/')[-2]
+    if n not in [x[2] for x in L]: L.append((1,json.load(open(e))['zeit'],n,None,e))
 L.sort(); out=[]
 for _,_,n,v,s in L:
     d=json.load(open(s))
+    if v is None: out.append(d['eintrag']); print('behalten',n); continue
     if PA.get(n): d['title']=PA[n]['titel']; d['description']=PA[n]['text']+'\n'+d['description'].split('\n',1)[-1]; d['musik_tipp']=re.sub(r' *WICHTIG.*$','',d.get('musik_tipp','')).strip()
     q=f'{D}/{n}'; os.makedirs(q,exist_ok=True)
     dauer=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v],capture_output=True,text=True).stdout)
