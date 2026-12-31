@@ -35,11 +35,24 @@ def ohne_spiegelbild(F): [setattr(o, 'visible_glossy', False) for o in F.w.child
 def glasklinge(F, arm, name):
     """große Scherbe als Klinge in der Hand des Wächters"""
     W = punkt(name, arm, (0, -.05, -1.45)); W['beweglich'] = 1; N = Netz('gkl'); k = stoff('scherbe5', '#cfe8ea', '#7fa8b0', rau=.05, metall=.95, lack=.6); m = leuchte('minzst', MINZ, 3.0); N.add(prisma([(.3, -.10), (-.5, -.24), (-2.2, -.34), (-3.7, .12), (-1.9, .26), (-.4, .18)], .07), k, (0, 0, 0), (0, 0, HP), glatt=False); N.add(prisma([(-.6, -.05), (-3.0, .02), (-.6, .05)], .09), m, (0, 0, 0), (0, 0, HP), glatt=False); N.fertig(W, gewicht=False, winkel=30); return W
+def spiegelgesicht(s, Y=-1.62, Z=8.55):
+    """zersprungenes Spiegelgesicht: Scherben statt Haut, schräge Lichtaugen, riesiges Maul mit Glaszähnen"""
+    k = stoff('scherbe7', '#a8c4c6', '#4a666c', rau=.16, metall=.85, skala=1.2, menge=.7, lack=.6); dk = stoff('hoehle', '#030203', rau=1); gl = leuchte('glauge', MINZ, 20); z = stoff('glaszahn', '#dcf2ee', '#8fb4b0', rau=.12, lack=.8); N = Netz('gesicht'); P = lambda V, x, y, zz, r, d=.09: N.add(prisma(V, d), k, (x, y, zz), r, glatt=False)
+    N.add(kugel(.80, .42, .80, 20), dk, (0, Y + .30, Z + .50)); P([(-.16, -.45), (.14, -.50), (.30, .45), (.02, .72), (-.26, .40)], 0, Y - .20, Z + 1.10, (-.25, 0, 0))
+    for v in (-1, 1):
+        q = lambda V: [(v * x, zz) for x, zz in V][::v]; P(q([(-.36, -.24), (.40, .10), (.42, .46), (-.02, .56), (-.38, .20)]), v * .52, Y - .14, Z + 1.02, (-.12, 0, v * .38)); P(q([(-.10, -.34), (.36, -.22), (.34, .52), (.10, .42), (-.22, -.02)]), v * .62, Y - .08, Z + .28, (.10, 0, v * .55)); P(q([(-.30, -.10), (.06, -.26), (.14, .10), (-.16, .22)]), v * .30, Y - .24, Z + .22, (.1, 0, v * .15)); P(q([(-.12, -.3), (.18, -.2), (.2, .5), (-.1, .35)]), v * .86, Y + .30, Z + .75, (0, 0, v * 1.1))
+        N.add(kugel(.27, .08, .115, 18), gl, (v * .40, Y - .16, Z + .68), (0, v * -.42, v * .25)); N.add(rohr([(v * .40, Y - .28, Z + 1.15), (v * .52, Y - .26, Z + .5), (v * .42, Y - .30, Z - .02)], [.012, .035, .010], 6), gl)
+    BE.gebiss(N, z, Y + .22, Z + .02, .56, .62, 11, .50); s.teil('kopf', N, 30); N = Netz('unter5'); BE.gebiss(N, z, Y + .34, Z - .50, .50, .60, 9, .46, -1); [N.add(prisma([(-.30, -.16), (.26, -.24), (.34, .10), (-.26, .16)], .09), k, (v * .30, Y - .12, Z - .62), (.25, 0, v * .45), glatt=False) for v in (-1, 1)]; s.teil('kiefer', N, 30)
 def biest():
     """was im Spiegel wohnt: bleiches langes Tier mit gesprungener Glashaut (das wahre Gesicht des Wächters)"""
-    b = BE._kopfform(BE.mensch(schulter=2.2, brust=1.25, arm=1.45, bauch=.75, mager=.55, hals=.45), -.95, 8.55); s = BE.Bestie('biest', b, BE.hautmonster('glashaut', '#1a2a30', '#8fa6aa', MINZ, 5.0, risse=.30, rau=.30, rissgr=1.5, ohne=8.3), .08, 2.3); BE._maske(s, BE.knochenst('#c4d2d2', 'glkn'), leuchte('glauge', MINZ, 26), -.95, 8.55, lambda y, z: []); k = stoff('scherbe5', '#cfe8ea', '#7fa8b0', rau=.05, metall=.95, lack=.6); R = _r.Random(8)
+    b = BE._kopfform(BE.mensch(schulter=2.2, brust=1.25, arm=1.45, bauch=.75, mager=.55, hals=.45), -.95, 8.55); s = BE.Bestie('biest', b, BE.hautmonster('glashaut', '#0c161a', '#37505a', MINZ, 6.0, risse=.34, rau=.22, rissgr=1.1, ohne=8.3), .08, 2.3); spiegelgesicht(s); k = stoff('scherbe5', '#cfe8ea', '#7fa8b0', rau=.05, metall=.95, lack=.6); R = _r.Random(8)
     N = Netz('kr'); [N.add(prisma([(-.22, 0), (.22, 0), (.20, 1.0), (.0, 2.1 - .22 * abs(i)), (-.2, 1.2)], .10), k, (.40 * i, .1, 9.6 - .10 * abs(i)), (-.25, .16 * i, 0), glatt=False) for i in range(-4, 5)]; s.teil('kopf', N, 30)
     N = Netz('ru'); [N.add(prisma([(-.35, 0), (.35, 0), (.25, 1.6), (0, 2.8)], .14), k, (R.uniform(-1.9, 1.9), 1.0 + R.uniform(0, .3), 6.3 + .55 * i), (-.9, R.uniform(-.5, .5), 0), glatt=False) for i in range(6)]; s.teil('brust', N, 30)
+    N = Netz('bp'); k2 = stoff('scherbe6', '#4f7078', '#16262c', rau=.22, metall=.8, skala=1.4, menge=.8, lack=.5); ml = leuchte('minzst', MINZ, 3.0)   # Brust aus vielen Scherben, Licht in den Ritzen
+    N.add(kugel(1.75, .55, 1.55, 14), ml, (0, -.62, 6.15)); R3 = _r.Random(12)
+    for z in range(5):
+        for x in range(6): g = R3.uniform(.42, .62); q = (x - 2.5) * .66 + (.3 if z % 2 else 0); N.add(prisma([(-g, -g * .7), (g * .2, -g), (g, -g * .2), (g * .5, g * .9), (-g * .7, g * .6)], .12), k2, (q, -1.22 + .16 * q * q - .05 * z, 7.35 - .62 * z), (.12, R3.uniform(-.6, .6), q * .35), glatt=False)
+    s.teil('brust', N, 30)
     N = Netz('hu'); t = stoff('fetzen5', '#10161a', '#05080a', rau=1, skala=3, menge=.6); [N.k(t, .62, .12, 2.6 + .5 * math.sin(i * 2.3), 1.35 * math.sin(i * .57), -1.05 * math.cos(i * .57), 3.8, .04, (0, 0, -i * .57)) for i in range(11)]; s.teil('huefte', N, 30); return s
 # ------------------------------------------------ Spiegel
 def panest(name, kl=.80, c='#bff5e8', st=.10):
