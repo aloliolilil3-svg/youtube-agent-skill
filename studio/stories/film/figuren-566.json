@@ -1,0 +1,24 @@
+{
+ "erz": {"ex": 0.6, "cfg": 0.4, "temp": 0.8, "laut": 1.0},
+ "marn": {
+  "kokoro": "af_kore",
+  "probe": ["I am not leaving without him.", "Do it. Look at me and do it!", "I have been awake for three days."],
+  "ref_tempo": 0.98, "ref_fx": "rubberband=pitch=0.98", "ex": 0.8, "cfg": 0.38
+ },
+ "glas": {
+  "ref": "marn",
+  "kokoro": "af_kore",
+  "probe": ["I am not leaving without him.", "Do it. Look at me and do it!", "I have been awake for three days."],
+  "ref_tempo": 0.98, "ref_fx": "rubberband=pitch=0.98", "ex": 0.55, "cfg": 0.42, "tempo": 0.95, "fx": "rubberband=pitch=0.9"
+ },
+ "orlo": {
+  "kokoro": "am_puck",
+  "probe": ["Marn, please! Listen to me!", "I can hear you, but you can not hear me.", "Do not look away from her."],
+  "ref_fx": "rubberband=pitch=1.08", "ex": 0.9, "cfg": 0.38
+ },
+ "waechter": {
+  "kokoro": "bm_george",
+  "probe": ["The next one, please. Stand before the glass.", "Everyone blinks in the end. Everyone.", "I have never lost a single guest."],
+  "ref_tempo": 0.86, "ref_fx": "rubberband=pitch=0.78", "ex": 0.6, "cfg": 0.4, "tempo": 0.93, "fx": "asubboost=boost=3"
+ }
+}
