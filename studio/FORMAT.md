@@ -9,6 +9,21 @@ belegt · „unsicher“ = Quelle nicht im Original lesbar oder widersprüchlich
 **Vorrang:** Für Inhalt und Form gilt diese Datei (DAILY.md nutzt dieselben Wortbereiche, Abschnitt 2).
 Psychologie-, Notfall- und Lifehack-Tipps und `#roblox` gibt es nicht mehr.
 
+### ★★★★★★★★★★★★★ WARTEN AUF TEIL 2 (zwei Beispiele des Besitzers, 31.12.2026: „mega mega spannend, sogar ich warte auf teil 2, mache mir auch solche spannenden storys“)
+Gemessen: A = 64 s, 37 Schnitte (alle 1,7 s) · B = 171 s, 58 Schnitte (alle 2,9 s). Warum man wartet:
+1. **Bild 0 ist schon der stärkste Moment** (A: Sprung mitten in den Kampf, 5 s, weißer Blitz, dann der Anfang. B: eine einzige Kamerafahrt vom Kleinen zum Riesigen).
+2. **Regel + Todesfolge in den ersten zwei Sätzen**, danach nur noch Bilder, die die Regel zeigen.
+3. **Falsche Beruhigung:** ein kleines liebes Ritual und eine harmlose Erklärung („das ist doch nur …“). Genau diese Erklärung ist am Schluss das Schlimme. Mindestens zweimal früh zeigen, damit der Zuschauer es selbst merken KANN.
+4. **Der Held weiß oder kann mehr, als er zeigt**, und muss es zurückhalten. Der Zuschauer weiß es, die anderen lachen.
+5. **Größe:** winzige Figur und etwas Riesiges im selben Bild; Augen einzeln ganz nah.
+6. **Umdeuten statt erklären:** „Es war nie ein X.“ – dann nur das Bild von oben. Zwei Umdeutungen kurz hintereinander, die zweite schlimmer.
+7. **Farbe erzählt mit:** warm/hell → lila Dämmerung (Verdacht) → rot (Wahrheit). Ab der Wahrheit bleibt es so.
+8. **Ende eine Sekunde VOR der Entladung:** Hand hebt sich, Luft wird geholt, Licht geht an – Schnitt. Kein Satz mehr danach.
+9. Untertitel: 1–3 Wörter, Schlüsselwort gelb.
+**Unsere Umsetzung:** Teil 1 löst NICHT auf und spricht das Rätselwort nie aus (Leute schreiben es in die Kommentare). Teil 2 beginnt genau in der abgeschnittenen Sekunde, löst auf und dreht am Schluss noch einmal. Erzählerstimme, dunkler scharfer Look, je Teil bis 1 min.
+**NICHT übernehmen:** Stadt auf einem Riesen, schlafender Riese, Krähe/Krone/Nest, Glockenturm, Leuchtturm, Magenknurren; Zauberstadt, Meister mit „nur wenn nötig“, Eis/Licht/Feuer-Freunde, Blumenpflücken, Dämon; keine Namen und keine Sätze der Beispiele.
+Eigene Filme: 582 „Hundert Laternen“ (2 Teile). Idee für 584: Held mit versteckter Kraft, eigene Welt, eigener Grund.
+
 ### ★★★★★★★★★★★★ QUATSCH-STORY (Beispiel des Besitzers, 30.12.2026: „solche storys sind lustig … mache mir auch so geeked kontent“)
 Zusätzliche Reihe neben den dunklen Storys. Gemessen: 72 s, 63 Schnitte, im Schnitt alle 1,1 s ein neues Bild, jeder Satz 2–7 Wörter.
 1. **„Du“ bist der Held und sichtbar HIGH** (Wunsch des Besitzers, 30.12.: „er ist high, deswegen ist er so, also schau dass er high wirkt“): schwere Lider, gerötetes Augenweiß, langsames Blinzeln, schiefes Lächeln, reagiert 0,3–0,5 s zu spät, schwankt leicht, starrt Dinge zu lange an, immer hungrig. Sonst todernst. Der Witz: Alle nehmen den Unsinn ernst.
