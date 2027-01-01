@@ -17,7 +17,7 @@ def imbett(D, T, au='high', blick=(0, 0), druck=0.0, **kw):
     """druck 0 = Arm oben, 1 = Hand auf dem Knopf; None = Arme auf der Decke"""
     ar = (.75, .10) if druck is None else (.12, lerp(2.5, 1.80, druck)); kw.setdefault('aL', (.75, .10)); kw.setdefault('aR', ar); bekifft(D['bo'], T, BX - .95, 2.0, kw.pop('dreh', 0), au, blick, hoch=.45, bL=1.45, bR=1.45, **kw)
 def weck(D, T, druck=0.0, **kw): D['weck'].pose(WX, WY, WZ, kw.pop('dreh', .15), T, druck=druck, gross=.82, **kw)
-def sonne_(D, z, gr=4.2, x=-13.5, wach=False): zeig(D['swach'], wach); zeig(D['sschlaf'], not wach); setz(D['sonb'], (x, 62, z), (0, .3 * z * .1, 0), gr); setz(D['mondb'], (-20.5, 66, 27), gr=2.6); zeig(D['mondb'], z < -9)
+def sonne_(D, z, gr=4.2, x=-13.5, wach=False): zeig(D['swach'], wach); zeig(D['sschlaf'], not wach); setz(D['sonb'], (x, 62, z), (0, .06, 0), gr); setz(D["mondb"], (-20.5, 66, 27), gr=2.6); zeig(D['mondb'], z < -9)
 BE = ('bo', 'weck', 'bett', 'decke', 'nacht', 'sonb', 'mondb')
 def schlag(t, t0): return ein(t, t0, t0 + .10)   # Hand saust auf den Knopf
 @shot('b', 0.0, *BE)
