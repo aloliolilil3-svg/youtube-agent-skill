@@ -43,7 +43,7 @@ Gelernt:
 - Seitenkamera auf dem Regenplatz höchstens 14,6 weit weg (dahinter stehen Häuser → schwarzes Bild).
 
 ## Trockenlauf vor jedem Rechnen (seit 01.01.2027)
-- `werkzeug/trocken.sh NR TEIL FILM` stellt jedes Bild eines Films, ohne zu rechnen (≈1–2 Minuten), und meldet den ersten Fehler je Einstellung. Immer laufen lassen, bevor ein Film in die Rechen-Schlange kommt.
+- `werkzeug/trocken.sh NR TEIL FILM` stellt jedes Bild eines Films, ohne zu rechnen (≈1–2 Minuten), und meldet den ersten Fehler je Einstellung. Immer laufen lassen, bevor ein Film in die Rechen-Schlange kommt. Meldet seit 01.01.2027 auch **KAMERA** (`kamerablick.py`): Die Kamera steckt in einer Wand, einem Haus oder ganz nah an einer Fläche, das Bild wäre schwarz oder einfarbig (Fund in 584, S16). Jede KAMERA-Zeile vor dem Rechnen reparieren oder mit einem Probebild entkräften.
 - `spruenge.py FILM.mp4` – findet Mischbilder: Wechselt die Kamera mitten in einer Einstellung hart, darf `sechzig.py` dort nicht mischen (erkennt es seit 01.01.2027 selbst, Meldung „SPRUNG“).
 - Grund: `q ** 1.6` mit `q = t / d` – im ersten Bild einer Einstellung kann `t` minimal negativ sein. Python macht daraus eine komplexe Zahl, Blender meldet „MemoryError: couldn't create BPy_rna object“. Immer `max(0.0, …)` oder `klemm(…)` nehmen.
 - `werkzeug/film4.sh` startet einen abgestürzten Rechen-Prozess selbst neu; `werkzeug/neustart.sh` setzt die Schlange nach der Zeitgrenze sauber fort.
