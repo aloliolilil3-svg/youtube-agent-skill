@@ -1,0 +1,12 @@
+# Geräusche für „You Hit SNOOZE and the Sun Went Back Down“ (588)
+DAUER_NACH = 2.0
+TON = [
+    (0.0, 'bonk', .9), (0.02, 'klingeln', .6), (0.05, 'boing', .5), ('S01~sun', 'pfiff', .6), ('S01~down', 'plumps', .8), (('S01~down', .2), 'tiefdroehn', .5), ('S02', 'ticken', .6), ('S02.ende', 'schnauben', .4),
+    ('S03', 'trippeln', .6), ('S03~stopped', 'boing', .8), ('S03~air', 'papier', .5), ('S04', 'wusch_lang', .6), ('S04~stopped', 'bonk', .8), (('S04~stopped', .25), 'wackeln', .4),
+    ('S05', 'klingeln', .7), (('S05', .5), 'bonk', .9), ('S06~neighbors', 'schweben', .3), ('S06~pillows', 'plopp', .8), (('S06~pillows', .14), 'plopp', .6), (('S06~pillows', .28), 'plopp', .5), (('S06~pillows', .5), 'schnauben', .5), ('S07', 'trippeln', .5), ('S07~down', 'bumm', .8), (('S07~down', .4), 'schnauben', .7), ('S08', 'knarren', .6), ('S08~asleep', 'plumps', .7), (('S08~asleep', .6), 'schnauben', .6), (('S09', .34), 'bonk', 1.0), (('S09', .5), 'fehler', .4),
+    ('S10', 'klingeln', .8), ('S10~president', 'gong', .5), ('S11~please', 'tropfen', .6), ('S12~five', 'pling', .5), ('S13', 'tada', .9), ('S13~law', 'bumm', .5), ('S14', 'papier', .7), ('S14~been', 'papier', .6), ('S14~monday', 'papier', .7), ('S14~three', 'papier', .6), ('S14.ende', 'fehler', .4),
+    ('S15', 'wind', .4), ('S16', 'kaelte', .5), ('S17~wife', 'zisch', .4), ('S18', 'uhrschlag', .6), ('S18~one', 'ticken', .8), ('S19~up', 'glitzer', .4), (('S20', .6), 'bonk', .6), ('S21~nine', 'schimmer', .8), ('S21~minutes', 'herz', .5),
+    ('S22~finally', 'wusch', .6), ('S22~up', 'plopp', .6), ('S23', 'aufladen', .6), ('S23~comes', 'schimmer', .7), ('S24~mailman', 'pfiff', .5), ('S24~lands', 'platsch', .8), (('S24~lands', .06), 'bumm', .7), (('S24~lands', .3), 'papier', .5), ('S25', 'plopp', .5), ('S25~ready', 'glitzer', .6), ('S26~holiday', 'fehler', .8), ('S27~back', 'wusch', .7), ('S27~bed', 'plumps', .9), ('S28', 'ticken', .6), ('S28~tired', 'schnauben', .7), (('S28~tired', .4), 'plopp', .6),
+    ('S29~hit', 'wusch', .6), ('S29~snooze', 'bonk', 1.0), (('S29~snooze', .04), 'boing', .7), ('S29.ende', 'pfiff', .6), (('S29.ende', .65), 'plumps', .8), (('S29.ende', .75), 'licht_aus', .7), (('S29.ende', 1.2), 'schnauben', .6),
+]
+TEPPICH = [(('S01~down', .4), 'S05', 'grillen_teppich', .4), ('S05', 'S15', 'grillen_teppich', .25), ('S15', ('S21.ende', .9), 'schnee_teppich', .4), (('S29.ende', .8), ('S29.ende', 1.9), 'grillen_teppich', .6)]
