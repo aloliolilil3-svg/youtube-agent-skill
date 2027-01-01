@@ -37,7 +37,7 @@ Zusätzliche Reihe neben den dunklen Storys. Gemessen: 72 s, 63 Schnitte, im Sch
 Bild: hell und bunt, warmes Licht, großer Kopf nah an der Kamera, lustige Schilder, schnelle Schnitte, Zoom auf das Gesicht nach jedem Quatsch.
 **Unsere Umsetzung:** fester Erzähler, eigener Held im Bademantel mit EINER Socke, Block-Figuren in unserer scharfen Qualität, höchstens 1 min, ein Teil. Der Held ist klar ERWACHSEN (Bartstoppeln). **Keine Schimpfwörter. Man sieht nur die Wirkung:** nie Drogen, Rauchen oder Zubehör zeigen, nie dazu auffordern. Keine Markennamen auf Kleidung. Diese Reihe ist nicht für Kinder; beim Hochladen „Nicht speziell für Kinder“ wählen.
 **NICHT übernehmen:** Gericht, Gans mit Krawatte, Brot als Zeuge, Bankraub, Suche nach dem Klo, rote Augen, runde Knetköpfe, Sätze des Beispiels.
-Eigene Filme: 572 „Vulkan aus Versehen“, 574 „Eingeschlafen im Museum“, 576 „Auf Zustimmen geklickt“ (Leuchtturm), 578 „Dem Falschen gewinkt“, 580 „Tür zu lange aufgehalten“.
+Eigene Filme: 572 „Vulkan aus Versehen“, 574 „Eingeschlafen im Museum“, 576 „Auf Zustimmen geklickt“ (Leuchtturm), 578 „Dem Falschen gewinkt“, 580 „Tür zu lange aufgehalten“, 586 „Gleichfalls zum Kellner“, 588 „Neun Minuten mehr“ (Schlummertaste, nur Text).
 
 ### ★★★★★★★★★★★ AUFSTIEG (Beispiel des Besitzers, 30.12.2026: „diese story ist auch sehr spannend, analysiere sie von der story her und baue mir solche“)
 Warum es fesselt (gemessen: 130 s, rund 80 Schnitte, im Schnitt alle 1,6 s ein neues Bild):
