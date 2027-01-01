@@ -11,12 +11,14 @@ w = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt
 def lies():
     b = r.stdout.read(W * H * 3); return np.frombuffer(b, np.uint8).reshape(H, W, 3) if len(b) == W * H * 3 else None
 def netz(a): x = a.astype(np.float32).transpose(2, 0, 1)[None] / 255; return np.pad(x, ((0, 0), (0, 0), (0, -H % 128), (0, -W % 128)), 'edge')
-a = lies(); A = netz(a); f = von; t0 = time.time(); z = 0
+a = lies(); A = netz(a); f = von; t0 = time.time(); z = 0; vor = 0.0
 while a is not None:
     w.stdin.write(a.tobytes()); b = lies() if f + 1 < bis else None
     if b is None: w.stdin.write(a.tobytes()); break
     B = netz(b)
-    if f + 1 in S or np.array_equal(a, b): w.stdin.write(a.tobytes())
+    d = float(np.abs(a[8::16, 8::16].astype(np.int16) - b[8::16, 8::16]).mean()); sprung = d > 30 and d > 2.5 * vor; vor = vor if sprung else d  # harter Wechsel mitten in einer Einstellung: auch nie mischen
+    if sprung and f + 1 not in S: print('SPRUNG', f + 1, round(d, 1), flush=True)
+    if f + 1 in S or sprung or np.array_equal(a, b): w.stdin.write(a.tobytes())
     else: m = s.run(None, {n[0]: A, n[1]: B, n[2]: np.array([.5], np.float32)})[0][0, :, :H, :W]; w.stdin.write((m.clip(0, 1) * 255 + .5).astype(np.uint8).transpose(1, 2, 0).tobytes()); z += 1
     a, A, f = b, B, f + 1
     if z % 60 == 1: print(f, f'{(time.time() - t0) / max(z, 1):.2f}s', flush=True)
