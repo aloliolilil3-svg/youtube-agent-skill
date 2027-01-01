@@ -41,3 +41,8 @@ Gelernt:
 - **Spiegelbild einer Figur (Film 566):** Figur unter einen leeren Punkt mit Maßstab (-1, 1, 1) hängen (`gespiegelt(F)` in `filme/spiegelwelt.py`) – Narbe, Schwerthand und Haar sind dann echt seitenverkehrt, dieselbe Haltungsliste gibt einen genau spiegelgleichen Kampf (`paar`, `beide`). x und Drehung gelten gespiegelt.
 - **Monstergesicht aus Platten** (`spiegelgesicht`): schräge Leuchtaugen + große Zahnreihe wirken stärker als eine Knochennase; Kopf bei tiefer Kamera leicht nach unten neigen (+0,26), Kiefer mit POSITIVEM Wert öffnen.
 - Seitenkamera auf dem Regenplatz höchstens 14,6 weit weg (dahinter stehen Häuser → schwarzes Bild).
+
+## Trockenlauf vor jedem Rechnen (seit 01.01.2027)
+- `werkzeug/trocken.sh NR TEIL FILM` stellt jedes Bild eines Films, ohne zu rechnen (≈1–2 Minuten), und meldet den ersten Fehler je Einstellung. Immer laufen lassen, bevor ein Film in die Rechen-Schlange kommt.
+- Grund: `q ** 1.6` mit `q = t / d` – im ersten Bild einer Einstellung kann `t` minimal negativ sein. Python macht daraus eine komplexe Zahl, Blender meldet „MemoryError: couldn't create BPy_rna object“. Immer `max(0.0, …)` oder `klemm(…)` nehmen.
+- `werkzeug/film4.sh` startet einen abgestürzten Rechen-Prozess selbst neu; `werkzeug/neustart.sh` setzt die Schlange nach der Zeitgrenze sauber fort.

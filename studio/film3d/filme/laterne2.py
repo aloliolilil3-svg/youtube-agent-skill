@@ -14,7 +14,7 @@ def s02(D, t, T): zimmerlicht(D, 1.25); flammen(D, T, 0.0); riese5(D, T, 'laeche
 def s03(D, t, T): zimmerlicht(D, 1.0); flammen(D, T, 0.0); q = ein(t, .1, .9); riese5(D, T, 'laecheln' if t < .8 else 'kalt', -30, 330, -575, .06, (.3, -.2), (.12, -.10, .05), aR=(.4, .2)); messer(D, 80, 170, -90 + 110 * q); D['messer5'].rotation_euler = (-1.22, 0, HP + .15); glut(D, (-120, 20, 260), 7.0e5, (1, .72, .46)); ges(D, (-60, -190, 200), (30, 240, 90), 7.0e5, (.86, .92, 1)); fk(t, dauer('S03', 'S04'), ((36, -170, 66), (22, 240, 92)), ((30, -120, 70), (24, 240, 98)), 56, .05, None, None, .5)
 @shot('t', 'S04', 'messer5', 'mutter', 'v0', 'v2')
 def s04(D, t, T):
-    d = dauer('S04', 'S05'); zimmerlicht(D, .9); flammen(D, T, 0.0); q = t / d; messer(D, 17, -20, lerp(78, 19, q ** 1.6), 0); ges(D, (-34, -44, 14), (-12, -30, 4), 2200, (.8, .88, 1)); glut(D, (-50, -80, 20), 90000, (1, .80, .58))
+    d = dauer('S04', 'S05'); zimmerlicht(D, .9); flammen(D, T, 0.0); q = max(0.0, t / d); messer(D, 17, -20, lerp(78, 19, q ** 1.6), 0); ges(D, (-34, -44, 14), (-12, -30, 4), 2200, (.8, .88, 1)); glut(D, (-50, -80, 20), 90000, (1, .80, .58))
     for i, (k, x, y, dr) in enumerate((('mutter', -11.5, -33.5, 1.9), ('v0', -7.2, -35.4, 2.1), ('v2', -14.0, -30.8, 1.8))): steh(D[k], x, y, dr if i < 2 else -.5, T, i, 'schock', kopf=(-.38 if i < 2 else -.1, 0, 0), aL=(2.0 * ein(t, .5 + .2 * i, .8 + .2 * i), .4), aR=(1.7 * ein(t, .7 + .1 * i, 1.0), .4))
     fk(t, d, ((-23.5, -38.5, 1.9), (6, -24, 21)), ((-22.0, -38.0, 1.9), (6, -24, 17)), 74, -.05, None, None, .7, 0, .10 * q, 0)
 @shot('t', 'S05', 'messer5', 'br_', 'bg_', 'v0', 'v1', 'wind_')
