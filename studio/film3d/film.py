@@ -19,6 +19,9 @@ class Einst:
     def __init__(s, name, von, ort, tu, start=None): s.name = name; s.von = von; s.ort = ort; s.tu = tu; s.start = start
 def wackel(t, st=1.0, saat=0.0): return Vector((math.sin(t * 1.3 + saat) * .6 + math.sin(t * 2.9 + 2 * saat) * .4, math.sin(t * 1.1 + 4 + saat) * .5, math.sin(t * 1.7 + 1 + saat) * .6 + math.sin(t * 3.7 + saat) * .25)) * .035 * st
 def alle_beweglich(): return [o for o in bpy.context.scene.objects if o.type in ('EMPTY', 'CAMERA', 'LIGHT') or o.get('beweglich')]
+def blick(s, e, f):
+    import kamerablick; n, i, wer = kamerablick.zaehl(s)
+    if n + i >= 5: print(f'KAMERA {e.name} Bild {f} ({f / FPS:.1f}s): nah {n}, von innen {i}', wer, flush=True)
 def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder=None, teil=(0, 1), schritt=1, scharf=False):
     """orte = {name: baufunktion() -> dict der Dinge}; E = Einstellungen; bilder = Liste Sekunden (Vorschau) statt aller Bilder"""
     os.makedirs(ziel, exist_ok=True); en = 'jpg' if scharf and bilder is None else 'png'; E = sorted(E, key=lambda e: e.von); G = [(e, round(e.von * FPS), round((E[i + 1].von if i + 1 < len(E) else ende) * FPS)) for i, e in enumerate(E)]; auftrag = []
@@ -49,7 +52,7 @@ def rechne_film(orte, E, ende, ziel, br=720, ho=1280, proben=8, nur=None, bilder
             if scharf and not os.environ.get('OHNE_SCHWUNG'): import schwung as sw; sw.einbauen()
             if os.environ.get('TROCKEN'):  # Trockenlauf: jedes Bild nur stellen, nicht rechnen; meldet den ersten Fehler je Einstellung
                 for f in F:
-                    try: T_(f / FPS); (sw.tu(D, e, f, a, b, FPS, T_) if sw else e.tu(D, f / FPS - e.von, f / FPS)); s.camera.location.x; bpy.context.view_layer.name
+                    try: T_(f / FPS); (sw.tu(D, e, f, a, b, FPS, T_) if sw else e.tu(D, f / FPS - e.von, f / FPS)); s.camera.location.x; bpy.context.view_layer.name; f % 3 or blick(s, e, f)
                     except BaseException as x: import traceback; print(f'FEHLER {e.name} Bild {f}: {type(x).__name__} {x}', traceback.format_exc().splitlines()[-3:], flush=True); break
                 else: fertig += len(F)
                 continue
