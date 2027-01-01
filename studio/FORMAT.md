@@ -81,7 +81,7 @@ Gemessen: 112 s, 56 harte Schnitte (im Schnitt alle 2,0 s; im Kampf und im Gespr
 **Unser Rahmen bleibt:** eigene Welt, eigene Figuren, eigene Regel, kein Blut, 1080×1920, 60 Bilder/s, Teile ≤ 1 Minute. NICHT nachmachen: Lügen-Schwert, Lehrer/Schüler mit toter-Vater-Lüge, rote Schreintore, gelber Schal.
 
 ### ★★★★★★★★★ BEWEGUNGEN: SCHÄRFER, NATÜRLICHER, COOLER (Wunsch des Besitzers, 28.12.2026, gilt für JEDE Story ab jetzt; Look und Qualität bleiben)
-- **60 Bilder pro Sekunde:** Gerechnet wird mit 30, `studio/film3d/sechzig.py` errechnet scharfe Zwischenbilder (nie über einen Schnitt hinweg). `werkzeug/sechzig.sh NR TEIL FILM` baut daraus `roh-ohne-text.mp4`; daraus entstehen die englische UND die deutsche Ausgabe.
+- **60 Bilder pro Sekunde:** Gerechnet wird mit 30, `studio/film3d/sechzig.py` errechnet scharfe Zwischenbilder (nie über einen Schnitt hinweg). `werkzeug/sechzig.sh NR TEIL FILM` baut daraus `roh-ohne-text.mp4`; daraus entsteht die englische Ausgabe (deutsche gibt es seit 01.01.2027 nicht mehr).
   Modell: `rife49.onnx` (RIFE 4.9, Hugging Face „yuvraj108c/rife-onnx“), einmal mit `rife_halb.py` in die schnelle Fassung `rife49h.onnx` umbauen (dreimal schneller, gleich scharf; braucht das Paket onnx).
 - **Vorschau aller Szenen:** `werkzeug/schau.sh NR TEIL`.
 - **Erstes Bild immer in echter Beleuchtung prüfen (VOR dem Rechnen):** `FILM.py ZEITEN ORDNER --br 432 --bogen 0.05,0.45 --nur s01` mit `RAUSCH=BALANCED`. Gesicht hat Farbe (nicht weiß, nicht schwarz), Augen offen, nichts verdeckt das Gesicht, Held groß genug.
@@ -612,7 +612,8 @@ Gemessen: 102 s, 60 harte Schnitte (alle 1,7 s), etwa 300 Wörter (2,9 je Sekund
 - Bei uns höchstens 1 Minute je Teil: Teil 1 endet beim Verrat, Teil 2 beginnt vor der Gefahr, bringt die Auflösung und danach noch eine ganz unerwartete Wendung.
 - Muster: 536 „Sea Monster“ (die Insel selbst). Nächste Ideen mit eigener Welt: 538 Kerzen und zweiter Mond (jeder hat eine Flamme, meine ist dunkel; seit meiner Geburt wird der Mond nie kleiner), 540 Schlüssel, die nirgends passen, 542 Schatten, die arbeiten.
 
-## ★★★★ DEUTSCHE STORYS MIT KIEZ-STIMME (Wunsch des Besitzers, 27.12.2026: „erzählerstimme wie ein kanacke … mit verschiedenen wörtern“, „nur deutsche storys die englischen bleiben genau gleiche stimme und alles“)
+## ★★★★ GESTOPPT (01.01.2027, Besitzer: „Machen wir keine deutschen Übersetzungen mehr“) – nur noch englische Videos. Der Abschnitt bleibt nur als Notiz.
+## (alt) DEUTSCHE STORYS MIT KIEZ-STIMME (Wunsch des Besitzers, 27.12.2026: „erzählerstimme wie ein kanacke … mit verschiedenen wörtern“, „nur deutsche storys die englischen bleiben genau gleiche stimme und alles“)
 - **Nur deutsche Filme.** Englische Filme behalten ohne Ausnahme die feste Oktopus-Stimme.
 - Sprache: lockeres Kiezdeutsch, das zur Figur gehört und Spaß macht. Wörter: Digga, Bruder/Brudi, lan, wallah (sparsam), yalla, Habibi, Babo, safe, „ich schwör“, „und Oma so: …“, „voll korrekt“, „isch“ höchstens einmal je Film.
 - Höchstens ein bis zwei solcher Wörter je Satz, viele Sätze ganz ohne. Nie über Herkunft lachen, keine Beleidigungen, kein Fluchen, keine Klischee-Rollen: Der Erzähler ist cool, schlau und witzig.

@@ -29,6 +29,7 @@ for v in glob.glob(S+'/filme/*/*/de/*-de-en.mp4')+glob.glob(S+'/filme/*/de/*-de-
 for e in glob.glob(D+'/*/eintrag.json'):   # Film auf dem Rechner gelöscht (Platz), aber schon hochgeladen: Eintrag behalten
     n=e.split('/')[-2]
     if n not in [x[2] for x in L]: L.append((1,json.load(open(e))['zeit'],n,None,e))
+L=[x for x in L if not x[2].endswith('-de')]   # 01.01.2027, Wunsch des Besitzers: keine deutschen Fassungen mehr im Ordner
 L.sort(); out=[]
 for _,_,n,v,s in L:
     d=json.load(open(s))
