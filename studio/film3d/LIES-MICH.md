@@ -47,3 +47,5 @@ Gelernt:
 - `spruenge.py FILM.mp4` – findet Mischbilder: Wechselt die Kamera mitten in einer Einstellung hart, darf `sechzig.py` dort nicht mischen (erkennt es seit 01.01.2027 selbst, Meldung „SPRUNG“).
 - Grund: `q ** 1.6` mit `q = t / d` – im ersten Bild einer Einstellung kann `t` minimal negativ sein. Python macht daraus eine komplexe Zahl, Blender meldet „MemoryError: couldn't create BPy_rna object“. Immer `max(0.0, …)` oder `klemm(…)` nehmen.
 - `werkzeug/film4.sh` startet einen abgestürzten Rechen-Prozess selbst neu; `werkzeug/neustart.sh` setzt die Schlange nach der Zeitgrenze sauber fort.
+
+**Gelernt (568-2):** Glatzköpfe nie von hinten zeigen. Die offene Weste sieht hinten aus wie vorn, dadurch wirkt die Figur gesichtslos. Zuschauer im Vordergrund brauchen Haare oder einen Hut.
